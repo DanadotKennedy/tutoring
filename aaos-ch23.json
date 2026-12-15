@@ -1,0 +1,709 @@
+{
+  "id": "aaos-ch23",
+  "title": "AAOS Ch. 23 — Behavioral Health Emergencies",
+  "subtitle": "AAOS 12th Ed. (pp. 853–880) • 50 Questions",
+  "passScore": 70,
+  "timeLimitMinutes": 60,
+  "questions": [
+    {
+      "id": "ch23-01",
+      "jpr": "23.1",
+      "category": "23.1 Foundations & Organic Mimics",
+      "stem": "Which statement best reflects reality regarding behavioral health disorders in the United States?",
+      "options": [
+        "Most individuals diagnosed with a behavioral health disorder are chronically violent toward bystanders.",
+        "Approximately 1 in 5 US adults experiences a mental illness in a given year, and most are not violent.",
+        "Behavioral crises occur almost exclusively in patients over 65 years of age.",
+        "Psychiatric illnesses are caused solely by poor personal willpower and lack of discipline."
+      ],
+      "answer": 1,
+      "rationale": "Roughly 1 in 5 US adults experiences a mental illness each year, and the vast majority are not violent (AAOS 12th Ed., pp. 854–856)."
+    },
+    {
+      "id": "ch23-02",
+      "jpr": "23.1",
+      "category": "23.1 Foundations & Organic Mimics",
+      "stem": "Which of the following best defines a behavioral crisis (behavioral health emergency)?",
+      "options": [
+        "Any refusal of emergency medical transport by an alert and oriented adult.",
+        "A reaction to events that interferes with activities of daily living or becomes unacceptable to the patient, family, or community.",
+        "A chronic neurological disorder confirmed only through hospital MRI imaging.",
+        "Any emotional expression of grief immediately following the death of a close family member."
+      ],
+      "answer": 1,
+      "rationale": "A behavioral crisis occurs when a person's reaction interferes with daily living or becomes unacceptable/intolerable to the patient, family, or community (p. 855)."
+    },
+    {
+      "id": "ch23-03",
+      "jpr": "23.1",
+      "category": "23.1 Foundations & Organic Mimics",
+      "stem": "An EMT applies trauma-informed care while assessing an anxious patient who recently survived an assault. Which action best demonstrates this approach?",
+      "options": [
+        "Explaining each assessment step before touching the patient, asking permission, and offering small safe choices.",
+        "Crowding the room with four responders to show immediate physical authority.",
+        "Performing a rapid head-to-toe physical exam silently without warning the patient before touching them.",
+        "Keeping ambulance lights flashing through the window so the patient knows help has arrived."
+      ],
+      "answer": 0,
+      "rationale": "Trauma-informed care builds physical and emotional safety by explaining every step, asking permission before touching, reducing sensory overload, and offering small safe choices (pp. 856–857)."
+    },
+    {
+      "id": "ch23-04",
+      "jpr": "23.1",
+      "category": "23.1 Foundations & Organic Mimics",
+      "stem": "A 64-year-old male suddenly becomes confused, sweaty, and combative at home. His wife says he has never acted like this before and has a history of diabetes. What is the EMT's highest priority?",
+      "options": [
+        "Leave the home immediately because diabetic patients rarely experience acute confusion.",
+        "Argue firmly with the patient until he admits he forgot to take psychiatric medications.",
+        "Rule out life-threatening organic (physical) causes such as hypoglycemia and hypoxia first.",
+        "Immediately diagnose an acute functional psychiatric disorder and restrain him."
+      ],
+      "answer": 2,
+      "rationale": "EMTs must always rule out physical (organic) life threats like hypoglycemia, hypoxia, or head trauma before attributing erratic behavior to a psychiatric cause (pp. 857–858)."
+    },
+    {
+      "id": "ch23-05",
+      "jpr": "23.1",
+      "category": "23.1 Foundations & Organic Mimics",
+      "stem": "Which of the following conditions is classified as an organic (physical) cause of an acute behavioral change rather than a functional psychiatric disorder?",
+      "options": [
+        "Major depressive disorder",
+        "Schizophrenia",
+        "Hypoglycemia, hypoxia, traumatic brain injury, or sepsis",
+        "Generalized anxiety disorder"
+      ],
+      "answer": 2,
+      "rationale": "Hypoglycemia, hypoxia, TBI, and sepsis are physical/organic conditions that directly impair brain function; anxiety, schizophrenia, and depression are functional disorders (pp. 857–858)."
+    },
+    {
+      "id": "ch23-06",
+      "jpr": "23.1",
+      "category": "23.1 Foundations & Organic Mimics",
+      "stem": "Why did the 12th edition of the AAOS textbook update Chapter 23's title from 'Psychiatric Emergencies' to 'Behavioral Health Emergencies'?",
+      "options": [
+        "Because all behavioral crises are now classified strictly as trauma calls",
+        "Because EMTs are no longer permitted to transport patients with psychiatric diagnoses",
+        "To indicate that only paramedics may assess mental health patients",
+        "To reflect modern medical terminology that reduces stigma and encompasses a wider range of behavioral crises"
+      ],
+      "answer": 3,
+      "rationale": "Updating the terminology to 'Behavioral Health Emergencies' reflects modern, less stigmatizing language covering both psychiatric and situational crises (p. 854)."
+    },
+    {
+      "id": "ch23-07",
+      "jpr": "23.1",
+      "category": "23.1 Foundations & Organic Mimics",
+      "stem": "Caring for a patient in a way that recognizes the potential impact of past traumatic experiences and actively avoids re-traumatizing them is known as:",
+      "options": [
+        "Definitive psychiatric triage",
+        "Trauma-informed care",
+        "Directive behavioral conditioning",
+        "Passive observation therapy"
+      ],
+      "answer": 1,
+      "rationale": "Trauma-informed care recognizes the widespread impact of trauma and prioritizes safety, transparency, consent, and avoiding triggers (pp. 856–857)."
+    },
+    {
+      "id": "ch23-08",
+      "jpr": "23.1",
+      "category": "23.1 Foundations & Organic Mimics",
+      "stem": "How do functional disorders differ from organic disorders in behavioral health assessment?",
+      "options": [
+        "Functional disorders are always caused by low blood sugar or head trauma",
+        "Functional disorders occur exclusively after age 70",
+        "Organic disorders can only be treated with talk therapy and never require oxygen or glucose",
+        "Functional disorders involve abnormal thoughts, moods, or behaviors with no acute physical illness or structural brain injury causing the episode"
+      ],
+      "answer": 3,
+      "rationale": "Organic disorders stem from physical illness/injury (hypoglycemia, hypoxia, stroke, sepsis), while functional disorders involve psychiatric conditions without an acute physical brain lesion (pp. 857–859)."
+    },
+    {
+      "id": "ch23-09",
+      "jpr": "23.1",
+      "category": "23.1 Foundations & Organic Mimics",
+      "stem": "A sudden, acute state of confusion, disorientation, and impaired attention—frequently triggered by infection, hypoxia, or medications—is medically termed:",
+      "options": [
+        "Phobia",
+        "Dementia",
+        "Obsession",
+        "Delirium"
+      ],
+      "answer": 3,
+      "rationale": "Delirium is an acute, rapid-onset state of confusion often caused by reversible physical triggers (hypoxia, sepsis, drugs), unlike chronic, gradual dementia (p. 858, p. 865)."
+    },
+    {
+      "id": "ch23-10",
+      "jpr": "23.1",
+      "category": "23.1 Foundations & Organic Mimics",
+      "stem": "During the secondary assessment of a patient presenting with sudden erratic behavior, which pair of diagnostic checks is most essential for uncovering hidden organic medical mimics?",
+      "options": [
+        "Tympanic membrane inspection and tendon reflex hammer check",
+        "Abdominal girth measurement and capillary refill on the forehead",
+        "Peak expiratory flow rate and visual acuity chart",
+        "Blood glucose measurement (glucometry) and pulse oximetry (SpO2)"
+      ],
+      "answer": 3,
+      "rationale": "Checking blood glucose (hypoglycemia) and SpO2 (hypoxia) rapidly identifies two of the most common, reversible organic mimics of a behavioral crisis (pp. 858, 862–863)."
+    },
+    {
+      "id": "ch23-11",
+      "jpr": "23.2",
+      "category": "23.2 Scene Safety & Communication",
+      "stem": "You are dispatched to an apartment for a 'man acting erratically and threatening neighbors with a baseball bat.' Upon arriving on the block, what is your immediate first action?",
+      "options": [
+        "Approach the patient within two feet and attempt to grab the baseball bat.",
+        "Stage at a safe distance and wait for law enforcement to secure the scene before making patient contact.",
+        "Enter the apartment alone so fewer responders will be exposed to danger.",
+        "Park directly in front of the apartment door with sirens on to startle the patient."
+      ],
+      "answer": 1,
+      "rationale": "Scene safety is absolute. When weapons or active violence are reported, EMS must stage safely away until law enforcement secures the scene (pp. 859–860)."
+    },
+    {
+      "id": "ch23-12",
+      "jpr": "23.2",
+      "category": "23.2 Scene Safety & Communication",
+      "stem": "While interviewing an agitated patient inside a residential living room, how should the EMT position themselves to maintain tactical safety?",
+      "options": [
+        "Keep an unobstructed exit path behind you and never allow the patient between you and the door.",
+        "Move the interview into the kitchen so the patient can drink a glass of water.",
+        "Turn your back briefly while setting up the cardiac monitor to avoid making the patient nervous.",
+        "Sit in the far corner of the room behind a heavy coffee table to appear relaxed."
+      ],
+      "answer": 0,
+      "rationale": "Always maintain a clear exit route behind you and never allow an agitated patient between you and the door (pp. 859–860)."
+    },
+    {
+      "id": "ch23-13",
+      "jpr": "23.2",
+      "category": "23.2 Scene Safety & Communication",
+      "stem": "Which room in a private residence should an EMT specifically AVOID conducting an interview in during a behavioral crisis?",
+      "options": [
+        "A well-lit front entryway with an open door",
+        "An open living room near the front doorway",
+        "The kitchen, because of easy access to knives and makeshift weapons",
+        "The front porch with clear sightlines to the street"
+      ],
+      "answer": 2,
+      "rationale": "Kitchens contain knives, heavy cookware, and boiling liquids that can quickly become weapons if a patient escalates (p. 860)."
+    },
+    {
+      "id": "ch23-14",
+      "jpr": "23.2",
+      "category": "23.2 Scene Safety & Communication",
+      "stem": "When attempting to establish rapport with a frightened patient in a behavioral crisis, how many EMS providers should speak to the patient at one time?",
+      "options": [
+        "One designated provider should communicate calmly with the patient to prevent sensory overload.",
+        "No providers should speak until the patient completes a written intake questionnaire.",
+        "All crew members should speak simultaneously so the patient feels surrounded by support.",
+        "Two providers should alternate asking rapid closed-ended questions from opposite sides of the room."
+      ],
+      "answer": 0,
+      "rationale": "Having one designated EMT speak calmly prevents overwhelming or confusing the patient and builds therapeutic rapport (p. 861)."
+    },
+    {
+      "id": "ch23-15",
+      "jpr": "23.2",
+      "category": "23.2 Scene Safety & Communication",
+      "stem": "A patient experiencing acute psychosis insists that secret agents are hiding inside the hallway closet watching him. What is the most appropriate verbal response by the EMT?",
+      "options": [
+        "'Yes, I see two agents in there too—let's hurry to the ambulance so we can outrun them!'",
+        "'I do not see anyone in the closet, but I can tell this feels very frightening for you. You are safe with me.'",
+        "'Stop talking nonsense—nobody is in that closet and you are imagining things.'",
+        "'If you come outside with me right now, I promise we are going to get ice cream instead of going to the hospital.'"
+      ],
+      "answer": 1,
+      "rationale": "Never argue with delusions/hallucinations and never play along or lie; stay grounded in reality while validating the patient's feelings (pp. 861–862, 864–865)."
+    },
+    {
+      "id": "ch23-16",
+      "jpr": "23.2",
+      "category": "23.2 Scene Safety & Communication",
+      "stem": "Why must an EMT avoid lying or making false promises to a patient experiencing a behavioral health emergency?",
+      "options": [
+        "Deception destroys trust and can rapidly escalate paranoia, fear, and violent behavior when discovered.",
+        "Patients in a behavioral crisis cannot remember statements made for more than 10 seconds.",
+        "Medical direction strictly prohibits EMTs from speaking about the destination hospital.",
+        "State law requires all ambulance rides to be paid in cash prior to departure."
+      ],
+      "answer": 0,
+      "rationale": "Honesty builds trust; lying destroys rapport and can trigger severe paranoia or violence once the patient realizes they were misled (p. 862)."
+    },
+    {
+      "id": "ch23-17",
+      "jpr": "23.2",
+      "category": "23.2 Scene Safety & Communication",
+      "stem": "Repeating back the emotion you hear from a patient—such as saying, 'It sounds like you feel completely overwhelmed right now'—is an empathetic communication technique known as:",
+      "options": [
+        "Confrontational redirection",
+        "Authoritative interrogation",
+        "Closed-ended screening",
+        "Reflective (active) listening"
+      ],
+      "answer": 3,
+      "rationale": "Reflective (active) listening mirrors back the patient's feelings to show empathy, calm agitation, and build trust (p. 861)."
+    },
+    {
+      "id": "ch23-18",
+      "jpr": "23.2",
+      "category": "23.2 Scene Safety & Communication",
+      "stem": "During a mental status exam, a patient's internal emotional state is their mood, whereas their outward, observable facial and emotional expression is called their:",
+      "options": [
+        "Affect",
+        "Orientation",
+        "Perception",
+        "Cognition"
+      ],
+      "answer": 0,
+      "rationale": "Mood is what the patient feels internally; affect is the outward, observable emotional expression (e.g., flat, labile, tearful) (p. 863)."
+    },
+    {
+      "id": "ch23-19",
+      "jpr": "23.2",
+      "category": "23.2 Scene Safety & Communication",
+      "stem": "Which entry represents the most legally sound, objective Patient Care Report (PCR) documentation for a behavioral health emergency?",
+      "options": [
+        "'Patient paced rapidly, clenched both fists, and stated, \"People are tracking me through my phone.\"'",
+        "'Patient was completely crazy and acting like a classic schizophrenic on scene.'",
+        "'Patient was rude, stubborn, and deserved to be placed in restraints by our crew.'",
+        "'Patient was faking a panic attack just to get a free ride to the emergency room.'"
+      ],
+      "answer": 0,
+      "rationale": "Documentation must be strictly objective, recording observable behaviors and direct patient quotes in quotation marks without diagnostic labels or judgmental slang (p. 864)."
+    },
+    {
+      "id": "ch23-20",
+      "jpr": "23.2",
+      "category": "23.2 Scene Safety & Communication",
+      "stem": "Which four key risk factors should an EMT evaluate when assessing whether a patient is potentially violent?",
+      "options": [
+        "Insurance coverage, blood type, shoe size, and allergies",
+        "Height, eye color, marital status, and employment history",
+        "Past history of violence, posture, vocal activity, and physical activity",
+        "Pulse oximetry, pupil size, capillary refill, and lung sounds"
+      ],
+      "answer": 2,
+      "rationale": "AAOS 12th Ed. identifies four primary violence risk indicators: past history, posture, vocal activity, and physical activity (pp. 874–875)."
+    },
+    {
+      "id": "ch23-21",
+      "jpr": "23.3",
+      "category": "23.3 Acute Psychosis & Excited Delirium",
+      "stem": "A state in which a patient loses contact with reality—frequently accompanied by hallucinations or delusions—is termed:",
+      "options": [
+        "Mild situational anxiety",
+        "Acute psychosis",
+        "Adjustment disorder",
+        "Simple phobia"
+      ],
+      "answer": 1,
+      "rationale": "Acute psychosis involves a break with reality characterized by hallucinations, delusions, and disorganized thinking or speech (p. 864)."
+    },
+    {
+      "id": "ch23-22",
+      "jpr": "23.3",
+      "category": "23.3 Acute Psychosis & Excited Delirium",
+      "stem": "A false sensory perception (such as hearing voices or seeing people) occurring without any real external stimulus is called a:",
+      "options": [
+        "Hallucination",
+        "Obsession",
+        "Compulsion",
+        "Delusion"
+      ],
+      "answer": 0,
+      "rationale": "Hallucinations are false sensory perceptions (auditory, visual, tactile, olfactory, or gustatory) without an actual external stimulus (p. 864)."
+    },
+    {
+      "id": "ch23-23",
+      "jpr": "23.3",
+      "category": "23.3 Acute Psychosis & Excited Delirium",
+      "stem": "Which type of hallucination is most commonly experienced by patients with functional psychiatric disorders such as schizophrenia?",
+      "options": [
+        "Olfactory (smelling nonexistent odors)",
+        "Gustatory (tasting phantom flavors)",
+        "Auditory (hearing voices that are not present)",
+        "Tactile (feeling insects crawling on the skin)"
+      ],
+      "answer": 2,
+      "rationale": "Auditory hallucinations (hearing voices) are the most common hallucination type in functional psychiatric disorders like schizophrenia (pp. 864–865)."
+    },
+    {
+      "id": "ch23-24",
+      "jpr": "23.3",
+      "category": "23.3 Acute Psychosis & Excited Delirium",
+      "stem": "A patient firmly believes that he is the secret emperor of Mars and cannot be convinced otherwise despite clear evidence. This fixed, false belief is best termed a:",
+      "options": [
+        "Phobia",
+        "Delusion",
+        "Flashback",
+        "Compulsion"
+      ],
+      "answer": 1,
+      "rationale": "A delusion is a fixed, false belief that cannot be altered by logic or factual proof (p. 864)."
+    },
+    {
+      "id": "ch23-25",
+      "jpr": "23.3",
+      "category": "23.3 Acute Psychosis & Excited Delirium",
+      "stem": "Which complex, long-term psychiatric disorder is characterized by delusions, hallucinations, disorganized speech, and erratic behavior?",
+      "options": [
+        "Schizophrenia",
+        "Panic disorder",
+        "Acute stress reaction",
+        "Agoraphobia"
+      ],
+      "answer": 0,
+      "rationale": "Schizophrenia is a chronic, complex thought disorder featuring delusions, hallucinations (most often auditory), and disorganized thought/behavior (p. 865)."
+    },
+    {
+      "id": "ch23-26",
+      "jpr": "23.3",
+      "category": "23.3 Acute Psychosis & Excited Delirium",
+      "stem": "You arrive with police for a 29-year-old male who is shirtless on a cold night, sweating heavily, screaming incoherently, fighting four officers with seemingly superhuman strength, and has a heart rate of 156 beats/min. Which life-threatening syndrome should you suspect?",
+      "options": [
+        "Posttraumatic stress disorder",
+        "Generalized anxiety disorder",
+        "Excited (agitated) delirium",
+        "Major depressive episode"
+      ],
+      "answer": 2,
+      "rationale": "Excited (agitated) delirium presents with extreme agitation, hyperthermia (often undressing despite cold weather), diaphoresis, tachycardia, and seemingly superhuman strength (pp. 865–866)."
+    },
+    {
+      "id": "ch23-27",
+      "jpr": "23.3",
+      "category": "23.3 Acute Psychosis & Excited Delirium",
+      "stem": "What is the most critical immediate danger for a patient experiencing excited delirium, particularly during or right after a physical struggle?",
+      "options": [
+        "Sudden cardiac arrest due to exhaustion, hyperthermia, metabolic acidosis, and positional asphyxia",
+        "Mild seasonal allergies",
+        "Gradual development of hypothermia over 48 hours",
+        "Spontaneous recovery requiring no emergency department evaluation"
+      ],
+      "answer": 0,
+      "rationale": "Patients with excited delirium face an acute risk of sudden cardiac arrest driven by extreme physical exhaustion, hyperthermia, metabolic acidosis, and positional asphyxia (pp. 865–866)."
+    },
+    {
+      "id": "ch23-28",
+      "jpr": "23.3",
+      "category": "23.3 Acute Psychosis & Excited Delirium",
+      "stem": "A dangerously elevated body temperature—a classic physical warning sign in patients experiencing excited delirium—is medically termed:",
+      "options": [
+        "Bradycardia",
+        "Hypoglycemia",
+        "Hypothermia",
+        "Hyperthermia"
+      ],
+      "answer": 3,
+      "rationale": "Severe hyperthermia (dangerously elevated body temperature) is a hallmark physiological sign of excited delirium and contributes to rapid metabolic collapse (pp. 865–866)."
+    },
+    {
+      "id": "ch23-29",
+      "jpr": "23.3",
+      "category": "23.3 Acute Psychosis & Excited Delirium",
+      "stem": "When managing a patient suspected of excited delirium after law enforcement secures the scene, why should ALS intercept be requested early?",
+      "options": [
+        "ALS providers can administer chemical sedation/medications per protocol and provide advanced cardiac monitoring and airway support if arrest occurs",
+        "ALS units are the only ambulances permitted to carry soft restraints",
+        "BLS EMTs are not allowed to check vital signs on agitated patients",
+        "Excited delirium can be cured on scene without hospital transport"
+      ],
+      "answer": 0,
+      "rationale": "Early ALS support provides pharmacologic sedation (calming the lethal metabolic/exhaustion spiral), IV access, cooling, and immediate cardiac arrest resuscitation if needed (p. 866)."
+    },
+    {
+      "id": "ch23-30",
+      "jpr": "23.4",
+      "category": "23.4 De-Escalation & Restraints",
+      "stem": "Before applying physical restraints to an agitated patient, what must the EMT attempt first whenever it is safe to do so?",
+      "options": [
+        "Leaving the patient alone in a locked room for 30 minutes",
+        "Immediate prone positioning by two crew members",
+        "Calm verbal de-escalation techniques",
+        "Application of hard plastic zip ties to both ankles"
+      ],
+      "answer": 2,
+      "rationale": "Physical restraint is strictly a last resort; calm verbal de-escalation must always be attempted first whenever safe (p. 866)."
+    },
+    {
+      "id": "ch23-31",
+      "jpr": "23.4",
+      "category": "23.4 De-Escalation & Restraints",
+      "stem": "What is the minimum recommended number of trained personnel required to safely execute physical restraint of a combative patient according to Skill Drill 23-1?",
+      "options": [
+        "Eight providers, including at least two hospital physicians on scene",
+        "Two providers—one at the shoulders and one at the knees",
+        "Four to five providers (ideally five: one per extremity plus one team leader at the head)",
+        "One provider working quickly while the partner prepares the stretcher"
+      ],
+      "answer": 2,
+      "rationale": "Safe restraint requires a minimum of 4 to 5 trained responders (ideally 5: one per limb and one team leader at the head) with a clear plan before touching the patient (pp. 867–868, Skill Drill 23-1)."
+    },
+    {
+      "id": "ch23-32",
+      "jpr": "23.4",
+      "category": "23.4 De-Escalation & Restraints",
+      "stem": "When executing a five-person physical restraint per Skill Drill 23-1, where should the team leader be positioned?",
+      "options": [
+        "At the patient's head to protect the airway and direct the team",
+        "At the patient's feet holding both ankles",
+        "Kneeling directly on the patient's chest to prevent movement",
+        "Standing outside the ambulance operating the radio"
+      ],
+      "answer": 0,
+      "rationale": "The team leader takes the head position to maintain airway vigilance, communicate calmly with the patient, and coordinate the crew's movements (p. 867, Skill Drill 23-1)."
+    },
+    {
+      "id": "ch23-33",
+      "jpr": "23.4",
+      "category": "23.4 De-Escalation & Restraints",
+      "stem": "In which body position must a physically restrained patient ALWAYS be placed on the stretcher to prevent positional asphyxia?",
+      "options": [
+        "Hog-tied with wrists bound directly to the ankles",
+        "Prone (face-down) with hands secured behind the back",
+        "Seated upright at 90 degrees without shoulder straps",
+        "Supine (face-up) with the airway continuously monitored (or lateral if vomiting)"
+      ],
+      "answer": 3,
+      "rationale": "Restrained patients must be positioned supine (face-up) or lateral if vomiting—never prone (face-down) or hog-tied—to prevent positional asphyxia (pp. 867–868, Skill Drill 23-1)."
+    },
+    {
+      "id": "ch23-34",
+      "jpr": "23.4",
+      "category": "23.4 De-Escalation & Restraints",
+      "stem": "Restraining a combative patient face-down (prone) or hog-tied compresses the chest wall and restricts diaphragmatic movement, leading to which fatal condition?",
+      "options": [
+        "Spontaneous pneumothorax",
+        "Positional asphyxia",
+        "Orthostatic hypotension",
+        "Anaphylactic shock"
+      ],
+      "answer": 1,
+      "rationale": "Prone or hog-tied restraint restricts breathing mechanics and causes fatal positional asphyxia (pp. 867–868)."
+    },
+    {
+      "id": "ch23-35",
+      "jpr": "23.4",
+      "category": "23.4 De-Escalation & Restraints",
+      "stem": "Where should soft physical restraint straps be anchored on the ambulance stretcher?",
+      "options": [
+        "Directly to the oxygen cylinder bracket on the ambulance wall",
+        "To the movable side rails so they can be adjusted quickly",
+        "To the sturdy main frame of the stretcher, never to the movable side rails",
+        "Around the patient's neck and upper chest to limit head movement"
+      ],
+      "answer": 2,
+      "rationale": "Restraints must be anchored to the sturdy main frame of the stretcher, never to movable side rails that could shift, injure the patient, or loosen straps (p. 868, Skill Drill 23-1)."
+    },
+    {
+      "id": "ch23-36",
+      "jpr": "23.4",
+      "category": "23.4 De-Escalation & Restraints",
+      "stem": "Law enforcement officers have placed metal handcuffs on a violent patient who now requires ambulance transport. What is required for safe EMS transport?",
+      "options": [
+        "A law enforcement officer carrying the handcuff key must ride in the patient compartment with the patient.",
+        "The EMT should transport the patient alone while the police officer follows two miles behind in a patrol car.",
+        "The patient must be placed face-down on the floor of the ambulance during transport.",
+        "The EMT should tape over the handcuffs so the patient cannot see them."
+      ],
+      "answer": 0,
+      "rationale": "If law enforcement applies metal handcuffs, an officer with the key must ride in the patient compartment so cuffs can be unlocked instantly if CPR or airway care is needed (p. 868)."
+    },
+    {
+      "id": "ch23-37",
+      "jpr": "23.4",
+      "category": "23.4 De-Escalation & Restraints",
+      "stem": "Fifteen minutes after your crew safely restrains a combative patient, he stops yelling, apologizes sincerely, and asks you to remove the restraints for the rest of the drive. What should you do?",
+      "options": [
+        "Keep the restraints securely in place until transfer of care at the hospital while continuing to monitor ABCs and distal circulation.",
+        "Ask the patient to sign a handwritten promise not to hit anyone and then release him.",
+        "Remove all four limb restraints immediately as a reward for good behavior.",
+        "Untie both arms but leave one ankle tied to the side rail."
+      ],
+      "answer": 0,
+      "rationale": "Once restraints are applied in the field, never remove them prior to hospital handoff, even if the patient appears calm; continue monitoring airway, breathing, and distal PMS (p. 869)."
+    },
+    {
+      "id": "ch23-38",
+      "jpr": "23.4",
+      "category": "23.4 De-Escalation & Restraints",
+      "stem": "After physical restraints are applied, what extremity check must the EMT perform frequently on every restrained limb during transport?",
+      "options": [
+        "Core rectal temperature",
+        "Blood glucose fingersticks on each hand",
+        "Distal pulse, motor, and sensory (PMS) function",
+        "Deep tendon knee reflexes"
+      ],
+      "answer": 2,
+      "rationale": "Frequent assessment of distal pulses, motor, and sensory (PMS) function ensures restraints are not cutting off circulation or compressing nerves (p. 869)."
+    },
+    {
+      "id": "ch23-39",
+      "jpr": "23.4",
+      "category": "23.4 De-Escalation & Restraints",
+      "stem": "If a physically restrained patient is actively spitting at EMS providers during transport, what is the safest, textbook-approved method to protect the crew without compromising the patient's airway?",
+      "options": [
+        "Turn the patient face-down onto the stretcher mattress",
+        "Wrap duct tape loosely around the patient's chin and lips",
+        "Place a loose surgical mask over the patient's mouth while continuously monitoring breathing",
+        "Stuff a rolled gauze bandage inside the patient's mouth"
+      ],
+      "answer": 2,
+      "rationale": "A loose surgical mask (never anything inside the mouth or obstructing airflow) protects providers from spitting while allowing continuous airway observation (p. 868)."
+    },
+    {
+      "id": "ch23-40",
+      "jpr": "23.4",
+      "category": "23.4 De-Escalation & Restraints",
+      "stem": "When securing a combative patient's arms in supine restraints to limit leverage, how are the upper extremities ideally positioned?",
+      "options": [
+        "Both wrists tied tightly together behind the patient's lower back",
+        "Both arms crossed tightly over the patient's neck",
+        "Both arms left completely unrestrained while only the ankles are secured",
+        "One arm secured overhead (up) and the opposite arm secured down at the patient's side"
+      ],
+      "answer": 3,
+      "rationale": "Securing one arm up and one arm down prevents the patient from gaining leverage to roll or sit up while maintaining supine chest mechanics (p. 868)."
+    },
+    {
+      "id": "ch23-41",
+      "jpr": "23.5",
+      "category": "23.5 Suicide, PTSD & Medicolegal",
+      "stem": "A 17-year-old student tells you she feels completely hopeless and wishes she would not wake up tomorrow. How should you assess her suicide risk?",
+      "options": [
+        "Tell her to cheer up because high school problems are minor compared to adult life.",
+        "Ask her directly and compassionately if she is having thoughts of hurting or killing herself, and whether she has a plan.",
+        "Avoid mentioning the word 'suicide' because bringing it up might plant the idea in her mind.",
+        "Allow her to go alone into the bathroom to wash her face before continuing the interview."
+      ],
+      "answer": 1,
+      "rationale": "Asking directly and compassionately about suicide does not plant the idea; it helps determine immediate risk and guides safe intervention (pp. 869–870)."
+    },
+    {
+      "id": "ch23-42",
+      "jpr": "23.5",
+      "category": "23.5 Suicide, PTSD & Medicolegal",
+      "stem": "Which of the following is considered the single strongest predictor of a future suicide attempt?",
+      "options": [
+        "Having a mild fear of flying",
+        "A history of previous suicide attempts",
+        "Living in a rural zip code",
+        "Working a full-time job"
+      ],
+      "answer": 1,
+      "rationale": "A history of previous suicide attempts is the single strongest predictor of future suicide (p. 870)."
+    },
+    {
+      "id": "ch23-43",
+      "jpr": "23.5",
+      "category": "23.5 Suicide, PTSD & Medicolegal",
+      "stem": "A depressed patient who has been deeply withdrawn for weeks suddenly appears unusually calm, peaceful, and begins giving away his favorite guitar and watch to friends. What might this sudden behavioral shift indicate?",
+      "options": [
+        "Onset of acute bacterial meningitis",
+        "High imminent risk of suicide because he may have finalized a plan to end his pain",
+        "Normal expected side effect of taking ibuprofen",
+        "Complete spontaneous cure of his clinical depression"
+      ],
+      "answer": 1,
+      "rationale": "Sudden unexplained calm and giving away prized possessions after severe depression are classic red flags that a patient may have finalized a suicide plan (p. 870)."
+    },
+    {
+      "id": "ch23-44",
+      "jpr": "23.5",
+      "category": "23.5 Suicide, PTSD & Medicolegal",
+      "stem": "Which underlying psychiatric condition is most commonly associated with suicide?",
+      "options": [
+        "Claustrophobia",
+        "Depression",
+        "Seasonal affective jet lag",
+        "Obsessive hand-washing"
+      ],
+      "answer": 1,
+      "rationale": "Depression is the single most common underlying psychiatric condition linked to suicide (p. 869)."
+    },
+    {
+      "id": "ch23-45",
+      "jpr": "23.5",
+      "category": "23.5 Suicide, PTSD & Medicolegal",
+      "stem": "What is the absolute safety supervision rule for any patient who has expressed suicidal thoughts or attempted self-harm?",
+      "options": [
+        "Have the patient ride unmonitored in the front passenger seat of the ambulance",
+        "Leave the patient alone for 5 minutes to calm down before loading onto the stretcher",
+        "Allow the patient to walk to their bedroom unattended to pack an overnight bag",
+        "The patient must NEVER be left alone at any time, even briefly to use the bathroom"
+      ],
+      "answer": 3,
+      "rationale": "A suicidal patient must never be left unattended at any point, as self-harm can occur within seconds if unobserved (p. 870)."
+    },
+    {
+      "id": "ch23-46",
+      "jpr": "23.5",
+      "category": "23.5 Suicide, PTSD & Medicolegal",
+      "stem": "You are caring for a combat veteran experiencing an acute PTSD flashback who is sweating, hypervigilant, and startled by loud noises. Which action is most appropriate?",
+      "options": [
+        "Walk quietly up behind him and grab both shoulders firmly to snap him out of the flashback.",
+        "Shout loudly in his face to establish immediate command presence.",
+        "Turn on bright strobe lights inside the ambulance to keep him alert.",
+        "Minimize sirens and harsh lights if safe, remain in his line of sight, speak calmly, and announce every step before touching him."
+      ],
+      "answer": 3,
+      "rationale": "PTSD care relies on trauma-informed principles: minimize triggering lights/sirens, stay visible in front of the patient, speak calmly, and announce every movement before touching (pp. 871–872)."
+    },
+    {
+      "id": "ch23-47",
+      "jpr": "23.5",
+      "category": "23.5 Suicide, PTSD & Medicolegal",
+      "stem": "Constantly scanning the environment for threats and remaining on extreme high alert—a hallmark symptom of posttraumatic stress disorder (PTSD)—is known as:",
+      "options": [
+        "Somnolence",
+        "Bradykinesia",
+        "Euphoria",
+        "Hypervigilance"
+      ],
+      "answer": 3,
+      "rationale": "Hypervigilance (constant threat scanning and heightened startle response) is a classic symptom of PTSD (p. 871)."
+    },
+    {
+      "id": "ch23-48",
+      "jpr": "23.5",
+      "category": "23.5 Suicide, PTSD & Medicolegal",
+      "stem": "An alert, oriented adult experiencing a severe suicidal crisis with a loaded firearm nearby states he refuses ambulance transport. What is the EMT's appropriate medicolegal course of action?",
+      "options": [
+        "Tackle the patient alone without calling for backup to protect his confidentiality.",
+        "Have him sign a standard refusal form and clear the scene immediately.",
+        "Agree to leave if he promises to call his primary care doctor next Monday.",
+        "Ensure scene safety, involve law enforcement for involuntary protective custody under local/state law, and coordinate with medical direction."
+      ],
+      "answer": 3,
+      "rationale": "Patients posing an imminent threat to themselves or others cannot legally refuse care; involve law enforcement for involuntary protective custody and consult medical direction (pp. 872–873)."
+    },
+    {
+      "id": "ch23-49",
+      "jpr": "23.5",
+      "category": "23.5 Suicide, PTSD & Medicolegal",
+      "stem": "Restraining or transporting a competent adult against their will without legal authority, imminent danger, or law enforcement involvement can expose an EMT to legal claims of assault, battery, or:",
+      "options": [
+        "Good Samaritan immunity",
+        "False imprisonment",
+        "Slander",
+        "Implied consent"
+      ],
+      "answer": 1,
+      "rationale": "Unlawfully detaining or transporting a competent adult against their wishes constitutes false imprisonment (and potentially assault/battery) (pp. 872–873)."
+    },
+    {
+      "id": "ch23-50",
+      "jpr": "23.5",
+      "category": "23.5 Suicide, PTSD & Medicolegal",
+      "stem": "In a medicolegal review of an involuntary psychiatric transport where soft restraints were used, what is the EMT's strongest legal protection?",
+      "options": [
+        "Writing a personal psychiatric diagnosis in the narrative to justify restraint use",
+        "Omitting mention of the restraints on the PCR so the hospital chart stays brief",
+        "Thorough, objective documentation detailing the exact behaviors creating imminent danger, de-escalation attempts, medical direction/law enforcement involvement, and serial ABC/PMS checks",
+        "Asking bystanders to delete any cell phone video of the scene"
+      ],
+      "answer": 2,
+      "rationale": "Clear, factual, objective PCR documentation of imminent threat, de-escalation efforts, legal authorization, and ongoing airway/circulation monitoring is the cornerstone of medicolegal defense (pp. 864, 872–873)."
+    }
+  ]
+}

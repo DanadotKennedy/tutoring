@@ -1,0 +1,709 @@
+{
+  "id": "aaos-ch24",
+  "title": "AAOS Ch. 24 — Gynecologic Emergencies",
+  "subtitle": "AAOS 12th Ed. (pp. 881–899) • 50 Questions",
+  "passScore": 70,
+  "timeLimitMinutes": 60,
+  "questions": [
+    {
+      "id": "ch24-01",
+      "jpr": "24.1",
+      "category": "24.1 Anatomy & Menstrual Cycle",
+      "stem": "In normal female reproductive anatomy, where does fertilization of an egg (ovum) by sperm typically take place?",
+      "options": [
+        "Inside the cervix",
+        "Within the inner lining of the uterus",
+        "Inside a fallopian tube",
+        "Directly inside the ovary"
+      ],
+      "answer": 2,
+      "rationale": "Fertilization normally occurs inside a fallopian tube, after which cilia and smooth muscle transport the fertilized ovum toward the uterus (AAOS 12th Ed., p. 882)."
+    },
+    {
+      "id": "ch24-02",
+      "jpr": "24.1",
+      "category": "24.1 Anatomy & Menstrual Cycle",
+      "stem": "Which female reproductive glands are responsible for producing eggs (ova) as well as the hormones estrogen and progesterone?",
+      "options": [
+        "Ovaries",
+        "Bartholin glands",
+        "Fallopian tubes",
+        "Labia majora"
+      ],
+      "answer": 0,
+      "rationale": "The ovaries produce female gametes (ova) and synthesize the primary female sex hormones, estrogen and progesterone (p. 882)."
+    },
+    {
+      "id": "ch24-03",
+      "jpr": "24.1",
+      "category": "24.1 Anatomy & Menstrual Cycle",
+      "stem": "What is the medical term for the inner, blood-rich lining of the uterus that thickens each month and sheds during menstruation if pregnancy does not occur?",
+      "options": [
+        "Endometrium",
+        "Myometrium",
+        "Perineum",
+        "Cervix"
+      ],
+      "answer": 0,
+      "rationale": "The endometrium is the vascular inner lining of the uterus that thickens monthly and sheds during menstruation if implantation does not occur (p. 883)."
+    },
+    {
+      "id": "ch24-04",
+      "jpr": "24.1",
+      "category": "24.1 Anatomy & Menstrual Cycle",
+      "stem": "The narrow, muscular lower neck of the uterus that opens into the vagina is called the:",
+      "options": [
+        "Fundus",
+        "Perineum",
+        "Cervix",
+        "Labia minora"
+      ],
+      "answer": 2,
+      "rationale": "The cervix is the narrow, muscular lower neck of the uterus connecting the uterine cavity to the vaginal canal (p. 883)."
+    },
+    {
+      "id": "ch24-05",
+      "jpr": "24.1",
+      "category": "24.1 Anatomy & Menstrual Cycle",
+      "stem": "What is the anatomic term for the area of skin and muscle located between the vaginal opening and the anus?",
+      "options": [
+        "Perineum",
+        "Ovarian ligament",
+        "Endometrium",
+        "Cervix"
+      ],
+      "answer": 0,
+      "rationale": "The perineum is the region of skin and muscle situated between the vaginal opening and the anus (p. 883)."
+    },
+    {
+      "id": "ch24-06",
+      "jpr": "24.1",
+      "category": "24.1 Anatomy & Menstrual Cycle",
+      "stem": "Why are female patients particularly susceptible to bacteria spreading between the gastrointestinal, urinary, and reproductive tracts?",
+      "options": [
+        "The ovaries sit directly beneath the bladder wall",
+        "The endometrium continuously secretes bacteria into the external perineum",
+        "The cervix remains permanently open to the external environment",
+        "The urethral opening, vaginal opening, and anus are located in very close anatomic proximity"
+      ],
+      "answer": 3,
+      "rationale": "Close spatial proximity between the urethral meatus, vaginal orifice, and anus allows bacteria to migrate easily between tracts (p. 883)."
+    },
+    {
+      "id": "ch24-07",
+      "jpr": "24.1",
+      "category": "24.1 Anatomy & Menstrual Cycle",
+      "stem": "The medical term for a female's very first menstrual period—typically occurring between ages 11 and 16—is:",
+      "options": [
+        "Menarche",
+        "Ovulation",
+        "Dysmenorrhea",
+        "Menopause"
+      ],
+      "answer": 0,
+      "rationale": "Menarche marks the onset of the first menstrual period, signaling the start of childbearing capability (p. 884)."
+    },
+    {
+      "id": "ch24-08",
+      "jpr": "24.1",
+      "category": "24.1 Anatomy & Menstrual Cycle",
+      "stem": "In a typical 28-day menstrual cycle, the release of a mature egg from an ovary around Day 14 is called:",
+      "options": [
+        "Menarche",
+        "Ovulation",
+        "Gestation",
+        "Menopause"
+      ],
+      "answer": 1,
+      "rationale": "Ovulation is the mid-cycle release of a mature ovum from an ovary, occurring roughly around Day 14 of a 28-day cycle (p. 884)."
+    },
+    {
+      "id": "ch24-09",
+      "jpr": "24.1",
+      "category": "24.1 Anatomy & Menstrual Cycle",
+      "stem": "The permanent cessation of menstrual periods and fertility, typically occurring in a woman's late 40s to early 50s, is called:",
+      "options": [
+        "Ovulation",
+        "Amenorrhea",
+        "Menopause",
+        "Menarche"
+      ],
+      "answer": 2,
+      "rationale": "Menopause is the natural permanent end of menstrual cycling and fertility, usually occurring in the late 40s to early 50s (p. 885)."
+    },
+    {
+      "id": "ch24-10",
+      "jpr": "24.1",
+      "category": "24.1 Anatomy & Menstrual Cycle",
+      "stem": "A 58-year-old female who went through menopause six years ago calls 911 for sudden, unexplained vaginal bleeding. How should the EMT interpret this finding?",
+      "options": [
+        "As an abnormal finding requiring hospital medical evaluation for serious underlying causes",
+        "As a normal, harmless resumption of late menstrual cycling",
+        "As a typical side effect of urinary tract dehydration",
+        "As definitive evidence of a normal first-trimester pregnancy"
+      ],
+      "answer": 0,
+      "rationale": "Postmenopausal vaginal bleeding is always abnormal and requires prompt medical evaluation to rule out serious causes such as malignancy or uterine pathology (pp. 885, 888)."
+    },
+    {
+      "id": "ch24-11",
+      "jpr": "24.1",
+      "category": "24.1 Anatomy & Menstrual Cycle",
+      "stem": "Which pair of hormones produced by the ovaries works together to regulate the menstrual cycle and prepare the endometrium for pregnancy?",
+      "options": [
+        "Thyroxine and calcitonin",
+        "Estrogen and progesterone",
+        "Insulin and glucagon",
+        "Epinephrine and norepinephrine"
+      ],
+      "answer": 1,
+      "rationale": "Estrogen and progesterone are the primary ovarian sex hormones governing the menstrual cycle and uterine lining preparation (p. 882)."
+    },
+    {
+      "id": "ch24-12",
+      "jpr": "24.2",
+      "category": "24.2 PID, STIs & BV",
+      "stem": "A 22-year-old female walks slowly to the ambulance hunched forward at the waist, taking tiny shuffling steps. She reports bilateral lower abdominal pain, a fever of 101.6°F, and foul-smelling vaginal discharge. Which condition does this classic presentation strongly suggest?",
+      "options": [
+        "Bacterial vaginosis",
+        "Spontaneous menopause",
+        "Ruptured ovarian cyst",
+        "Pelvic inflammatory disease (PID)"
+      ],
+      "answer": 3,
+      "rationale": "Bilateral lower abdominal pain, fever, foul-smelling discharge, and a guarded hunched gait ('PID shuffle') are hallmark findings of pelvic inflammatory disease (pp. 885–886)."
+    },
+    {
+      "id": "ch24-13",
+      "jpr": "24.2",
+      "category": "24.2 PID, STIs & BV",
+      "stem": "What is the most common primary cause of pelvic inflammatory disease (PID)?",
+      "options": [
+        "Hormonal fluctuations occurring during normal ovulation",
+        "Prolonged use of external sanitary napkins during menstruation",
+        "Traumatic blunt impact to the lower abdomen during contact sports",
+        "Untreated sexually transmitted infections, such as chlamydia or gonorrhea, ascending into the upper reproductive organs"
+      ],
+      "answer": 3,
+      "rationale": "PID most commonly develops when untreated lower-tract STIs (chlamydia or gonorrhea) ascend through the cervix into the uterus, fallopian tubes, and ovaries (p. 885)."
+    },
+    {
+      "id": "ch24-14",
+      "jpr": "24.2",
+      "category": "24.2 PID, STIs & BV",
+      "stem": "Which organs are specifically affected by pelvic inflammatory disease (PID)?",
+      "options": [
+        "Only the external labia majora and perineum",
+        "The female upper reproductive organs (uterus, fallopian tubes, and ovaries)",
+        "The kidneys and upper ureters exclusively",
+        "The descending colon and stomach"
+      ],
+      "answer": 1,
+      "rationale": "PID is an ascending infection of the female upper reproductive tract—specifically the uterus, fallopian tubes, and ovaries (p. 885)."
+    },
+    {
+      "id": "ch24-15",
+      "jpr": "24.2",
+      "category": "24.2 PID, STIs & BV",
+      "stem": "Why do patients with acute PID frequently walk hunched over with slow, tiny steps (the 'PID shuffle')?",
+      "options": [
+        "Because PID directly fractures the pelvic ring",
+        "Because PID causes bilateral foot drop from spinal cord compression",
+        "To keep external bleeding from soaking through their shoes",
+        "To minimize jarring and movement of their severely inflamed pelvic organs and peritoneum"
+      ],
+      "answer": 3,
+      "rationale": "Jarring steps send sharp pain through inflamed pelvic organs; the hunched, shuffling gait minimizes motion and abdominal wall tension (p. 886)."
+    },
+    {
+      "id": "ch24-16",
+      "jpr": "24.2",
+      "category": "24.2 PID, STIs & BV",
+      "stem": "Which infection is the most commonly reported bacterial sexually transmitted infection (STI) in the United States and frequently causes few or no early symptoms in female patients?",
+      "options": [
+        "Chlamydia",
+        "Genital herpes (HSV)",
+        "Syphilis",
+        "Bacterial vaginosis (BV)"
+      ],
+      "answer": 0,
+      "rationale": "Chlamydia is the most commonly reported bacterial STI in the US and is frequently asymptomatic early on, allowing silent progression to PID (p. 886)."
+    },
+    {
+      "id": "ch24-17",
+      "jpr": "24.2",
+      "category": "24.2 PID, STIs & BV",
+      "stem": "A 27-year-old female complains of vaginal irritation and thin, white-gray discharge with a distinct foul 'fishy' odor. Which condition is the most common cause of vaginal irritation in women of childbearing age and results from an overgrowth of normal vaginal bacteria?",
+      "options": [
+        "Pelvic inflammatory disease (PID)",
+        "Bacterial vaginosis (BV)",
+        "Gonorrhea",
+        "Genital herpes (HSV)"
+      ],
+      "answer": 1,
+      "rationale": "Bacterial vaginosis (BV) results from an overgrowth of normal vaginal flora, producing thin white-gray discharge with a characteristic 'fishy' odor (p. 886)."
+    },
+    {
+      "id": "ch24-18",
+      "jpr": "24.2",
+      "category": "24.2 PID, STIs & BV",
+      "stem": "Which sexually transmitted infection is caused by a virus, produces painful genital blisters or sores, and has no cure (remaining lifelong with periodic flare-ups)?",
+      "options": [
+        "Chlamydia",
+        "Genital herpes (HSV)",
+        "Gonorrhea",
+        "Trichomoniasis"
+      ],
+      "answer": 1,
+      "rationale": "Genital herpes (HSV) is a viral infection producing painful blisters/ulcers that remains latent for life with periodic outbreaks and no cure (p. 887)."
+    },
+    {
+      "id": "ch24-19",
+      "jpr": "24.2",
+      "category": "24.2 PID, STIs & BV",
+      "stem": "Which long-term complication is most strongly linked to fallopian tube scarring caused by pelvic inflammatory disease (PID)?",
+      "options": [
+        "Development of external genital hematomas",
+        "Permanent closure of the urinary bladder",
+        "Early onset of menopause",
+        "Increased risk of ectopic pregnancy and infertility"
+      ],
+      "answer": 3,
+      "rationale": "PID scars the fallopian tubes and destroys mucosal cilia, dramatically raising lifetime risks of tubal ectopic pregnancy and infertility (p. 886)."
+    },
+    {
+      "id": "ch24-20",
+      "jpr": "24.2",
+      "category": "24.2 PID, STIs & BV",
+      "stem": "A 25-year-old female with suspected pelvic inflammatory disease (PID) has normal vital signs, no signs of shock, and severe lower abdominal tenderness. Which positioning and transport approach is most appropriate?",
+      "options": [
+        "Trendelenburg position while giving sips of cold water for comfort",
+        "Prone position with legs extended straight out",
+        "Position of comfort (such as lying with knees drawn up/flexed), NPO, and smooth transport avoiding bumps",
+        "Standing upright on the ambulance bench seat"
+      ],
+      "answer": 2,
+      "rationale": "Flexing the knees relaxes abdominal muscles; keep the patient NPO in case surgery is needed and drive smoothly to avoid painful jarring (p. 894)."
+    },
+    {
+      "id": "ch24-21",
+      "jpr": "24.3",
+      "category": "24.3 Ectopic Pregnancy & Shock",
+      "stem": "What fundamental clinical rule must an EMT follow whenever assessing ANY female patient of childbearing age who presents with lower abdominal pain or abnormal vaginal bleeding?",
+      "options": [
+        "Rule out pregnancy immediately if the patient verbally denies being pregnant",
+        "Delay transport until the patient completes a home urine pregnancy test on scene",
+        "Treat the complaint as simple menstrual cramping unless external blood clots exceed 500 mL",
+        "Assume the patient could be pregnant until a physician proves otherwise"
+      ],
+      "answer": 3,
+      "rationale": "Any female of childbearing age with lower abdominal pain or abnormal vaginal bleeding must be presumed potentially pregnant until ruled out by a physician (p. 888)."
+    },
+    {
+      "id": "ch24-22",
+      "jpr": "24.3",
+      "category": "24.3 Ectopic Pregnancy & Shock",
+      "stem": "A 29-year-old female complains of sudden, sharp, right-sided lower abdominal pain and dizziness upon standing. Her last menstrual period was seven weeks ago. Her skin is pale, cool, and clammy, her pulse is 128 beats/min, and she reports only minimal vaginal spotting. What life-threatening condition should you suspect?",
+      "options": [
+        "Uncomplicated bacterial vaginosis",
+        "External labial straddle injury",
+        "Mild primary dysmenorrhea",
+        "Ruptured ectopic pregnancy with internal hemorrhage"
+      ],
+      "answer": 3,
+      "rationale": "Unilateral lower abdominal pain, missed period, orthostatic dizziness, and signs of shock despite minimal external bleeding are classic hallmarks of a ruptured ectopic pregnancy with concealed internal bleeding (pp. 888–889)."
+    },
+    {
+      "id": "ch24-23",
+      "jpr": "24.3",
+      "category": "24.3 Ectopic Pregnancy & Shock",
+      "stem": "Where does an ectopic pregnancy most commonly implant outside the uterus?",
+      "options": [
+        "On the external perineum",
+        "Within the lower vaginal canal",
+        "Inside the urinary bladder",
+        "In a fallopian tube"
+      ],
+      "answer": 3,
+      "rationale": "Over 95% of ectopic pregnancies implant in a fallopian tube, which cannot expand to support a growing embryo and ruptures with severe internal bleeding (p. 888)."
+    },
+    {
+      "id": "ch24-24",
+      "jpr": "24.3",
+      "category": "24.3 Ectopic Pregnancy & Shock",
+      "stem": "Why might a patient with a ruptured ectopic pregnancy experience pain radiating to the tip of her shoulder?",
+      "options": [
+        "Blood pooling inside the abdominal cavity irritating the diaphragm",
+        "Spasms of the cervix spreading upward along the spine",
+        "A sympathetic nerve reflex triggered by vaginal spotting",
+        "Severe dehydration pulling on the clavicle muscles"
+      ],
+      "answer": 0,
+      "rationale": "Internal blood pooling under the diaphragm irritates phrenic nerve fibers, referring pain to the shoulder tip (Kehr sign) (pp. 888–889)."
+    },
+    {
+      "id": "ch24-25",
+      "jpr": "24.3",
+      "category": "24.3 Ectopic Pregnancy & Shock",
+      "stem": "The sudden twisting of an ovary that cuts off its blood supply and causes sudden, severe, one-sided lower abdominal pain is known as:",
+      "options": [
+        "Pelvic congestion",
+        "Endometriosis",
+        "Ovarian torsion",
+        "Bacterial vaginosis"
+      ],
+      "answer": 2,
+      "rationale": "Ovarian torsion twists the ovary's vascular pedicle, cutting off blood flow and causing acute unilateral pelvic pain requiring urgent surgical evaluation (p. 888)."
+    },
+    {
+      "id": "ch24-26",
+      "jpr": "24.3",
+      "category": "24.3 Ectopic Pregnancy & Shock",
+      "stem": "What is the most immediate life threat in a patient with a ruptured ectopic pregnancy or severe vaginal bleeding?",
+      "options": [
+        "Tension pneumothorax",
+        "Hypovolemic (hemorrhagic) shock",
+        "Hyperglycemic ketoacidosis",
+        "Chronic urinary retention"
+      ],
+      "answer": 1,
+      "rationale": "Rapid internal or external blood loss causes hypovolemic (hemorrhagic) shock, requiring rapid recognition, shock care, and urgent transport to surgical capability (pp. 889, 893)."
+    },
+    {
+      "id": "ch24-27",
+      "jpr": "24.3",
+      "category": "24.3 Ectopic Pregnancy & Shock",
+      "stem": "When evaluating a gynecologic hemorrhage patient for shock, which finding is an EARLY sign of compensated shock versus a LATE sign of decompensated shock?",
+      "options": [
+        "Hypotension is the very first sign; tachycardia occurs only after cardiac arrest",
+        "Warm, flushed skin is the primary sign of late hemorrhagic shock",
+        "Tachycardia and pale, cool, clammy skin are early signs; falling blood pressure (hypotension) is a late sign",
+        "Normal blood pressure rules out internal bleeding from a ruptured ectopic pregnancy"
+      ],
+      "answer": 2,
+      "rationale": "Young, healthy females compensate well initially—tachycardia, anxiety, and pale/cool/clammy skin appear early, whereas hypotension is a late, ominous sign (p. 890)."
+    },
+    {
+      "id": "ch24-28",
+      "jpr": "24.3",
+      "category": "24.3 Ectopic Pregnancy & Shock",
+      "stem": "How frequently should an EMT reassess vital signs and bleeding status in an unstable gynecologic patient showing signs of hypovolemic shock?",
+      "options": [
+        "Every 5 minutes",
+        "Every 20 minutes",
+        "Every 15 minutes",
+        "Every 30 minutes"
+      ],
+      "answer": 0,
+      "rationale": "Unstable patients—including those with active hemorrhage or shock—must be reassessed at least every 5 minutes (p. 892)."
+    },
+    {
+      "id": "ch24-29",
+      "jpr": "24.3",
+      "category": "24.3 Ectopic Pregnancy & Shock",
+      "stem": "Why can external pad counts be dangerously misleading in a patient with a ruptured ectopic pregnancy?",
+      "options": [
+        "Ectopic pregnancies never cause blood loss until the third trimester",
+        "Sanitary pads absorb exactly 500 mL of blood before looking wet",
+        "Massive, life-threatening bleeding can pool internally inside the abdominal cavity with little or no visible vaginal bleeding",
+        "External bleeding always equals internal blood loss"
+      ],
+      "answer": 2,
+      "rationale": "A ruptured fallopian tube bleeds directly into the peritoneal cavity; external spotting may be minimal even as the patient loses liters internally (pp. 888–889)."
+    },
+    {
+      "id": "ch24-30",
+      "jpr": "24.4",
+      "category": "24.4 Assessment & Bleeding Care",
+      "stem": "When interviewing a 16-year-old female patient complaining of lower abdominal pain and missed periods, what is the best strategy to obtain an accurate medical history?",
+      "options": [
+        "Ask her parents to answer all questions regarding her menstrual cycle and sexual activity",
+        "Skip questions about pregnancy to avoid causing embarrassment",
+        "Conduct the interview in the living room in front of her family to ensure legal witnesses are present",
+        "Interview her privately away from parents or bystanders when safe and appropriate, ideally with a same-gender EMT present"
+      ],
+      "answer": 3,
+      "rationale": "Adolescents often conceal sexual activity or missed periods in front of parents; a private interview with a same-gender EMT when available improves accuracy and dignity (pp. 890–891)."
+    },
+    {
+      "id": "ch24-31",
+      "jpr": "24.4",
+      "category": "24.4 Assessment & Bleeding Care",
+      "stem": "When taking a gynecologic SAMPLE history, what does the abbreviation LMP stand for?",
+      "options": [
+        "Lateral midline pulse",
+        "Last menstrual period",
+        "Lower muscular pain",
+        "Localized maternal pressure"
+      ],
+      "answer": 1,
+      "rationale": "LMP (Last Menstrual Period) helps determine whether a patient could be pregnant and estimate gestational timing (p. 891)."
+    },
+    {
+      "id": "ch24-32",
+      "jpr": "24.4",
+      "category": "24.4 Assessment & Bleeding Care",
+      "stem": "During history taking for a patient with vaginal bleeding, soaking more than how many sanitary pads per hour is considered a warning sign of severe hemorrhage?",
+      "options": [
+        "More than 4 pads per hour",
+        "More than 6 pads per hour",
+        "More than 10 pads per hour",
+        "More than 1 pad per hour"
+      ],
+      "answer": 3,
+      "rationale": "Soaking through more than one sanitary pad or tampon per hour is the textbook benchmark for severe vaginal hemorrhage (p. 891)."
+    },
+    {
+      "id": "ch24-33",
+      "jpr": "24.4",
+      "category": "24.4 Assessment & Bleeding Care",
+      "stem": "You are performing a secondary assessment on a 31-year-old female with severe pelvic pain and heavy vaginal bleeding. Which physical exam action is STRICTLY PROHIBITED for an EMT in the prehospital setting?",
+      "options": [
+        "Performing an internal vaginal examination",
+        "Measuring serial blood pressure and heart rate",
+        "Checking radial pulses and capillary refill",
+        "Gently palpating all four quadrants of the abdomen"
+      ],
+      "answer": 0,
+      "rationale": "EMTs must never perform internal vaginal examinations in the field—they provide no prehospital benefit and can worsen bleeding, trauma, or infection (p. 891)."
+    },
+    {
+      "id": "ch24-34",
+      "jpr": "24.4",
+      "category": "24.4 Assessment & Bleeding Care",
+      "stem": "A 34-year-old female is experiencing heavy vaginal bleeding after a suspected miscarriage. How should the EMT manage the external bleeding during transport?",
+      "options": [
+        "Place sterile dressings or sanitary pads externally over the vaginal opening and count/save soaked pads",
+        "Irrigate the vaginal canal continuously with sterile saline",
+        "Tightly pack sterile 4x4 gauze sponges inside the vaginal canal",
+        "Insert two super-absorbent tampons to halt bleeding before moving the patient"
+      ],
+      "answer": 0,
+      "rationale": "Place sterile dressings or sanitary pads strictly externally over the vaginal opening—never pack inside the vagina—and count/save soaked pads to help ED staff estimate blood loss (pp. 893–894)."
+    },
+    {
+      "id": "ch24-35",
+      "jpr": "24.4",
+      "category": "24.4 Assessment & Bleeding Care",
+      "stem": "Whenever possible during a sensitive gynecologic or sexual assault call, who should ideally conduct the patient interview and hands-on care?",
+      "options": [
+        "A family member acting as the primary examiner",
+        "The newest student observer on the truck",
+        "Three providers standing around the patient simultaneously",
+        "An EMT of the same gender as the patient"
+      ],
+      "answer": 3,
+      "rationale": "Having a same-gender provider lead the interview and care reduces anxiety, protects modesty, and builds trust on sensitive gynecologic or assault calls (pp. 890, 895)."
+    },
+    {
+      "id": "ch24-36",
+      "jpr": "24.4",
+      "category": "24.4 Assessment & Bleeding Care",
+      "stem": "Why should an EMT save any passed tissue or blood clots and transport them to the emergency department with a patient experiencing heavy vaginal bleeding?",
+      "options": [
+        "The ambulance billing department weighs clots to set transport fees",
+        "Passed tissue should always be flushed down the toilet before leaving the scene",
+        "Emergency physicians need to examine the tissue to evaluate for miscarriage, ectopic complications, or retained products of conception",
+        "EMTs are required to diagnose tissue type in the back of the ambulance"
+      ],
+      "answer": 2,
+      "rationale": "Bringing passed tissue or large clots (in a clean container/bag) helps physicians confirm diagnosis and guide definitive treatment (p. 893)."
+    },
+    {
+      "id": "ch24-37",
+      "jpr": "24.4",
+      "category": "24.4 Assessment & Bleeding Care",
+      "stem": "When palpating the abdomen of a female patient complaining of severe right lower quadrant pain, where should the EMT begin palpation?",
+      "options": [
+        "Skip abdominal assessment completely on all female patients",
+        "Palpate deeply with both fists simultaneously",
+        "Start in the quadrant farthest from the pain and palpate the painful right lower quadrant last",
+        "Press firmly directly on the right lower quadrant first to confirm tenderness"
+      ],
+      "answer": 2,
+      "rationale": "Starting in a non-painful quadrant and palpating the tender area last prevents involuntary guarding from masking findings across the rest of the abdomen (p. 891)."
+    },
+    {
+      "id": "ch24-38",
+      "jpr": "24.4",
+      "category": "24.4 Assessment & Bleeding Care",
+      "stem": "Why should a female patient with severe unexplained lower abdominal pain be kept NPO (nothing by mouth) during transport?",
+      "options": [
+        "Oral fluids interfere with external sanitary pad absorption",
+        "She may require emergency surgery (e.g., for ruptured ectopic pregnancy or ovarian torsion), and stomach contents increase aspiration risk under anesthesia",
+        "Drinking water immediately worsens pelvic inflammatory disease",
+        "EMT protocols prohibit all conscious patients from speaking during transport"
+      ],
+      "answer": 1,
+      "rationale": "Keeping acute abdominal/pelvic pain patients NPO prepares them safely in case urgent surgical intervention is required (p. 894)."
+    },
+    {
+      "id": "ch24-39",
+      "jpr": "24.5",
+      "category": "24.5 Sexual Assault & Genital Trauma",
+      "stem": "Clinically and legally, how are sexual assault and rape accurately defined in EMS education?",
+      "options": [
+        "Events that occur only between strangers outdoors",
+        "Crimes of violence and power, not sex",
+        "Minor soft-tissue injuries requiring no emotional support",
+        "Private domestic disputes that do not require law enforcement notification"
+      ],
+      "answer": 1,
+      "rationale": "Sexual assault and rape are acts of violence, control, and power—not sexual desire—requiring compassionate, trauma-informed care (p. 894)."
+    },
+    {
+      "id": "ch24-40",
+      "jpr": "24.5",
+      "category": "24.5 Sexual Assault & Genital Trauma",
+      "stem": "You arrive at an apartment for a reported sexual assault. The victim is bleeding heavily from a deep forearm laceration, and bystanders report the assailant may still be in the back bedroom. What is your absolute FIRST priority?",
+      "options": [
+        "Ensure scene safety and retreat/stage until law enforcement secures the scene",
+        "Instruct the victim to shower before you assess her forearm laceration",
+        "Interrogate the bystanders to obtain a detailed description of the sexual assault",
+        "Immediately enter the apartment and begin collecting forensic clothing evidence"
+      ],
+      "answer": 0,
+      "rationale": "Provider safety is always first. If an assailant may still be present, retreat and stage safely until law enforcement secures the scene (pp. 889, 895)."
+    },
+    {
+      "id": "ch24-41",
+      "jpr": "24.5",
+      "category": "24.5 Sexual Assault & Genital Trauma",
+      "stem": "Once the scene of a sexual assault is secured by police, the patient is found to have both life-threatening bleeding from a scalp wound and valuable trace DNA evidence on her hands and shirt. Which principle guides your care?",
+      "options": [
+        "Delay bandaging the scalp wound until police photograph every drop of blood",
+        "Wait for a SANE nurse to arrive on scene before touching the patient",
+        "Wash the patient's hands and scalp thoroughly with soap before applying dressings",
+        "Treating life-threatening physical injuries ALWAYS takes priority over preserving forensic evidence"
+      ],
+      "answer": 3,
+      "rationale": "While evidence preservation matters, immediate life threats (airway, breathing, severe bleeding) ALWAYS take absolute priority over forensic collection (p. 895)."
+    },
+    {
+      "id": "ch24-42",
+      "jpr": "24.5",
+      "category": "24.5 Sexual Assault & Genital Trauma",
+      "stem": "When questioning a conscious, stable patient who has just survived a sexual assault, what should the EMT focus on during history taking?",
+      "options": [
+        "Asking 'why' the patient was alone in that neighborhood to clarify the mechanism of injury",
+        "Obtaining a detailed, step-by-step account of the sexual acts committed for the police report",
+        "Gathering only medically relevant information needed to treat injuries and comfort the patient, leaving investigative questioning to law enforcement and SANE staff",
+        "Requiring the patient to recount the entire attack twice to verify story consistency"
+      ],
+      "answer": 2,
+      "rationale": "Focus strictly on medically relevant information needed for treatment; leave investigative details to police and SANE examiners to avoid re-traumatizing the patient (pp. 895–896)."
+    },
+    {
+      "id": "ch24-43",
+      "jpr": "24.5",
+      "category": "24.5 Sexual Assault & Genital Trauma",
+      "stem": "While caring for a sexual assault survivor, which instruction should you politely give the patient to help preserve forensic evidence for the hospital exam?",
+      "options": [
+        "Take a quick shower and put on clean, comfortable clothes for transport",
+        "Rinse her mouth with mouthwash and drink plenty of water to stay calm",
+        "Avoid showering, bathing, douching, urinating, brushing teeth, eating, drinking, or changing clothes if possible",
+        "Urinate and wash her hands before getting onto the ambulance stretcher"
+      ],
+      "answer": 2,
+      "rationale": "Bathing, urinating, brushing teeth, drinking, or changing clothes can wash away or destroy critical trace DNA evidence needed for the forensic exam (p. 896)."
+    },
+    {
+      "id": "ch24-44",
+      "jpr": "24.5",
+      "category": "24.5 Sexual Assault & Genital Trauma",
+      "stem": "You must cut off a sexual assault victim's shirt to treat a severe chest injury. How should you cut and package the clothing to preserve DNA evidence?",
+      "options": [
+        "Place all removed clothing items together in one sealed plastic trash bag so nothing gets lost",
+        "Cut around existing tears or stains, place each item in a separate paper bag, label it, and maintain chain of custody",
+        "Leave the cut shirt on the floor of the apartment so law enforcement can bag it later",
+        "Cut directly through existing tears or bloodstains and seal the shirt tightly in a plastic biohazard bag"
+      ],
+      "answer": 1,
+      "rationale": "Cut around existing tears/stains and place each item in its own separate paper bag (plastic traps moisture and degrades DNA) while maintaining chain of custody (p. 896)."
+    },
+    {
+      "id": "ch24-45",
+      "jpr": "24.5",
+      "category": "24.5 Sexual Assault & Genital Trauma",
+      "stem": "Why must removed clothing from a sexual assault patient be placed in PAPER bags rather than plastic bags?",
+      "options": [
+        "Paper bags are legally required to be burned after hospital handoff",
+        "Plastic bags trap moisture, promoting bacterial/mold growth that degrades biological DNA evidence",
+        "Paper bags automatically sterilize trace fibers",
+        "Plastic bags cannot be written on with permanent markers"
+      ],
+      "answer": 1,
+      "rationale": "Paper bags allow biological samples to breathe and dry; sealed plastic traps moisture and accelerates DNA degradation (p. 896)."
+    },
+    {
+      "id": "ch24-46",
+      "jpr": "24.5",
+      "category": "24.5 Sexual Assault & Genital Trauma",
+      "stem": "The documented, unbroken transfer of physical forensic evidence from the EMT to law enforcement or hospital staff to preserve admissibility in court is called the:",
+      "options": [
+        "Duty to act",
+        "Chain of custody",
+        "Continuum of care",
+        "Scope of practice"
+      ],
+      "answer": 1,
+      "rationale": "Chain of custody documents every individual who handled physical evidence so it remains legally admissible in court (p. 896)."
+    },
+    {
+      "id": "ch24-47",
+      "jpr": "24.5",
+      "category": "24.5 Sexual Assault & Genital Trauma",
+      "stem": "Whenever available under local protocols, a sexual assault survivor should be transported to a designated hospital staffed with a specially trained:",
+      "options": [
+        "Cardiothoracic surgeon",
+        "SANE (Sexual Assault Nurse Examiner)",
+        "Physical therapist",
+        "Flight paramedic"
+      ],
+      "answer": 1,
+      "rationale": "A SANE (Sexual Assault Nurse Examiner) is specially trained in trauma-informed forensic exams, evidence collection, and survivor support (p. 897)."
+    },
+    {
+      "id": "ch24-48",
+      "jpr": "24.5",
+      "category": "24.5 Sexual Assault & Genital Trauma",
+      "stem": "How should an EMT document a sexual assault patient's chief complaint on the Patient Care Report (PCR)?",
+      "options": [
+        "Document strictly objective findings and exact patient statements in quotation marks (e.g., Patient states, 'I was sexually assaulted')",
+        "Include your personal opinion on whether the patient's story appears truthful",
+        "Write 'Patient was raped by an unknown assailant' as the definitive medical impression",
+        "Omit all mention of the assault from the PCR to protect HIPAA confidentiality"
+      ],
+      "answer": 0,
+      "rationale": "Documentation must remain strictly objective, quoting the patient directly in quotation marks and avoiding legal conclusions like 'rape' (p. 897)."
+    },
+    {
+      "id": "ch24-49",
+      "jpr": "24.5",
+      "category": "24.5 Sexual Assault & Genital Trauma",
+      "stem": "A 14-year-old girl slips off her bicycle pedals and falls hard onto the metal crossbar, suffering a painful laceration and rapid swelling to her external genitalia with brisk external bleeding. What is the correct prehospital care?",
+      "options": [
+        "Apply direct external pressure with sterile dressings over the laceration, apply an external cold pack to reduce swelling, treat for shock, and transport",
+        "Pack sterile gauze firmly inside the vagina to tamponade the bleeding",
+        "Perform an internal visual exam with a flashlight to rule out cervical tears",
+        "Apply a warm heating pad directly to the perineum to relax the tissue"
+      ],
+      "answer": 0,
+      "rationale": "Genital tissues are richly vascularized. Treat external straddle lacerations with direct external pressure using sterile dressings, an external cold pack for swelling, shock care, and transport (pp. 897–898)."
+    },
+    {
+      "id": "ch24-50",
+      "jpr": "24.5",
+      "category": "24.5 Sexual Assault & Genital Trauma",
+      "stem": "If a patient sustains a pelvic or external genital injury involving an impaled object, what is the required prehospital management?",
+      "options": [
+        "Pack sterile gauze inside the vaginal canal around the object",
+        "Gently pull the object out so the patient can lie flat on the stretcher",
+        "NEVER remove the impaled object; stabilize it securely in place with bulky dressings, control external bleeding around it, treat for shock, and transport",
+        "Cut the object flush with the skin using trauma shears before bandaging"
+      ],
+      "answer": 2,
+      "rationale": "Removing an impaled object can unleash catastrophic hemorrhage and worsen internal tissue tearing; always stabilize it in place with bulky dressings (p. 898)."
+    }
+  ]
+}
