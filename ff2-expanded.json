@@ -1,7 +1,7 @@
 {
   "id": "ff2-expanded",
-  "title": "TCFP Firefighter II — Full 75-Question Mock",
-  "subtitle": "NFPA 1001 Chapter 5 • Exact TCFP FIDO Weighting (75 Questions)",
+  "title": "TCFP Firefighter II — Full 150-Question Bank",
+  "subtitle": "NFPA 1001 Chapter 5 • 2x TCFP FIDO Weighting (150 Questions)",
   "passScore": 70,
   "timeLimitMinutes": 90,
   "questions": [
@@ -1054,6 +1054,1056 @@
       ],
       "answer": 3,
       "rationale": "Compressed air stores lethal energy and causes violent whip if a hose bursts (water is nearly incompressible). Pencil marks at the coupling bowl immediately reveal dangerous coupling slippage."
+    },
+    {
+      "id": "ff2-76",
+      "jpr": "5.1.1",
+      "category": "5.1.1 General Knowledge",
+      "stem": "Under NFPA 1500 risk-management principles, what is the guiding rule when firefighters arrive at a fully involved, vacant, collapsing warehouse with zero civilian life hazard?",
+      "options": [
+        "Risk a lot to save a salvageable building frame",
+        "Allow each company officer to pick offensive or defensive independently",
+        "Always initiate an interior attack for at least 5 minutes before going defensive",
+        "Risk nothing at all to save lives or property that are already lost"
+      ],
+      "answer": 3,
+      "rationale": "Standard risk-management doctrine: Risk a lot to save savable lives; risk a little in a calculated manner to save savable property; risk NOTHING to save lives or property that are already lost."
+    },
+    {
+      "id": "ff2-77",
+      "jpr": "5.1.1",
+      "category": "5.1.1 General Knowledge",
+      "stem": "What is the purpose of a Personnel Accountability Report (PAR) on a working structure fire?",
+      "options": [
+        "Listing property insurance policy numbers for the fire marshal",
+        "Grading firefighter exam scores after an academy drill",
+        "Recording the total gallons of water pumped during the incident",
+        "Conducting a roll call of all companies and crew members operating in the hazard zone to verify everyone is accounted for and safe"
+      ],
+      "answer": 3,
+      "rationale": "PARs are conducted at key benchmarks (after collapse, sudden flashover, shift from offensive to defensive, Mayday, or timed intervals) to ensure no firefighter is missing."
+    },
+    {
+      "id": "ff2-78",
+      "jpr": "5.1.1",
+      "category": "5.1.1 General Knowledge",
+      "stem": "Which ICS General Staff section is responsible for providing incident rehab, food, water, medical care for responders, extra SCBA cylinders, and radio communications support?",
+      "options": [
+        "Planning Section",
+        "Logistics Section",
+        "Finance/Administration Section",
+        "Operations Section"
+      ],
+      "answer": 1,
+      "rationale": "Logistics supplies everything responders need to sustain operations (facilities, food, rehab, medical unit for responders, comms, apparatus/equipment)."
+    },
+    {
+      "id": "ff2-79",
+      "jpr": "5.1.1",
+      "category": "5.1.1 General Knowledge",
+      "stem": "When the first-arriving company officer establishes Command and chooses to remain outside at a fixed location rather than entering the building with the initial attack crew, which command mode is being used?",
+      "options": [
+        "Fast-Attack (Mobile) Command Mode",
+        "Formal / Stationary Command Mode",
+        "Investigative Command Mode",
+        "Freelance Command Mode"
+      ],
+      "answer": 1,
+      "rationale": "Command modes include Nothing Showing/Investigative, Fast-Attack (officer enters briefly with crew for immediate life-safety/quick knockdown), and Formal/Stationary Command (officer stays outside in a fixed ICP for complex/large fires)."
+    },
+    {
+      "id": "ff2-80",
+      "jpr": "5.1.1",
+      "category": "5.1.1 General Knowledge",
+      "stem": "What is the primary purpose of an Incident Action Plan (IAP) during an emergency response?",
+      "options": [
+        "Replacing all department SOPs with verbal improvisation",
+        "Documenting apparatus mileage for quarterly fleet billing",
+        "Communicating clear strategic goals, tactical objectives, safety priorities, and resource assignments for the current operational period",
+        "Determining criminal guilt in suspected arson cases"
+      ],
+      "answer": 2,
+      "rationale": "Every incident has an IAP (mental/verbal on small calls, written on large/extended incidents) that aligns all units around unified objectives and safety priorities."
+    },
+    {
+      "id": "ff2-81",
+      "jpr": "5.1.1",
+      "category": "5.1.1 General Knowledge",
+      "stem": "During a structure fire, an interior attack crew is working in a smoke-filled building while a separate fully equipped two-person team stands ready outside the entry point solely to rescue trapped or downed firefighters. This team is the:",
+      "options": [
+        "Rapid Intervention Crew / Team (RIC / RIT)",
+        "Salvage and Overhaul Group",
+        "Water Supply Strike Team",
+        "Public Information Unit"
+      ],
+      "answer": 0,
+      "rationale": "Under OSHA's 'two-in/two-out' rule and NFPA 1500/1407, a dedicated RIC/RIT remains staged outside in full PPE with rescue tools to deploy immediately if a Mayday occurs."
+    },
+    {
+      "id": "ff2-82",
+      "jpr": "5.1.1",
+      "category": "5.1.1 General Knowledge",
+      "stem": "Which ICS Planning Section function tracks the status and location of all apparatus and personnel assigned to an incident and prepares the written IAP on major incidents?",
+      "options": [
+        "Planning Section (Resources & Situation Units)",
+        "Operations Section",
+        "Safety Officer",
+        "Liaison Officer"
+      ],
+      "answer": 0,
+      "rationale": "The Planning Section collects and evaluates incident intelligence, tracks resource status, maintains documentation, and compiles written IAPs and demobilization plans."
+    },
+    {
+      "id": "ff2-83",
+      "jpr": "5.1.1",
+      "category": "5.1.1 General Knowledge",
+      "stem": "On a multi-agency incident involving fire suppression, technical rescue, and law enforcement perimeter control, which Command Staff officer serves as the point of contact for assisting and cooperating agency representatives?",
+      "options": [
+        "Public Information Officer",
+        "Liaison Officer",
+        "Operations Section Chief",
+        "Safety Officer"
+      ],
+      "answer": 1,
+      "rationale": "The Liaison Officer coordinates with outside assisting and cooperating agencies (utilities, Red Cross, law enforcement, mutual-aid reps) so the IC is not overwhelmed."
+    },
+    {
+      "id": "ff2-84",
+      "jpr": "5.2.1",
+      "category": "5.2.1 Reports",
+      "stem": "When an FF2 discovers a factual typo or omission in a submitted electronic fire incident report (NFIRS/NERIS), what is the proper procedure?",
+      "options": [
+        "Delete the entire incident record from the server",
+        "Ask a bystander to verify the correction verbally",
+        "Follow department policy to enter a dated, documented amendment or addendum—never falsify or delete the original audit trail",
+        "Ignore the mistake as long as the fire was extinguished"
+      ],
+      "answer": 2,
+      "rationale": "Fire incident reports are official legal records; corrections must preserve transparency and audit trails through formal amendments/addenda per SOP."
+    },
+    {
+      "id": "ff2-85",
+      "jpr": "5.2.1",
+      "category": "5.2.1 Reports",
+      "stem": "Why should an FF2 avoid using local department slang, unexplained abbreviations, or personal value judgments in an incident report narrative?",
+      "options": [
+        "Incident reports are only read by the station captain",
+        "Attorneys, insurance adjusters, investigators, and jurors outside the fire service may read the report and misinterpret jargon or view opinions as bias",
+        "NFIRS software automatically rejects any sentence longer than five words",
+        "State law prohibits describing fire damage in plain English"
+      ],
+      "answer": 1,
+      "rationale": "Plain, objective, jargon-free language ensures the report stands up clearly under legal scrutiny, public-records requests, and data audits."
+    },
+    {
+      "id": "ff2-86",
+      "jpr": "5.2.2",
+      "category": "5.2.2 Communications",
+      "stem": "When a trapped or disoriented firefighter transmits a Mayday, what standard mnemonic helps them deliver the critical rescue details clearly to Command?",
+      "options": [
+        "LUNAR (Location, Unit, Name, Assignment/Air supply, Resources needed) or UCAN/LIP",
+        "PASS (Pull, Aim, Squeeze, Sweep)",
+        "EDITH (Exit Drills In The Home)",
+        "APIE (Analyze, Plan, Implement, Evaluate)"
+      ],
+      "answer": 0,
+      "rationale": "Mnemonics like LUNAR (Location, Unit, Name, Assignment/Air, Resources) or UCAN give Command and RIT the exact information needed to locate and rescue the firefighter fast."
+    },
+    {
+      "id": "ff2-87",
+      "jpr": "5.2.2",
+      "category": "5.2.2 Communications",
+      "stem": "On a working structure fire, Command orders an immediate emergency evacuation of all interior crews due to imminent roof collapse. What signal typically accompanies the radio 'Emergency Traffic — Evacuate the Building' order?",
+      "options": [
+        "Shutting down all portable radios to avoid feedback",
+        "Sounding a single short siren chirp after overhaul",
+        "Standardized apparatus air-horn blasts (commonly three long blasts, pause, repeat per SOP) followed by a mandatory PAR once crews clear the collapse zone",
+        "Flashing the apparatus headlights twice with no radio traffic"
+      ],
+      "answer": 2,
+      "rationale": "Evacuation combines 'Emergency Traffic' on the radio with unmistakable apparatus air-horn blasts, followed immediately by a full PAR to confirm every firefighter exited."
+    },
+    {
+      "id": "ff2-88",
+      "jpr": "5.2.2",
+      "category": "5.2.2 Communications",
+      "stem": "Why does NIMS/ICS require 'plain language (clear text)' rather than 10-codes during multi-jurisdictional emergency radio transmissions?",
+      "options": [
+        "10-codes vary dramatically between departments and regions, causing dangerous misunderstandings during mutual-aid operations",
+        "Portable radios cannot transmit numbers clearly",
+        "Plain language is only used on non-emergency channels",
+        "The FCC charges extra fees for 10-codes"
+      ],
+      "answer": 0,
+      "rationale": "A '10-20' or 'Signal 4' can mean totally different things in neighboring counties; plain language ensures instant mutual understanding across fire, EMS, and police."
+    },
+    {
+      "id": "ff2-89",
+      "jpr": "5.3.1",
+      "category": "5.3.1 Liquid Fire",
+      "stem": "What are the three standard foam expansion ratio ranges used to classify finished firefighting foam?",
+      "options": [
+        "Low-expansion (500:1), Medium-expansion (1,000:1), and High-expansion (5,000:1)",
+        "Low-expansion (1:1 to 2:1), Medium-expansion (3:1 to 5:1), and High-expansion (6:1 to 10:1)",
+        "Class A, Class B, and Class C expansion",
+        "Low-expansion (up to 20:1), Medium-expansion (20:1 to 200:1), and High-expansion (200:1 to 1,000:1)"
+      ],
+      "answer": 3,
+      "rationale": "Standard NFPA 11/IFSTA expansion ratios: Low ≤ 20:1 (most Class B liquid fires), Medium 20:1–200:1 (vapor suppression/diked spills), High 200:1–1,000:1 (flooding confined spaces/basements/hangars)."
+    },
+    {
+      "id": "ff2-90",
+      "jpr": "5.3.1",
+      "category": "5.3.1 Liquid Fire",
+      "stem": "In a Compressed Air Foam System (CAFS), how is finished foam created differently from an air-aspirating foam nozzle on an in-line eductor?",
+      "options": [
+        "CAFS draws air strictly through tiny vents at the nozzle tip",
+        "CAFS only operates with Class D combustible metal agents",
+        "CAFS requires pouring dry foam powder directly into the booster tank",
+        "CAFS injects compressed air directly into the foam solution at the pump discharge BEFORE it enters the hoseline, producing lighter, farther-reaching, clinging foam"
+      ],
+      "answer": 3,
+      "rationale": "CAFS mixes water, concentrate, and compressed air at the pump panel so aerated foam travels through the hose (making the charged line lighter and giving superior stream reach and adhesion—though nozzle reaction can spike if air slugs form)."
+    },
+    {
+      "id": "ff2-91",
+      "jpr": "5.3.1",
+      "category": "5.3.1 Liquid Fire",
+      "stem": "What is the maximum recommended vertical distance (lift) that an in-line foam eductor should be positioned above the surface of the foam concentrate container?",
+      "options": [
+        "At least 15 feet below the concentrate drum",
+        "No more than 6 feet (1.8 m) above the liquid level of the concentrate",
+        "Up to 30 feet (9 m) above the concentrate drum",
+        "Vertical height has zero effect on venturi suction"
+      ],
+      "answer": 1,
+      "rationale": "An in-line eductor's venturi suction is limited—raising the eductor more than 6 feet above the foam concentrate level causes it to lose prime and fail to draw concentrate."
+    },
+    {
+      "id": "ff2-92",
+      "jpr": "5.3.1",
+      "category": "5.3.1 Liquid Fire",
+      "stem": "Which foam proportioning method involves pouring a measured amount of foam concentrate directly into the apparatus booster water tank—and why is it generally limited to small/wildland Class A operations or emergencies?",
+      "options": [
+        "Subsurface injection; it only works on underground storage tanks",
+        "Around-the-pump proportioning; it doubles pump RPM",
+        "Batch mixing; it ties up the entire water tank with a fixed solution and cannot be replenished continuously while pumping",
+        "Balanced-pressure proportioning; it requires two separate fire engines"
+      ],
+      "answer": 2,
+      "rationale": "Batch mixing pours concentrate straight into the tank (simple, no special hardware), but once the tank runs low you cannot seamlessly switch back to plain water or refill continuously without re-batching."
+    },
+    {
+      "id": "ff2-93",
+      "jpr": "5.3.1",
+      "category": "5.3.1 Liquid Fire",
+      "stem": "You are flowing 200 gpm of water through a 3% Class B hydrocarbon foam system onto a diesel fuel fire. How many gallons of foam concentrate will be consumed in a 5-minute attack?",
+      "options": [
+        "6 gallons total",
+        "15 gallons total",
+        "60 gallons total",
+        "30 gallons (6 gpm × 5 minutes)"
+      ],
+      "answer": 3,
+      "rationale": "At 3% of 200 gpm, concentrate use is 200 × 0.03 = 6 gpm. Over 5 minutes: 6 gpm × 5 min = 30 gallons (six 5-gallon pails)."
+    },
+    {
+      "id": "ff2-94",
+      "jpr": "5.3.1",
+      "category": "5.3.1 Liquid Fire",
+      "stem": "What are the four distinct mechanisms by which firefighting foam extinguishes or suppresses a fire?",
+      "options": [
+        "Evaporating, Freezing, Agitating, and Dispersing",
+        "Separating (blanketing fuel from oxygen), Cooling (lowering fuel/surface temp), Suppressing/Smothering (blocking vapor release), and Penetrating (lowering water surface tension)",
+        "Neutralizing, Diluting, Polymerizing, and Absorbing",
+        "Pressurizing, Venting, Igniting, and Isolating"
+      ],
+      "answer": 1,
+      "rationale": "Foam extinguishes via Separating, Cooling, Suppressing vapors (smothering), and Penetrating (especially Class A surfactants)."
+    },
+    {
+      "id": "ff2-95",
+      "jpr": "5.3.1",
+      "category": "5.3.1 Liquid Fire",
+      "stem": "What major operational limitation applies to an in-line foam eductor regarding the amount of attack hose placed BETWEEN the eductor and the foam nozzle?",
+      "options": [
+        "At least 500 feet of hose must be placed past the eductor to mix the foam properly",
+        "Excessive hose length (typically beyond 150–200 ft depending on hose diameter/manufacturer) creates too much friction loss/backpressure and shuts down concentrate pickup",
+        "Only 5-inch LDH may be connected downstream of a 95-gpm eductor",
+        "Hose length downstream of the eductor never affects proportioning"
+      ],
+      "answer": 1,
+      "rationale": "Most in-line eductors stop picking up foam if backpressure exceeds ~65–70% of inlet pressure, strictly limiting downstream hose length and elevation gain."
+    },
+    {
+      "id": "ff2-96",
+      "jpr": "5.3.1",
+      "category": "5.3.1 Liquid Fire",
+      "stem": "Why are synthetic fluorine-free foams (F3 / SFFF) increasingly replacing legacy fluorinated AFFF concentrates in fire departments?",
+      "options": [
+        "Legacy AFFF freezes at 70°F",
+        "Legacy AFFF contains persistent PFAS ('forever chemicals') linked to environmental contamination and firefighter health/cancer risks",
+        "Legacy AFFF cannot extinguish gasoline fires",
+        "Fluorine-free foams are purely dry chemical powders"
+      ],
+      "answer": 1,
+      "rationale": "Traditional AFFF contains PFAS compounds that persist in groundwater and pose serious environmental and occupational cancer hazards, driving transition to fluorine-free Class B foams."
+    },
+    {
+      "id": "ff2-97",
+      "jpr": "5.3.1",
+      "category": "5.3.1 Liquid Fire",
+      "stem": "Why must firefighters NEVER mix different brands or types of foam concentrates (e.g., protein foam with synthetic AFFF) inside the same concentrate tank?",
+      "options": [
+        "Mixing them doubles the expansion ratio safely",
+        "Incompatible concentrates can gel, coagulate, or form sludge that clogs proportioners, valves, and nozzles",
+        "Protein and synthetic foams neutralize each other into pure water",
+        "It only changes the color of the finished foam with no mechanical effect"
+      ],
+      "answer": 1,
+      "rationale": "Mixing incompatible foam concentrates causes chemical gelling/sludging that ruins proportioning hardware and disables foam delivery."
+    },
+    {
+      "id": "ff2-98",
+      "jpr": "5.3.2",
+      "category": "5.3.2 Interior Attack",
+      "stem": "What is the standard minimum exterior collapse zone distance that should be established around a masonry or multi-story building showing structural instability?",
+      "options": [
+        "Exactly 10 feet from the front sidewalk",
+        "Only the width of one fire apparatus",
+        "At least 1½ times (1.5×) the height of the building",
+        "Half (0.5×) the height of the building"
+      ],
+      "answer": 2,
+      "rationale": "Falling masonry walls and parapets often kick outward as they collapse; a collapse zone of at least 1.5 times the building's height protects exterior crews and apparatus."
+    },
+    {
+      "id": "ff2-99",
+      "jpr": "5.3.2",
+      "category": "5.3.2 Interior Attack",
+      "stem": "In older Type V wood-frame homes built before the mid-1900s, why does 'balloon-frame construction' pose an extreme interior fire-spread hazard compared to modern 'platform-frame construction'?",
+      "options": [
+        "Balloon-frame homes cannot experience attic fires",
+        "Platform-frame homes have zero interior walls",
+        "Balloon-frame wall studs run continuously from the basement sill to the attic with NO built-in fire stops at each floor, allowing basement fires to race unseen straight into the attic",
+        "Balloon-frame homes are constructed entirely of reinforced concrete"
+      ],
+      "answer": 2,
+      "rationale": "Continuous stud channels from basement to attic let fire travel vertically inside walls out of sight, rapidly involving the attic and upper floors above interior crews."
+    },
+    {
+      "id": "ff2-100",
+      "jpr": "5.3.2",
+      "category": "5.3.2 Interior Attack",
+      "stem": "Which structural roof design—common in older bowling alleys, auto dealerships, and warehouses—uses a curved wooden upper chord and flat tensioned lower chord that is notorious for sudden, catastrophic collapse under fire exposure?",
+      "options": [
+        "Heavy-timber flat deck with 12-inch beams",
+        "Type I poured concrete slab roof",
+        "Bowstring truss roof",
+        "Cast-iron dome roof"
+      ],
+      "answer": 2,
+      "rationale": "Bowstring trusses have concealed truss spaces and tensioned bottom chords; failure of a single chord or gusset can bring the entire roof down instantaneously with little warning."
+    },
+    {
+      "id": "ff2-101",
+      "jpr": "5.3.2",
+      "category": "5.3.2 Interior Attack",
+      "stem": "When fighting a 'ventilation-limited' compartment fire inside a modern, tightly sealed home with synthetic furnishings, what happens immediately if a crew breaks a window or props open the front door BEFORE an attack line is charged and ready?",
+      "options": [
+        "Smoke automatically clears out without increasing heat release rate",
+        "The fire immediately cools down and extinguishes itself",
+        "Fresh oxygen rushes in along the low-pressure intake, causing rapid fire growth and potential flashover within seconds",
+        "Thermal layering becomes permanently stable"
+      ],
+      "answer": 2,
+      "rationale": "Modern synthetic fuel loads consume oxygen fast, leaving fires ventilation-limited. Opening a vent without water ready feeds oxygen directly to superheated fuel gases, triggering rapid flashover."
+    },
+    {
+      "id": "ff2-102",
+      "jpr": "5.3.2",
+      "category": "5.3.2 Interior Attack",
+      "stem": "How does a 'combination attack' differ from a purely direct or purely indirect interior fire attack?",
+      "options": [
+        "It is used exclusively on wildland brush fires",
+        "It combines Class D dry powder with high-expansion foam",
+        "It uses short bursts directed into the upper superheated gas layer (Z, O, or T pattern) to cool overhead gases and prevent rollover, combined with direct application onto the burning fuel",
+        "It requires one crew inside and one crew shutting off the hydrant"
+      ],
+      "answer": 2,
+      "rationale": "A combination attack cools overhead fire gases (preventing flashover/rollover) while simultaneously extinguishing the burning fuel below—requiring controlled bursts to avoid excessive steam."
+    },
+    {
+      "id": "ff2-103",
+      "jpr": "5.3.2",
+      "category": "5.3.2 Interior Attack",
+      "stem": "During an interior fire attack in a multi-story residential building, what is the primary tactical reason for selecting a 2½-inch handline instead of a standard 1¾-inch attack line?",
+      "options": [
+        "A 2½-inch line is lighter and easier for one firefighter to drag through tight bedrooms",
+        "A 1¾-inch line cannot flow water above the first floor",
+        "2½-inch lines have zero nozzle reaction",
+        "Higher fire load, large uncompartmented commercial space, or deep-seated heavy fire requiring 250+ gpm flow and greater stream reach/penetration"
+      ],
+      "answer": 3,
+      "rationale": "Match the hose GPM to the BTU output: 1¾-inch lines (150–185 gpm) excel in residential compartments; 2½-inch lines (250+ gpm) are required for large commercial/heavy-fire volumes."
+    },
+    {
+      "id": "ff2-104",
+      "jpr": "5.3.2",
+      "category": "5.3.2 Interior Attack",
+      "stem": "In a Type IV (Heavy Timber / Mill Construction) building, what fire-resistance characteristic distinguishes it from lightweight Type V wood-frame construction?",
+      "options": [
+        "Type IV roofs collapse faster than metal gusset-plate trusses",
+        "Massive solid wood columns and beams (typically ≥ 8 inches thick) char slowly on the outside and retain structural strength much longer than lightweight dimensional lumber or trusses",
+        "Type IV buildings never have exterior masonry walls",
+        "Type IV buildings contain zero combustible wood"
+      ],
+      "answer": 1,
+      "rationale": "Heavy timber (Type IV) forms an insulating char layer on huge structural members, resisting collapse far longer than lightweight Type V framing—though once deeply involved, it produces massive radiant heat."
+    },
+    {
+      "id": "ff2-105",
+      "jpr": "5.3.2",
+      "category": "5.3.2 Interior Attack",
+      "stem": "While advancing a charged attack line through a dark hallway, why is 'door control' (keeping the entry door partially closed around the hoseline behind the crew) emphasized in modern fire dynamics?",
+      "options": [
+        "It locks the crew inside so nobody else can enter",
+        "It eliminates the need for a backup line",
+        "It restricts uncontrolled fresh air from feeding the fire behind the crew and limits the flow path until water is applied",
+        "It prevents water pressure from dropping at the pump panel"
+      ],
+      "answer": 2,
+      "rationale": "Controlling the entry door chokes off extra oxygen intake, slowing fire growth and keeping temperatures lower while the nozzle team reaches the seat of the fire."
+    },
+    {
+      "id": "ff2-106",
+      "jpr": "5.3.2",
+      "category": "5.3.2 Interior Attack",
+      "stem": "When advancing an interior attack line into a high-rise building equipped with Pressure-Reducing Valves (PRVs) on the standpipe outlets, what critical issue must the FF2 nozzle team verify before opening the fire-floor door?",
+      "options": [
+        "Test-flow the nozzle in the stairwell to verify adequate working flow/pressure—an improperly set or malfunctioning PRV can starve the attack line of GPM",
+        "Assume standpipe pressure is always exactly 100 psi without bleeding air",
+        "Connect only a 1-inch booster line to the 2½-inch outlet",
+        "Unscrew and remove the PRV completely before shutting off the riser"
+      ],
+      "answer": 0,
+      "rationale": "Always bleed air and check nozzle flow/reaction in the protected stairwell before breaching the fire floor; faulty PRVs or partially closed valves can leave crews with an inadequate stream."
+    },
+    {
+      "id": "ff2-107",
+      "jpr": "5.3.2",
+      "category": "5.3.2 Interior Attack",
+      "stem": "During an interior structural attack, your crew observes isolated tongues of flame darting horizontally across the smoke layer at the ceiling directly above your heads. What phenomenon is occurring and what is the immediate response?",
+      "options": [
+        "Backdraft caused by too much water on the floor",
+        "Normal incipient combustion requiring no nozzle action",
+        "Rollover (flameover)—a warning sign of imminent flashover; immediately cool the overhead gas layer with short bursts of water and evaluate retreat/vent coordination",
+        "Clean burn indicating the fire is completely extinguished"
+      ],
+      "answer": 2,
+      "rationale": "Rollover occurs when unburned flammable fire gases at the ceiling reach ignition temperature and roll across the ceiling—often seconds before full-room flashover."
+    },
+    {
+      "id": "ff2-108",
+      "jpr": "5.3.2",
+      "category": "5.3.2 Interior Attack",
+      "stem": "When using a Thermal Imaging Camera (TIC) during interior attack and search, what critical operational limitation must an FF2 remember?",
+      "options": [
+        "TICs cannot see through solid glass, water, or dense walls—shiny surfaces (mirrors, stainless steel, glass) reflect heat like a mirror and can show false heat signatures",
+        "TICs provide X-ray vision through concrete firewalls",
+        "TICs measure exact carbon monoxide PPM concentrations",
+        "TICs eliminate the need to feel doors or sound floors with a tool"
+      ],
+      "answer": 0,
+      "rationale": "TICs detect surface infrared radiation, not through glass/water/walls; reflective surfaces can bounce a firefighter's own heat signature back, and TICs never replace physical floor sounding."
+    },
+    {
+      "id": "ff2-109",
+      "jpr": "5.3.2",
+      "category": "5.3.2 Interior Attack",
+      "stem": "During a residential fire attack, why should the interior attack crew advance 'between the fire and unburned areas/trapped occupants' whenever safe and possible?",
+      "options": [
+        "Because hoselines cannot reach more than 20 feet from the front door",
+        "So the ventilation team does not need to open any roof vents",
+        "To avoid having to use a thermal imaging camera",
+        "To cut off fire extension toward exits/victims and push heat/fire away from survivable spaces rather than driving fire deeper into occupied rooms"
+      ],
+      "answer": 3,
+      "rationale": "Advancing from the unburned side protects means of egress and survivable rooms, preventing fire from cutting off trapped victims or interior crews."
+    },
+    {
+      "id": "ff2-110",
+      "jpr": "5.3.2",
+      "category": "5.3.2 Interior Attack",
+      "stem": "Which exterior wall feature on older Type III commercial brick buildings is especially prone to sudden outward collapse during a roof fire?",
+      "options": [
+        "Unreinforced masonry parapet walls (the decorative brick extension rising above the roofline)",
+        "Aluminum rain gutters",
+        "Tempered glass display windows at street level",
+        "Cast-iron fire escape ladders"
+      ],
+      "answer": 0,
+      "rationale": "When wooden roof rafters burn away or push outward, unreinforced brick parapet walls lose lateral support and can peel off into the street onto crews below."
+    },
+    {
+      "id": "ff2-111",
+      "jpr": "5.3.2(4)",
+      "category": "5.3.2(4) Interior Attack — Special/Salvage",
+      "stem": "When performing salvage operations on the floor directly below an active interior fire attack, what is the primary purpose of constructing a 'water chute' or 'catchall' using salvage covers?",
+      "options": [
+        "Blocking interior stairwells so attack crews cannot exit",
+        "Replacing the need to overhaul the ceiling above",
+        "Collecting water to pump back into the engine booster tank",
+        "Channeling draining suppression water safely out a window/doorway or pooling it to protect valuable contents and prevent water-weight floor collapse"
+      ],
+      "answer": 3,
+      "rationale": "Water chutes and catchalls dramatically reduce secondary property damage and prevent tons of trapped suppression water from overloading compromised floors."
+    },
+    {
+      "id": "ff2-112",
+      "jpr": "5.3.3",
+      "category": "5.3.3 Flammable Gas",
+      "stem": "When applying heavy cooling water streams to a horizontal pressurized LPG (propane) tank impinged by direct flame, what is the textbook target minimum flow rate per point of flame impingement?",
+      "options": [
+        "At least 500 gpm per point of flame impingement, directed at the upper vapor space from unmanned monitors or safe side cover",
+        "No water should ever be applied to a hot propane tank",
+        "Exactly 95 gpm of Class A foam",
+        "At least 50 gpm from a 1-inch booster reel"
+      ],
+      "answer": 0,
+      "rationale": "IFSTA/NFPA textbook standard: apply at least 500 gpm per point of flame impingement onto the tank shell (especially above the liquid line) to prevent steel weakening and BLEVE."
+    },
+    {
+      "id": "ff2-113",
+      "jpr": "5.3.3",
+      "category": "5.3.3 Flammable Gas",
+      "stem": "At a welding-shop fire, firefighters discover several acetylene cylinders exposed to radiant heat. Why do acetylene cylinders pose a unique delayed-explosion hazard even AFTER exterior flames are extinguished?",
+      "options": [
+        "Acetylene cylinders have no pressure-relief devices and cannot burn",
+        "Acetylene is heavier than lead and sinks through concrete floors",
+        "Acetylene is dissolved in acetone inside a porous filler; heat or impact can trigger unstable internal exothermic decomposition that can rupture the cylinder hours later",
+        "Acetylene cylinders contain liquid nitrogen that freezes water streams"
+      ],
+      "answer": 2,
+      "rationale": "Heated or dropped acetylene cylinders can undergo runaway internal decomposition—requiring extended remote cooling, thermal monitoring, and wide isolation per SOP."
+    },
+    {
+      "id": "ff2-114",
+      "jpr": "5.3.3",
+      "category": "5.3.3 Flammable Gas",
+      "stem": "How do you recognize a residential natural gas meter shutoff valve is in the CLOSED position?",
+      "options": [
+        "A green flag pops out of the regulator vent",
+        "The meter dials spin rapidly backward",
+        "The rectangular tang is aligned parallel (in line) with the gas pipe",
+        "The rectangular tang (tab) on the valve stem is turned perpendicular (90 degrees / across) to the gas pipe"
+      ],
+      "answer": 3,
+      "rationale": "Quarter-turn gas shutoff valves follow the universal rule: parallel (in line) = OPEN; perpendicular (across the pipe) = CLOSED. Never turn gas back ON—leave restoration to the gas utility."
+    },
+    {
+      "id": "ff2-115",
+      "jpr": "5.3.3",
+      "category": "5.3.3 Flammable Gas",
+      "stem": "Why must fire personnel NEVER turn a residential natural gas main valve back ON once they have shut it off during an emergency?",
+      "options": [
+        "Natural gas pressure is too high to open by hand",
+        "Only plumbers are legally allowed to close gas valves",
+        "Pilot lights on water heaters, furnaces, and stoves have gone out—re-pressurizing the lines fills the structure with unburned gas and risks a catastrophic explosion; only the gas utility should restore service",
+        "Gas valves break permanently after one turn"
+      ],
+      "answer": 2,
+      "rationale": "Extinguished pilot lights allow raw gas to pour into appliances/basements if service is restored without purging and relighting every unit—always leave turn-on to the gas company."
+    },
+    {
+      "id": "ff2-116",
+      "jpr": "5.3.3",
+      "category": "5.3.3 Flammable Gas",
+      "stem": "When responding to a strong odor of mercaptan (rotten eggs) inside a home with no visible fire, which electrical action should firefighters AVOID while investigating?",
+      "options": [
+        "Flipping light switches, ringing doorbells, or operating non-intrinsically safe power tools that can produce an arc and ignite accumulated gas",
+        "Shutting off the exterior gas meter valve",
+        "Evacuating occupants upwind outside the structure",
+        "Using an intrinsically safe 4-gas air monitor"
+      ],
+      "answer": 0,
+      "rationale": "Ordinary wall switches, doorbells, flashlights, and fans create tiny electrical sparks sufficient to ignite methane or propane inside the flammable range."
+    },
+    {
+      "id": "ff2-117",
+      "jpr": "5.3.3",
+      "category": "5.3.3 Flammable Gas",
+      "stem": "A pressurized liquefied flammable gas (such as propane) leaks from a broken pipe on an outdoor bulk tank and forms a large unignited vapor cloud drifting across an empty field. What is the safest tactical control action for firefighters?",
+      "options": [
+        "Drive the fire engine directly through the middle of the cloud to scatter it",
+        "Isolate the area, eliminate all downwind ignition sources, use upwind wide fog streams only if needed to protect exposures/disperse vapors, and coordinate remote shutoff—do NOT ignite the cloud",
+        "Intentionally light the cloud with a flare so it burns off cleanly",
+        "Apply Class D dry powder to absorb the gas"
+      ],
+      "answer": 1,
+      "rationale": "Never drive apparatus into a flammable vapor cloud (hot exhaust/engine intake can ignite it or cause diesel runaway) and never intentionally ignite an uncontrolled gas cloud."
+    },
+    {
+      "id": "ff2-118",
+      "jpr": "5.3.4",
+      "category": "5.3.4 Protect Scene",
+      "stem": "When examining wall surfaces after a room fire, what does a classic inverted cone or 'V-pattern' pointing downward on drywall typically help a fire investigator locate?",
+      "options": [
+        "The exact brand of electrical wiring in the attic",
+        "The general area of origin (near the lowest point/apex of the V, where rising heat and flames began expanding upward)",
+        "The location where firefighters broke a window",
+        "Proof that gasoline was definitely poured on the floor"
+      ],
+      "answer": 1,
+      "rationale": "Because fire plumes rise and spread outward, the base/point of a V-pattern often points toward the area of origin (though ventilation and flashover can alter patterns)."
+    },
+    {
+      "id": "ff2-119",
+      "jpr": "5.3.4",
+      "category": "5.3.4 Protect Scene",
+      "stem": "What is the term for the dehydration/chalky whitening and weakening of gypsum drywall caused by intense, prolonged heat exposure—used by investigators to map heat intensity?",
+      "options": [
+        "Sublimation",
+        "Polymerization",
+        "Spoliation",
+        "Calcination"
+      ],
+      "answer": 3,
+      "rationale": "Calcination drives chemically bound water out of gypsum wallboard; measuring depth of calcination helps investigators map where heat burned longest and hottest."
+    },
+    {
+      "id": "ff2-120",
+      "jpr": "5.3.4",
+      "category": "5.3.4 Protect Scene",
+      "stem": "During overhaul, an FF2 notices chipping, pitting, and flaking of a concrete garage floor ('spalling'). According to modern NFPA 921 fire investigation science, how should spalling be interpreted?",
+      "options": [
+        "Spalling is caused by rapid high-heat expansion of trapped moisture in concrete—it is NOT automatic proof of ignitable liquid (arson) by itself",
+        "Spalling only occurs when firefighters use Class A foam",
+        "Spalling means the concrete was poured less than 24 hours earlier",
+        "Spalling proves 100% that gasoline was poured on the floor"
+      ],
+      "answer": 0,
+      "rationale": "An important modern textbook correction: concrete spalling can occur from intense radiant heat alone (boiling moisture inside concrete pores) and is no longer treated as standalone proof of accelerants."
+    },
+    {
+      "id": "ff2-121",
+      "jpr": "5.3.4",
+      "category": "5.3.4 Protect Scene",
+      "stem": "Which observation by the FIRST-arriving engine company while en route or pulling up is most helpful to pass along to the Fire Investigator?",
+      "options": [
+        "Vehicles fleeing the scene, locked/unlocked doors and windows, unusual smoke/flame colors, and whether occupants were already outside fully dressed at 3:00 AM",
+        "Only the final dollar estimate of the property value",
+        "The brand of tires on the fire engine",
+        "Only what happened after overhaul was completed"
+      ],
+      "answer": 0,
+      "rationale": "First-in crews see vital transient evidence (forced vs. unlocked doors, fleeing vehicles, unusual odors, occupant behavior) that disappears long before the investigator arrives."
+    },
+    {
+      "id": "ff2-122",
+      "jpr": "5.3.4",
+      "category": "5.3.4 Protect Scene",
+      "stem": "How does an 'administrative search warrant' differ from a 'criminal search warrant' when fire investigators need to re-enter a burned building after the fire department has left?",
+      "options": [
+        "An administrative warrant requires showing only that a fire of undetermined origin occurred and legitimate cause investigation is needed; a criminal warrant requires probable cause that a crime (arson) was committed",
+        "Administrative warrants allow police to arrest suspects immediately",
+        "Administrative warrants can be written by any Firefighter II on scene",
+        "Criminal warrants are never needed for fire investigations"
+      ],
+      "answer": 0,
+      "rationale": "Following Michigan v. Tyler / Michigan v. Clifford, once custody ends, re-entry without owner consent requires an administrative warrant (for cause/origin) or criminal warrant (if probable cause of arson exists)."
+    },
+    {
+      "id": "ff2-123",
+      "jpr": "5.3.4",
+      "category": "5.3.4 Protect Scene",
+      "stem": "During fire overhaul in a room where arson is suspected, how should firefighters modify their overhaul operations to protect origin-and-cause evidence?",
+      "options": [
+        "Collect suspected evidence into your turnout coat pockets for safekeeping",
+        "Tear down all interior drywall before the investigator arrives",
+        "Minimize unnecessary debris shoveling/tossing out windows, use minimal water (fog/hand pump) for hot spots, and leave suspected origin areas undisturbed until the investigator clears them",
+        "Hose down the entire room with a 2½-inch straight stream and shovel all charred furniture into the front yard"
+      ],
+      "answer": 2,
+      "rationale": "Aggressive overhaul destroys fire patterns and evidence. Keep debris in place, limit water disturbance, and restrict foot traffic in the suspected area of origin."
+    },
+    {
+      "id": "ff2-124",
+      "jpr": "5.3.4",
+      "category": "5.3.4 Protect Scene",
+      "stem": "What is 'depth of char' used to help determine during fire origin-and-cause examination?",
+      "options": [
+        "Comparing relative burning duration and heat intensity across wooden structural members (deeper char generally indicates longer or hotter fire exposure)",
+        "Measuring the exact air pressure inside an SCBA bottle",
+        "Calculating the insurance payout for kitchen cabinets",
+        "Determining whether a sprinkler head was wet or dry"
+      ],
+      "answer": 0,
+      "rationale": "Wood chars at a relatively predictable rate under sustained heat; comparing char depth across surfaces helps investigators trace fire progression back toward the origin."
+    },
+    {
+      "id": "ff2-125",
+      "jpr": "5.4.1",
+      "category": "5.4.1 Vehicle Rescue",
+      "stem": "Before performing extrication on a crashed passenger vehicle resting upright on all four tires, what is the FIRST stabilization step to prevent vehicle movement that could injure the trapped patient or rescuers?",
+      "options": [
+        "Begin spreading the driver's door first so the vehicle settles naturally",
+        "Immediately slash all four tires with a knife before placing any cribbing",
+        "Hook a tow cable to the rear bumper and pull the car sideways",
+        "Chock the wheels, place step chocks or box cribbing solidly beneath structural frame/rocker points to eliminate suspension bounce, and shut off the ignition/parking brake"
+      ],
+      "answer": 3,
+      "rationale": "Stabilize BEFORE cutting or prying: chock wheels and crib solid frame points (rocker panels/subframe) to take the springs/suspension out of play so the vehicle stays rock-solid."
+    },
+    {
+      "id": "ff2-126",
+      "jpr": "5.4.1",
+      "category": "5.4.1 Vehicle Rescue",
+      "stem": "When disconnecting a conventional 12-volt automotive battery to reduce ignition hazards during vehicle extrication, which cable must be disconnected FIRST and why?",
+      "options": [
+        "Cut both cables simultaneously with one snip of hydraulic cutters",
+        "The NEGATIVE (ground/black) cable first—so if your wrench accidentally touches the metal car body while loosening the positive terminal afterward, it cannot create a dead-short spark",
+        "Never disconnect the battery until the roof is completely removed",
+        "The POSITIVE (red) cable first—because negative cables carry no current"
+      ],
+      "answer": 1,
+      "rationale": "Disconnecting the negative (ground) terminal first breaks the vehicle chassis ground path, preventing dangerous arcing/sparks if a tool touches metal near the positive post (also wait/remember airbags retain capacitor charge for minutes)."
+    },
+    {
+      "id": "ff2-127",
+      "jpr": "5.4.2",
+      "category": "5.4.2 Assist Team",
+      "stem": "At a confined-space rescue inside an underground utility vault, a Firefighter II is assigned to assist the arriving Technical Rescue Team. Which hazard must the FF2 strictly respect while supporting from the Warm/Cold Zone?",
+      "options": [
+        "Lower a gasoline-powered exhaust fan directly inside the manhole",
+        "Climb down the vault ladder without SCBA if the victim is still waving",
+        "NEVER enter the confined space—atmospheric hazards (oxygen deficiency, H2S, CO) kill more would-be rescuers than original victims; support only with tool staging, air-monitoring handoffs, rehab, and access control",
+        "Leave the entry perimeter unguarded once the rescue team arrives"
+      ],
+      "answer": 2,
+      "rationale": "Over 60% of confined-space fatalities are untrained would-be rescuers rushing in. FF2 personnel stay strictly outside the Hot Zone supporting perimeter control, equipment supply, and rehab."
+    },
+    {
+      "id": "ff2-128",
+      "jpr": "5.5.1",
+      "category": "5.5.1 Safety Survey",
+      "stem": "During a residential fire safety survey, a homeowner asks how often they should test their smoke alarms and when the entire smoke alarm unit should be replaced.",
+      "options": [
+        "Test smoke alarms monthly, replace standard alkaline batteries annually (unless equipped with a 10-year sealed lithium battery), and replace the entire alarm unit every 10 years",
+        "Test smoke alarms once every 2 years and replace units every 25 years",
+        "Never press the test button because it drains the sensor",
+        "Replace smoke alarms only after a real house fire occurs"
+      ],
+      "answer": 0,
+      "rationale": "Standard NFPA 72 / public education benchmarks: test monthly, change replaceable batteries at least yearly, and replace the whole alarm unit every 10 years."
+    },
+    {
+      "id": "ff2-129",
+      "jpr": "5.5.1",
+      "category": "5.5.1 Safety Survey",
+      "stem": "While conducting a voluntary home safety survey in winter, you spot a portable electric space heater plugged into a lightweight extension cord 12 inches from living-room curtains. What two safety recommendations should you share?",
+      "options": [
+        "Keep space heaters at least 3 feet (1 meter) away from all combustibles and plug them directly into a wall outlet—never into an extension cord or power strip",
+        "Keep space heaters 6 inches from curtains and run extension cords under area rugs",
+        "Place a damp towel over the top of the space heater",
+        "Leave space heaters running overnight in closed bedrooms to save furnace fuel"
+      ],
+      "answer": 0,
+      "rationale": "The '3-foot kid-free/combustible-free zone' and plugging high-draw heaters directly into wall receptacles prevent two of the top causes of residential winter fires."
+    },
+    {
+      "id": "ff2-130",
+      "jpr": "5.5.1",
+      "category": "5.5.1 Safety Survey",
+      "stem": "Where should carbon monoxide (CO) alarms be installed in a multi-level home with gas appliances and an attached garage?",
+      "options": [
+        "Directly above the kitchen stove burners",
+        "Outside every separate sleeping area and on every level of the home (following manufacturer mounting height instructions)",
+        "Only inside the attic crawlspace",
+        "CO alarms are unnecessary if the home already has smoke alarms"
+      ],
+      "answer": 1,
+      "rationale": "CO alarms belong outside each sleeping area and on every floor level (including basements). Standard smoke alarms do NOT detect carbon monoxide."
+    },
+    {
+      "id": "ff2-131",
+      "jpr": "5.5.1",
+      "category": "5.5.1 Safety Survey",
+      "stem": "During a home safety check, a resident asks the safest way to handle a small grease fire that ignites in a frying pan on the stovetop. What is the correct fire-safety advice?",
+      "options": [
+        "Pick up the flaming pan and carry it quickly out the back door",
+        "Pour a pitcher of cold tap water straight into the burning pan",
+        "Swat the flames with a dry kitchen towel",
+        "Slide a metal lid carefully over the pan to smother the flames, turn off the burner, and leave the lid on until completely cool—NEVER pour water on a grease fire"
+      ],
+      "answer": 3,
+      "rationale": "Water instantly flashes to steam beneath hot oil, creating a violent fireball; carrying a burning pan spills flaming grease. Slide a lid on and kill the heat."
+    },
+    {
+      "id": "ff2-132",
+      "jpr": "5.5.1",
+      "category": "5.5.1 Safety Survey",
+      "stem": "Why should a homeowner's street address numbers be checked from the curb during a residential fire and life safety survey?",
+      "options": [
+        "Dark numbers painted the same color as the siding are preferred for aesthetics",
+        "Large, high-contrast, reflective house numbers visible from the street day and night prevent critical delays for responding fire engines and ambulances",
+        "Firefighters locate homes solely by counting mailboxes",
+        "Address numbers are required only for mail carriers"
+      ],
+      "answer": 1,
+      "rationale": "Clearly visible, contrasting house numbers (typically ≥ 4 inches tall, illuminated/reflective) save precious minutes during night emergencies."
+    },
+    {
+      "id": "ff2-133",
+      "jpr": "5.5.2",
+      "category": "5.5.2 Present Info",
+      "stem": "When delivering a fire-safety presentation to a group of older adults at a senior community center, which safety topics and presentation adjustments are highest priority?",
+      "options": [
+        "Focus exclusively on 'Stop, Drop, and Roll' floor drills requiring everyone to drop to the carpet",
+        "Speak rapidly using technical NFPA code citations",
+        "Focus on cooking safety, smoking/oxygen safety, fall/escape planning with mobility aids near the bed, smoke alarms with strobe/bed-shaker alerts for hearing loss, and clear, unhurried speech",
+        "Skip home escape planning because seniors live on one level"
+      ],
+      "answer": 2,
+      "rationale": "Older adults face elevated fire fatality risk from mobility/hearing/vision impairments, cooking, and home oxygen use; tailor content respectfully to real-world risks and assistive devices."
+    },
+    {
+      "id": "ff2-134",
+      "jpr": "5.5.3",
+      "category": "5.5.3 Pre-Incident Survey",
+      "stem": "During a pre-incident survey of a hospital or nursing home, what is the critical difference between a true 'fire wall' and a standard 'fire partition'?",
+      "options": [
+        "A fire wall is a freestanding, structurally independent fire-rated barrier extending continuously from foundation through/above the roof (parapet) so one side can collapse without bringing down the wall",
+        "A fire partition is always made of solid poured concrete 24 inches thick",
+        "Fire walls stop at the suspended drop ceiling grid",
+        "Fire walls and standard drywall partitions offer identical collapse protection"
+      ],
+      "answer": 0,
+      "rationale": "A true fire wall provides structural independence and roof-to-foundation fire separation, serving as a reliable defensive stand line during major fires."
+    },
+    {
+      "id": "ff2-135",
+      "jpr": "5.5.3",
+      "category": "5.5.3 Pre-Incident Survey",
+      "stem": "While pre-planning a commercial warehouse equipped with a dry-pipe sprinkler system, you notice a 'quick-opening device' (accelerator or exhauster) attached near the dry-pipe valve. What is its purpose?",
+      "options": [
+        "Speeding up air pressure release when a sprinkler head opens so water reaches the fire faster (reducing dry-pipe water-delivery delay)",
+        "Shutting off the water supply automatically after 2 minutes",
+        "Triggering all closed sprinkler heads simultaneously like a deluge system",
+        "Pumping antifreeze into the Fire Department Connection"
+      ],
+      "answer": 0,
+      "rationale": "Large dry-pipe systems experience delay while compressed air bleeds out; accelerators (rapidly equalize/trip valve) and exhausters (rapidly dump air to atmosphere) speed up water arrival."
+    },
+    {
+      "id": "ff2-136",
+      "jpr": "5.5.3",
+      "category": "5.5.3 Pre-Incident Survey",
+      "stem": "In a commercial building's fire alarm system, how does a 'rate-of-rise' heat detector operate differently from a 'fixed-temperature' heat detector?",
+      "options": [
+        "Rate-of-rise detectors are used only in walk-in freezers",
+        "Rate-of-rise detectors sense only visible carbon smoke particles",
+        "Fixed-temperature detectors reset automatically after melting",
+        "A rate-of-rise detector triggers when room temperature climbs rapidly (typically 12°F–15°F per minute), whereas a fixed-temperature detector triggers only when a preset threshold (e.g., 135°F or 190°F) is reached"
+      ],
+      "answer": 3,
+      "rationale": "Rate-of-rise detectors catch fast-developing fires earlier than fixed-temp units, though they can false-alarm in areas with sudden normal heat bursts (like commercial kitchens or boiler rooms)."
+    },
+    {
+      "id": "ff2-137",
+      "jpr": "5.5.3",
+      "category": "5.5.3 Pre-Incident Survey",
+      "stem": "During a pre-incident survey of a multi-story hotel, you check the main fire alarm control panel (FACP) and note a 'Knox-Box' mounted beside the main entrance. What is the purpose of a Knox-Box?",
+      "options": [
+        "A drop box for building inspection fines",
+        "An electrical breaker box for HVAC smoke dampers",
+        "A wall-mounted emergency standpipe hose cabinet",
+        "A high-security locked key box accessible only by the fire department's master key, holding building/elevator/riser room keys so crews can gain rapid non-destructive entry"
+      ],
+      "answer": 3,
+      "rationale": "Documenting rapid-entry key box (Knox-Box) locations saves critical time and avoids unnecessary forcible entry damage to commercial doors, gates, and elevator rooms."
+    },
+    {
+      "id": "ff2-138",
+      "jpr": "5.5.3",
+      "category": "5.5.3 Pre-Incident Survey",
+      "stem": "On a commercial sprinkler system, what is the purpose of the 'clapper valve' (check valve) located inside a dual-inlet Fire Department Connection (FDC)?",
+      "options": [
+        "Sounding a mechanical water-motor gong on the roof",
+        "Filtering foam concentrate into the riser",
+        "Allowing water pumped into one FDC inlet to enter the system without pouring back out the second uncapped inlet, and preventing building water from draining back out",
+        "Reducing pump pressure down to 20 psi automatically"
+      ],
+      "answer": 2,
+      "rationale": "The internal clapper valve pivots shut against the unused inlet when one hose is charged, allowing immediate water delivery while a second supply line is connected."
+    },
+    {
+      "id": "ff2-139",
+      "jpr": "5.5.3",
+      "category": "5.5.3 Pre-Incident Survey",
+      "stem": "When checking sprinkler heads in a commercial laundry or boiler room during a pre-incident survey, why do sprinkler heads have different frame colors or glass-bulb liquid colors?",
+      "options": [
+        "All sprinkler heads activate at exactly 212°F regardless of color",
+        "Color coding distinguishes wet-pipe from Class I standpipes",
+        "Color coding indicates which plumber installed the pipe",
+        "Color coding indicates the head's rated activation temperature (e.g., ordinary-temp 135°F–170°F = uncolored frame/orange or red bulb; higher-temp heads are used near heaters/ovens to prevent false activation)"
+      ],
+      "answer": 3,
+      "rationale": "Sprinkler heads are rated by temperature range (ordinary, intermediate, high, extra-high) so areas with high ambient heat (boilers, attics, kitchens) don't suffer accidental activations."
+    },
+    {
+      "id": "ff2-140",
+      "jpr": "5.5.3",
+      "category": "5.5.3 Pre-Incident Survey",
+      "stem": "What is the purpose of a 'water-flow alarm' (such as a paddle/vane switch or water-motor gong) on an automatic sprinkler riser?",
+      "options": [
+        "Pumping air pressure back into a dry-pipe system",
+        "Opening exterior roof vents automatically",
+        "Detecting water movement through the main riser whenever a sprinkler head opens and automatically transmitting an alarm signal and ringing an exterior bell",
+        "Shutting off the main water supply after 5 minutes"
+      ],
+      "answer": 2,
+      "rationale": "Water-flow switches alert occupants and central station monitoring the moment water begins moving through the sprinkler piping."
+    },
+    {
+      "id": "ff2-141",
+      "jpr": "5.5.3",
+      "category": "5.5.3 Pre-Incident Survey",
+      "stem": "During a pre-incident survey of a large warehouse, why must the FF2 document the building's 'occupancy classification' and 'occupant load / peak hours'?",
+      "options": [
+        "It tells incoming crews how many people may be inside at different times of day, whether occupants are awake/mobile or non-ambulatory (e.g., hospitals/daycares), and what rescue resources are needed",
+        "It tells firefighters which brand of radio to use",
+        "It is only needed if the building has no hydrants within 1 mile",
+        "It determines the building's municipal property tax rate"
+      ],
+      "answer": 0,
+      "rationale": "Life-safety profile (nightclub vs. daycare vs. vacant warehouse at 2 AM) drives initial rescue priorities, alarm upgrades, and tactical aggressiveness."
+    },
+    {
+      "id": "ff2-142",
+      "jpr": "5.5.3",
+      "category": "5.5.3 Pre-Incident Survey",
+      "stem": "On a pre-incident survey of a high-rise office tower, you note 'Phase I' and 'Phase II' firefighter elevator controls. What does activating Phase I (Elevator Recall) do?",
+      "options": [
+        "Automatically recalls all elevators in that bank nonstop to the designated recall floor (typically ground/lobby) and opens the doors so occupants exit and elevators are removed from public use",
+        "Cuts all electrical power to the elevator shaft permanently",
+        "Allows firefighters to drive the elevator manually floor-by-floor inside the cab",
+        "Opens the emergency roof escape hatch automatically"
+      ],
+      "answer": 0,
+      "rationale": "Phase I = Emergency Recall (returns cabs to main/alternate floor automatically). Phase II = Emergency In-Car Operation (key-controlled manual firefighter operation inside the cab)."
+    },
+    {
+      "id": "ff2-143",
+      "jpr": "5.5.3",
+      "category": "5.5.3 Pre-Incident Survey",
+      "stem": "Why is documenting the location of 'HVAC controls and smoke-control / damper systems' valuable during a pre-incident survey of a commercial shopping mall or office building?",
+      "options": [
+        "Firefighters must dismantle HVAC ducts before entering any building",
+        "Operating HVAC systems can rapidly spread toxic smoke throughout unaffected zones, whereas properly controlled smoke-exhaust/stairwell-pressurization systems help keep exit stairs tenable",
+        "HVAC units supply water to wet-pipe sprinklers",
+        "HVAC systems automatically extinguish Class A fires"
+      ],
+      "answer": 1,
+      "rationale": "Knowing whether HVAC shuts down automatically on alarm—and where manual smoke-control/stairwell-pressurization panels sit—prevents smoke migration into safe areas."
+    },
+    {
+      "id": "ff2-144",
+      "jpr": "5.5.3",
+      "category": "5.5.3 Pre-Incident Survey",
+      "stem": "What is the difference between a 'wet standpipe' system and a 'manual dry standpipe' system?",
+      "options": [
+        "Manual dry standpipes require no Fire Department Connection",
+        "A manual dry standpipe sprays dry chemical powder out of 2½-inch valves",
+        "Wet standpipes are used only outdoors in parking lots",
+        "A wet standpipe is continuously filled with pressurized water ready for immediate use; a manual dry standpipe contains NO water until the fire department connects and pumps water into the FDC"
+      ],
+      "answer": 3,
+      "rationale": "Recognizing a manual dry standpipe on a pre-plan is critical: interior crews will get ZERO water at the stairwell outlet until an engine hooks up and pumps the FDC."
+    },
+    {
+      "id": "ff2-145",
+      "jpr": "5.5.3",
+      "category": "5.5.3 Pre-Incident Survey",
+      "stem": "During a pre-incident survey of a commercial kitchen, you inspect a 'wet chemical' (Class K) automatic hood suppression system. What two critical actions occur when its manual pull station or fusible links activate?",
+      "options": [
+        "It activates the roof deluge sprinklers throughout the entire dining room",
+        "It sprays water fog directly into deep fat fryers",
+        "It shuts down the building's main water supply",
+        "It discharges alkaline wet-chemical agent (saponification) over cooking appliances AND automatically shuts off the fuel/gas or electrical supply to the cooking equipment"
+      ],
+      "answer": 3,
+      "rationale": "Class K wet-chemical systems cool and convert hot cooking oils into a soapy foam layer (saponification) while tripping the automatic gas/electric shunt trip so oil cannot reignite."
+    },
+    {
+      "id": "ff2-146",
+      "jpr": "5.5.3",
+      "category": "5.5.3 Pre-Incident Survey",
+      "stem": "When evaluating water supply during a pre-incident survey of a rural industrial plant with no municipal fire hydrants, what alternative water supply details should be documented?",
+      "options": [
+        "Whether employees own garden hoses",
+        "Locations, capacities, and access/drafting points for static water sources (dry hydrants, ponds, cisterns, swimming pools, streams) and turnaround/staging space for water tenders (tankers)",
+        "Only the distance to the nearest highway rest stop",
+        "Static sources are never included on pre-incident plans"
+      ],
+      "answer": 1,
+      "rationale": "In non-hydranted areas, pre-planning static drafting sites, dry hydrant locations, bridge weight limits, and tanker shuttle turnaround zones prevents catastrophic water-supply delays."
+    },
+    {
+      "id": "ff2-147",
+      "jpr": "5.5.4",
+      "category": "5.5.4 Maintain Tools",
+      "stem": "When inspecting hydraulic rescue tools (spreaders, cutters, rams) and their high-pressure hoses during weekly station maintenance, what safety rule MUST be followed if you suspect a pinhole hydraulic fluid leak?",
+      "options": [
+        "Wash the leak with gasoline to see where bubbles form",
+        "NEVER run bare or gloved hands along a pressurized hydraulic hose to feel for leaks—high-pressure fluid (5,000–10,000+ psi) can inject straight through skin causing severe tissue necrosis/amputation; use cardboard/paper and tag out of service",
+        "Wrap electrical tape tightly around the pinhole and keep using the tool",
+        "Squeeze the hose firmly with bare fingers while running the pump at full pressure"
+      ],
+      "answer": 1,
+      "rationale": "High-pressure hydraulic injection injuries are surgical emergencies. Inspect hoses visually/with cardboard, depressurize before handling, and tag damaged hoses out of service immediately."
+    },
+    {
+      "id": "ff2-148",
+      "jpr": "5.5.4",
+      "category": "5.5.4 Maintain Tools",
+      "stem": "When testing a portable apparatus-mounted or carry-off electrical generator during routine maintenance, why should it be run under an actual electrical load (e.g., powering scene floodlights) rather than just idling unloaded?",
+      "options": [
+        "Running under load eliminates the need to check engine oil",
+        "Generators cannot start unless floodlights are plugged in first",
+        "Running under load verifies the generator maintains proper voltage/output under real operating demand and prevents wet-stacking/carbon buildup",
+        "Running unloaded permanently demagnetizes all power cords"
+      ],
+      "answer": 2,
+      "rationale": "Load testing ensures the generator produces steady usable power when crews actually need scene lighting or electric rescue tools on a dark emergency scene."
+    },
+    {
+      "id": "ff2-149",
+      "jpr": "5.5.5",
+      "category": "5.5.5 Test Hose",
+      "stem": "During an annual NFPA 1962 hose service test, a section of 1¾-inch attack hose develops a pinpoint water leak through the outer jacket at 280 psi. What is the required procedure?",
+      "options": [
+        "Cut the hose in half on the apron without logging the failure",
+        "Lower the test pressure to 150 psi and return the hose to the engine bed if it stops leaking",
+        "Patch the pinhole with silicone caulk and re-test next year",
+        "Depressurize the line safely, immediately remove the failed section from service, attach a clear out-of-service tag detailing the defect, and document the failure in the hose maintenance record"
+      ],
+      "answer": 3,
+      "rationale": "Any hose that leaks, shows coupling slippage, or fails inspection during service testing must be immediately pulled from service, tagged with the specific defect, and recorded in permanent hose records."
+    },
+    {
+      "id": "ff2-150",
+      "jpr": "5.5.5",
+      "category": "5.5.5 Test Hose",
+      "stem": "When inspecting fire hose couplings before and after an annual service test, which components must be checked to ensure reliable, leak-free fireground connections?",
+      "options": [
+        "Lubricating rubber gaskets heavily with petroleum grease",
+        "Swivel rotation (turns freely), clean undamaged threads (Higbee cut/indicator intact), intact tail/swivel rubber gaskets, and no cracks, out-of-round deformation, or coupling slippage",
+        "Only whether the couplings are stamped with the fire chief's initials",
+        "Tightening couplings with a 24-inch pipe wrench before testing"
+      ],
+      "answer": 1,
+      "rationale": "Checking swivels, threads, gaskets, and alignment prevents fireground leaks and cross-threading (and never put petroleum oil/grease on rubber gaskets—it degrades the rubber)."
     }
   ]
 }
