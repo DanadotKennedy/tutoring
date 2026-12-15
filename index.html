@@ -3,48 +3,50 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Fire & EMS Certification Practice Simulator</title>
+  <title>Certification CBT Practice Simulator</title>
   <style>
     /* ==========================================================================
-       EASY-EDIT THEME COLORS (:root)
-       Change any hex code below to customize your entire simulator palette.
+       EASY-EDIT THEME VARIABLES (:root)
+       Dark Red Fire-Service Theme — edit any hex code to rebrand instantly.
        ========================================================================== */
     :root {
-      /* Primary Dark Red / Crimson Brand Palette */
-      --brand-primary: #7F1D1D;       /* Banner background, primary buttons, active tabs */
-      --brand-hover: #5F1515;         /* Darker crimson for button hover states */
-      --brand-accent: #991B1B;        /* Secondary crimson accent */
-      --brand-tint: #FEF2F2;          /* Soft red highlight tint */
-      --brand-tint-border: #FECACA;   /* Soft red border */
+      --brand-primary: #8b1a1a;        /* Primary deep crimson */
+      --brand-deep: #7f1d1d;           /* Banner & accent crimson */
+      --brand-hover: #691212;          /* Darker crimson hover */
+      --brand-tint: #fef2f2;           /* Soft crimson highlight */
+      --brand-tint-border: #fecaca;
 
-      /* Neutral Surfaces & Text */
-      --bg-page: #F7F6F5;             /* Warm light neutral page background */
-      --bg-card: #FFFFFF;             /* Crisp white cards */
-      --bg-subtle: #FAFAF9;           /* Subtle panel surface */
-      --border-light: #E5E7EB;
-      --border-mid: #D1D5DB;
-      --text-main: #1F2937;           /* Primary dark slate text */
-      --text-secondary: #4B5563;      /* Secondary muted slate text */
-      --text-muted: #6B7280;
+      --bg-page: #faf8f7;              /* Warm off-white page background */
+      --bg-card: #ffffff;              /* Crisp white cards */
+      --bg-subtle: #f5f2f0;            /* Subtle secondary surface */
+      --border-light: #e7e2df;
+      --border-mid: #d1c9c5;
 
-      /* Calm Semantic Coaching Colors */
-      --green-main: #15803D;          /* Solid Mastery / Correct */
-      --green-bg: #F0FDF4;
-      --green-border: #86EFAC;
+      --text-main: #1e293b;            /* Clean slate/charcoal */
+      --text-secondary: #475569;
+      --text-muted: #64748b;
 
-      --amber-main: #B45309;          /* Verify Knowledge / Borderline */
-      --amber-bg: #FFFBEB;
-      --amber-border: #FDE68A;
+      /* Supportive Coaching Semantic Colors */
+      --green-main: #15803d;           /* Solid Mastery / Passing */
+      --green-bg: #f0fdf4;
+      --green-border: #86efac;
 
-      --brick-main: #991B1B;          /* Priority Review / Needs Study */
-      --brick-bg: #FEF2F2;
-      --brick-border: #FECACA;
+      --blue-main: #1d4ed8;            /* Informational / Verify */
+      --blue-bg: #eff6ff;
+      --blue-border: #bfdbfe;
 
-      /* Layout & Typography */
+      --amber-main: #b45309;           /* Flags / Borderline / Verify */
+      --amber-bg: #fffbeb;
+      --amber-border: #fde68a;
+
+      --crimson-main: #991b1b;         /* Priority Review / Missed */
+      --crimson-bg: #fef2f2;
+      --crimson-border: #fecaca;
+
       --radius-sm: 8px;
       --radius-md: 12px;
-      --shadow-sm: 0 1px 3px rgba(31, 41, 55, 0.07);
-      --shadow-md: 0 8px 24px rgba(31, 41, 55, 0.12);
+      --shadow-sm: 0 1px 3px rgba(30, 41, 59, 0.08);
+      --shadow-md: 0 10px 28px rgba(30, 41, 59, 0.14);
       --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
       --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
     }
@@ -71,8 +73,8 @@
        HEADER BANNER
        ========================================================================== */
     .app-header {
-      background-color: var(--brand-primary);
-      color: #FFFFFF;
+      background: linear-gradient(135deg, var(--brand-primary) 0%, var(--brand-deep) 100%);
+      color: #ffffff;
       border-bottom: 4px solid var(--brand-hover);
       position: sticky;
       top: 0;
@@ -91,15 +93,11 @@
       flex-wrap: wrap;
     }
 
-    .brand {
-      display: flex;
-      align-items: center;
-      gap: 12px;
-    }
+    .brand { display: flex; align-items: center; gap: 12px; }
 
     .brand-badge {
-      width: 42px;
-      height: 42px;
+      width: 44px;
+      height: 44px;
       border-radius: var(--radius-sm);
       background: rgba(255, 255, 255, 0.14);
       border: 1px solid rgba(255, 255, 255, 0.3);
@@ -108,27 +106,27 @@
       justify-content: center;
       font-weight: 800;
       font-size: 13px;
-      letter-spacing: 0.6px;
-      color: #FFFFFF;
+      letter-spacing: 0.5px;
+      color: #ffffff;
       flex-shrink: 0;
-      overflow: hidden;
-    }
-
-    .brand-badge img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
     }
 
     .brand-title { font-size: 17px; font-weight: 800; line-height: 1.2; letter-spacing: -0.2px; }
-    .brand-sub { font-size: 12px; color: rgba(255, 255, 255, 0.85); margin-top: 2px; }
+    .brand-sub { font-size: 12px; color: rgba(255, 255, 255, 0.88); margin-top: 2px; }
 
-    .header-actions {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      flex-wrap: wrap;
+    .version-pill {
+      display: inline-block;
+      margin-left: 6px;
+      padding: 1px 7px;
+      border-radius: 999px;
+      font-size: 10px;
+      font-weight: 700;
+      background: rgba(255, 255, 255, 0.18);
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      vertical-align: middle;
     }
+
+    .header-actions { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
 
     /* ==========================================================================
        BUTTONS & BADGES
@@ -149,7 +147,7 @@
 
     .btn-primary {
       background-color: var(--brand-primary);
-      color: #FFFFFF;
+      color: #ffffff;
       border: 1px solid var(--brand-primary);
     }
     .btn-primary:hover:not(:disabled) {
@@ -158,7 +156,7 @@
     }
 
     .btn-secondary {
-      background-color: #FFFFFF;
+      background-color: #ffffff;
       color: var(--text-main);
       border: 1px solid var(--border-mid);
     }
@@ -172,13 +170,11 @@
       color: var(--brand-primary);
       border: 1px solid var(--brand-tint-border);
     }
-    .btn-soft:hover:not(:disabled) {
-      background-color: #FEE2E2;
-    }
+    .btn-soft:hover:not(:disabled) { background-color: #fee2e2; }
 
     .btn-header {
       background-color: rgba(255, 255, 255, 0.14);
-      color: #FFFFFF;
+      color: #ffffff;
       border: 1px solid rgba(255, 255, 255, 0.28);
       padding: 7px 14px;
       font-size: 13px;
@@ -195,13 +191,13 @@
       border-radius: 999px;
       font-size: 12px;
       font-weight: 700;
-      letter-spacing: 0.2px;
     }
-    .badge-neutral { background: #F3F4F6; color: var(--text-main); border: 1px solid var(--border-light); }
+    .badge-neutral { background: #f1f5f9; color: var(--text-main); border: 1px solid var(--border-light); }
     .badge-brand { background: var(--brand-tint); color: var(--brand-primary); border: 1px solid var(--brand-tint-border); }
     .badge-green { background: var(--green-bg); color: var(--green-main); border: 1px solid var(--green-border); }
+    .badge-blue { background: var(--blue-bg); color: var(--blue-main); border: 1px solid var(--blue-border); }
     .badge-amber { background: var(--amber-bg); color: var(--amber-main); border: 1px solid var(--amber-border); }
-    .badge-brick { background: var(--brick-bg); color: var(--brick-main); border: 1px solid var(--brick-border); }
+    .badge-crimson { background: var(--crimson-bg); color: var(--crimson-main); border: 1px solid var(--crimson-border); }
 
     /* ==========================================================================
        MAIN LAYOUT & CARDS
@@ -223,18 +219,8 @@
       margin-bottom: 20px;
     }
 
-    .card-title {
-      font-size: 18px;
-      font-weight: 800;
-      color: var(--text-main);
-      margin-bottom: 4px;
-    }
-
-    .card-desc {
-      font-size: 14px;
-      color: var(--text-secondary);
-      margin-bottom: 18px;
-    }
+    .card-title { font-size: 18px; font-weight: 800; color: var(--text-main); margin-bottom: 4px; }
+    .card-desc { font-size: 14px; color: var(--text-secondary); margin-bottom: 18px; }
 
     .field-label {
       display: block;
@@ -253,15 +239,15 @@
       border-radius: var(--radius-sm);
       font-size: 14px;
       color: var(--text-main);
-      background: #FFFFFF;
+      background: #ffffff;
     }
     .text-input:focus, .textarea-input:focus, .select-input:focus {
-      outline: 2px solid rgba(127, 29, 29, 0.2);
+      outline: 2px solid rgba(139, 26, 26, 0.2);
       border-color: var(--brand-primary);
     }
 
     /* ==========================================================================
-       SETUP / LOBBY SCREEN
+       LOBBY / SETUP SCREEN
        ========================================================================== */
     .bank-grid {
       display: grid;
@@ -282,11 +268,11 @@
       justify-content: space-between;
       gap: 10px;
     }
-    .bank-card:hover { border-color: var(--brand-accent); background: #FFFFFF; }
+    .bank-card:hover { border-color: var(--brand-primary); background: #ffffff; }
     .bank-card.selected {
       border-color: var(--brand-primary);
       background: var(--brand-tint);
-      box-shadow: 0 0 0 3px rgba(127, 29, 29, 0.12);
+      box-shadow: 0 0 0 3px rgba(139, 26, 26, 0.12);
     }
 
     .bank-title { font-size: 15px; font-weight: 800; color: var(--text-main); }
@@ -294,7 +280,8 @@
     .bank-desc { font-size: 13px; color: var(--text-secondary); margin-top: 6px; line-height: 1.45; }
     .bank-meta {
       display: flex;
-      gap: 8px;
+      justify-content: space-between;
+      align-items: center;
       font-size: 12px;
       color: var(--text-secondary);
       border-top: 1px solid var(--border-light);
@@ -312,15 +299,12 @@
       border: 2px solid var(--border-light);
       border-radius: var(--radius-sm);
       padding: 14px;
-      background: #FFFFFF;
+      background: #ffffff;
       cursor: pointer;
       transition: all 0.15s ease;
     }
-    .mode-card:hover { border-color: var(--brand-accent); }
-    .mode-card.selected {
-      border-color: var(--brand-primary);
-      background: var(--brand-tint);
-    }
+    .mode-card:hover { border-color: var(--brand-primary); }
+    .mode-card.selected { border-color: var(--brand-primary); background: var(--brand-tint); }
     .mode-name { font-size: 14px; font-weight: 700; color: var(--text-main); margin-bottom: 4px; }
     .mode-desc { font-size: 13px; color: var(--text-secondary); }
 
@@ -332,12 +316,7 @@
       margin-bottom: 20px;
     }
 
-    .toggles-row {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 18px;
-      margin-bottom: 16px;
-    }
+    .toggles-row { display: flex; flex-wrap: wrap; gap: 18px; margin-bottom: 16px; }
 
     .toggle-label {
       display: inline-flex;
@@ -366,11 +345,7 @@
       border-top: 1px solid var(--border-light);
     }
 
-    .pill-row {
-      display: flex;
-      gap: 8px;
-      flex-wrap: wrap;
-    }
+    .pill-row { display: flex; gap: 8px; flex-wrap: wrap; }
 
     .pill-btn {
       padding: 7px 14px;
@@ -378,7 +353,7 @@
       font-size: 13px;
       font-weight: 600;
       border: 1px solid var(--border-mid);
-      background: #FFFFFF;
+      background: #ffffff;
       color: var(--text-secondary);
       transition: all 0.12s ease;
     }
@@ -386,21 +361,11 @@
     .pill-btn.active {
       background: var(--brand-primary);
       border-color: var(--brand-primary);
-      color: #FFFFFF;
+      color: #ffffff;
     }
 
-    .jpr-chip-wrap {
-      margin-top: 14px;
-      padding-top: 14px;
-      border-top: 1px dashed var(--border-mid);
-    }
-
-    .jpr-chip-grid {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-      margin-top: 10px;
-    }
+    .jpr-chip-wrap { margin-top: 14px; padding-top: 14px; border-top: 1px dashed var(--border-mid); }
+    .jpr-chip-grid { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
 
     .jpr-chip {
       display: inline-flex;
@@ -411,10 +376,9 @@
       font-size: 13px;
       font-weight: 600;
       border: 1px solid var(--border-mid);
-      background: #FFFFFF;
+      background: #ffffff;
       color: var(--text-secondary);
       cursor: pointer;
-      transition: all 0.12s ease;
     }
     .jpr-chip.active {
       background: var(--brand-tint);
@@ -425,20 +389,13 @@
       font-size: 11px;
       padding: 1px 6px;
       border-radius: 999px;
-      background: rgba(31, 41, 55, 0.08);
+      background: rgba(30, 41, 59, 0.08);
     }
-    .jpr-chip.active .jpr-chip-count {
-      background: var(--brand-primary);
-      color: #FFFFFF;
-    }
+    .jpr-chip.active .jpr-chip-count { background: var(--brand-primary); color: #ffffff; }
 
     /* Tables */
     .table-scroll { overflow-x: auto; }
-    .data-table {
-      width: 100%;
-      border-collapse: collapse;
-      font-size: 14px;
-    }
+    .data-table { width: 100%; border-collapse: collapse; font-size: 14px; }
     .data-table th {
       text-align: left;
       padding: 10px 12px;
@@ -450,7 +407,7 @@
       letter-spacing: 0.4px;
     }
     .data-table td {
-      padding: 11px 12px;
+      padding: 10px 12px;
       border-bottom: 1px solid var(--border-light);
       vertical-align: middle;
     }
@@ -459,30 +416,44 @@
        EXAM RUNNER SCREEN
        ========================================================================== */
     .exam-subbar {
-      background: #FFFFFF;
+      background: #ffffff;
       border: 1px solid var(--border-light);
       border-radius: var(--radius-md);
       padding: 12px 16px;
-      margin-bottom: 16px;
+      margin-bottom: 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      box-shadow: var(--shadow-sm);
+      position: sticky;
+      top: 76px;
+      z-index: 30;
+    }
+
+    .subbar-top {
       display: flex;
       align-items: center;
       justify-content: space-between;
       flex-wrap: wrap;
       gap: 10px;
-      box-shadow: var(--shadow-sm);
-      position: sticky;
-      top: 74px;
-      z-index: 30;
     }
 
-    .subbar-group {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      flex-wrap: wrap;
-    }
-
+    .subbar-group { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
     .q-counter { font-weight: 800; font-size: 14px; color: var(--text-main); }
+
+    .progress-track {
+      width: 100%;
+      height: 6px;
+      background: var(--bg-subtle);
+      border-radius: 999px;
+      overflow: hidden;
+    }
+    .progress-fill {
+      height: 100%;
+      background: var(--brand-primary);
+      border-radius: 999px;
+      transition: width 0.25s ease;
+    }
 
     .timer-box {
       display: inline-flex;
@@ -498,16 +469,16 @@
       color: var(--text-main);
     }
     .timer-box.low-time {
-      background: var(--brick-bg);
-      border-color: var(--brick-border);
-      color: var(--brick-main);
+      background: var(--crimson-bg);
+      border-color: var(--crimson-border);
+      color: var(--crimson-main);
     }
 
     .flag-btn {
       padding: 6px 12px;
       border-radius: var(--radius-sm);
       border: 1px solid var(--border-mid);
-      background: #FFFFFF;
+      background: #ffffff;
       color: var(--text-secondary);
       font-size: 13px;
       font-weight: 600;
@@ -519,7 +490,7 @@
     }
 
     .nav-drawer {
-      background: #FFFFFF;
+      background: #ffffff;
       border: 1px solid var(--border-light);
       border-radius: var(--radius-md);
       padding: 16px;
@@ -538,7 +509,7 @@
       height: 38px;
       border-radius: var(--radius-sm);
       border: 2px solid var(--border-light);
-      background: #FFFFFF;
+      background: #ffffff;
       font-weight: 700;
       font-size: 13px;
       color: var(--text-main);
@@ -550,7 +521,7 @@
       color: var(--brand-primary);
     }
     .nav-tile.current {
-      box-shadow: 0 0 0 3px rgba(127, 29, 29, 0.25);
+      box-shadow: 0 0 0 3px rgba(139, 26, 26, 0.25);
       border-color: var(--text-main);
     }
     .nav-tile.flagged::after {
@@ -564,12 +535,7 @@
       background: var(--amber-main);
     }
 
-    .stem-text {
-      font-size: 17px;
-      color: var(--text-main);
-      line-height: 1.65;
-      margin-bottom: 22px;
-    }
+    .stem-text { font-size: 17px; color: var(--text-main); line-height: 1.65; margin-bottom: 22px; }
 
     .stem-cover {
       padding: 28px 20px;
@@ -580,26 +546,21 @@
       margin-bottom: 20px;
     }
 
-    .options-stack {
-      display: flex;
-      flex-direction: column;
-      gap: 12px;
-      margin-bottom: 20px;
-    }
+    .options-stack { display: flex; flex-direction: column; gap: 12px; margin-bottom: 20px; }
 
     .option-row {
       display: flex;
       align-items: stretch;
       border: 2px solid var(--border-light);
       border-radius: var(--radius-sm);
-      background: #FFFFFF;
+      background: #ffffff;
       overflow: hidden;
       transition: border-color 0.12s ease, background-color 0.12s ease;
     }
-    .option-row:hover { border-color: var(--brand-accent); }
+    .option-row:hover { border-color: var(--brand-primary); }
     .option-row.selected { border-color: var(--brand-primary); background: var(--brand-tint); }
     .option-row.reveal-correct { border-color: var(--green-main); background: var(--green-bg); }
-    .option-row.reveal-wrong { border-color: var(--brick-main); background: var(--brick-bg); }
+    .option-row.reveal-wrong { border-color: var(--crimson-main); background: var(--crimson-bg); }
     .option-row.struck .opt-text { text-decoration: line-through; color: var(--text-muted); opacity: 0.55; }
 
     .opt-main {
@@ -631,7 +592,7 @@
     .option-row.selected .opt-letter {
       background: var(--brand-primary);
       border-color: var(--brand-primary);
-      color: #FFFFFF;
+      color: #ffffff;
     }
 
     .strike-btn {
@@ -645,8 +606,8 @@
       justify-content: center;
       flex-shrink: 0;
     }
-    .strike-btn:hover { background: var(--bg-page); color: var(--brick-main); }
-    .option-row.struck .strike-btn { background: var(--brick-bg); color: var(--brick-main); }
+    .strike-btn:hover { background: var(--bg-page); color: var(--crimson-main); }
+    .option-row.struck .strike-btn { background: var(--crimson-bg); color: var(--crimson-main); }
 
     .conf-bar {
       display: flex;
@@ -669,12 +630,12 @@
       font-size: 13px;
       font-weight: 600;
       border: 1px solid var(--border-mid);
-      background: #FFFFFF;
+      background: #ffffff;
       color: var(--text-secondary);
     }
     .conf-btn.active-locked { background: var(--green-bg); border-color: var(--green-main); color: var(--green-main); }
     .conf-btn.active-fifty { background: var(--amber-bg); border-color: var(--amber-main); color: var(--amber-main); }
-    .conf-btn.active-guess { background: var(--brick-bg); border-color: var(--brick-main); color: var(--brick-main); }
+    .conf-btn.active-guess { background: var(--crimson-bg); border-color: var(--crimson-main); color: var(--crimson-main); }
 
     .rationale-panel {
       padding: 16px 18px;
@@ -684,7 +645,7 @@
       margin-bottom: 18px;
     }
     .rationale-panel.is-correct { border-left-color: var(--green-main); background: var(--green-bg); }
-    .rationale-panel.is-wrong { border-left-color: var(--brick-main); background: var(--brick-bg); }
+    .rationale-panel.is-wrong { border-left-color: var(--crimson-main); background: var(--crimson-bg); }
     .rationale-heading { font-size: 14px; font-weight: 700; margin-bottom: 6px; color: var(--text-main); }
     .rationale-body { font-size: 14px; color: var(--text-main); line-height: 1.55; }
 
@@ -733,13 +694,7 @@
     .stat-tile.pass .stat-val { color: var(--green-main); }
     .stat-tile.review .stat-val { color: var(--amber-main); }
 
-    .bar-track {
-      width: 120px;
-      height: 10px;
-      background: #E5E7EB;
-      border-radius: 999px;
-      overflow: hidden;
-    }
+    .bar-track { width: 120px; height: 10px; background: #e2e8f0; border-radius: 999px; overflow: hidden; }
     .bar-fill { height: 100%; border-radius: 999px; }
 
     .matrix-grid {
@@ -753,32 +708,27 @@
       border: 1px solid var(--border-light);
       border-radius: var(--radius-sm);
       padding: 14px;
-      background: #FFFFFF;
+      background: #ffffff;
       cursor: pointer;
       transition: transform 0.1s ease, box-shadow 0.12s ease;
     }
     .matrix-card:hover { transform: translateY(-1px); box-shadow: var(--shadow-sm); }
-    .matrix-card.priority { border-top: 4px solid var(--brick-main); }
-    .matrix-card.verify { border-top: 4px solid var(--amber-main); }
-    .matrix-card.study { border-top: 4px solid var(--text-muted); }
+    .matrix-card.priority { border-top: 4px solid var(--crimson-main); }
+    .matrix-card.verify { border-top: 4px solid var(--blue-main); }
+    .matrix-card.study { border-top: 4px solid var(--amber-main); }
     .matrix-card.solid { border-top: 4px solid var(--green-main); }
     .matrix-num { font-size: 24px; font-weight: 800; color: var(--text-main); }
     .matrix-name { font-size: 13px; font-weight: 700; margin-top: 2px; }
     .matrix-sub { font-size: 12px; color: var(--text-secondary); margin-top: 4px; }
 
-    .action-row {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px;
-      margin-bottom: 22px;
-    }
+    .action-row { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 22px; }
 
     .review-card {
       border: 1px solid var(--border-light);
       border-radius: var(--radius-md);
       padding: 18px;
       margin-bottom: 14px;
-      background: #FFFFFF;
+      background: #ffffff;
     }
 
     /* ==========================================================================
@@ -790,13 +740,13 @@
       font-size: 12px;
       color: var(--text-muted);
       border-top: 1px solid var(--border-light);
-      background: #FFFFFF;
+      background: #ffffff;
     }
 
     .modal-backdrop {
       position: fixed;
       inset: 0;
-      background: rgba(31, 41, 55, 0.55);
+      background: rgba(30, 41, 59, 0.55);
       display: flex;
       align-items: center;
       justify-content: center;
@@ -805,10 +755,10 @@
     }
 
     .modal-panel {
-      background: #FFFFFF;
+      background: #ffffff;
       border-radius: var(--radius-md);
       width: 100%;
-      max-width: 620px;
+      max-width: 660px;
       max-height: 90vh;
       overflow-y: auto;
       padding: 24px;
@@ -824,12 +774,19 @@
       margin-bottom: 16px;
     }
 
+    .modal-section {
+      padding-bottom: 18px;
+      margin-bottom: 18px;
+      border-bottom: 1px solid var(--border-light);
+    }
+    .modal-section:last-child { border-bottom: none; margin-bottom: 0; padding-bottom: 0; }
+
     .toast {
       position: fixed;
       bottom: 20px;
       right: 20px;
       background: var(--text-main);
-      color: #FFFFFF;
+      color: #ffffff;
       padding: 12px 18px;
       border-radius: var(--radius-sm);
       font-size: 14px;
@@ -841,22 +798,25 @@
     @media (max-width: 640px) {
       .card { padding: 16px; }
       .stem-text { font-size: 16px; }
-      .exam-subbar { top: 68px; }
+      .exam-subbar { top: 70px; }
     }
   </style>
 </head>
 <body>
 
   <!-- ========================================================================
-       HEADER BANNER (Populated dynamically from BRAND_CONFIG)
+       HEADER BANNER (Populated from BRAND_CONFIG)
        ======================================================================== -->
   <header class="app-header">
     <div class="header-inner">
       <div class="brand">
         <div id="brandBadge" class="brand-badge">CBT</div>
         <div>
-          <div id="brandTitle" class="brand-title">Fire &amp; EMS Certification Practice Simulator</div>
-          <div id="brandSubtitle" class="brand-sub">TCFP Firefighter II &bull; TCFP HazMat Operations &bull; NREMT EMT-Basic</div>
+          <div class="brand-title">
+            <span id="brandTitle">Certification CBT Practice Simulator</span>
+            <span id="brandVersion" class="version-pill">v2.0</span>
+          </div>
+          <div id="brandSubtitle" class="brand-sub">Fire Service &amp; EMS Exam Prep</div>
         </div>
       </div>
       <div class="header-actions">
@@ -873,8 +833,8 @@
          ====================================================================== -->
     <section id="viewLobby">
       <div class="card">
-        <h1 class="card-title">Practice Simulator Setup</h1>
-        <p id="instructorTagline" class="card-desc">Select your certification track, customize your study options, and run repeatable CBT practice sets.</p>
+        <h1 class="card-title">Practice Session Setup</h1>
+        <p id="brandTagline" class="card-desc">Timed Computer-Based Testing &bull; Confidence Diagnostics &bull; JPR Mastery Reports</p>
 
         <div style="margin-bottom: 18px; max-width: 380px;">
           <label for="inputStudentName" class="field-label">Student Name (Optional — Included in Instructor Summary)</label>
@@ -887,8 +847,8 @@
         <div class="field-label">2. Select Practice Mode</div>
         <div class="mode-grid">
           <div class="mode-card selected" data-mode="exam">
-            <div class="mode-name">Exam Simulation</div>
-            <div class="mode-desc">Timed CBT experience. Rationales stay hidden until you review and submit your completed set.</div>
+            <div class="mode-name">Exam Mode</div>
+            <div class="mode-desc">Timed CBT simulation. Rationales remain hidden until you review and submit your completed set.</div>
           </div>
           <div class="mode-card" data-mode="study">
             <div class="mode-name">Study / Coaching Mode</div>
@@ -905,7 +865,7 @@
             </label>
             <label class="toggle-label">
               <input id="chkShuffleOpts" type="checkbox" checked />
-              Shuffle Choices (A–D)
+              Shuffle Answer Choices (A–D)
             </label>
             <label class="toggle-label">
               <input id="chkStemFirst" type="checkbox" />
@@ -925,7 +885,7 @@
             </div>
 
             <div>
-              <div class="field-label" style="margin-bottom: 6px;">JPR / Topic Filter</div>
+              <div class="field-label" style="margin-bottom: 6px;">JPR / Category Filter</div>
               <div class="pill-row">
                 <button id="btnAllJprs" type="button" class="btn btn-secondary btn-sm">Select All</button>
                 <button id="btnClearJprs" type="button" class="btn btn-secondary btn-sm">Clear</button>
@@ -946,7 +906,7 @@
         </div>
       </div>
 
-      <!-- Attempt History -->
+      <!-- Local Attempt History -->
       <div class="card">
         <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; margin-bottom: 12px;">
           <div>
@@ -964,18 +924,23 @@
          ====================================================================== -->
     <section id="viewRunner" class="hidden">
       <div class="exam-subbar">
-        <div class="subbar-group">
-          <span id="runBankBadge" class="badge badge-brand">Bank</span>
-          <span id="runQCounter" class="q-counter">Question 1 of 35</span>
-          <span id="runJprBadge" class="badge badge-neutral">JPR</span>
-        </div>
-        <div class="subbar-group">
-          <button id="btnFlag" class="flag-btn" type="button">☆ Flag</button>
-          <button id="btnNavToggle" class="btn btn-secondary btn-sm" type="button">Navigator ▾</button>
-          <div id="timerBox" class="timer-box">
-            <span id="timerDisplay">30:00</span>
-            <button id="btnPauseTimer" class="hidden" type="button" style="font-size: 12px; font-weight: 700; color: var(--brand-primary); margin-left: 4px;">Pause</button>
+        <div class="subbar-top">
+          <div class="subbar-group">
+            <span id="runBankBadge" class="badge badge-brand">Bank</span>
+            <span id="runQCounter" class="q-counter">Question 1 of 35</span>
+            <span id="runJprBadge" class="badge badge-neutral">JPR</span>
           </div>
+          <div class="subbar-group">
+            <button id="btnFlag" class="flag-btn" type="button">☆ Flag</button>
+            <button id="btnNavToggle" class="btn btn-secondary btn-sm" type="button">Navigator ▾</button>
+            <div id="timerBox" class="timer-box">
+              <span id="timerDisplay">30:00</span>
+              <button id="btnPauseTimer" class="hidden" type="button" style="font-size: 12px; font-weight: 700; color: var(--brand-primary); margin-left: 4px;">Pause</button>
+            </div>
+          </div>
+        </div>
+        <div class="progress-track">
+          <div id="progressFill" class="progress-fill" style="width: 0%;"></div>
         </div>
       </div>
 
@@ -1003,9 +968,9 @@
         <!-- Answer Choices -->
         <div id="optionsList" class="options-stack"></div>
 
-        <!-- Confidence Selector -->
+        <!-- Confidence Tagging -->
         <div id="confBar" class="conf-bar">
-          <span class="conf-title">Confidence Check:</span>
+          <span class="conf-title">Confidence Tag:</span>
           <div class="conf-group">
             <button type="button" class="conf-btn" data-conf="locked">Locked In</button>
             <button type="button" class="conf-btn" data-conf="fifty">50-50</button>
@@ -1092,7 +1057,7 @@
   <footer id="appFooter" class="app-footer"></footer>
 
   <!-- ========================================================================
-       MODAL: SUBMIT CONFIRMATION (No browser alert/confirm)
+       MODAL: SUBMIT CONFIRMATION (Zero browser alert/confirm)
        ======================================================================== -->
   <div id="modalSubmit" class="modal-backdrop hidden">
     <div class="modal-panel" style="max-width: 440px;">
@@ -1109,7 +1074,7 @@
   </div>
 
   <!-- ========================================================================
-       MODAL: INSTRUCTOR TOOLS
+       MODAL: INSTRUCTOR TOOLS (External JSON Status, Export, Local Preview)
        ======================================================================== -->
   <div id="modalInstructor" class="modal-backdrop hidden">
     <div class="modal-panel">
@@ -1118,31 +1083,70 @@
         <button id="btnCloseInstructor" class="btn btn-secondary btn-sm" type="button">Close</button>
       </div>
 
-      <div style="margin-bottom: 20px;">
-        <div class="field-label">Upload or Paste Custom JSON Question Bank</div>
+      <!-- Section 1: External JSON Bank Status -->
+      <div class="modal-section">
+        <div style="display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 8px; flex-wrap: wrap;">
+          <div class="field-label" style="margin: 0;">External JSON Bank Status (GitHub Pages / Netlify)</div>
+          <button id="btnRetryFetch" class="btn btn-secondary btn-sm" type="button">Retry Fetch</button>
+        </div>
         <p style="font-size: 13px; color: var(--text-secondary); margin-bottom: 10px;">
-          Add a new bank or update an existing one. Custom banks are saved locally in this browser.
+          Upload matching <code>.json</code> files to the same repository folder as <code>index.html</code> to publish new banks for all students automatically.
+        </p>
+        <div class="table-scroll">
+          <table class="data-table" style="font-size: 13px;">
+            <thead>
+              <tr>
+                <th>File</th>
+                <th>Label</th>
+                <th>Status</th>
+                <th>Questions</th>
+              </tr>
+            </thead>
+            <tbody id="externalStatusBody"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- Section 2: Export Any Bank as JSON -->
+      <div class="modal-section">
+        <div class="field-label">Export Any Bank as JSON Template</div>
+        <p style="font-size: 13px; color: var(--text-secondary); margin-bottom: 10px;">
+          Download any loaded bank as a clean, ready-to-edit <code>.json</code> file you can expand and upload to GitHub.
+        </p>
+        <div style="display: flex; gap: 10px; flex-wrap: wrap; align-items: center;">
+          <select id="selectExportBank" class="select-input" style="flex: 1; min-width: 220px;"></select>
+          <button id="btnExportBankJson" class="btn btn-primary btn-sm" type="button">Download .json</button>
+        </div>
+      </div>
+
+      <!-- Section 3: Local Browser Preview Loader -->
+      <div class="modal-section">
+        <div class="field-label">Local Browser Preview Loader (This Device Only)</div>
+        <p style="font-size: 13px; color: var(--text-secondary); margin-bottom: 10px;">
+          Test a custom <code>.json</code> bank in your own browser before uploading it to GitHub. Students will not see local preview banks.
         </p>
         <div style="display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 10px;">
-          <button id="btnDownloadTemplate" class="btn btn-secondary btn-sm" type="button">Download JSON Template</button>
           <label class="btn btn-secondary btn-sm" style="cursor: pointer;">
             Upload .json File
             <input id="inputJsonFile" type="file" accept=".json" class="hidden" />
           </label>
-          <button id="btnResetDefaults" class="btn btn-secondary btn-sm" type="button">Reset to Default Banks</button>
+          <button id="btnResetDefaults" class="btn btn-secondary btn-sm" type="button">Reset Local Preview Banks</button>
         </div>
-        <textarea id="txtImportJson" class="textarea-input" rows="6" style="font-family: var(--font-mono); font-size: 12px;" placeholder='{"id":"custom-bank","title":"Custom Practice Bank","description":"...","questions":[...]}'></textarea>
-        <div id="importError" style="color: var(--brick-main); font-size: 13px; margin-top: 6px;" class="hidden"></div>
-        <button id="btnApplyJson" class="btn btn-primary btn-sm" type="button" style="margin-top: 10px;">Import Question Bank</button>
+        <textarea id="txtImportJson" class="textarea-input" rows="5" style="font-family: var(--font-mono); font-size: 12px;" placeholder='{"id":"custom-bank","name":"Custom Practice Bank","description":"...","passThreshold":70,"questions":[...]}'></textarea>
+        <div id="importError" style="color: var(--crimson-main); font-size: 13px; margin-top: 6px;" class="hidden"></div>
+        <button id="btnApplyJson" class="btn btn-primary btn-sm" type="button" style="margin-top: 10px;">Load Local Preview Bank</button>
       </div>
 
-      <div style="border-top: 1px solid var(--border-light); padding-top: 16px;">
+      <!-- Section 4: Optional Google Sheet Webhook -->
+      <div class="modal-section">
         <div class="field-label">Google Apps Script Webhook URL (Optional)</div>
         <p style="font-size: 13px; color: var(--text-secondary); margin-bottom: 8px;">
           If configured, completed attempt summaries are silently POSTed as JSON to your Google Sheet on submit.
         </p>
-        <input id="inputWebhook" class="text-input" type="url" placeholder="https://script.google.com/macros/s/.../exec" style="margin-bottom: 8px;" />
-        <button id="btnSaveWebhook" class="btn btn-secondary btn-sm" type="button">Save Webhook URL</button>
+        <div style="display: flex; gap: 8px; flex-wrap: wrap;">
+          <input id="inputWebhook" class="text-input" type="url" placeholder="https://script.google.com/macros/s/.../exec" style="flex: 1; min-width: 220px;" />
+          <button id="btnSaveWebhook" class="btn btn-secondary btn-sm" type="button">Save URL</button>
+        </div>
       </div>
     </div>
   </div>
@@ -1155,40 +1159,59 @@
       "use strict";
 
       /* ======================================================================
-         EASY-EDIT BRANDING CONFIGURATION
-         Edit any value below to personalize your banner, title, and footer!
+         1. EASY-EDIT BRANDING & EXTERNAL JSON MANIFEST
+         Edit title, subtitle, tagline, or EXTERNAL_BANKS below.
          ====================================================================== */
       const BRAND_CONFIG = {
-        siteTitle: "Fire & EMS Certification Practice Simulator",
-        siteSubtitle: "TCFP Firefighter II • TCFP HazMat Operations • NREMT EMT-Basic",
-        instructorTagline: "Select your certification track, customize your study options, and run repeatable CBT practice sets.",
-        badgeText: "CBT",        // Shown inside the header badge if logoUrl is empty
-        logoUrl: "",             // Optional: paste an image URL (e.g., "logo.png") to replace badgeText
-        passThreshold: 70,       // Default passing benchmark percentage
-        footerNote: "Practice Simulator for Fire & EMS Certification Coaching • Offline-Ready Single-File Edition"
+        title: "Certification CBT Practice Simulator",
+        subtitle: "Fire Service & EMS Exam Prep",
+        tagline: "Timed Computer-Based Testing • Confidence Diagnostics • JPR Mastery Reports",
+        version: "v2.0 (External JSON Loader)",
+        badgeText: "CBT",
+        defaultPassThreshold: 70,
+        footerNote: "Certification CBT Practice Simulator • Zero-Dependency Single-File Edition",
+
+        // External .json files fetched automatically from the same folder as index.html
+        EXTERNAL_BANKS: [
+          {
+            file: "./ff2-expanded.json",
+            label: "TCFP Firefighter II — Extended Bank",
+            enabled: true
+          },
+          {
+            file: "./hazmat-expanded.json",
+            label: "TCFP HazMat Operations — Extended Bank",
+            enabled: true
+          }
+          // Uncomment below once you upload an EMT chapter bank to your repo:
+          // ,{
+          //   file: "./emt-chapters.json",
+          //   label: "AAOS 12th Ed. EMT-Basic — Chapter Banks",
+          //   enabled: true
+          // }
+        ]
       };
 
       /* ======================================================================
-         BAKED-IN QUESTION BANKS (70 COMPLETE QUESTIONS)
-         Bank 1: TCFP Firefighter II (35 Qs)
-         Bank 2: TCFP HazMat Operations (25 Qs)
-         Bank 3: NREMT EMT-Basic (10 Qs)
+         2. BUILT-IN FALLBACK QUESTION BANKS (70 COMPLETE QUESTIONS)
+         35 TCFP Firefighter II • 25 TCFP HazMat Operations • 10 NREMT EMT-Basic
          ====================================================================== */
       const DEFAULT_BANKS = [
-        /* ====================================================================
+        /* --------------------------------------------------------------------
            BANK 1: TCFP FIREFIGHTER II — NFPA 1001 Ch. 5 (35 Questions)
-           ==================================================================== */
+           -------------------------------------------------------------------- */
         {
           id: "tcfp-ff2",
-          title: "TCFP Firefighter II",
+          name: "TCFP Firefighter II",
           standard: "NFPA 1001 Ch. 5 (IFSTA 7th / JB 4th)",
-          description: "35 scenario-based questions weighted toward Liquid Fire, Interior Attack, and Pre-Incident Surveys, plus General Knowledge, Comms, Hose Testing, Tech Rescue Support, and Flammable Gas.",
+          description: "35 textbook-aligned scenarios weighted toward Liquid Fire (9), Interior Attack (10), and Pre-Incident Surveys (7), plus General Knowledge, Comms, Hose Testing, Assist Team, and Flammable Gas.",
+          passThreshold: 70,
+          timeLimitMinutes: 45,
+          source: "Built-In",
           questions: [
-            /* --- 5.3.1 LIQUID FIRE (9 Questions) --- */
+            /* --- 5.3.1 LIQUID FIRE (9) --- */
             {
-              id: "FF2-01",
-              jpr: "5.3.1",
-              category: "Liquid Fire",
+              id: "FF2-01", jpr: "5.3.1", category: "Liquid Fire",
               stem: "How does Class A foam primarily assist in extinguishing ordinary combustible fires compared to Class B foam on flammable liquid fires?",
               options: [
                 "Class A foam reduces the surface tension of water to improve penetration and cooling, whereas Class B foam forms a vapor-suppressing blanket that separates fuel from oxygen",
@@ -1197,13 +1220,11 @@
                 "Class A foam chemically neutralizes hydrocarbons, whereas Class B foam cools deep-seated Class A embers"
               ],
               answer: 0,
-              rationale: "Class A foam acts as a surfactant (wetting agent) proportioned at 0.1%–1.0% to lower water's surface tension so it penetrates porous Class A fuels. Class B foam (1%–6%) creates a cohesive blanket over liquid fuels to suppress flammable vapors and exclude oxygen."
+              rationale: "Class A foam acts as a surfactant (0.1%–1.0%) lowering water's surface tension to penetrate porous Class A fuels. Class B foam (1%–6%) creates a cohesive vapor-suppressing blanket over liquid fuels."
             },
             {
-              id: "FF2-02",
-              jpr: "5.3.1",
-              category: "Liquid Fire",
-              stem: "Crews apply standard AFFF to a burning spill of industrial ethanol (a polar solvent), and the foam blanket immediately collapses upon contact with the liquid. Why did this occur, and what concentrate is required?",
+              id: "FF2-02", jpr: "5.3.1", category: "Liquid Fire",
+              stem: "Crews apply standard AFFF to a burning spill of industrial ethanol (a polar solvent), and the foam blanket immediately collapses on contact. Why did this happen, and what concentrate is required?",
               options: [
                 "Polar solvents are water-miscible and strip water out of standard AFFF; alcohol-resistant (AR-AFFF) foam is required to form a protective polymeric membrane",
                 "Standard AFFF only works on polar solvents when proportioned at 0.5%; reducing the eductor setting will stabilize the blanket",
@@ -1211,13 +1232,11 @@
                 "Polar solvents repel water, causing standard AFFF to float too high above the vapor layer; high-expansion foam is required"
               ],
               answer: 0,
-              rationale: "Polar solvents (alcohols, ketones, acetone, ethanol) mix readily with water and draw water out of regular AFFF/FFFP blankets, destroying them. Alcohol-resistant (AR-AFFF) foam forms a polymeric barrier between the polar solvent and the foam blanket."
+              rationale: "Polar solvents (alcohols, ketones, acetone, ethanol) mix with water and draw water out of conventional AFFF/FFFP blankets, destroying them. Alcohol-resistant (AR-AFFF) forms a polymeric barrier between the fuel and foam."
             },
             {
-              id: "FF2-03",
-              jpr: "5.3.1",
-              category: "Liquid Fire",
-              stem: "A firefighter connects a 125 gpm in-line foam eductor to an engine discharge set at 200 psi inlet pressure, attaches 150 feet of 1¾-inch hose, and equips the line with a 95 gpm fog nozzle. When the line is opened, no foam concentrate is drafted. What is the cause?",
+              id: "FF2-03", jpr: "5.3.1", category: "Liquid Fire",
+              stem: "A firefighter connects a 125 gpm in-line foam eductor at 200 psi inlet pressure, attaches 150 feet of 1¾-inch hose, and equips the line with a 95 gpm fog nozzle. No foam concentrate is drafted. What is the cause?",
               options: [
                 "The nozzle flow rating (95 gpm) does not match the eductor rating (125 gpm), creating excessive backpressure that prevents the Venturi effect",
                 "The 200 psi inlet pressure is too low to operate any in-line eductor",
@@ -1225,13 +1244,11 @@
                 "Fog nozzles are incompatible with in-line eductors and must be replaced with smooth-bore tips"
               ],
               answer: 0,
-              rationale: "In-line eductors require the nozzle GPM rating to match the eductor GPM rating. Using a smaller nozzle (95 gpm on a 125 gpm eductor) restricts flow and raises backpressure above ~65–70% of inlet pressure, shutting down foam pickup."
+              rationale: "In-line eductors require matching eductor and nozzle GPM ratings. Using a smaller nozzle restricts flow and elevates backpressure above ~65–70% of inlet pressure, shutting down Venturi suction."
             },
             {
-              id: "FF2-04",
-              jpr: "5.3.1",
-              category: "Liquid Fire",
-              stem: "During a foam attack using a properly matched 95 gpm in-line eductor and 95 gpm nozzle at 200 psi inlet pressure, foam stops flowing after the crew advances the nozzle up a 25-foot embankment and partially closes the nozzle bail. Which two factors disrupted foam proportioning?",
+              id: "FF2-04", jpr: "5.3.1", category: "Liquid Fire",
+              stem: "Using a matched 95 gpm in-line eductor and 95 gpm nozzle at 200 psi inlet pressure, foam stops drafting after the crew advances up a 25-foot embankment and partially closes the nozzle bail. Which two factors caused the failure?",
               options: [
                 "Excessive elevation gain above the eductor and partially closing the nozzle bail both increased backpressure beyond eductor limits",
                 "Advancing uphill reduced inlet pressure below 50 psi, while closing the bail increased Venturi suction",
@@ -1239,13 +1256,11 @@
                 "The eductor was placed too close to the pump panel and the hose lay was too straight"
               ],
               answer: 0,
-              rationale: "Common causes of in-line eductor failure include a partially closed nozzle bail, kinks in the hose, exceeding maximum hose length (~150 ft), mismatched GPM ratings, or excessive elevation gain—all of which increase backpressure and stop the Venturi draw."
+              rationale: "Partially closing the nozzle bail, kinks, exceeding max hose length (~150 ft), or excessive elevation gain all raise backpressure and stop foam proportioning."
             },
             {
-              id: "FF2-05",
-              jpr: "5.3.1",
-              category: "Liquid Fire",
-              stem: "What is the standard pump discharge (inlet) pressure typically required at an in-line foam eductor to create proper Venturi suction?",
+              id: "FF2-05", jpr: "5.3.1", category: "Liquid Fire",
+              stem: "What is the standard pump discharge (inlet) pressure typically required at an in-line foam eductor to generate proper Venturi suction?",
               options: [
                 "200 psi (1,400 kPa)",
                 "100 psi (700 kPa)",
@@ -1253,13 +1268,11 @@
                 "300 psi (2,100 kPa)"
               ],
               answer: 0,
-              rationale: "Most standard in-line foam eductors are engineered to operate at an inlet pressure of 200 psi (1,400 kPa) to generate sufficient Venturi vacuum while overcoming friction loss and supplying 100 psi to the fog nozzle."
+              rationale: "Standard in-line eductors are engineered to operate at 200 psi (1,400 kPa) inlet pressure to create Venturi vacuum while overcoming friction loss and supplying 100 psi to the nozzle."
             },
             {
-              id: "FF2-06",
-              jpr: "5.3.1",
-              category: "Liquid Fire",
-              stem: "Which foam expansion ratio category is most commonly used for exterior flammable liquid spill fires because it produces a heavy, fluid blanket that resists wind and flows rapidly across the fuel?",
+              id: "FF2-06", jpr: "5.3.1", category: "Liquid Fire",
+              stem: "Which foam expansion ratio category is most commonly used for exterior flammable liquid spill fires because it produces a heavy, fluid blanket that resists wind?",
               options: [
                 "Low-expansion foam (up to 20:1)",
                 "Medium-expansion foam (20:1 to 200:1)",
@@ -1267,12 +1280,10 @@
                 "Ultra-high expansion foam (over 1,500:1)"
               ],
               answer: 0,
-              rationale: "Low-expansion foam (up to 20:1) has high water content, good reach, and wind resistance, making it the standard choice for hydrocarbon and polar solvent spill fires. High-expansion foam (200:1–1,000:1) is used for flooding confined spaces like basements or ship holds."
+              rationale: "Low-expansion foam (up to 20:1) has high water content, good reach, and wind resistance, making it the standard choice for exterior liquid spill fires."
             },
             {
-              id: "FF2-07",
-              jpr: "5.3.1",
-              category: "Liquid Fire",
+              id: "FF2-07", jpr: "5.3.1", category: "Liquid Fire",
               stem: "A diesel spill has pooled on a flat concrete highway ramp with no nearby walls or vertical surfaces. Which foam application method should the nozzle crew use?",
               options: [
                 "Roll-on method—direct the foam stream onto the ground just in front of the spill so it rolls gently across the fuel",
@@ -1281,12 +1292,10 @@
                 "High-pressure fog method—sweep rapidly across the liquid surface to agitate the fuel"
               ],
               answer: 0,
-              rationale: "The roll-on method is used for pooled spills on open flat ground by bouncing the foam stream off the ground in front of the spill so it flows gently across the fuel without plunging beneath the surface."
+              rationale: "The roll-on method bounces foam off the ground just ahead of a pooled spill on flat terrain so it rolls gently over the fuel without plunging beneath the surface."
             },
             {
-              id: "FF2-08",
-              jpr: "5.3.1",
-              category: "Liquid Fire",
+              id: "FF2-08", jpr: "5.3.1", category: "Liquid Fire",
               stem: "A flammable liquid fire is burning inside an open-top storage dike where neither the roll-on nor bank-down method can reach the fuel surface. Which application technique should be used?",
               options: [
                 "Rain-down method—loft the foam stream high above the fire so it falls gently onto the fuel surface",
@@ -1295,13 +1304,11 @@
                 "Underflow method—insert the nozzle beneath the liquid surface"
               ],
               answer: 0,
-              rationale: "When roll-on and bank-down are not feasible, the rain-down method lofts foam above the fire so it drifts down gently onto the surface, avoiding plunging into the fuel and splashing burning liquid."
+              rationale: "When roll-on and bank-down are not feasible, the rain-down method lofts foam above the fire so it drifts down gently onto the surface without splashing burning fuel."
             },
             {
-              id: "FF2-09",
-              jpr: "5.3.1",
-              category: "Liquid Fire",
-              stem: "After a Class B foam blanket successfully extinguishes a gasoline spill fire, a firefighter begins spraying a plain water fog stream across the edge of the spill to wash away soot. Why must the crew leader stop this immediately?",
+              id: "FF2-09", jpr: "5.3.1", category: "Liquid Fire",
+              stem: "After a Class B foam blanket extinguishes a gasoline spill fire, a firefighter sprays a plain water fog stream across the edge of the spill to wash away soot. Why must the crew leader stop this immediately?",
               options: [
                 "Plain water streams dilute and break up the finished foam blanket, allowing flammable vapors to escape and potentially reignite",
                 "Water reacts with Class B foam to generate toxic hydrogen cyanide gas",
@@ -1309,15 +1316,13 @@
                 "Spraying water near foam causes the engine's eductor to reverse flow"
               ],
               answer: 0,
-              rationale: "Once a vapor-sealing foam blanket is established, never direct plain water streams into or across it. Water disrupts the blanket, releasing vapors that can flash back and reignite."
+              rationale: "Never direct plain water streams into or across a finished foam blanket—water disrupts the vapor seal and can trigger flashback and reignition."
             },
 
-            /* --- 5.3.2 INTERIOR ATTACK (10 Questions) --- */
+            /* --- 5.3.2 INTERIOR ATTACK (10) --- */
             {
-              id: "FF2-10",
-              jpr: "5.3.2",
-              category: "Interior Attack",
-              stem: "You are leading an interior attack crew at a single-story house with heavy black pressurized smoke pushing from the eaves and zero visible flame. An outside truck crew asks to take the front picture window now. Your attack line is still being flaked out on the porch. What is the correct directive?",
+              id: "FF2-10", jpr: "5.3.2", category: "Interior Attack",
+              stem: "You lead an interior attack crew at a single-story house with heavy black pressurized smoke pushing from the eaves and zero visible flame. An outside truck crew asks to take the front picture window while your line is still being flaked out. What is the correct directive?",
               options: [
                 "Hold ventilation until the attack line is charged, bled, and in position to apply water immediately",
                 "Approve immediate horizontal ventilation so the smoke clears before you enter",
@@ -1325,12 +1330,10 @@
                 "Enter without a charged line while they ventilate to locate the seat of the fire faster"
               ],
               answer: 0,
-              rationale: "Heavy pressurized smoke indicates a ventilation-limited fire. Ventilating before water is ready introduces oxygen and establishes a rapid flow path, risking sudden flashover. Anti-ventilation (door/window control) must be maintained until the attack crew is ready to apply water."
+              rationale: "Heavy pressurized smoke indicates a ventilation-limited fire. Ventilating before water is ready introduces oxygen and establishes a rapid flow path, risking sudden flashover."
             },
             {
-              id: "FF2-11",
-              jpr: "5.3.2",
-              category: "Interior Attack",
+              id: "FF2-11", jpr: "5.3.2", category: "Interior Attack",
               stem: "An engine company advances a 1¾-inch attack line (150 gpm) into a working strip-mall fire. What is the textbook requirement for the backup line?",
               options: [
                 "It must be equal to or larger in diameter/flow capacity than the initial attack line to protect the attack crew and cover their egress",
@@ -1339,13 +1342,11 @@
                 "It should be stretched to the Bravo side exterior rather than backing up the interior entry point"
               ],
               answer: 0,
-              rationale: "A backup line must be at least as large as the initial attack line (equal or greater GPM) so it can protect the attack team's egress, stop fire spread, or take over immediately if the primary line fails or is overwhelmed."
+              rationale: "A backup line must be at least as large as the initial attack line (equal or greater GPM) to protect the attack crew's egress and take over if the primary line is overwhelmed."
             },
             {
-              id: "FF2-12",
-              jpr: "5.3.2",
-              category: "Interior Attack",
-              stem: "Why do buildings constructed with lightweight wooden roof or floor trusses (Type V / modern construction) pose an extreme hazard during interior fire attack?",
+              id: "FF2-12", jpr: "5.3.2", category: "Interior Attack",
+              stem: "Why do buildings constructed with lightweight wooden roof or floor trusses pose an extreme hazard during interior fire attack?",
               options: [
                 "Metal gusset plates loosen rapidly under heat and thin dimensional lumber loses mass quickly, causing sudden structural collapse within minutes",
                 "Lightweight wood trusses are treated with flame retardants that release explosive hydrogen gas",
@@ -1353,13 +1354,11 @@
                 "They prevent smoke from entering the attic space, hiding the fire from thermal imagers"
               ],
               answer: 0,
-              rationale: "Lightweight wood trusses rely on shallow metal gusset plates and small-dimension lumber. Under fire exposure, gusset plates fail quickly and the entire truss system can fail catastrophically as a unit with little warning."
+              rationale: "Lightweight wood trusses rely on shallow metal gusset plates and small-dimension lumber; under fire exposure, gusset plates fail quickly and the entire truss system can fail catastrophically as a unit."
             },
             {
-              id: "FF2-13",
-              jpr: "5.3.2",
-              category: "Interior Attack",
-              stem: "During an interior attack in a Type III ordinary-construction commercial building with unprotected open-web steel bar joists supporting the roof, what structural failure mechanism is most likely as the steel heats to ~1,000°F?",
+              id: "FF2-13", jpr: "5.3.2", category: "Interior Attack",
+              stem: "During an interior attack in a Type III ordinary-construction commercial building with unprotected open-web steel bar joists supporting the roof, what failure mechanism occurs as steel heats to ~1,000°F?",
               options: [
                 "The steel joists elongate and push outward on the load-bearing masonry walls, causing outward wall collapse and roof failure",
                 "The steel joists shrink inward, pulling the roof upward and relieving pressure on the walls",
@@ -1367,13 +1366,11 @@
                 "The masonry walls will melt before the steel joists lose strength"
               ],
               answer: 0,
-              rationale: "Unprotected steel elongates significantly when heated and loses roughly half its strength around 1,000°F–1,100°F. Elongating steel beams/joists push outward against unreinforced masonry walls, triggering sudden wall and roof collapse."
+              rationale: "Unprotected steel elongates when heated and loses roughly half its strength around 1,000°F–1,100°F, pushing outward on unreinforced masonry walls and triggering sudden collapse."
             },
             {
-              id: "FF2-14",
-              jpr: "5.3.2",
-              category: "Interior Attack",
-              stem: "While sizing up a commercial building with a tall, unreinforced brick parapet wall along the roofline during a heavy attic fire, what collapse zone should be established if defensive operations are ordered?",
+              id: "FF2-14", jpr: "5.3.2", category: "Interior Attack",
+              stem: "While sizing up a commercial building with a tall, unreinforced brick parapet wall during a heavy attic fire, what collapse zone should be established if defensive operations are ordered?",
               options: [
                 "At least 1½ times the height of the building/wall",
                 "Half the height of the building/wall",
@@ -1384,9 +1381,7 @@
               rationale: "Unreinforced masonry and parapet walls can topple outward as a single slab. The standard textbook collapse zone is at least 1.5 times the height of the building."
             },
             {
-              id: "FF2-15",
-              jpr: "5.3.2",
-              category: "Interior Attack",
+              id: "FF2-15", jpr: "5.3.2", category: "Interior Attack",
               stem: "Your crew is assigned to attack a well-involved basement fire in a residential home. Before committing down the interior stairway, what are the two primary hazards you must evaluate?",
               options: [
                 "The stairwell acts as a chimney channeling superheated gases upward, and the floor assembly above the fire may be weakened to the point of collapse",
@@ -1395,13 +1390,11 @@
                 "Carbon monoxide sinks to the basement floor, leaving the stairwell completely clear"
               ],
               answer: 0,
-              rationale: "Attacking down an interior stairwell forces crews directly into the exhaust flow path (chimney effect) of superheated gases, while fire burning beneath unprotected floor joists can cause the floor above to collapse. Check for exterior walkout/window access and verify floor stability first."
+              rationale: "Attacking down an interior stairwell forces crews into the exhaust flow path (chimney effect) of superheated gases while unprotected floor joists beneath them burn."
             },
             {
-              id: "FF2-16",
-              jpr: "5.3.2",
-              category: "Interior Attack",
-              stem: "When fighting an interior fire on the third floor of an apartment building without a standpipe, where should the attack crew stage and bleed the hose line before making entry into the fire apartment?",
+              id: "FF2-16", jpr: "5.3.2", category: "Interior Attack",
+              stem: "When fighting an interior fire on the third floor of an apartment building without a standpipe, where should the attack crew stage and bleed the hose line before entering the fire apartment?",
               options: [
                 "In the enclosed stairwell or on the floor below the fire (protected area), ensuring the line is charged and bled before opening the fire apartment door",
                 "Inside the fire apartment hallway after forcing the door open",
@@ -1409,13 +1402,11 @@
                 "On the roof above the fire apartment"
               ],
               answer: 0,
-              rationale: "Always charge, bleed air, and check nozzle pattern in a protected area (such as the stairwell or floor below) before opening the door to the fire compartment so the crew is immediately protected from heat and flashover."
+              rationale: "Always charge, bleed air, and verify nozzle pattern in a protected area (stairwell or floor below) before opening the door to the fire compartment."
             },
             {
-              id: "FF2-17",
-              jpr: "5.3.2",
-              category: "Interior Attack",
-              stem: "While advancing down a smoke-filled hallway toward a room-and-contents fire, a firefighter opens a wide-angle fog pattern and sweeps it rapidly across the ceiling. Suddenly, visibility drops to zero and intense heat drives the crew to the floor. What happened?",
+              id: "FF2-17", jpr: "5.3.2", category: "Interior Attack",
+              stem: "While advancing down a smoke-filled hallway toward a room-and-contents fire, a firefighter opens a wide-angle fog pattern and sweeps the ceiling rapidly. Visibility drops to zero and intense heat drives the crew to the floor. What happened?",
               options: [
                 "The wide fog stream disrupted the thermal balance (thermal layering) and generated excessive steam that banked down onto the crew",
                 "The fog stream cooled the room too slowly, causing an immediate backdraft",
@@ -1423,13 +1414,11 @@
                 "The thermal layer naturally rises whenever a wide fog pattern is used"
               ],
               answer: 0,
-              rationale: "Using an overly wide fog pattern or excessive water in an unventilated interior space disrupts thermal layering, pulling superheated gases and scalding steam down to floor level where firefighters are crawling."
+              rationale: "An overly wide fog pattern or excessive water in an unventilated interior space disrupts thermal layering, pulling superheated gases and scalding steam down to floor level."
             },
             {
-              id: "FF2-18",
-              jpr: "5.3.2",
-              category: "Interior Attack",
-              stem: "During an interior attack on a commercial warehouse, fire has burned through the roof decking, steel columns are visibly bowing, and heavy black smoke is rolling out of structural cracks in the mortar. What strategic transition is indicated?",
+              id: "FF2-18", jpr: "5.3.2", category: "Interior Attack",
+              stem: "During an interior attack on a commercial warehouse, fire has burned through the roof decking, steel columns are visibly bowing, and heavy smoke is rolling out of mortar cracks. What strategic transition is indicated?",
               options: [
                 "Immediate transition from offensive (interior) to defensive (exterior) operations, with emergency evacuation and PAR",
                 "Continue offensive operations while adding two more 1¾-inch interior lines",
@@ -1437,28 +1426,24 @@
                 "Keep interior crews in place until the roof completely collapses so ventilation improves"
               ],
               answer: 0,
-              rationale: "Bowing steel, mortar cracks, and roof burn-through are classic imminent collapse indicators. Life safety dictates an immediate transition from offensive to defensive operations, evacuating all interior personnel and conducting a Personnel Accountability Report (PAR)."
+              rationale: "Bowing steel, mortar cracks, and roof burn-through are imminent collapse indicators requiring an immediate offensive-to-defensive transition, evacuation, and PAR."
             },
             {
-              id: "FF2-19",
-              jpr: "5.3.2",
-              category: "Interior Attack",
-              stem: "What is the primary tactical difference between Firefighter I and Firefighter II during a coordinated interior structure fire attack?",
+              id: "FF2-19", jpr: "5.3.2", category: "Interior Attack",
+              stem: "If an interior firefighter's SCBA low-pressure alarm sounds while operating on an attack line, what is the required team action?",
               options: [
-                "Firefighter II coordinates the interior attack team's actions, monitors fire/structural conditions, and communicates tactical progress and needs to Incident Command",
-                "Firefighter II operates exclusively outside the building as the pump operator",
-                "Firefighter II is prohibited from advancing a handline and only performs overhaul",
-                "Firefighter II assumes permanent Incident Command for the entire incident regardless of officer arrival"
+                "The firefighter and their buddy/team immediately exit together along the hoseline/egress route to clean air and rehab",
+                "The firefighter exits alone while the rest of the crew finishes knockdown",
+                "Continue operating for 10 more minutes until the cylinder gauge reaches zero",
+                "Disconnect the regulator and share a partner's facepiece"
               ],
               answer: 0,
-              rationale: "Under NFPA 1001 JPR 5.3.2, a Firefighter II leads/coordinates an interior attack crew—sizing up conditions, coordinating water application with ventilation/search, monitoring structural integrity, and communicating with IC."
+              rationale: "Crew integrity is non-negotiable: when any member's low-air alarm activates, the entire team exits together immediately so nobody runs out of air inside an IDLH environment."
             },
 
-            /* --- 5.5.3 PRE-INCIDENT SURVEY (7 Questions) --- */
+            /* --- 5.5.3 PRE-INCIDENT SURVEY (7) --- */
             {
-              id: "FF2-20",
-              jpr: "5.5.3",
-              category: "Pre-Incident Survey",
+              id: "FF2-20", jpr: "5.5.3", category: "Pre-Incident Survey",
               stem: "While conducting a pre-incident survey of a local furniture store, you notice an expired fire extinguisher and a partially obstructed rear exit. What is the proper action for a Firefighter II?",
               options: [
                 "Politely bring the life-safety hazard to the owner's attention and follow department SOP for reporting—do NOT issue a formal code citation",
@@ -1467,12 +1452,10 @@
                 "Order all customers out and lock the store until a fire inspector arrives"
               ],
               answer: 0,
-              rationale: "A pre-incident survey is a non-punitive tactical information-gathering visit, NOT a code enforcement inspection. Firefighter II personnel do not issue citations, though obvious life-safety hazards should be courteously pointed out and reported per SOP."
+              rationale: "A pre-incident survey is a non-punitive tactical information-gathering visit, NOT a code enforcement inspection. FF2 personnel do not issue citations, though obvious life-safety hazards should be politely noted and reported per SOP."
             },
             {
-              id: "FF2-21",
-              jpr: "5.5.3",
-              category: "Pre-Incident Survey",
+              id: "FF2-21", jpr: "5.5.3", category: "Pre-Incident Survey",
               stem: "When preparing pre-incident plan drawings, what is the key difference between a plot plan and a floor plan?",
               options: [
                 "A plot plan shows the building footprint, streets, hydrants, FDCs, and surrounding exposures; a floor plan shows interior walls, exits, stairs, utilities, and hazards",
@@ -1481,27 +1464,23 @@
                 "A plot plan lists employee phone numbers, whereas a floor plan lists only sprinkler pipe diameters"
               ],
               answer: 0,
-              rationale: "Plot plans provide the exterior/site overview (access roads, hydrants, FDC, exposures, overhead wires). Floor plans detail the interior layout (exits, stairwells, utility shutoffs, hazardous storage, fire walls)."
+              rationale: "Plot plans provide the exterior/site overview (access roads, hydrants, FDC, exposures). Floor plans detail the interior layout (exits, stairwells, utility shutoffs, hazardous storage)."
             },
             {
-              id: "FF2-22",
-              jpr: "5.5.3",
-              category: "Pre-Incident Survey",
-              stem: "Which NFPA standard provides the standardized architectural and fire-protection map symbols used on pre-incident survey diagrams?",
+              id: "FF2-22", jpr: "5.5.3", category: "Pre-Incident Survey",
+              stem: "Under NFPA 704 (the standard identification diamond noted during pre-incident surveys), which quadrant and scale represent Health hazard?",
               options: [
-                "NFPA 170",
-                "NFPA 1962",
-                "NFPA 1500",
-                "NFPA 704"
+                "Left (Blue) — 0 to 4",
+                "Top (Red) — 0 to 4",
+                "Right (Yellow) — 0 to 4",
+                "Bottom (White) — 0 to 4"
               ],
               answer: 0,
-              rationale: "NFPA 170 (Standard for Fire Safety and Emergency Symbols) establishes the uniform symbols used on pre-incident plans so any responding crew can read hydrants, FDCs, shutoffs, and hazards consistently."
+              rationale: "NFPA 704: Left/Blue = Health (0–4), Top/Red = Flammability (0–4), Right/Yellow = Instability/Reactivity (0–4), Bottom/White = Special Hazards (e.g., OX, W with slash)."
             },
             {
-              id: "FF2-23",
-              jpr: "5.5.3",
-              category: "Pre-Incident Survey",
-              stem: "An unheated parking garage in a freezing climate requires automatic fire sprinkler protection. Which sprinkler system uses pressurized air or nitrogen inside the branch piping to hold back water until a sprinkler head activates?",
+              id: "FF2-23", jpr: "5.5.3", category: "Pre-Incident Survey",
+              stem: "An unheated parking garage in a freezing climate requires automatic fire sprinkler protection. Which sprinkler system uses pressurized air or nitrogen inside the branch piping to hold back water until a head activates?",
               options: [
                 "Dry-pipe sprinkler system",
                 "Wet-pipe sprinkler system",
@@ -1509,13 +1488,11 @@
                 "Closed-loop foam system"
               ],
               answer: 0,
-              rationale: "Dry-pipe systems keep water out of the piping in unheated spaces (attics, parking garages, loading docks) by maintaining pressurized air/nitrogen in the pipes. When a head fuses, air escapes, the dry-pipe valve trips, and water flows."
+              rationale: "Dry-pipe systems keep water out of piping in unheated spaces by maintaining pressurized air/nitrogen in the pipes until a sprinkler head fuses and trips the dry-pipe valve."
             },
             {
-              id: "FF2-24",
-              jpr: "5.5.3",
-              category: "Pre-Incident Survey",
-              stem: "A data center and fine-art museum want automatic sprinkler protection that will NOT discharge water if a sprinkler head is accidentally knocked off—water should enter the pipes only after a separate smoke/heat detection system activates. Which system meets this requirement?",
+              id: "FF2-24", jpr: "5.5.3", category: "Pre-Incident Survey",
+              stem: "A data center wants automatic sprinkler protection that will NOT discharge water if a sprinkler head is accidentally knocked off—water should enter the pipes only after a separate smoke/heat detection system activates. Which system meets this requirement?",
               options: [
                 "Preaction sprinkler system",
                 "Wet-pipe sprinkler system",
@@ -1523,13 +1500,11 @@
                 "Deluge sprinkler system"
               ],
               answer: 0,
-              rationale: "A preaction system requires two independent triggers: a separate detection system must activate to open the preaction valve (filling the pipes), AND an individual sprinkler head must fuse from heat before water discharges."
+              rationale: "A preaction system requires two independent triggers: a separate detection system must trip the preaction valve to fill the pipes, AND an individual sprinkler head must fuse before water discharges."
             },
             {
-              id: "FF2-25",
-              jpr: "5.5.3",
-              category: "Pre-Incident Survey",
-              stem: "During a pre-incident survey of an aircraft hangar, you note that all overhead sprinkler heads are permanently open (no fusible links) so the entire area floods simultaneously upon detection. Which system is this, and what standpipe class provides BOTH 1½-inch occupant lines and 2½-inch fire department connections?",
+              id: "FF2-25", jpr: "5.5.3", category: "Pre-Incident Survey",
+              stem: "During a pre-incident survey of an aircraft hangar, you note that all overhead sprinkler heads are permanently open so the entire area floods simultaneously upon detection. Which system is this, and what standpipe class provides BOTH 1½-inch and 2½-inch connections?",
               options: [
                 "Deluge sprinkler system; Class III standpipe",
                 "Preaction sprinkler system; Class I standpipe",
@@ -1537,12 +1512,10 @@
                 "Wet-pipe sprinkler system; Class III standpipe"
               ],
               answer: 0,
-              rationale: "Deluge systems have open heads and flood high-hazard areas (aircraft hangars, chemical plants) all at once when a detection system trips the deluge valve. Standpipes: Class I = 2½\" (fire dept), Class II = 1½\" (occupants), Class III = both."
+              rationale: "Deluge systems have open heads and flood high-hazard areas simultaneously. Standpipes: Class I = 2½\" (fire dept), Class II = 1½\" (occupants), Class III = both."
             },
             {
-              id: "FF2-26",
-              jpr: "5.5.3",
-              category: "Pre-Incident Survey",
+              id: "FF2-26", jpr: "5.5.3", category: "Pre-Incident Survey",
               stem: "When checking sprinkler control valves during a pre-incident survey, how do you confirm an Outside Screw and Yoke (OS&Y) valve is OPEN, and what is the purpose of the check valve behind the Fire Department Connection (FDC)?",
               options: [
                 "The OS&Y threaded stem sticks OUT past the handwheel when open; the FDC check valve prevents system water from flowing backward out of the FDC",
@@ -1551,14 +1524,12 @@
                 "The OS&Y handle is perpendicular to the pipe when open; the FDC check valve regulates domestic drinking water"
               ],
               answer: 0,
-              rationale: "On an OS&Y valve, 'Out = Open' (the threaded stem extends out through the yoke). A Post Indicator Valve (PIV) uses a target window (OPEN/SHUT). The FDC clapper/check valve allows fire department water in while preventing pressurized system water from leaking out."
+              rationale: "On an OS&Y valve, 'Out = Open' (threaded stem extends past the yoke). A PIV uses a target window (OPEN/SHUT). The FDC check valve lets engine water in while preventing system water from leaking out."
             },
 
-            /* --- 5.1.1 GENERAL KNOWLEDGE (3 Questions) --- */
+            /* --- 5.1.1 GENERAL KNOWLEDGE (3) --- */
             {
-              id: "FF2-27",
-              jpr: "5.1.1",
-              category: "General Knowledge",
+              id: "FF2-27", jpr: "5.1.1", category: "General Knowledge",
               stem: "Which set of duties specifically falls within Firefighter II responsibilities rather than Firefighter I under NFPA 1001?",
               options: [
                 "Coordinating an interior attack crew, conducting pre-incident surveys, annual service testing of fire hose, and assisting technical rescue teams",
@@ -1567,12 +1538,10 @@
                 "Serving as Incident Commander for multi-alarm hazardous materials incidents"
               ],
               answer: 0,
-              rationale: "Firefighter II expands beyond FF1 task-level skills to include coordinating interior attack, conducting pre-incident surveys, service-testing hose, assisting special rescue teams, and initiating/transferring initial command."
+              rationale: "Firefighter II expands beyond FF1 task-level skills to include coordinating interior attack, pre-incident surveys, service-testing hose, assisting special rescue teams, and initiating/transferring initial command."
             },
             {
-              id: "FF2-28",
-              jpr: "5.1.1",
-              category: "General Knowledge",
+              id: "FF2-28", jpr: "5.1.1", category: "General Knowledge",
               stem: "Under the Incident Command System (ICS), what is the recommended span of control for a single supervisor, and what principle ensures each firefighter reports to only one supervisor?",
               options: [
                 "Span of control is 3 to 7 subordinates (optimal 5); Unity of Command ensures each person reports to only one supervisor",
@@ -1581,12 +1550,10 @@
                 "Span of control is unlimited during emergencies; Chain of Command allows bypassing supervisors"
               ],
               answer: 0,
-              rationale: "Effective ICS span of control ranges from 3 to 7 personnel (with 5 being optimal). Unity of Command guarantees every individual answers to one designated supervisor, preventing conflicting orders."
+              rationale: "Effective ICS span of control is 3–7 personnel (optimal 5). Unity of Command guarantees every individual answers to one designated supervisor."
             },
             {
-              id: "FF2-29",
-              jpr: "5.1.1",
-              category: "General Knowledge",
+              id: "FF2-29", jpr: "5.1.1", category: "General Knowledge",
               stem: "As the first-arriving Firefighter II, you established initial Command at a garage fire. A Battalion Chief arrives to assume Command. How should the transfer of command be completed?",
               options: [
                 "Deliver a face-to-face briefing (when possible) covering conditions, actions taken, crew assignments, and resource needs, then announce the transfer over the radio",
@@ -1595,14 +1562,12 @@
                 "Delay transfer of command until the fire is declared under control"
               ],
               answer: 0,
-              rationale: "Command is never transferred automatically by rank alone. Formal transfer requires a concise situation briefing (face-to-face preferred) followed by a radio announcement so all units and dispatch know who is in Command."
+              rationale: "Command is never transferred automatically by rank alone. Formal transfer requires a concise briefing (face-to-face preferred) followed by a radio announcement."
             },
 
-            /* --- 5.2.2 COMMUNICATIONS (2 Questions) --- */
+            /* --- 5.2.2 COMMUNICATIONS (2) --- */
             {
-              id: "FF2-30",
-              jpr: "5.2.2",
-              category: "Communications",
+              id: "FF2-30", jpr: "5.2.2", category: "Communications",
               stem: "Incident Command asks your interior crew for a CAN report from Division 2. Which transmission properly follows the CAN format?",
               options: [
                 "\"Command from Engine 1: Heavy smoke and heat banking down on Division 2, advancing 1¾-inch line down the hall, need a backup line and roof ventilation.\"",
@@ -1614,9 +1579,7 @@
               rationale: "A CAN report concisely delivers Conditions (heavy smoke/heat banking down), Actions (advancing 1¾-inch line), and Needs (backup line and roof ventilation)."
             },
             {
-              id: "FF2-31",
-              jpr: "5.2.2",
-              category: "Communications",
+              id: "FF2-31", jpr: "5.2.2", category: "Communications",
               stem: "During interior operations, a firefighter becomes trapped by a partial ceiling collapse and declares a Mayday. What is the immediate radio protocol for all other crews, and what key information should the distressed firefighter transmit?",
               options: [
                 "All non-emergency radio traffic ceases immediately to clear the channel; the trapped firefighter transmits identity/unit, location, nature of emergency, air supply, and resources needed (LUNAR/LIP)",
@@ -1625,14 +1588,12 @@
                 "Other crews should continue routine progress reports while Command privately calls the trapped firefighter"
               ],
               answer: 0,
-              rationale: "A Mayday / Emergency Traffic declaration requires immediate radio silence from all non-essential units so IC can communicate directly with the distressed firefighter and gather critical rescue info (Location, Unit, Name, Assignment/Air, Resources)."
+              rationale: "A Mayday / Emergency Traffic declaration requires immediate radio silence from non-essential units so IC can gather critical rescue info (Location, Unit, Name, Assignment/Air, Resources)."
             },
 
-            /* --- 5.5.5 TEST HOSE (2 Questions) --- */
+            /* --- 5.5.5 TEST HOSE (2) --- */
             {
-              id: "FF2-32",
-              jpr: "5.5.5",
-              category: "Test Hose",
+              id: "FF2-32", jpr: "5.5.5", category: "Test Hose",
               stem: "According to NFPA 1962 annual fire hose service testing standards, what are the correct test pressures, hold time, and maximum length per test line?",
               options: [
                 "300 psi for attack hose, 200 psi for supply hose, held for 3 minutes, with a maximum of 300 feet per test line",
@@ -1641,12 +1602,10 @@
                 "150 psi for both attack and supply hose, held for 10 minutes, with no length limit"
               ],
               answer: 0,
-              rationale: "NFPA 1962 requires annual service testing at 300 psi for attack hose and 200 psi for supply hose (with a 3-minute hold time) and limits each test layout to 300 feet maximum."
+              rationale: "NFPA 1962 requires annual service testing at 300 psi for attack hose and 200 psi for supply hose (3-minute hold time) with a 300-foot maximum test layout."
             },
             {
-              id: "FF2-33",
-              jpr: "5.5.5",
-              category: "Test Hose",
+              id: "FF2-33", jpr: "5.5.5", category: "Test Hose",
               stem: "Before raising pressure to the full service test pressure during annual hose testing, why must crews bleed all air from the line at low pressure (~45–50 psi) and mark the hose behind each coupling?",
               options: [
                 "Bleeding air prevents violent, lethal hose whipping if a coupling fails; marking behind couplings allows easy visual detection of coupling slippage",
@@ -1655,14 +1614,12 @@
                 "Bleeding air is optional if the nozzle is closed; marking couplings prevents gasket leaks"
               ],
               answer: 0,
-              rationale: "Trapped air compresses like a spring—if a hose bursts or coupling blows off with air inside, the line whips violently and can kill nearby personnel. Marking behind each coupling at low pressure lets you see immediately if the coupling slips under test pressure."
+              rationale: "Trapped air compresses like a spring and causes violent whipping if a coupling blows off. Marking behind each coupling at low pressure immediately reveals any coupling slippage under test pressure."
             },
 
-            /* --- 5.4.2 ASSIST TEAM (1 Question) --- */
+            /* --- 5.4.2 ASSIST TEAM (1) --- */
             {
-              id: "FF2-34",
-              jpr: "5.4.2",
-              category: "Assist Team",
+              id: "FF2-34", jpr: "5.4.2", category: "Assist Team",
               stem: "Your engine company responds to assist a Technical Rescue Team at a confined-space rescue. You are certified to Firefighter II without technical rescue certification. Which task is within your proper scope?",
               options: [
                 "Establishing scene perimeter/crowd control, staging rescue equipment and air monitors, and providing scene lighting outside the hazard zone",
@@ -1671,14 +1628,12 @@
                 "Overriding the Technical Rescue Team Leader's entry plan"
               ],
               answer: 0,
-              rationale: "Under NFPA 1001 JPR 5.4.2, Firefighter II personnel support technical rescue teams strictly from outside the hot/hazard zone (perimeter control, tool staging, lighting, rehab)—never entering the hazard zone without technician-level training."
+              rationale: "Under NFPA 1001 JPR 5.4.2, FF2 personnel support technical rescue teams strictly from outside the hazard zone (perimeter control, tool staging, lighting, rehab)."
             },
 
-            /* --- 5.3.3 FLAMMABLE GAS REGRESSION CHECK (1 Question) --- */
+            /* --- 5.3.3 FLAMMABLE GAS (1) --- */
             {
-              id: "FF2-35",
-              jpr: "5.3.3",
-              category: "Flammable Gas",
+              id: "FF2-35", jpr: "5.3.3", category: "Flammable Gas",
               stem: "A pressurized 500-gallon horizontal propane tank is impinged by fire and venting flames from its relief valve. What is the fundamental textbook rule for managing this pressurized flammable gas fire?",
               options: [
                 "Do NOT extinguish the flame unless the gas supply can be shut off; cool the tank shell from the flanks with fog streams and stay clear of the rounded ends",
@@ -1687,39 +1642,33 @@
                 "Apply Class A foam to the relief valve to seal the gas inside the tank"
               ],
               answer: 0,
-              rationale: "Extinguishing a pressurized gas fire without stopping the leak allows unburned flammable gas to accumulate and create a massive vapor-cloud explosion. Always cool the tank shell (especially the vapor space) from the sides/flanks and avoid the ends due to BLEVE rocketing hazards."
+              rationale: "Extinguishing a pressurized gas fire without stopping the leak allows unburned gas to accumulate and explode. Cool the tank shell from the sides/flanks and avoid the ends due to BLEVE rocketing hazards."
             }
           ]
         },
 
-        /* ====================================================================
+        /* --------------------------------------------------------------------
            BANK 2: TCFP HAZMAT OPERATIONS — NFPA 1072 Ch. 7 & 9 (25 Questions)
-           ==================================================================== */
+           -------------------------------------------------------------------- */
         {
           id: "tcfp-hm-ops",
-          title: "TCFP HazMat Operations",
+          name: "TCFP HazMat Operations",
           standard: "NFPA 1072 Ch. 7 & 9 (JB / IFSTA)",
-          description: "25 scenario-based questions mirroring TCFP exam weighting: Identify Tactics (9), Identify Scope (8), Approved PPE (4), Product Control (2), and Perform Assigned Tasks (2).",
+          description: "25 textbook-aligned scenarios weighted to TCFP exam coverage: Identify Tactics (9), Identify Scope (8), Approved PPE (4), Product Control (2), and Perform Assigned Tasks (2).",
+          passThreshold: 70,
+          timeLimitMinutes: 35,
+          source: "Built-In",
           questions: [
-            /* --- 7.3.1 IDENTIFY TACTICS (9 Questions) --- */
+            /* --- 7.3.1 IDENTIFY TACTICS (9) --- */
             {
-              id: "HM-01",
-              jpr: "7.3.1",
-              category: "Identify Tactics",
+              id: "HM-01", jpr: "7.3.1", category: "Identify Tactics",
               stem: "In the APIE response process (Analyze, Plan, Implement, Evaluate), which phase involves selecting defensive response objectives, determining PPE requirements, and choosing decontamination procedures?",
-              options: [
-                "Plan",
-                "Analyze",
-                "Implement",
-                "Evaluate"
-              ],
+              options: ["Plan", "Analyze", "Implement", "Evaluate"],
               answer: 0,
-              rationale: "APIE: Analyze = identify the hazard and predict behavior; Plan = select strategic mode, response objectives, PPE, and decon; Implement = carry out the IAP; Evaluate = monitor progress and adjust."
+              rationale: "APIE: Analyze = identify hazard and predict behavior; Plan = select strategic mode, objectives, PPE, and decon; Implement = execute IAP; Evaluate = monitor progress and adjust."
             },
             {
-              id: "HM-02",
-              jpr: "7.3.1",
-              category: "Identify Tactics",
+              id: "HM-02", jpr: "7.3.1", category: "Identify Tactics",
               stem: "Operations-level responders arrive at a leaking bulk chemical tank. What is the primary strategic operational mode for Operations-level personnel?",
               options: [
                 "Defensive mode—controlling the release from a safe distance without directly contacting the hazardous material",
@@ -1728,13 +1677,11 @@
                 "Awareness mode—leaving the scene immediately after calling 911"
               ],
               answer: 0,
-              rationale: "Operations-level responders operate primarily in Defensive mode (protecting people, property, and the environment from a safe distance via diking, damming, diversion, or remote shutoffs) or Non-Intervention when conditions are too dangerous."
+              rationale: "Operations-level responders operate primarily in Defensive mode (protecting people, property, and environment from a safe distance) or Non-Intervention when conditions are too dangerous."
             },
             {
-              id: "HM-03",
-              jpr: "7.3.1",
-              category: "Identify Tactics",
-              stem: "A pressurized rail tank car carrying liquefied petroleum gas is engulfed in fire with direct flame impingement on its upper vapor space and a rising-pitch shriek from the relief valve. Which operational mode is required?",
+              id: "HM-03", jpr: "7.3.1", category: "Identify Tactics",
+              stem: "A pressurized rail tank car carrying LPG is engulfed in fire with direct flame impingement on its upper vapor space and a rising-pitch shriek from the relief valve. Which operational mode is required?",
               options: [
                 "Non-intervention—withdraw immediately to a safe evacuation distance due to imminent BLEVE risk",
                 "Defensive mode—advance handlines within 50 feet to build an earthen dike",
@@ -1742,12 +1689,10 @@
                 "Defensive mode—apply Class B foam directly over the relief valve"
               ],
               answer: 0,
-              rationale: "Flame impingement on the vapor space paired with a rising-pitch relief valve shriek signals imminent BLEVE. Non-intervention (immediate withdrawal and isolation) is mandatory when responder lives cannot be protected."
+              rationale: "Flame impingement on the vapor space paired with a rising-pitch relief valve shriek signals imminent BLEVE. Non-intervention (immediate withdrawal and isolation) is mandatory."
             },
             {
-              id: "HM-04",
-              jpr: "7.3.1",
-              category: "Identify Tactics",
+              id: "HM-04", jpr: "7.3.1", category: "Identify Tactics",
               stem: "A fast-moving, short-duration toxic chlorine plume is drifting toward a large nursing home 0.25 miles downwind and will arrive in 3 minutes. Which protective action is best for the residents?",
               options: [
                 "Shelter-in-place: move residents to interior rooms, close all doors/windows, and shut down HVAC systems",
@@ -1756,12 +1701,10 @@
                 "Wait until the plume reaches the building before deciding whether to evacuate"
               ],
               answer: 0,
-              rationale: "Shelter-in-place is preferred when a toxic plume is fast-moving/short-duration OR when vulnerable/non-ambulatory populations cannot be evacuated safely before the cloud arrives."
+              rationale: "Shelter-in-place is preferred when a toxic plume is fast-moving/short-duration OR when vulnerable/non-ambulatory populations cannot be safely evacuated before exposure."
             },
             {
-              id: "HM-05",
-              jpr: "7.3.1",
-              category: "Identify Tactics",
+              id: "HM-05", jpr: "7.3.1", category: "Identify Tactics",
               stem: "When consulting the ERG Green Pages (Table of Initial Isolation and Protective Action Distances), what are the geometric shapes of the Initial Isolation Zone and the Protective Action Zone?",
               options: [
                 "The Initial Isolation Zone is a circle in all directions around the spill; the Protective Action Zone is a downwind square/rectangle",
@@ -1770,12 +1713,10 @@
                 "The Initial Isolation Zone is only upwind; the Protective Action Zone is only uphill"
               ],
               answer: 0,
-              rationale: "In the ERG Green Pages, the Initial Isolation Zone is a circle (radius in all directions where everyone is evacuated immediately), while the Protective Action Zone is a downwind square/rectangle where wind carries the toxic plume."
+              rationale: "In the ERG Green Pages, the Initial Isolation Zone is a circle (radius in all directions), while the Protective Action Zone is a downwind square/rectangle."
             },
             {
-              id: "HM-06",
-              jpr: "7.3.1",
-              category: "Identify Tactics",
+              id: "HM-06", jpr: "7.3.1", category: "Identify Tactics",
               stem: "Why are nighttime Protective Action Distances in the ERG Green Pages significantly LARGER than daytime distances for the exact same chemical spill?",
               options: [
                 "Atmospheric stability/inversions at night reduce vertical air mixing, allowing toxic vapor clouds to stay concentrated and travel much farther downwind",
@@ -1784,12 +1725,10 @@
                 "Emergency responders drive slower at night, requiring extra buffer space"
               ],
               answer: 0,
-              rationale: "During the day, solar heating creates vertical air currents that dilute and disperse vapor clouds. At night, cooler stable air (inversions) traps the plume near the ground, allowing lethal concentrations to travel much farther."
+              rationale: "At night, cooler stable air (inversions) prevents vertical mixing and traps the vapor plume near the ground, allowing lethal concentrations to travel much farther downwind."
             },
             {
-              id: "HM-07",
-              jpr: "7.3.1",
-              category: "Identify Tactics",
+              id: "HM-07", jpr: "7.3.1", category: "Identify Tactics",
               stem: "When establishing HazMat control zones, where should the Contamination Reduction Corridor (decon) and the Incident Command Post (Cold Zone) be positioned?",
               options: [
                 "Decon is in the Warm Zone (upwind/upgrade of the Hot Zone); the Command Post is in the Cold Zone (upwind, uphill, and upstream)",
@@ -1798,43 +1737,37 @@
                 "Both Decon and the Command Post are placed downhill for easy water drainage"
               ],
               answer: 0,
-              rationale: "Hot Zone = Exclusion (hazard area); Warm Zone = Contamination Reduction Zone (decon corridor, upwind/upgrade); Cold Zone = Support Zone (Command Post, staging, rehab, upwind/uphill/upstream)."
+              rationale: "Hot Zone = Exclusion; Warm Zone = Contamination Reduction Zone (decon corridor, upwind/upgrade); Cold Zone = Support Zone (Command Post, staging, rehab, upwind/uphill/upstream)."
             },
             {
-              id: "HM-08",
-              jpr: "7.3.1",
-              category: "Identify Tactics",
+              id: "HM-08", jpr: "7.3.1", category: "Identify Tactics",
               stem: "A worker flees a chemical tank rupture covered in liquid corrosive, screaming in pain with respiratory distress. Technical decon will take 15 minutes to set up. What decon method must be initiated immediately?",
               options: [
-                "Emergency decontamination using a high-volume, low-pressure water flush from an engine handline or shower",
+                "Emergency decontamination using rapid clothing removal and a high-volume, low-pressure water flush",
                 "Hold the patient dry until the multi-station technical decon corridor is fully assembled",
                 "Load the patient immediately into an ambulance for rapid hospital transport",
                 "Apply a weak base powder directly onto the skin to neutralize the acid"
               ],
               answer: 0,
-              rationale: "Immediate life-threatening contamination requires Emergency Decon (rapid clothing removal + high-volume, low-pressure water flush) without waiting for technical decon. Never transport an un-decontaminated patient or chemically neutralize on skin."
+              rationale: "Immediate life-threatening contamination requires Emergency Decon without waiting for technical decon. Never transport an un-decontaminated patient or chemically neutralize on skin."
             },
             {
-              id: "HM-09",
-              jpr: "7.3.1",
-              category: "Identify Tactics",
-              stem: "During emergency or mass decontamination of ambulatory victims exposed to a chemical vapor/liquid release, roughly what percentage of contamination is eliminated simply by removing the victim's outer clothing?",
+              id: "HM-09", jpr: "7.3.1", category: "Identify Tactics",
+              stem: "When consulting an ERG Orange Action Guide, both 'FIRE OR EXPLOSION' and 'HEALTH' appear under Potential Hazards. How do you determine which is the primary hazard?",
               options: [
-                "80% to 90%",
-                "10% to 20%",
-                "30% to 40%",
-                "Less than 5%"
+                "Whichever hazard heading is listed first at the top of the page is the primary hazard",
+                "Health is always the primary hazard regardless of print order",
+                "Fire or Explosion is always the primary hazard unless the guide number is above 150",
+                "The primary hazard is listed only in the White Pages glossary"
               ],
               answer: 0,
-              rationale: "Removing outer clothing alone removes approximately 80%–90% of surface contaminants, making it the single fastest, highest-impact first step in emergency and mass decontamination."
+              rationale: "On an ERG Orange Guide page, the hazard section listed first at the top under Potential Hazards is always the primary threat."
             },
 
-            /* --- 7.2.1 IDENTIFY SCOPE (8 Questions) --- */
+            /* --- 7.2.1 IDENTIFY SCOPE (8) --- */
             {
-              id: "HM-10",
-              jpr: "7.2.1",
-              category: "Identify Scope",
-              stem: "During the Analyze step of APIE, you use binoculars from upwind to inspect an overturned highway tanker. It has an oval (elliptical) aluminum cross-section, top rollover protection rails, and bottom discharge valves. What tank is this?",
+              id: "HM-10", jpr: "7.2.1", category: "Identify Scope",
+              stem: "Using binoculars from upwind, you inspect an overturned highway tanker with an oval (elliptical) aluminum cross-section, top rollover protection rails, and bottom discharge valves. What tank is this?",
               options: [
                 "MC-306 / DOT-406 non-pressure flammable liquid cargo tank",
                 "MC-331 high-pressure liquefied gas tank",
@@ -1842,12 +1775,10 @@
                 "MC-338 cryogenic liquid tank"
               ],
               answer: 0,
-              rationale: "An elliptical/oval cross-section with top rollover rails and bottom valves is the signature silhouette of an MC-306 / DOT-406 cargo tank hauling flammable liquids like gasoline or diesel."
+              rationale: "An elliptical/oval cross-section with top rollover rails and bottom valves is the visual signature of an MC-306 / DOT-406 flammable liquid cargo tank."
             },
             {
-              id: "HM-11",
-              jpr: "7.2.1",
-              category: "Identify Scope",
+              id: "HM-11", jpr: "7.2.1", category: "Identify Scope",
               stem: "How can an Operations responder visually distinguish an MC-312 / DOT-412 corrosive tanker from an MC-331 high-pressure gas tanker from a safe distance?",
               options: [
                 "An MC-312/DOT-412 has a small-diameter barrel with heavy external stiffening rings and top-unloading fittings; an MC-331 is a smooth, white/reflective rounded-end cylinder ('bullet') with no external rings",
@@ -1856,26 +1787,22 @@
                 "Both tanks have identical external stiffening rings and can only be identified by their placards"
               ],
               answer: 0,
-              rationale: "MC-312/DOT-412 corrosive tanks are small-diameter ('skinny') with prominent heavy external reinforcing rings and top unloading. MC-331 high-pressure gas tanks are smooth, white/reflective 'bullets' with rounded ends and no external ribs."
+              rationale: "MC-312/DOT-412 corrosive tanks are small-diameter ('skinny') with heavy external reinforcing rings. MC-331 high-pressure gas tanks are smooth, white/reflective 'bullets' with rounded ends."
             },
             {
-              id: "HM-12",
-              jpr: "7.2.1",
-              category: "Identify Scope",
-              stem: "You observe a heavily insulated highway cargo tank ('thermos bottle' design) with a box-like cabinet at the rear showing visible frost and ice buildup on the piping. Which tank specification and hazard are present?",
+              id: "HM-12", jpr: "7.2.1", category: "Identify Scope",
+              stem: "You observe a heavily insulated highway cargo tank ('thermos bottle' design) with a box-like cabinet at the rear showing visible frost and ice buildup on the piping. Which tank specification is this?",
               options: [
-                "MC-338 cryogenic liquid cargo tank (extreme cold, rapid liquid-to-gas expansion, asphyxiation/frostbite)",
+                "MC-338 cryogenic liquid cargo tank",
                 "MC-307 / DOT-407 low-pressure chemical hauler",
                 "MC-306 / DOT-406 gasoline tanker",
-                "Dry bulk hopper trailer carrying ammonium nitrate"
+                "Dry bulk hopper trailer"
               ],
               answer: 0,
-              rationale: "The MC-338 is a heavily insulated cryogenic liquid tanker with a rear box cabinet that often shows frost/condensation. Cryogenic liquids (liquid nitrogen, LOX, LNG) pose extreme cold and massive expansion-ratio hazards."
+              rationale: "The MC-338 is a heavily insulated cryogenic liquid tanker with a rear control cabinet that frequently shows frost/condensation."
             },
             {
-              id: "HM-13",
-              jpr: "7.2.1",
-              category: "Identify Scope",
+              id: "HM-13", jpr: "7.2.1", category: "Identify Scope",
               stem: "At a train derailment, how do you visually differentiate a pressure rail tank car from a non-pressure rail tank car?",
               options: [
                 "A pressure tank car encloses all valves and fittings inside a single protective housing dome on top; a non-pressure tank car has exposed top valves/fittings",
@@ -1884,12 +1811,10 @@
                 "Pressure tank cars never carry placards, whereas non-pressure tank cars do"
               ],
               answer: 0,
-              rationale: "Pressure rail tank cars protect all top valves and gauging devices under a single bolted protective dome housing. Non-pressure (general service) tank cars have exposed fittings on top."
+              rationale: "Pressure rail tank cars conceal all top valves and gauging devices under a single bolted protective dome housing; non-pressure cars have exposed top fittings."
             },
             {
-              id: "HM-14",
-              jpr: "7.2.1",
-              category: "Identify Scope",
+              id: "HM-14", jpr: "7.2.1", category: "Identify Scope",
               stem: "A leaking liquid chemical has a Specific Gravity of 1.35 and a Vapor Density of 3.2. How will this product behave if it spills into a creek in a residential valley?",
               options: [
                 "The liquid will sink to the bottom of the creek, and its vapors will hug the ground and collect in basements and low-lying areas",
@@ -1898,26 +1823,22 @@
                 "The liquid will float on water, and its vapors will sink into storm drains"
               ],
               answer: 0,
-              rationale: "Specific Gravity > 1.0 (1.35) means the liquid is heavier than water and sinks. Vapor Density > 1.0 (3.2) means the vapors are heavier than air and sink into low areas, ditches, and basements."
+              rationale: "Specific Gravity > 1.0 means the liquid sinks in water; Vapor Density > 1.0 means vapors are heavier than air and collect in low-lying areas."
             },
             {
-              id: "HM-15",
-              jpr: "7.2.1",
-              category: "Identify Scope",
-              stem: "A spill of an unknown liquid tests at a pH of 13.0 on pH paper. How should responders classify this substance?",
+              id: "HM-15", jpr: "7.2.1", category: "Identify Scope",
+              stem: "Which exposure limit specifically defines an atmospheric concentration that poses an immediate threat to life, would cause irreversible adverse health effects, or would impair an individual's ability to escape?",
               options: [
-                "A strong base (caustic/alkali) that is highly corrosive to human tissue",
-                "A strong acid that reacts violently with limestone",
-                "A neutral, non-corrosive solution similar to tap water",
-                "A mild weak acid requiring no chemical splash protection"
+                "IDLH (Immediately Dangerous to Life or Health)",
+                "PEL (Permissible Exposure Limit)",
+                "TLV-TWA (Time-Weighted Average)",
+                "TLV-STEL (Short-Term Exposure Limit)"
               ],
               answer: 0,
-              rationale: "The pH scale runs 0–14 with 7 as neutral. Values 0–6 are acidic (<= 2 strong acid), and values 8–14 are basic/alkaline/caustic (>= 12.5 strong base). Both ends are severely corrosive."
+              rationale: "IDLH defines acute, escape-impairing or lethal atmospheres requiring SCBA. PEL and TLV-TWA measure 8-hour workday averages; TLV-STEL covers 15-minute exposures."
             },
             {
-              id: "HM-16",
-              jpr: "7.2.1",
-              category: "Identify Scope",
+              id: "HM-16", jpr: "7.2.1", category: "Identify Scope",
               stem: "An air monitor inside a storage shed reads 18% vapor concentration for a solvent whose LEL is 1.5% and UEL is 9.0%. Why is this atmosphere still extremely dangerous?",
               options: [
                 "It is currently above the UEL (too rich to burn), but opening doors or ventilating will dilute it straight into the 1.5%–9.0% explosive flammable range",
@@ -1926,42 +1847,31 @@
                 "It is below the flash point, meaning no vapors are being produced"
               ],
               answer: 0,
-              rationale: "An atmosphere above the UEL is 'too rich' right now, but any fresh air introduced by ventilation or dispersion will bring the concentration down through the flammable/explosive range (between LEL and UEL)."
+              rationale: "Above the UEL is 'too rich' right now, but any fresh air introduced by ventilation brings the concentration down through the explosive flammable range."
             },
             {
-              id: "HM-17",
-              jpr: "7.2.1",
-              category: "Identify Scope",
-              stem: "In the General Hazardous Materials Behavior Model (GEBMO), which sequence of events occurs during a BLEVE (Boiling Liquid Expanding Vapor Explosion) of a fire-impinged pressurized tank?",
+              id: "HM-17", jpr: "7.2.1", category: "Identify Scope",
+              stem: "Which sequence of events occurs during a BLEVE (Boiling Liquid Expanding Vapor Explosion) of a fire-impinged pressurized tank?",
               options: [
-                "Thermal stress weakens the tank wall above the liquid level, pressure rises, the shell ruptures catastrophically, and superheated liquid flashes instantly into expanding vapor",
+                "Thermal stress weakens the tank wall above the liquid level, internal pressure spikes, the shell ruptures catastrophically, and superheated liquid flashes instantly into expanding vapor",
                 "Mechanical stress freezes the liquid, causing the tank to implode inward without fire",
                 "Chemical stress dissolves the relief valve, allowing slow harmless venting over 24 hours",
                 "The liquid cools below its boiling point, extinguishing the impinging fire automatically"
               ],
               answer: 0,
-              rationale: "During a BLEVE, flame impingement on the unwetted vapor space weakens the metal shell while internal pressure spikes (pinging, discoloration, rising-pitch relief valve). When the shell fails, the superheated liquid flashes violently into vapor."
+              rationale: "During a BLEVE, flame impingement on the unwetted vapor space weakens the metal shell while internal pressure spikes, leading to catastrophic rupture and instant vapor flash."
             },
 
-            /* --- 9.2.1 APPROVED PPE (4 Questions) --- */
+            /* --- 9.2.1 APPROVED PPE (4) --- */
             {
-              id: "HM-18",
-              jpr: "9.2.1",
-              category: "Approved PPE",
-              stem: "Which EPA level of chemical protective clothing provides the HIGHEST level of both respiratory AND skin/vapor protection, consisting of a vapor-tight fully encapsulating suit worn over positive-pressure SCBA?",
-              options: [
-                "EPA Level A",
-                "EPA Level B",
-                "EPA Level C",
-                "EPA Level D"
-              ],
+              id: "HM-18", jpr: "9.2.1", category: "Approved PPE",
+              stem: "Which EPA level of chemical protective clothing provides the HIGHEST level of both respiratory AND skin/vapor protection, corresponding to NFPA 1991 vapor-protective ensembles?",
+              options: ["EPA Level A", "EPA Level B", "EPA Level C", "EPA Level D"],
               answer: 0,
-              rationale: "Level A = highest respiratory (SCBA) + highest skin/vapor protection (vapor-tight encapsulating suit). Level B = highest respiratory (SCBA) + splash protection (not vapor-tight). Level C = APR + splash suit. Level D = standard work uniform."
+              rationale: "EPA Level A (NFPA 1991) provides highest respiratory (SCBA) + highest skin/vapor protection (vapor-tight encapsulating suit). Level B (NFPA 1992) provides SCBA + splash protection."
             },
             {
-              id: "HM-19",
-              jpr: "9.2.1",
-              category: "Approved PPE",
+              id: "HM-19", jpr: "9.2.1", category: "Approved PPE",
               stem: "Under what condition is an Air-Purifying Respirator (APR / EPA Level C) strictly PROHIBITED?",
               options: [
                 "When oxygen concentration is below 19.5%, the chemical or its concentration is unknown, or the atmosphere is IDLH",
@@ -1970,12 +1880,10 @@
                 "When the ambient temperature is above 70°F"
               ],
               answer: 0,
-              rationale: "APRs only filter ambient air—they supply zero oxygen. They are strictly prohibited in oxygen-deficient atmospheres (<19.5% O2), unknown chemicals/concentrations, or IDLH environments, all of which require positive-pressure SCBA."
+              rationale: "APRs filter ambient air and supply zero oxygen. They are strictly prohibited when O2 < 19.5%, in unknown atmospheres, or in IDLH environments."
             },
             {
-              id: "HM-20",
-              jpr: "9.2.1",
-              category: "Approved PPE",
+              id: "HM-20", jpr: "9.2.1", category: "Approved PPE",
               stem: "Match the three chemical protective clothing (CPC) failure mechanisms: (1) chemical molecules passing through intact suit fabric, (2) bulk liquid entering through a zipper or seam, and (3) suit fabric swelling, cracking, or becoming brittle.",
               options: [
                 "(1) Permeation, (2) Penetration, (3) Degradation",
@@ -1984,155 +1892,116 @@
                 "(1) Permeation, (2) Degradation, (3) Penetration"
               ],
               answer: 0,
-              rationale: "Permeation = molecular-level passage through intact material. Penetration = bulk flow through macroscopic openings (zippers, seams, tears, pinholes). Degradation = physical/chemical breakdown of the suit material (swelling, cracking, discoloration)."
+              rationale: "Permeation = molecular passage through intact fabric; Penetration = bulk flow through openings (zippers/seams/tears); Degradation = physical/chemical breakdown of the suit material."
             },
             {
-              id: "HM-21",
-              jpr: "9.2.1",
-              category: "Approved PPE",
-              stem: "Why is medical monitoring and rehabilitation (rehab) mandatory before and after operations in chemical protective clothing?",
-              options: [
-                "Impermeable chemical suits trap body heat and prevent sweat evaporation, creating a high risk of rapid heat stress, dehydration, and cardiovascular strain",
-                "Chemical suits lower core body temperature rapidly, causing hypothermia in summer",
-                "Rehab is only required if a responder experiences a suit tear inside the Hot Zone",
-                "Medical monitoring replaces the need for decontamination"
-              ],
+              id: "HM-21", jpr: "9.2.1", category: "Approved PPE",
+              stem: "Responders must conduct defensive liquid-spill control around a corrosive liquid presenting an IDLH inhalation hazard and a liquid splash hazard, but NO vapor-tight skin absorption threat. Which EPA level is appropriate?",
+              options: ["EPA Level B", "EPA Level A", "EPA Level C", "EPA Level D"],
               answer: 0,
-              rationale: "Encapsulating and splash-protective suits prevent evaporative cooling, causing core body temperature and heart rate to spike rapidly. Pre-entry and post-exit vital signs, hydration, and active cooling in Rehab are essential."
+              rationale: "Level B provides highest respiratory protection (SCBA) for IDLH atmospheres combined with liquid splash-protective clothing (non-vapor-tight)."
             },
 
-            /* --- 9.6.1 PRODUCT CONTROL (2 Questions) --- */
+            /* --- 9.6.1 PRODUCT CONTROL (2) --- */
             {
-              id: "HM-22",
-              jpr: "9.6.1",
-              category: "Product Control",
-              stem: "Diesel fuel (Specific Gravity 0.85, floats on water) is flowing down a shallow drainage stream. Which type of dam should Operations crews construct to trap the floating fuel while allowing clean water to continue flowing underneath?",
-              options: [
-                "Underflow dam",
-                "Overflow dam",
-                "Retention dike",
-                "Vapor dispersion curtain"
-              ],
+              id: "HM-22", jpr: "9.6.1", category: "Product Control",
+              stem: "Diesel fuel (Specific Gravity 0.85, floats on water) is flowing down a shallow drainage stream. Which type of dam traps the floating fuel while allowing clean water to flow underneath?",
+              options: ["Underflow dam", "Overflow dam", "Retention dike", "Vapor dispersion curtain"],
               answer: 0,
-              rationale: "An underflow dam traps floating liquids (SG < 1.0) on the surface while clean water flows underneath through a submerged pipe. An overflow dam traps sinking liquids (SG > 1.0) at the bottom while clean water flows over the top."
+              rationale: "An underflow dam traps floating liquids (SG < 1.0) on the surface while clean water passes underneath through a submerged pipe. An overflow dam traps sinking liquids (SG > 1.0)."
             },
             {
-              id: "HM-23",
-              jpr: "9.6.1",
-              category: "Product Control",
+              id: "HM-23", jpr: "9.6.1", category: "Product Control",
               stem: "What is the key difference between absorption and adsorption, and between vapor dispersion and vapor suppression?",
               options: [
-                "Absorption soaks liquid into a material (like a sponge) while adsorption binds liquid to a surface; vapor dispersion uses fog streams to move/dilute vapors while vapor suppression uses foam to seal vapors in",
+                "Absorption soaks liquid into a material (sponge) while adsorption binds liquid to a surface (charcoal); vapor dispersion uses fog streams to move/dilute vapors while vapor suppression uses foam to seal vapors in",
                 "Absorption sticks liquid to a surface while adsorption soaks it in; vapor dispersion uses foam while vapor suppression uses fog streams",
                 "Both absorption and adsorption neutralize acids; both dispersion and suppression ignite vapors",
                 "Absorption is only for gases while adsorption is only for solids"
               ],
               answer: 0,
-              rationale: "Absorption = soaking in (sponge/pads); Adsorption = adhering to the outer surface (activated charcoal). Vapor dispersion redirects/dilutes airborne vapors with water fog streams; vapor suppression covers a liquid pool with foam to stop vapor release."
+              rationale: "Absorption = soaking in; Adsorption = adhering to outer surface. Vapor dispersion redirects/dilutes airborne vapors with water fog; vapor suppression covers a liquid pool with foam."
             },
 
-            /* --- 7.4.1 PERFORM ASSIGNED TASKS (2 Questions) --- */
+            /* --- 7.4.1 PERFORM ASSIGNED TASKS (2) --- */
             {
-              id: "HM-24",
-              jpr: "7.4.1",
-              category: "Perform Assigned Tasks",
-              stem: "Within the Incident Command System at a HazMat incident, which section is responsible for executing the tactical objectives in the Incident Action Plan (IAP), such as product control and decontamination?",
+              id: "HM-24", jpr: "7.4.1", category: "Perform Assigned Tasks",
+              stem: "During defensive diking in the Warm Zone, a sudden wind shift blows visible fumes across the crew's work area while IC is occupied. Who has independent authority to immediately halt the operation, and roughly what percentage of contamination is removed by stripping outer clothing?",
               options: [
-                "Operations Section",
-                "Planning Section",
-                "Logistics Section",
-                "Finance/Administration Section"
+                "The Safety Officer (or ASO-HazMat) can immediately halt unsafe operations; removing outer clothing eliminates 80% to 90% of surface contamination",
+                "Only the Logistics Chief can halt operations; removing outer clothing eliminates 10% to 20% of contamination",
+                "Only the state EPA coordinator can halt operations; removing outer clothing eliminates 30% to 40% of contamination",
+                "No one can halt operations without a written IC order; removing outer clothing eliminates less than 5%"
               ],
               answer: 0,
-              rationale: "The Operations Section executes all tactical field activities defined in the IAP (including HazMat Group, Product Control, and Decon). Planning develops the IAP, Logistics provides supplies/rehab, and Finance tracks costs."
+              rationale: "Under NIMS/ICS, the Safety Officer has independent authority to immediately halt imminent-danger operations. Removing outer clothing removes ~80%–90% of surface contaminants."
             },
             {
-              id: "HM-25",
-              jpr: "7.4.1",
-              category: "Perform Assigned Tasks",
-              stem: "While executing an assigned defensive diking task in the Warm Zone, you notice the spill volume increasing rapidly and wind shifting toward your crew. What is your immediate responsibility?",
+              id: "HM-25", jpr: "7.4.1", category: "Perform Assigned Tasks",
+              stem: "While executing an assigned defensive retention tactic under the Incident Action Plan (IAP), you notice the leaking liquid is undermining the earthen berm. What is your immediate responsibility under the Evaluate phase of APIE?",
               options: [
-                "Immediately report the changing conditions to your supervisor/IC via radio and reposition upwind as directed",
-                "Continue building the dike without interrupting Command until the shift is over",
-                "Move directly into the Hot Zone to attempt a plug-and-patch without notifying anyone",
-                "Abandon your PPE to run faster away from the wind shift"
+                "Immediately report the breach and changing conditions to your supervisor/IC via radio so the IAP can be modified",
+                "Continue working without interrupting Command until the next operational period",
+                "Enter the Hot Zone to attempt an offensive plug-and-patch without notifying anyone",
+                "Abandon your PPE to relocate faster"
               ],
               answer: 0,
-              rationale: "Under JPR 7.4.1 and the Evaluate step of APIE, Operations responders must continuously monitor task effectiveness and safety, promptly communicating changing hazards (wind shifts, rising spill volume) to Command."
+              rationale: "Under JPR 7.4.1 and the Evaluate phase of APIE, responders must continuously monitor tactic effectiveness and immediately communicate deteriorating conditions to Command."
             }
           ]
         },
 
-        /* ====================================================================
+        /* --------------------------------------------------------------------
            BANK 3: NREMT EMT-BASIC — AAOS 12th Edition (10 Questions)
-           ==================================================================== */
+           -------------------------------------------------------------------- */
         {
           id: "nremt-emt",
-          title: "NREMT EMT-Basic",
+          name: "NREMT EMT-Basic",
           standard: "AAOS 12th Edition / National EMS Standards",
-          description: "10 high-yield clinical scenario questions covering Assessment, Shock, BLS Resuscitation, Team Approach/CRM, Documentation, Respiratory, and Special Emergencies.",
+          description: "10 high-yield clinical scenarios covering Airway, Cardiology/BLS, Trauma, Medical/Shock, and Operations/Assessment.",
+          passThreshold: 70,
+          timeLimitMinutes: 15,
+          source: "Built-In",
           questions: [
             {
-              id: "EMT-01",
-              jpr: "ASSESS",
-              category: "Scene Size-Up & Primary Assessment",
-              stem: "You arrive at a high-speed rollover crash where an unresponsive adult driver has snoring respirations. After ensuring BSI and scene safety, how should you open the airway, and what is your on-scene time goal and reassessment interval for this unstable patient?",
+              id: "EMT-01", jpr: "AIRWAY", category: "Airway & Breathing",
+              stem: "You arrive at a high-speed rollover crash where an unresponsive adult driver has snoring respirations. After ensuring BSI and scene safety, how should you open the airway?",
               options: [
-                "Jaw-thrust maneuver; Platinum 10 Minutes on-scene goal; reassess every 5 minutes",
-                "Head tilt–chin lift; 20-minute on-scene goal; reassess every 15 minutes",
-                "Jaw-thrust maneuver; complete full secondary exam on scene; reassess every 15 minutes",
-                "Head tilt–chin lift; Platinum 10 Minutes; reassess every 10 minutes"
+                "Jaw-thrust maneuver while maintaining manual cervical spine stabilization",
+                "Head tilt–chin lift with hyperextension of the neck",
+                "Insert an oropharyngeal airway before checking for a gag reflex",
+                "Place the patient in the recovery position immediately"
               ],
               answer: 0,
-              rationale: "Suspected spinal trauma requires the jaw-thrust maneuver to open the airway. Critical/unstable trauma patients follow the Platinum 10 Minutes on-scene goal and must be reassessed every 5 minutes (stable patients every 15 minutes)."
+              rationale: "Suspected spinal trauma requires the jaw-thrust maneuver to open the airway without flexing or extending the cervical spine."
             },
             {
-              id: "EMT-02",
-              jpr: "SHOCK",
-              category: "Shock & Pathophysiology",
-              stem: "A 29-year-old blunt abdominal trauma patient is anxious and restless with pale, cool, clammy skin, HR 124/min, RR 24/min, and BP 112/86 mmHg. What stage of shock is he in, and what does his blood pressure trend indicate?",
+              id: "EMT-02", jpr: "AIRWAY", category: "Airway & Breathing",
+              stem: "A 62-year-old female with chronic bronchitis (COPD) is in severe respiratory distress, tripodding, with SpO2 of 84%, diffuse wheezing, and cyanotic lips. What is the proper oxygen approach?",
               options: [
-                "Compensated shock—narrowing pulse pressure (26 mmHg) and tachycardia show active compensation before blood pressure drops",
-                "Decompensated shock—his systolic blood pressure has already collapsed",
-                "Neurogenic shock—vasodilation is causing warm, flushed skin",
-                "Irreversible shock—normal systolic pressure means no perfusion deficit exists"
+                "Administer supplemental oxygen immediately to relieve life-threatening hypoxia without withholding O2 over hypoxic-drive myths",
+                "Withhold oxygen completely to avoid suppressing her hypoxic drive",
+                "Perform abdominal thrusts for a complete airway obstruction",
+                "Transport without oxygen and reassess in 15 minutes"
               ],
               answer: 0,
-              rationale: "In compensated shock, sympathetic vasoconstriction maintains systolic BP while diastolic rises (narrowing pulse pressure), accompanied by restlessness, tachycardia, and cool/clammy skin. Hypotension marks decompensated shock."
+              rationale: "Never withhold oxygen from a severely hypoxic COPD patient—correcting life-threatening hypoxia always takes priority."
             },
             {
-              id: "EMT-03",
-              jpr: "SHOCK",
-              category: "Shock & Pathophysiology",
-              stem: "A 68-year-old male with acute myocardial infarction develops pulmonary edema (crackles bilaterally), dyspnea, cool diaphoretic skin, HR 118/min, and BP 84/56 mmHg. Which type of shock is present, and how should he be positioned?",
+              id: "EMT-03", jpr: "BLS", category: "Cardiology & BLS Resuscitation",
+              stem: "You and your partner respond to an unresponsive 8-month-old infant who is limp, cyanotic, and not breathing. You palpate a brachial pulse of 48 beats/min. What is the immediate required intervention and ratio?",
               options: [
-                "Cardiogenic shock; position in Semi-Fowler (sitting upright) to ease breathing, give high-flow O2, and withhold nitroglycerin due to hypotension",
-                "Anaphylactic shock; lay flat with legs elevated and administer IM epinephrine",
-                "Neurogenic shock; lay supine and assist with sublingual nitroglycerin",
-                "Hypovolemic shock; place in Trendelenburg and give oral fluids"
-              ],
-              answer: 0,
-              rationale: "Pump failure with pulmonary edema and hypotension indicates cardiogenic shock. Unlike most shock patients (supine), cardiogenic shock with pulmonary edema is positioned Semi-Fowler to assist breathing, and nitroglycerin is strictly contraindicated in hypotension."
-            },
-            {
-              id: "EMT-04",
-              jpr: "BLS",
-              category: "BLS Resuscitation",
-              stem: "You and your partner respond to an unresponsive 8-month-old infant who is limp, cyanotic, and not breathing. You palpate a brachial pulse of 48 beats/min. What is the immediate required intervention and compression-to-ventilation ratio?",
-              options: [
-                "Begin full CPR with chest compressions immediately using the 2-thumb encircling hands technique at a 15:2 ratio (2-rescuer pediatric)",
+                "Begin full CPR with chest compressions immediately using the 2-thumb encircling hands technique at a 15:2 ratio",
                 "Provide rescue breathing only at 1 breath every 2–3 seconds because a pulse is present",
                 "Begin full CPR at a 30:2 ratio using the heel of one hand",
                 "Apply an AED first and withhold compressions until a shock is advised"
               ],
               answer: 0,
-              rationale: "In infants and children, a heart rate < 60 bpm with signs of poor perfusion (limp, cyanotic) requires immediate chest compressions. Two-rescuer infant CPR uses the 2-thumb encircling hands technique at a 15:2 ratio."
+              rationale: "In infants/children, a pulse < 60 bpm with poor perfusion requires immediate chest compressions. Two-rescuer infant CPR uses the 2-thumb encircling hands technique at 15:2."
             },
             {
-              id: "EMT-05",
-              jpr: "BLS",
-              category: "BLS Resuscitation",
-              stem: "You pull an unresponsive, pulseless 54-year-old male from a swimming pool deck. He exhibits occasional gasping breaths every 15 seconds, his chest is soaking wet, and he has a nitroglycerin patch on his upper right chest. What is the correct sequence?",
+              id: "EMT-04", jpr: "BLS", category: "Cardiology & BLS Resuscitation",
+              stem: "You pull an unresponsive, pulseless 54-year-old male from a swimming pool deck. He has occasional gasping breaths every 15 seconds, a wet chest, and a nitroglycerin patch on his upper right chest. What is the correct sequence?",
               options: [
                 "Recognize agonal gasps as cardiac arrest, start CPR, remove the patch with a gloved hand, wipe the chest dry, and apply AED pads",
                 "Withhold CPR because he is still taking occasional breaths, and place AED pads directly over the patch",
@@ -2140,13 +2009,59 @@
                 "Deliver a shock while he is still in the puddle to save time"
               ],
               answer: 0,
-              rationale: "Agonal gasps are NOT normal breathing—treat as cardiac arrest and begin CPR immediately. Remove transdermal medication patches with a gloved hand and wipe the chest dry before applying AED pads."
+              rationale: "Agonal gasps are NOT normal breathing—treat as cardiac arrest. Remove transdermal patches with a gloved hand and wipe the chest dry before applying AED pads."
             },
             {
-              id: "EMT-06",
-              jpr: "CRM",
-              category: "Team Approach & CRM",
-              stem: "During a hectic cardiac arrest resuscitation, you notice your partner's BVM mask seal is leaking and the patient's chest is not rising. Using the PACE graded assertiveness model from AAOS Chapter 9, what is the correct escalation order?",
+              id: "EMT-05", jpr: "TRAUMA", category: "Trauma & Shock",
+              stem: "A 29-year-old blunt abdominal trauma patient is anxious and restless with pale, cool, clammy skin, HR 124/min, RR 24/min, and BP 112/86 mmHg. What stage of shock is he in?",
+              options: [
+                "Compensated shock—narrowing pulse pressure (26 mmHg), restlessness, and tachycardia indicate active compensation before systolic BP drops",
+                "Decompensated shock—his systolic blood pressure has already collapsed",
+                "Neurogenic shock—vasodilation is causing warm, flushed skin",
+                "Irreversible shock—normal systolic pressure means no perfusion deficit exists"
+              ],
+              answer: 0,
+              rationale: "In compensated shock, vasoconstriction maintains systolic BP while diastolic rises (narrowing pulse pressure), paired with tachycardia, restlessness, and cool/clammy skin."
+            },
+            {
+              id: "EMT-06", jpr: "TRAUMA", category: "Trauma & Shock",
+              stem: "What is the on-scene time goal (Platinum 10 Minutes) and reassessment interval for an unstable multi-system trauma patient?",
+              options: [
+                "Aim for 10 minutes or less on scene; reassess every 5 minutes",
+                "Aim for 20 minutes on scene; reassess every 15 minutes",
+                "Complete a full head-to-toe secondary exam on scene; reassess every 15 minutes",
+                "Aim for 10 minutes on scene; reassess every 10 minutes"
+              ],
+              answer: 0,
+              rationale: "Critical/unstable trauma patients follow the Platinum 10 Minutes on-scene goal and must be reassessed every 5 minutes (stable patients every 15 minutes)."
+            },
+            {
+              id: "EMT-07", jpr: "MEDICAL", category: "Medical & Shock",
+              stem: "A 68-year-old male with acute myocardial infarction develops pulmonary edema (bilateral crackles), dyspnea, cool diaphoretic skin, HR 118/min, and BP 84/56 mmHg. Which type of shock is present, and how should he be managed?",
+              options: [
+                "Cardiogenic shock; position in Semi-Fowler to ease breathing, give high-flow O2, and withhold nitroglycerin due to hypotension",
+                "Anaphylactic shock; lay flat with legs elevated and administer IM epinephrine",
+                "Neurogenic shock; lay supine and assist with sublingual nitroglycerin",
+                "Hypovolemic shock; place in Trendelenburg and give oral fluids"
+              ],
+              answer: 0,
+              rationale: "Pump failure with pulmonary edema and hypotension indicates cardiogenic shock. Position Semi-Fowler to assist breathing and withhold nitroglycerin in hypotension."
+            },
+            {
+              id: "EMT-08", jpr: "MEDICAL", category: "Medical & Shock",
+              stem: "You are called for a 51-year-old male who is suddenly confused, agitated, diaphoretic, and shouting incoherently, with no psychiatric history. What is your top clinical priority before assuming a psychiatric crisis?",
+              options: [
+                "Rule out reversible organic/medical mimics—especially hypoglycemia (check blood glucose), hypoxia, head trauma, or stroke—while maintaining scene safety",
+                "Immediately place him in prone four-point restraints on the stretcher",
+                "Transport him directly to a psychiatric facility without checking vitals or blood glucose",
+                "Argue with his hallucinations to reorient him to reality"
+              ],
+              answer: 0,
+              rationale: "Always rule out organic (medical) causes of acute behavioral change—hypoglycemia, hypoxia, stroke, head injury—before assuming a functional psychiatric disorder. Never restrain prone."
+            },
+            {
+              id: "EMT-09", jpr: "OPS", category: "Operations & Assessment",
+              stem: "During a cardiac arrest resuscitation, you notice your partner's BVM mask seal is leaking and the chest is not rising. Using the PACE graded assertiveness model, what is the correct escalation order?",
               options: [
                 "Probe → Alert → Challenge → Emergency",
                 "Plan → Assess → Confirm → Execute",
@@ -2154,80 +2069,37 @@
                 "Prompt → Advise → Command → Escalate"
               ],
               answer: 0,
-              rationale: "The PACE model provides a structured, respectful escalation ladder for Crew Resource Management: Probe (ask a gentle question), Alert (state the risk), Challenge (propose a direct change), Emergency (take immediate action to prevent harm)."
+              rationale: "PACE (Probe, Alert, Challenge, Emergency) provides a structured, respectful Crew Resource Management escalation ladder to catch safety errors."
             },
             {
-              id: "EMT-07",
-              jpr: "DOC",
-              category: "Communications & Documentation",
-              stem: "Which Patient Care Report (PCR) entry is properly written as OBJECTIVE documentation, and how should a competent adult's refusal of care be documented?",
+              id: "EMT-10", jpr: "OPS", category: "Operations & Assessment",
+              stem: "Which Patient Care Report (PCR) entry is properly written as OBJECTIVE documentation?",
               options: [
-                "\"Patient's speech is slurred with an odor of alcohol on breath; gait unsteady.\" Refusal requires documenting decision-making capacity, specific risks explained (including death), alternatives offered, and signatures",
-                "\"Patient is drunk and acting uncooperative.\" Refusal only requires the patient's signature on the tablet",
-                "\"Patient is faking chest pain to get medication.\" Refusal requires a police officer to force transport",
-                "\"Patient states he feels dizzy.\" Refusal does not need to be documented if no treatment was given"
+                "\"Patient's speech is slurred with an odor of alcohol on breath; gait unsteady; BP 132/84.\"",
+                "\"Patient is drunk and acting uncooperative.\"",
+                "\"Patient is faking chest pain to get medication.\"",
+                "\"Patient states, 'My head feels like it's exploding.'\""
               ],
               answer: 0,
-              rationale: "Objective charting records observable, measurable facts without bias or judgmental labels ('drunk', 'faking'). Informed refusal requires documenting capacity, explicit risks (up to death), alternatives, and patient/witness signatures."
-            },
-            {
-              id: "EMT-08",
-              jpr: "RESP",
-              category: "Respiratory Emergencies",
-              stem: "A 62-year-old female with a history of chronic bronchitis (COPD) is in severe respiratory distress, tripodding, with SpO2 of 84%, diffuse wheezing, and cyanotic lips. What is the underlying V/Q problem and proper oxygen approach?",
-              options: [
-                "Ventilation (V) mismatch from narrowed/obstructed airways; administer oxygen immediately to relieve hypoxia without withholding O2 over hypoxic-drive myths",
-                "Perfusion (Q) mismatch only; withhold oxygen to avoid stopping her hypoxic drive",
-                "Complete airway obstruction; perform abdominal thrusts immediately",
-                "Normal COPD baseline; transport without oxygen or reassessment"
-              ],
-              answer: 0,
-              rationale: "Airway obstruction/bronchospasm impairs Ventilation (V) reaching the alveoli. Never withhold oxygen from a severely hypoxic COPD patient—titrate/deliver oxygen to correct life-threatening hypoxia."
-            },
-            {
-              id: "EMT-09",
-              jpr: "GYN",
-              category: "Gynecologic Emergencies",
-              stem: "A 26-year-old female complains of sudden, severe unilateral lower-quadrant abdominal pain that began 30 minutes ago. Her last menstrual period was 7 weeks ago. She is pale, diaphoretic, HR 128/min, BP 84/52 mmHg, with minimal external vaginal bleeding. What life threat must you suspect?",
-              options: [
-                "Ruptured ectopic pregnancy causing severe internal hemorrhagic shock—initiate high-flow O2, keep warm/supine, and rapid transport",
-                "Uncomplicated pelvic inflammatory disease (PID)—allow her to walk to the ambulance",
-                "Normal menstrual cramping—pack the vagina with sterile gauze",
-                "Bacterial vaginosis—advise her to follow up with her primary doctor tomorrow"
-              ],
-              answer: 0,
-              rationale: "Sudden unilateral lower abdominal pain + missed period + signs of shock (even with little or no external bleeding) is the classic presentation of a ruptured ectopic pregnancy causing massive internal hemorrhage. Never pack the vagina."
-            },
-            {
-              id: "EMT-10",
-              jpr: "BEHAV",
-              category: "Behavioral Health Emergencies",
-              stem: "You are called for a 51-year-old male who is suddenly confused, agitated, diaphoretic, and shouting incoherently. His family says he has no psychiatric history. What is your top clinical priority before assuming a psychiatric (functional) crisis?",
-              options: [
-                "Rule out reversible organic/medical mimics—especially hypoglycemia (check blood glucose), hypoxia, head trauma, or stroke—while maintaining scene safety",
-                "Immediately place him in prone four-point restraints on the stretcher",
-                "Transport him directly to a psychiatric facility without checking vital signs or blood glucose",
-                "Argue with his hallucinations to reorient him to reality"
-              ],
-              answer: 0,
-              rationale: "Always rule out organic (medical) causes of acute behavioral change—hypoglycemia, hypoxia, stroke, head injury, sepsis—before assuming a functional psychiatric disorder. Never restrain a patient prone (positional asphyxia risk)."
+              rationale: "Objective charting records observable, measurable facts without bias or judgmental labels ('drunk', 'faking'). Patient quotes are subjective findings."
             }
           ]
         }
       ];
 
       /* ======================================================================
-         STORAGE KEYS & APPLICATION STATE
+         3. STORAGE KEYS & APPLICATION STATE
          ====================================================================== */
-      const KEY_BANKS = "cbt_dark_red_banks_v1";
-      const KEY_HISTORY = "cbt_dark_red_history_v1";
-      const KEY_WEBHOOK = "cbt_dark_red_webhook_v1";
+      const KEY_LOCAL_BANKS = "cbt_v2_local_banks";
+      const KEY_HISTORY = "cbt_v2_history";
+      const KEY_WEBHOOK = "cbt_v2_webhook";
 
       const state = {
         banks: [],
+        externalStatus: [],       // [{ file, label, status, count }]
         selectedBankId: "tcfp-ff2",
-        mode: "exam",            // "exam" | "study"
-        questionCount: "all",    // "10" | "15" | "25" | "all"
+        mode: "exam",             // "exam" | "study"
+        questionCount: "all",     // "10" | "15" | "25" | "all"
         selectedJprs: new Set(),
         shuffleQ: true,
         shuffleOpts: true,
@@ -2236,14 +2108,14 @@
 
         // Active session
         activeBank: null,
-        questions: [],           // Prepared questions with shuffledOptions & correctIdx
+        questions: [],
         currentIdx: 0,
-        answers: {},             // { qIdx: optIdx }
-        confidence: {},          // { qIdx: "locked" | "fifty" | "guess" }
-        flagged: {},             // { qIdx: true }
-        struck: {},              // { qIdx: { optIdx: true } }
-        revealed: {},            // { qIdx: true } (for Stem-First mode)
-        checked: {},             // { qIdx: true } (for Study mode)
+        answers: {},
+        confidence: {},
+        flagged: {},
+        struck: {},
+        revealed: {},
+        checked: {},
         timerId: null,
         timeRemainingSec: 0,
         timeElapsedSec: 0,
@@ -2255,15 +2127,16 @@
       };
 
       /* ======================================================================
-         DOM REFERENCES
+         4. DOM REFERENCES
          ====================================================================== */
       const $ = (id) => document.getElementById(id);
 
       const el = {
         brandBadge: $("brandBadge"),
         brandTitle: $("brandTitle"),
+        brandVersion: $("brandVersion"),
         brandSubtitle: $("brandSubtitle"),
-        instructorTagline: $("instructorTagline"),
+        brandTagline: $("brandTagline"),
         appFooter: $("appFooter"),
         btnOpenInstructor: $("btnOpenInstructor"),
         btnExitHome: $("btnExitHome"),
@@ -2289,6 +2162,7 @@
         runBankBadge: $("runBankBadge"),
         runQCounter: $("runQCounter"),
         runJprBadge: $("runJprBadge"),
+        progressFill: $("progressFill"),
         btnFlag: $("btnFlag"),
         btnNavToggle: $("btnNavToggle"),
         timerBox: $("timerBox"),
@@ -2330,7 +2204,10 @@
 
         modalInstructor: $("modalInstructor"),
         btnCloseInstructor: $("btnCloseInstructor"),
-        btnDownloadTemplate: $("btnDownloadTemplate"),
+        btnRetryFetch: $("btnRetryFetch"),
+        externalStatusBody: $("externalStatusBody"),
+        selectExportBank: $("selectExportBank"),
+        btnExportBankJson: $("btnExportBankJson"),
         inputJsonFile: $("inputJsonFile"),
         btnResetDefaults: $("btnResetDefaults"),
         txtImportJson: $("txtImportJson"),
@@ -2343,23 +2220,20 @@
       };
 
       /* ======================================================================
-         UTILITIES
+         5. UTILITIES & BANK NORMALIZATION
          ====================================================================== */
       function applyBranding() {
-        document.title = BRAND_CONFIG.siteTitle;
-        el.brandTitle.textContent = BRAND_CONFIG.siteTitle;
-        el.brandSubtitle.textContent = BRAND_CONFIG.siteSubtitle;
-        el.instructorTagline.textContent = BRAND_CONFIG.instructorTagline;
+        document.title = BRAND_CONFIG.title;
+        el.brandTitle.textContent = BRAND_CONFIG.title;
+        el.brandVersion.textContent = BRAND_CONFIG.version;
+        el.brandSubtitle.textContent = BRAND_CONFIG.subtitle;
+        el.brandTagline.textContent = BRAND_CONFIG.tagline;
+        el.brandBadge.textContent = BRAND_CONFIG.badgeText || "CBT";
         el.appFooter.textContent = BRAND_CONFIG.footerNote;
-        if (BRAND_CONFIG.logoUrl) {
-          el.brandBadge.innerHTML = `<img src="${escapeHtml(BRAND_CONFIG.logoUrl)}" alt="Logo" />`;
-        } else {
-          el.brandBadge.textContent = BRAND_CONFIG.badgeText || "CBT";
-        }
       }
 
       function escapeHtml(str) {
-        return String(str)
+        return String(str == null ? "" : str)
           .replace(/&/g, "&amp;")
           .replace(/</g, "&lt;")
           .replace(/>/g, "&gt;")
@@ -2370,7 +2244,7 @@
         el.toast.textContent = msg;
         el.toast.classList.remove("hidden");
         clearTimeout(showToast._t);
-        showToast._t = setTimeout(() => el.toast.classList.add("hidden"), 2600);
+        showToast._t = setTimeout(() => el.toast.classList.add("hidden"), 2800);
       }
 
       function formatTime(sec) {
@@ -2405,22 +2279,120 @@
         document.body.removeChild(ta);
       }
 
-      function loadBanks() {
-        try {
-          const raw = localStorage.getItem(KEY_BANKS);
-          if (raw) {
-            const parsed = JSON.parse(raw);
-            if (Array.isArray(parsed) && parsed.length > 0) {
-              state.banks = parsed;
-              return;
-            }
-          }
-        } catch (e) {}
-        state.banks = JSON.parse(JSON.stringify(DEFAULT_BANKS));
+      function normalizeBank(raw, fallbackLabel, sourceTag) {
+        if (!raw || !Array.isArray(raw.questions) || raw.questions.length === 0) return null;
+        return {
+          id: raw.id || ("bank-" + Math.random().toString(36).slice(2, 8)),
+          name: raw.name || raw.title || fallbackLabel || "Practice Bank",
+          standard: raw.standard || "Custom Certification Bank",
+          description: raw.description || "",
+          passThreshold: typeof raw.passThreshold === "number" ? raw.passThreshold : BRAND_CONFIG.defaultPassThreshold,
+          timeLimitMinutes: typeof raw.timeLimitMinutes === "number" ? raw.timeLimitMinutes : Math.max(10, Math.ceil(raw.questions.length * 1.2)),
+          source: sourceTag || raw.source || "External JSON",
+          questions: raw.questions.map((q, idx) => ({
+            id: q.id || ("Q-" + (idx + 1)),
+            jpr: q.jpr || "GEN",
+            category: q.category || "General",
+            stem: q.stem || "",
+            options: Array.isArray(q.options) ? q.options : [],
+            answer: typeof q.answer === "number" ? q.answer : (typeof q.correct === "number" ? q.correct : 0),
+            rationale: q.rationale || ""
+          }))
+        };
       }
 
-      function saveBanks() {
-        try { localStorage.setItem(KEY_BANKS, JSON.stringify(state.banks)); } catch (e) {}
+      function mergeBankIntoState(bankObj) {
+        if (!bankObj) return;
+        const idx = state.banks.findIndex(b => b.id === bankObj.id);
+        if (idx >= 0) state.banks[idx] = bankObj;
+        else state.banks.push(bankObj);
+      }
+
+      function loadLocalPreviewBanks() {
+        try {
+          const raw = localStorage.getItem(KEY_LOCAL_BANKS);
+          if (!raw) return [];
+          const parsed = JSON.parse(raw);
+          return Array.isArray(parsed) ? parsed : [];
+        } catch (e) { return []; }
+      }
+
+      function saveLocalPreviewBank(bankObj) {
+        const list = loadLocalPreviewBanks();
+        const idx = list.findIndex(b => b.id === bankObj.id);
+        if (idx >= 0) list[idx] = bankObj;
+        else list.push(bankObj);
+        try { localStorage.setItem(KEY_LOCAL_BANKS, JSON.stringify(list)); } catch (e) {}
+      }
+
+      /* ======================================================================
+         6. EXTERNAL JSON BANK LOADER (ZERO-FAILURE FALLBACK)
+         ====================================================================== */
+      async function loadAllBanks() {
+        // 1. Always seed with Built-In fallback banks first
+        state.banks = JSON.parse(JSON.stringify(DEFAULT_BANKS));
+        state.externalStatus = [];
+
+        const isLocalFile = window.location.protocol === "file:";
+        const manifest = Array.isArray(BRAND_CONFIG.EXTERNAL_BANKS) ? BRAND_CONFIG.EXTERNAL_BANKS : [];
+
+        // 2. Attempt to fetch each enabled external .json file
+        for (const entry of manifest) {
+          if (!entry.enabled) {
+            state.externalStatus.push({ file: entry.file, label: entry.label, status: "Disabled", count: "—" });
+            continue;
+          }
+
+          if (isLocalFile) {
+            state.externalStatus.push({ file: entry.file, label: entry.label, status: "Offline / Local File", count: "—" });
+            continue;
+          }
+
+          try {
+            const resp = await fetch(entry.file, { cache: "no-store" });
+            if (!resp.ok) {
+              state.externalStatus.push({ file: entry.file, label: entry.label, status: "Not Found / Fallback", count: "—" });
+              continue;
+            }
+            const data = await resp.json();
+            const incoming = Array.isArray(data) ? data : [data];
+            let loadedQCount = 0;
+
+            incoming.forEach(item => {
+              const norm = normalizeBank(item, entry.label, "External JSON");
+              if (norm) {
+                mergeBankIntoState(norm);
+                loadedQCount += norm.questions.length;
+              }
+            });
+
+            if (loadedQCount > 0) {
+              state.externalStatus.push({ file: entry.file, label: entry.label, status: "Loaded", count: loadedQCount });
+            } else {
+              state.externalStatus.push({ file: entry.file, label: entry.label, status: "Invalid Format / Fallback", count: "—" });
+            }
+          } catch (err) {
+            state.externalStatus.push({ file: entry.file, label: entry.label, status: "Not Found / Fallback", count: "—" });
+          }
+        }
+
+        // 3. Merge any local browser preview banks
+        const localBanks = loadLocalPreviewBanks();
+        localBanks.forEach(lb => {
+          const norm = normalizeBank(lb, lb.name || lb.title, "Local Preview");
+          if (norm) mergeBankIntoState(norm);
+        });
+
+        // Keep selectedBankId valid
+        if (!state.banks.some(b => b.id === state.selectedBankId)) {
+          state.selectedBankId = state.banks[0].id;
+        }
+
+        syncJprs();
+        renderBanks();
+        renderJprChips();
+        updateLobbySummary();
+        renderInstructorModalData();
       }
 
       function loadHistory() {
@@ -2463,7 +2435,7 @@
       }
 
       /* ======================================================================
-         LOBBY RENDERING
+         7. LOBBY RENDERING
          ====================================================================== */
       function syncJprs() {
         const bank = getCurrentBank();
@@ -2475,16 +2447,19 @@
         state.banks.forEach(bank => {
           const card = document.createElement("div");
           card.className = "bank-card" + (bank.id === state.selectedBankId ? " selected" : "");
+          const srcClass = bank.source === "External JSON" ? "badge-green" : bank.source === "Local Preview" ? "badge-blue" : "badge-neutral";
           card.innerHTML = `
             <div>
-              <div class="bank-title">${escapeHtml(bank.title)}</div>
-              <div class="bank-std">${escapeHtml(bank.standard || "Custom Certification Bank")}</div>
+              <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:8px;">
+                <div class="bank-title">${escapeHtml(bank.name)}</div>
+                <span class="badge ${srcClass}" style="font-size:10px;padding:2px 7px;">${escapeHtml(bank.source || "Built-In")}</span>
+              </div>
+              <div class="bank-std">${escapeHtml(bank.standard || "")}</div>
               <div class="bank-desc">${escapeHtml(bank.description || "")}</div>
             </div>
             <div class="bank-meta">
               <span><strong>${bank.questions.length}</strong> Questions</span>
-              <span>&bull;</span>
-              <span>Benchmark: <strong>${BRAND_CONFIG.passThreshold}%</strong></span>
+              <span>Pass: <strong>${bank.passThreshold || 70}%</strong></span>
             </div>
           `;
           card.addEventListener("click", () => {
@@ -2537,7 +2512,7 @@
         const mins = Math.max(1, Math.ceil(count * 1.2));
         el.lobbySummary.textContent = count > 0
           ? `Matching Questions: ${pool.length} • Session Size: ${count} Qs (~${mins} min timer)`
-          : "Select at least one JPR / Topic chip to begin.";
+          : "Select at least one JPR / Category chip to begin.";
         el.btnStartExam.disabled = count === 0;
       }
 
@@ -2548,14 +2523,14 @@
           return;
         }
         const rows = hist.map(h => {
-          const pass = h.percent >= BRAND_CONFIG.passThreshold;
+          const pass = h.percent >= (h.threshold || 70);
           const badge = pass
             ? `<span class="badge badge-green">Benchmark Met</span>`
             : `<span class="badge badge-amber">Review</span>`;
           return `
             <tr>
               <td>${escapeHtml(new Date(h.timestamp).toLocaleDateString())} ${escapeHtml(new Date(h.timestamp).toLocaleTimeString([], { hour: "2-digit", minute: "2-digit" }))}</td>
-              <td><strong>${escapeHtml(h.bankTitle)}</strong></td>
+              <td><strong>${escapeHtml(h.bankName)}</strong></td>
               <td>${h.correct} / ${h.total} (${h.percent}%)</td>
               <td>${badge}</td>
             </tr>
@@ -2573,11 +2548,10 @@
       }
 
       /* ======================================================================
-         EXAM RUNNER LOGIC
+         8. EXAM RUNNER LOGIC
          ====================================================================== */
       function prepareQuestion(q) {
-        const ansIdx = typeof q.answer === "number" ? q.answer : (typeof q.correct === "number" ? q.correct : 0);
-        const mapped = q.options.map((text, idx) => ({ text, isCorrect: idx === ansIdx }));
+        const mapped = q.options.map((text, idx) => ({ text, isCorrect: idx === q.answer }));
         const finalOpts = state.shuffleOpts ? shuffleArray(mapped) : mapped;
         return {
           ...q,
@@ -2586,7 +2560,7 @@
         };
       }
 
-      function startSession(overrideQuestions, overrideTitle) {
+      function startSession(overrideQuestions, overrideName) {
         state.studentName = el.inputStudentName.value.trim();
         state.shuffleQ = el.chkShuffleQ.checked;
         state.shuffleOpts = el.chkShuffleOpts.checked;
@@ -2595,7 +2569,7 @@
         const bank = getCurrentBank();
         let pool = overrideQuestions ? overrideQuestions.slice() : getMatchingQuestions();
         if (pool.length === 0) {
-          showToast("Select at least one JPR / Topic first.");
+          showToast("Select at least one JPR / Category first.");
           return;
         }
 
@@ -2604,7 +2578,7 @@
           pool = pool.slice(0, parseInt(state.questionCount, 10));
         }
 
-        state.activeBank = { ...bank, title: overrideTitle || bank.title };
+        state.activeBank = { ...bank, name: overrideName || bank.name };
         state.questions = pool.map(prepareQuestion);
         state.currentIdx = 0;
         state.answers = {};
@@ -2626,12 +2600,12 @@
           updateTimerUI();
           if (state.timeRemainingSec <= 0 && state.mode === "exam") {
             clearInterval(state.timerId);
-            showToast("Time expired — generating your mastery report.");
+            showToast("Time expired — generating your Mastery Report.");
             finalizeSubmission();
           }
         }, 1000);
 
-        el.runBankBadge.textContent = state.activeBank.title;
+        el.runBankBadge.textContent = state.activeBank.name;
         el.navDrawer.classList.add("hidden");
         el.btnPauseTimer.classList.toggle("hidden", state.mode === "exam");
         el.btnPauseTimer.textContent = "Pause";
@@ -2649,9 +2623,11 @@
         const idx = state.currentIdx;
         const q = state.questions[idx];
         const total = state.questions.length;
+        const answeredCount = Object.keys(state.answers).length;
 
         el.runQCounter.textContent = `Question ${idx + 1} of ${total}`;
         el.runJprBadge.textContent = `${q.jpr} • ${q.category}`;
+        el.progressFill.style.width = `${Math.round((answeredCount / total) * 100)}%`;
         el.stemDisplay.textContent = q.stem;
 
         const isFlagged = !!state.flagged[idx];
@@ -2712,14 +2688,12 @@
           el.optionsList.appendChild(row);
         });
 
-        // Confidence buttons
         const curConf = state.confidence[idx];
         el.confBar.querySelectorAll(".conf-btn").forEach(btn => {
           const v = btn.dataset.conf;
           btn.className = "conf-btn" + (curConf === v ? ` active-${v}` : "");
         });
 
-        // Study mode check button & rationale
         const showCheck = state.mode === "study" && !isCovered && !isChecked;
         el.studyCheckRow.classList.toggle("hidden", !showCheck);
 
@@ -2772,7 +2746,7 @@
       }
 
       /* ======================================================================
-         SUBMISSION & MOCK FIDO MASTERY REPORT
+         9. SUBMISSION & MOCK FIDO MASTERY REPORT
          ====================================================================== */
       function promptSubmit() {
         const total = state.questions.length;
@@ -2829,7 +2803,7 @@
         });
 
         const percent = Math.round((correctCount / total) * 1000) / 10;
-        const threshold = BRAND_CONFIG.passThreshold || 70;
+        const threshold = state.activeBank.passThreshold || BRAND_CONFIG.defaultPassThreshold;
         const passed = percent >= threshold;
 
         const jprBreakdown = Object.values(jprMap).map(row => ({
@@ -2839,7 +2813,7 @@
 
         state.lastReport = {
           studentName: state.studentName || "Candidate",
-          bankTitle: state.activeBank.title,
+          bankName: state.activeBank.name,
           mode: state.mode,
           timestamp: new Date().toISOString(),
           correct: correctCount,
@@ -2858,13 +2832,13 @@
 
         saveHistoryEntry({
           timestamp: state.lastReport.timestamp,
-          bankTitle: state.lastReport.bankTitle,
+          bankName: state.lastReport.bankName,
           correct: correctCount,
           total,
-          percent
+          percent,
+          threshold
         });
 
-        // Optional silent Google Sheet webhook POST
         const webhook = getWebhook();
         if (webhook) {
           try {
@@ -2874,7 +2848,7 @@
               headers: { "Content-Type": "application/json" },
               body: JSON.stringify({
                 studentName: state.lastReport.studentName,
-                bankTitle: state.lastReport.bankTitle,
+                bankName: state.lastReport.bankName,
                 timestamp: state.lastReport.timestamp,
                 score: `${correctCount}/${total}`,
                 percent,
@@ -2892,7 +2866,7 @@
 
       function renderResults() {
         const r = state.lastReport;
-        el.reportMeta.textContent = `${r.studentName} • ${r.bankTitle} • ${new Date(r.timestamp).toLocaleString()}`;
+        el.reportMeta.textContent = `${r.studentName} • ${r.bankName} • ${new Date(r.timestamp).toLocaleString()}`;
         el.reportStatusBadge.textContent = r.passed
           ? `>= ${r.threshold}% Passing Benchmark`
           : `Below ${r.threshold}% Benchmark — Review Recommended`;
@@ -2917,10 +2891,9 @@
           </div>
         `;
 
-        // Mock FIDO Table
         el.fidoBody.innerHTML = "";
         r.jprBreakdown.forEach(row => {
-          const color = row.percent >= 75 ? "#15803D" : row.percent >= 65 ? "#B45309" : "#991B1B";
+          const color = row.percent >= 75 ? "#15803d" : row.percent >= 65 ? "#b45309" : "#991b1b";
           const tr = document.createElement("tr");
           tr.innerHTML = `
             <td><strong>${escapeHtml(row.jpr)}</strong></td>
@@ -2936,7 +2909,6 @@
           el.fidoBody.appendChild(tr);
         });
 
-        // Confidence & Coaching Matrix
         el.matrixGrid.innerHTML = `
           <div class="matrix-card priority" data-filter="priority">
             <div class="matrix-num">${r.priorityList.length}</div>
@@ -2981,6 +2953,7 @@
           { key: "all", label: `All (${r.items.length})` },
           { key: "missed", label: `Missed (${r.total - r.correct})` },
           { key: "priority", label: `Priority Review (${r.priorityList.length})` },
+          { key: "verify", label: `Verify Knowledge (${r.verifyList.length})` },
           { key: "flagged", label: `Flagged (${r.items.filter(x => x.isFlagged).length})` }
         ];
 
@@ -3021,12 +2994,12 @@
 
           const statusBadge = item.isCorrect
             ? `<span class="badge badge-green">Correct</span>`
-            : `<span class="badge badge-brick">Missed</span>`;
+            : `<span class="badge badge-crimson">Missed</span>`;
 
           const bucketBadge = item.bucket === "priority"
-            ? `<span class="badge badge-brick">Priority Review</span>`
+            ? `<span class="badge badge-crimson">Priority Review</span>`
             : item.bucket === "verify"
-            ? `<span class="badge badge-amber">Verify Knowledge</span>`
+            ? `<span class="badge badge-blue">Verify Knowledge</span>`
             : "";
 
           const optsHtml = q.shuffledOptions.map((opt, idx) => {
@@ -3036,7 +3009,7 @@
               st += "background:var(--green-bg);border-color:var(--green-border);font-weight:600;";
               tag = " ✓ (Correct)";
             } else if (idx === item.picked && idx !== q.correctIdx) {
-              st += "background:var(--brick-bg);border-color:var(--brick-border);";
+              st += "background:var(--crimson-bg);border-color:var(--crimson-border);";
               tag = " ✗ (Your Choice)";
             }
             return `<div style="${st}"><strong>${letters[idx]}.</strong> ${escapeHtml(opt)}${tag}</div>`;
@@ -3065,9 +3038,44 @@
       }
 
       /* ======================================================================
-         EVENT LISTENERS
+         10. INSTRUCTOR TOOLS RENDERING
          ====================================================================== */
-      // Mode selection
+      function renderInstructorModalData() {
+        // External JSON status table
+        el.externalStatusBody.innerHTML = "";
+        if (state.externalStatus.length === 0) {
+          el.externalStatusBody.innerHTML = `<tr><td colspan="4" style="color:var(--text-muted);">No external banks configured in BRAND_CONFIG.EXTERNAL_BANKS.</td></tr>`;
+        } else {
+          state.externalStatus.forEach(item => {
+            const cls = item.status === "Loaded"
+              ? "badge-green"
+              : item.status === "Offline / Local File"
+              ? "badge-blue"
+              : "badge-amber";
+            const tr = document.createElement("tr");
+            tr.innerHTML = `
+              <td><code>${escapeHtml(item.file)}</code></td>
+              <td>${escapeHtml(item.label)}</td>
+              <td><span class="badge ${cls}">${escapeHtml(item.status)}</span></td>
+              <td>${escapeHtml(item.count)}</td>
+            `;
+            el.externalStatusBody.appendChild(tr);
+          });
+        }
+
+        // Export Bank dropdown
+        el.selectExportBank.innerHTML = "";
+        state.banks.forEach(b => {
+          const opt = document.createElement("option");
+          opt.value = b.id;
+          opt.textContent = `${b.name} (${b.questions.length} Qs — ${b.source || "Built-In"})`;
+          el.selectExportBank.appendChild(opt);
+        });
+      }
+
+      /* ======================================================================
+         11. EVENT LISTENERS
+         ====================================================================== */
       document.querySelectorAll(".mode-card").forEach(card => {
         card.addEventListener("click", () => {
           state.mode = card.dataset.mode;
@@ -3075,7 +3083,6 @@
         });
       });
 
-      // Question count picker
       el.countPicker.querySelectorAll(".pill-btn").forEach(btn => {
         btn.addEventListener("click", () => {
           state.questionCount = btn.dataset.count;
@@ -3084,18 +3091,8 @@
         });
       });
 
-      el.btnAllJprs.addEventListener("click", () => {
-        syncJprs();
-        renderJprChips();
-        updateLobbySummary();
-      });
-
-      el.btnClearJprs.addEventListener("click", () => {
-        state.selectedJprs.clear();
-        renderJprChips();
-        updateLobbySummary();
-      });
-
+      el.btnAllJprs.addEventListener("click", () => { syncJprs(); renderJprChips(); updateLobbySummary(); });
+      el.btnClearJprs.addEventListener("click", () => { state.selectedJprs.clear(); renderJprChips(); updateLobbySummary(); });
       el.btnStartExam.addEventListener("click", () => startSession());
 
       el.btnClearHistory.addEventListener("click", () => {
@@ -3109,7 +3106,6 @@
         showView("lobby");
       });
 
-      // Runner events
       el.btnFlag.addEventListener("click", () => {
         state.flagged[state.currentIdx] = !state.flagged[state.currentIdx];
         renderQuestion();
@@ -3143,20 +3139,14 @@
         renderQuestion();
       });
 
-      el.btnPrevQ.addEventListener("click", () => {
-        if (state.currentIdx > 0) { state.currentIdx--; renderQuestion(); }
-      });
-
-      el.btnNextQ.addEventListener("click", () => {
-        if (state.currentIdx < state.questions.length - 1) { state.currentIdx++; renderQuestion(); }
-      });
+      el.btnPrevQ.addEventListener("click", () => { if (state.currentIdx > 0) { state.currentIdx--; renderQuestion(); } });
+      el.btnNextQ.addEventListener("click", () => { if (state.currentIdx < state.questions.length - 1) { state.currentIdx++; renderQuestion(); } });
 
       el.btnReviewSubmit.addEventListener("click", promptSubmit);
       el.btnCloseSubmitModal.addEventListener("click", () => el.modalSubmit.classList.add("hidden"));
       el.btnCancelSubmit.addEventListener("click", () => el.modalSubmit.classList.add("hidden"));
       el.btnConfirmSubmit.addEventListener("click", finalizeSubmission);
 
-      // Results actions
       el.btnCopyInstructor.addEventListener("click", () => {
         const r = state.lastReport;
         const missedJprs = r.jprBreakdown.filter(x => x.percent < r.threshold).map(x => `${x.jpr} (${x.category}: ${x.percent}%)`);
@@ -3164,7 +3154,7 @@
           `PRACTICE SIMULATOR — INSTRUCTOR SUMMARY`,
           `Student: ${r.studentName}`,
           `Date: ${new Date(r.timestamp).toLocaleString()}`,
-          `Exam Bank: ${r.bankTitle}`,
+          `Exam Bank: ${r.bankName}`,
           `Score: ${r.correct}/${r.total} (${r.percent}%) — ${r.passed ? "Passing Benchmark Met" : "Below Benchmark"}`,
           `Time Taken: ${formatTime(r.durationSec)}`,
           ``,
@@ -3184,7 +3174,7 @@
       el.btnRetakeMissed.addEventListener("click", () => {
         const missed = state.lastReport.items.filter(x => !x.isCorrect).map(x => x.question);
         if (missed.length === 0) return;
-        startSession(missed, `${state.activeBank.title} (Missed Review)`);
+        startSession(missed, `${state.activeBank.name} (Missed Review)`);
       });
 
       el.btnNewShuffled.addEventListener("click", () => showView("lobby"));
@@ -3193,36 +3183,38 @@
       el.btnOpenInstructor.addEventListener("click", () => {
         el.inputWebhook.value = getWebhook();
         el.importError.classList.add("hidden");
+        renderInstructorModalData();
         el.modalInstructor.classList.remove("hidden");
       });
 
       el.btnCloseInstructor.addEventListener("click", () => el.modalInstructor.classList.add("hidden"));
 
-      el.btnDownloadTemplate.addEventListener("click", () => {
-        const tpl = {
-          id: "custom-bank-01",
-          title: "Custom Practice Bank",
-          standard: "NFPA / NREMT",
-          description: "Short description of this practice set.",
-          questions: [
-            {
-              id: "Q-01",
-              jpr: "5.3.1",
-              category: "Liquid Fire",
-              stem: "Enter your scenario stem here.",
-              options: ["Option A", "Option B", "Option C", "Option D"],
-              answer: 0,
-              rationale: "Explain why Option A is correct and why the other choices fail."
-            }
-          ]
+      el.btnRetryFetch.addEventListener("click", async () => {
+        await loadAllBanks();
+        showToast("External bank check complete.");
+      });
+
+      el.btnExportBankJson.addEventListener("click", () => {
+        const id = el.selectExportBank.value;
+        const bank = state.banks.find(b => b.id === id);
+        if (!bank) return;
+        const cleanExport = {
+          id: bank.id,
+          name: bank.name,
+          standard: bank.standard,
+          description: bank.description,
+          passThreshold: bank.passThreshold || 70,
+          timeLimitMinutes: bank.timeLimitMinutes || 45,
+          questions: bank.questions
         };
-        const blob = new Blob([JSON.stringify(tpl, null, 2)], { type: "application/json" });
+        const blob = new Blob([JSON.stringify(cleanExport, null, 2)], { type: "application/json" });
         const url = URL.createObjectURL(blob);
         const a = document.createElement("a");
         a.href = url;
-        a.download = "cbt-bank-template.json";
+        a.download = `${bank.id}.json`;
         a.click();
         URL.revokeObjectURL(url);
+        showToast(`Exported ${bank.id}.json`);
       });
 
       el.inputJsonFile.addEventListener("change", (e) => {
@@ -3237,37 +3229,28 @@
         el.importError.classList.add("hidden");
         try {
           const parsed = JSON.parse(el.txtImportJson.value);
-          if (!parsed.title || !Array.isArray(parsed.questions) || parsed.questions.length === 0) {
-            throw new Error("JSON must contain 'title' and a non-empty 'questions' array.");
-          }
-          parsed.id = parsed.id || ("custom-" + Date.now());
-          const idx = state.banks.findIndex(b => b.id === parsed.id);
-          if (idx >= 0) state.banks[idx] = parsed;
-          else state.banks.push(parsed);
-
-          saveBanks();
-          state.selectedBankId = parsed.id;
+          const norm = normalizeBank(parsed, "Local Preview Bank", "Local Preview");
+          if (!norm) throw new Error("JSON must contain 'name' (or 'title') and a non-empty 'questions' array.");
+          saveLocalPreviewBank(norm);
+          mergeBankIntoState(norm);
+          state.selectedBankId = norm.id;
           syncJprs();
           renderBanks();
           renderJprChips();
           updateLobbySummary();
+          renderInstructorModalData();
           el.modalInstructor.classList.add("hidden");
-          showToast(`Imported "${parsed.title}" (${parsed.questions.length} Qs).`);
+          showToast(`Loaded "${norm.name}" (${norm.questions.length} Qs) for local preview.`);
         } catch (err) {
           el.importError.textContent = "Invalid JSON: " + err.message;
           el.importError.classList.remove("hidden");
         }
       });
 
-      el.btnResetDefaults.addEventListener("click", () => {
-        try { localStorage.removeItem(KEY_BANKS); } catch (e) {}
-        loadBanks();
-        state.selectedBankId = state.banks[0].id;
-        syncJprs();
-        renderBanks();
-        renderJprChips();
-        updateLobbySummary();
-        showToast("Reset to the 3 default banks (70 questions).");
+      el.btnResetDefaults.addEventListener("click", async () => {
+        try { localStorage.removeItem(KEY_LOCAL_BANKS); } catch (e) {}
+        await loadAllBanks();
+        showToast("Cleared local preview banks.");
       });
 
       el.btnSaveWebhook.addEventListener("click", () => {
@@ -3280,15 +3263,11 @@
       });
 
       /* ======================================================================
-         BOOT
+         12. BOOT
          ====================================================================== */
       applyBranding();
-      loadBanks();
-      syncJprs();
-      renderBanks();
-      renderJprChips();
-      updateLobbySummary();
       renderHistory();
+      loadAllBanks();
     })();
   </script>
 </body>
