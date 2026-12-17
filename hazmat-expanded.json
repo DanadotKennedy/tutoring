@@ -1,7 +1,7 @@
 {
   "id": "hazmat-expanded",
-  "title": "TCFP HazMat Operations — Full 100-Question Bank",
-  "subtitle": "NFPA 1072 Ch. 7 & 9 • 2x TCFP FIDO Weighting (100 Questions)",
+  "title": "TCFP HazMat Operations — 100-Question Bank (Sharpened)",
+  "subtitle": "NFPA 1072 Ch. 7 & 9 • 2x TCFP FIDO Weighting • Anti-Cueing Balanced Options (100 Qs)",
   "passScore": 70,
   "timeLimitMinutes": 60,
   "questions": [
@@ -9,1401 +9,1401 @@
       "id": "hm-01",
       "jpr": "7.2.1",
       "category": "7.2.1 Identify Scope",
-      "stem": "A cargo tank overturns near a highway culvert, releasing a non-miscible flammable liquid with a specific gravity of 0.75 and a vapor density of 3.2. What behavior should operations-level responders expect?",
+      "stem": "A ruptured cargo tank releases a non-miscible flammable liquid (SG 0.75, VD 3.2) near a highway culvert. What behavior should responders expect?",
       "options": [
-        "The liquid will float on top of water while heavy vapors collect in low-lying ditches and storm drains.",
-        "The liquid will float on water while vapors immediately rise above the surrounding terrain.",
-        "The liquid will dissolve uniformly into runoff water while vapors remain neutral in the air.",
-        "The liquid will sink beneath storm-drain water while vapors rise and dissipate rapidly."
+        "Liquid mixes uniformly with water; vapors remain buoyant.",
+        "Liquid floats on water; vapors rise rapidly above terrain.",
+        "Liquid sinks in water; vapors rise and dissipate quickly.",
+        "Liquid floats on water; vapors pool in low areas."
       ],
-      "answer": 0,
-      "rationale": "Specific gravity < 1.0 means the liquid floats on water (and non-miscible means it does not mix). Vapor density > 1.0 means vapors are heavier than air and collect in low-lying areas, culverts, and basements."
+      "answer": 3,
+      "rationale": "Specific gravity < 1.0 (non-miscible) means the liquid floats on water. Vapor density > 1.0 means vapors are heavier than air and collect in ditches, culverts, and basements."
     },
     {
       "id": "hm-02",
       "jpr": "7.2.1",
       "category": "7.2.1 Identify Scope",
-      "stem": "Observing a highway collision through binoculars, you see a small-diameter, cylindrical stainless-steel cargo tank wrapped with heavy, closely spaced external reinforcing rings and top-only unloading fittings. Which tank type and primary hazard are you most likely facing?",
+      "stem": "Through binoculars at a highway crash, you see a narrow-diameter stainless tanker with heavy, closely spaced external rings and top-only unloading valves. Which tank is this?",
       "options": [
-        "MC-331 carrying liquefied petroleum gas under high pressure",
-        "MC-338 carrying refrigerated cryogenic liquids",
-        "MC-312 / DOT-412 carrying corrosive liquids",
-        "MC-306 / DOT-406 carrying gasoline or diesel"
+        "MC-338 vacuum-insulated cryogenic tanker",
+        "MC-307 / DOT-407 low-pressure chemical tanker",
+        "MC-306 / DOT-406 non-pressure liquid tanker",
+        "MC-312 / DOT-412 corrosive tanker"
       ],
-      "answer": 2,
-      "rationale": "A small diameter ('skinny' tank) with heavy external stiffening rings and top-unloading fittings is the visual signature of an MC-312/DOT-412 corrosive tanker designed for dense acids and caustics."
+      "answer": 3,
+      "rationale": "Small diameter ('skinny' tank) with heavy, closely spaced stiffening rings and top-only unloading is the signature of an MC-312/DOT-412 corrosive tanker."
     },
     {
       "id": "hm-03",
       "jpr": "7.2.1",
       "category": "7.2.1 Identify Scope",
-      "stem": "Air monitoring inside an enclosed loading bay reads a flammable vapor concentration of 18% by volume. The SDS lists the chemical's LEL as 2% and UEL as 10%. How should you interpret this reading?",
+      "stem": "Air monitoring inside a closed loading bay reads 18% flammable vapor by volume. The SDS lists LEL at 2% and UEL at 10%. What is the immediate hazard?",
       "options": [
-        "The atmosphere is too lean to ignite and safe for non-sparking entry.",
-        "The chemical has exceeded its autoignition temperature and will combust spontaneously.",
-        "The atmosphere is currently too rich to burn, but introducing fresh air via ventilation will pull it directly into the explosive range.",
-        "The atmosphere is currently within the optimal stoichiometric burning range."
+        "Too lean now; positive-pressure ventilation is completely safe.",
+        "Inside optimal stoichiometric range; ignition is imminent now.",
+        "Above autoignition temperature; water fog triggers detonation.",
+        "Too rich now; ventilating pulls it into explosive range."
       ],
-      "answer": 2,
-      "rationale": "At 18% (above the 10% UEL), the mixture is too rich to ignite. Introducing fresh air dilutes the vapor straight down into the 2%–10% flammable range, creating an immediate explosion hazard."
+      "answer": 3,
+      "rationale": "At 18% (above the 10% UEL), the mixture lacks oxygen to burn. Introducing fresh air dilutes the vapor straight back into the 2%–10% flammable range."
     },
     {
       "id": "hm-04",
       "jpr": "7.2.1",
       "category": "7.2.1 Identify Scope",
-      "stem": "While sizing up a burning propane storage tank, you observe direct flame impingement on the upper vapor space, blistering paint, and a pressure-relief valve whose discharge pitch is steadily rising. These signs warn of an imminent:",
+      "stem": "Flame impinges directly on the upper vapor space of a horizontal propane tank. Paint is blistering and the relief valve's pitch is rising steadily. What failure is imminent?",
       "options": [
-        "Exothermic polymerization reaction",
-        "Boiling Liquid Expanding Vapor Explosion (BLEVE)",
-        "Spontaneous sublimation",
-        "Cryogenic embrittlement fracture"
+        "Thermal vacuum implosion of the inner steel shell",
+        "Boiling liquid expanding vapor explosion (BLEVE)",
+        "Exothermic runaway polymerization container failure",
+        "Cryogenic embrittlement fracture of the end dome"
       ],
       "answer": 1,
-      "rationale": "Flame contact on the unwetted vapor space weakens the steel shell while rising relief-valve pitch signals runaway internal pressure—classic pre-BLEVE indicators requiring immediate withdrawal."
+      "rationale": "Direct flame on the unwetted vapor space weakens the steel while rising relief-valve pitch signals runaway internal pressure—classic pre-BLEVE indicators."
     },
     {
       "id": "hm-05",
       "jpr": "7.2.1",
       "category": "7.2.1 Identify Scope",
-      "stem": "At a rail derailment, you identify an insulated tank car with all valves and fittings enclosed inside a single protective dome housing on top and no bottom unloading outlets. How is this rail car classified?",
+      "stem": "At a rail derailment, an insulated tank car has all valves enclosed inside one protective top dome housing and no bottom unloading outlets. How is it classified?",
       "options": [
-        "Non-pressure (general service) tank car",
         "Pneumatic dry-bulk hopper car",
-        "Intermodal boxcar",
-        "Pressure tank car"
+        "Pressure tank car",
+        "Cryogenic liquid rail tank car",
+        "Non-pressure general-service tank car"
       ],
-      "answer": 3,
-      "rationale": "Pressure rail tank cars conceal all loading/unloading valves inside one protective dome housing on top and generally lack bottom outlets. Non-pressure tank cars have exposed top fittings and commonly have bottom outlets."
+      "answer": 1,
+      "rationale": "Pressure rail tank cars conceal all valves inside one protective top dome housing and lack bottom outlets. Non-pressure cars have exposed top fittings and usually bottom outlets."
     },
     {
       "id": "hm-06",
       "jpr": "7.2.1",
       "category": "7.2.1 Identify Scope",
-      "stem": "Which exposure limit specifically defines an atmospheric concentration that poses an immediate threat to life, would cause irreversible adverse health effects, or would impair a person's ability to escape?",
+      "stem": "Which exposure limit defines the maximum atmospheric concentration from which a person can escape without irreversible health effects or escape-impairing symptoms?",
       "options": [
-        "TLV-STEL (Short-Term Exposure Limit)",
-        "IDLH (Immediately Dangerous to Life or Health)",
         "TLV-TWA (Threshold Limit Value–Time-Weighted Average)",
-        "PEL (Permissible Exposure Limit)"
+        "IDLH (Immediately Dangerous to Life or Health)",
+        "TLV-STEL (Threshold Limit Value–Short-Term Limit)",
+        "OSHA PEL (Permissible Exposure Limit–8-Hour)"
       ],
       "answer": 1,
-      "rationale": "IDLH defines acute, escape-impairing, or lethal atmospheres requiring SCBA. PEL and TLV-TWA reflect 8-hour workday averages, and TLV-STEL covers 15-minute short-term exposures."
+      "rationale": "IDLH defines acute, escape-impairing or lethal atmospheres requiring SCBA. PEL and TLV-TWA are 8-hour workday averages; TLV-STEL covers 15-minute exposures."
     },
     {
       "id": "hm-07",
       "jpr": "7.2.1",
       "category": "7.2.1 Identify Scope",
-      "stem": "A highway tanker involved in a rollover has an elliptical (oval) cross-section, rollover protection rails on top, and bottom-loading valves. Which cargo tank is this?",
+      "stem": "A rolled-over highway tanker has an elliptical (oval) cross-section, top rollover protection rails, and bottom-loading valves. Which cargo tank is this?",
       "options": [
-        "MC-338 cryogenic liquid tanker",
+        "MC-331 high-pressure liquefied gas tanker",
         "MC-307 / DOT-407 low-pressure chemical tanker",
-        "MC-306 / DOT-406 non-pressure liquid tanker",
-        "MC-331 high-pressure gas tanker"
+        "MC-312 / DOT-412 corrosive liquid tanker",
+        "MC-306 / DOT-406 liquid tanker"
       ],
-      "answer": 2,
-      "rationale": "The oval/elliptical cross-section with top rollover protection and bottom valves is the hallmark of an MC-306 / DOT-406 tanker commonly used for gasoline, diesel, and ethanol."
+      "answer": 3,
+      "rationale": "The oval/elliptical cross-section with top rollover rails and bottom valves identifies an MC-306/DOT-406 tanker carrying gasoline, diesel, or ethanol."
     },
     {
       "id": "hm-08",
       "jpr": "7.2.1",
       "category": "7.2.1 Identify Scope",
-      "stem": "A liquid leaking from a damaged 55-gallon closed-head drum tests at a pH of 13.5 on pH paper. How should operations-level responders classify this material?",
+      "stem": "Liquid leaking from a breached 55-gallon closed-head drum turns pH paper dark blue, reading 13.5. How should operations-level responders classify this material?",
       "options": [
-        "Neutral solution",
-        "Mild organic peroxide",
-        "Strong acid",
-        "Strong base (caustic/alkali)"
+        "Strong base (caustic/alkali)",
+        "Neutral non-corrosive hydrocarbon",
+        "Concentrated organic peroxide",
+        "Strong mineral acid (corrosive)"
       ],
-      "answer": 3,
-      "rationale": "The pH scale runs 0–14 with 7 neutral. Values below 7 are acidic (0–2 strong acid) and values above 7 are basic/caustic (12–14 strong base). Both extremes are corrosive."
+      "answer": 0,
+      "rationale": "The pH scale runs 0–14 (7 neutral). Readings of 12–14 indicate a strong base/caustic; 0–2 indicate a strong acid. Both extremes cause severe chemical burns."
     },
     {
       "id": "hm-09",
       "jpr": "7.2.1",
       "category": "7.2.1 Identify Scope",
-      "stem": "In the General Hazardous Materials Behavior Model (GEBMO), what is the correct sequence of events when a stressed container fails?",
+      "stem": "In the General Hazardous Materials Behavior Model (GEBMO), what is the correct chronological sequence when a stressed container fails?",
       "options": [
-        "Stress → Breach → Release → Dispersion → Exposure → Harm",
-        "Exposure → Stress → Release → Breach → Dispersion → Harm",
-        "Release → Stress → Breach → Harm → Dispersion → Exposure",
-        "Breach → Dispersion → Stress → Release → Exposure → Harm"
+        "Breach, Stress, Release, Exposure, Dispersion, Harm",
+        "Stress, Breach, Dispersion, Release, Exposure, Harm",
+        "Stress, Release, Breach, Dispersion, Harm, Exposure",
+        "Stress, Breach, Release, Dispersion, Exposure, Harm"
       ],
-      "answer": 0,
-      "rationale": "GEBMO tracks container failure in order: Stress (thermal/mechanical/chemical) causes a Breach, leading to Release, Dispersion into the environment, Exposure of people/property, and resulting Harm."
+      "answer": 3,
+      "rationale": "GEBMO sequence: Stress → Breach → Release → Dispersion → Exposure → Harm."
     },
     {
       "id": "hm-10",
       "jpr": "7.2.1",
       "category": "7.2.1 Identify Scope",
-      "stem": "A liquid has a flash point of 65°F (18°C) and an ambient outside temperature of 82°F (28°C). What does this tell responders during size-up?",
+      "stem": "A spilled liquid has a flash point of 65°F (18°C) while ambient outdoor temperature is 82°F (28°C). What does this indicate during scene size-up?",
       "options": [
-        "The liquid is currently producing sufficient flammable vapors to ignite if an ignition source is introduced.",
-        "The liquid cannot ignite until heated above 212°F.",
-        "The liquid is classified as a non-flammable Class 2.2 compressed gas.",
-        "The liquid will automatically self-ignite without any spark or flame."
+        "The liquid will autoignite without any external spark.",
+        "Ignitable vapors are actively forming right now.",
+        "The liquid is too cool to generate flammable vapors.",
+        "Vapor release remains minimal until boiling point is met."
       ],
-      "answer": 0,
-      "rationale": "Flash point is the lowest temperature at which a liquid produces enough vapor to ignite momentarily when exposed to an ignition source. Because ambient temp (82°F) exceeds flash point (65°F), ignitable vapors are actively present."
+      "answer": 1,
+      "rationale": "Flash point is the lowest temperature at which a liquid produces enough vapor to ignite momentarily if an ignition source is present. Ambient (82°F) > flash point (65°F) means ignitable vapors are present now."
     },
     {
       "id": "hm-11",
       "jpr": "7.2.1",
       "category": "7.2.1 Identify Scope",
-      "stem": "You spot a heavily insulated cargo tank with rounded ends, no external stiffening rings, and a large box-like control cabinet mounted at the rear with visible frost on the exterior piping. What type of tank is this?",
+      "stem": "A heavily insulated highway tanker has rounded ends, no external stiffening rings, and a square rear control cabinet showing frost on the piping. Which tank is this?",
       "options": [
-        "Dry-bulk pneumatic hopper trailer",
-        "MC-306 flammable liquid cargo tank",
-        "MC-338 cryogenic liquid cargo tank",
-        "MC-312 corrosive liquid cargo tank"
+        "MC-331 high-pressure liquefied gas tanker",
+        "MC-312 rubber-lined corrosive cargo tanker",
+        "MC-307 low-pressure insulated chemical tanker",
+        "MC-338 cryogenic liquid tanker"
       ],
-      "answer": 2,
-      "rationale": "An MC-338 ('thermos bottle' design) transports refrigerated cryogenic liquids (e.g., liquid nitrogen, LNG, LOX) and features thick insulation plus a rear piping/valve cabinet where frost frequently forms."
+      "answer": 3,
+      "rationale": "An MC-338 ('thermos bottle' design) carries refrigerated cryogenic liquids (liquid nitrogen, LOX, LNG) and features thick insulation plus a rear control cabinet where frost forms."
     },
     {
       "id": "hm-12",
       "jpr": "7.2.1",
       "category": "7.2.1 Identify Scope",
-      "stem": "Which type of radiation consists of heavy, positively charged particles that travel only a few inches in air and can be stopped by a sheet of paper or intact skin, yet pose a severe internal hazard if inhaled or ingested?",
+      "stem": "Which type of ionizing radiation travels only inches in air and is stopped by intact skin or paper, yet causes severe internal harm if inhaled or ingested?",
       "options": [
-        "Alpha particles",
         "Neutron radiation",
         "Beta particles",
-        "Gamma rays"
+        "Alpha particles",
+        "Gamma radiation"
       ],
-      "answer": 0,
-      "rationale": "Alpha particles have very low penetrating power (stopped by paper or outer dead skin) but cause extreme biological damage if taken internally via inhalation, ingestion, or open wounds."
+      "answer": 2,
+      "rationale": "Alpha particles have very low external penetration (stopped by paper or outer skin) but are devastating if taken internally via inhalation, ingestion, or open wounds."
     },
     {
       "id": "hm-13",
       "jpr": "7.2.1",
       "category": "7.2.1 Identify Scope",
-      "stem": "Which dispersion pattern is most typical of a sudden, massive release of liquefied gas under pressure (such as a BLEVE) that expands rapidly outward in all directions before drifting downwind?",
+      "stem": "Which dispersion pattern is most characteristic of a sudden, catastrophic pressurized gas release (such as a BLEVE) expanding rapidly in three dimensions?",
       "options": [
-        "Irregular ground soak",
-        "Stream",
-        "Pool",
-        "Hemispheric (cloud/hemisphere)"
+        "Surface stream",
+        "Hemispheric (cloud)",
+        "Downwind plume",
+        "Irregular pool"
       ],
-      "answer": 3,
-      "rationale": "A hemispheric (cloud) dispersion pattern forms a dome-shaped cloud expanding rapidly in three dimensions from a catastrophic pressurized release, whereas pools/streams describe liquid flow."
+      "answer": 1,
+      "rationale": "A hemispheric (cloud) pattern expands rapidly upward and outward from a violent pressurized release; a plume drifts downwind from a continuous point source, while pools/streams describe liquids."
     },
     {
       "id": "hm-14",
-      "jpr": "7.3.1",
-      "category": "7.3.1 Identify Tactics",
-      "stem": "You look up a leaking chemical's 4-digit UN number in the ERG Yellow Pages and find it highlighted in green. When you turn to the Green Pages, how are the Initial Isolation Zone and Protective Action Zone shaped?",
+      "jpr": "7.2.1",
+      "category": "7.2.1 Identify Scope",
+      "stem": "A damaged cargo tank has a circular cross-section, external stiffening rings along the barrel, a single top manway, and a horseshoe-shaped rear profile. Which tank is this?",
       "options": [
-        "Initial Isolation Zone is a downwind triangle; Protective Action Zone is a 360-degree circle.",
-        "Initial Isolation Zone is a circle surrounding the spill in all directions; Protective Action Zone is a downwind square/rectangle.",
-        "Initial Isolation Zone applies only at night; Protective Action Zone applies only during daytime inversions.",
-        "Both zones are concentric circles measured strictly upwind from the release point."
+        "MC-306 / DOT-406 flammable liquid tanker",
+        "MC-307 / DOT-407 chemical tanker",
+        "MC-312 / DOT-412 corrosive liquid tanker",
+        "MC-331 high-pressure liquefied gas tanker"
       ],
       "answer": 1,
-      "rationale": "Green-highlighted materials are Toxic Inhalation Hazards (TIH) or water-reactive TIH producers. Everyone inside the circular Initial Isolation Zone evacuates immediately; protective actions apply across the downwind square/rectangle."
+      "rationale": "MC-307 / DOT-407 low-pressure chemical tankers have a round cross-section, external stiffening rings (or smooth insulated jacket), and a distinctive horseshoe rear end."
     },
     {
       "id": "hm-15",
-      "jpr": "7.3.1",
-      "category": "7.3.1 Identify Tactics",
-      "stem": "A fast-moving, short-duration toxic vapor cloud is drifting toward a 60-bed skilled nursing facility located 400 yards downwind. What is the most appropriate public protective action?",
+      "jpr": "7.2.1",
+      "category": "7.2.1 Identify Scope",
+      "stem": "An intermodal (ISO) tank inside a rectangular steel cage has no bottom outlets and top fittings inside a protective housing. What is its DOT/IMO designation?",
       "options": [
-        "Immediately evacuate all non-ambulatory residents onto open-air buses.",
-        "Issue a general evacuation order and ask residents to walk crosswind.",
-        "Deploy fog streams inside the facility hallways to absorb incoming vapors.",
-        "Direct the facility to shelter-in-place, shut down HVAC systems, close windows/doors, and move residents to interior rooms."
+        "IMO Type 2 / IM-102 low-pressure tank",
+        "DOT-111 general-service rail tank car",
+        "IMO Type 5 / DOT Spec 51",
+        "IMO Type 1 / IM-101 non-pressure tank"
       ],
-      "answer": 3,
-      "rationale": "Shelter-in-place is the preferred textbook tactic when a plume is short-duration/fast-moving or when vulnerable populations (hospitals, nursing homes) cannot be safely evacuated before the plume arrives."
+      "answer": 2,
+      "rationale": "IMO Type 5 (DOT Spec 51) intermodal tanks transport high-pressure liquefied gases (100–500 psi) inside a protective steel frame cage without bottom outlets."
     },
     {
       "id": "hm-16",
-      "jpr": "7.3.1",
-      "category": "7.3.1 Identify Tactics",
-      "stem": "Your operations-level engine company arrives first at a rail yard where green-yellow gas is actively escaping from a cracked valve on a chlorine tank car. No HazMat Technicians are on scene yet. Which response mode is appropriate for your crew?",
+      "jpr": "7.2.1",
+      "category": "7.2.1 Identify Scope",
+      "stem": "In the TRACEM-P mnemonic for hazardous materials harm mechanisms, what type of hazard does the letter 'E' represent?",
       "options": [
-        "Offensive vapor neutralization (apply Class A foam directly into the tank valve)",
-        "Offensive (don structural turnout gear and SCBA to tighten the valve packing nut)",
-        "Non-intervention (isolate, deny entry, notify HazMat Techs, and initiate downwind protective actions)",
-        "Defensive absorption (place clay absorbent pads beneath the vapor cloud)"
+        "Etiological (biological agents)",
+        "Electrical (energized conductors)",
+        "Explosive (overpressure shrapnel)",
+        "Environmental (watershed runoff)"
       ],
-      "answer": 2,
-      "rationale": "Operations-level responders do not perform offensive leak control (plugging/patching/valve tightening), and chlorine gas cannot be diked or absorbed. Non-intervention with isolation and public protection is required until Techs arrive."
+      "answer": 0,
+      "rationale": "TRACEM-P: Thermal, Radiological, Asphyxiation, Chemical, Etiological (biological), Mechanical, and Psychological."
     },
     {
       "id": "hm-17",
-      "jpr": "7.3.1",
-      "category": "7.3.1 Identify Tactics",
-      "stem": "When establishing control zones at a hazardous materials incident, where must the decontamination corridor be positioned?",
+      "jpr": "7.2.1",
+      "category": "7.2.1 Identify Scope",
+      "stem": "A spilled liquid has high vapor pressure and a boiling point of 95°F (35°C) on a 90°F afternoon. How will this affect the scene?",
       "options": [
-        "Inside the Cold Zone immediately next to the Incident Command Post",
-        "Downwind of the Hot Zone to allow natural vapor dispersion during washing",
-        "Deep inside the Hot Zone beside the leaking container",
-        "Inside the Warm Zone (Contamination Reduction Zone), upwind and uphill of the Hot Zone"
+        "Immediate solidification upon contacting warm pavement",
+        "Rapid evaporation creating a large vapor cloud",
+        "Minimal vapor generation until direct flame impingement",
+        "Slow evaporation with negligible airborne vapor hazard"
       ],
-      "answer": 3,
-      "rationale": "The Warm Zone (Contamination Reduction Zone) buffers the Hot and Cold Zones and houses the decon corridor, positioned upwind and uphill whenever terrain allows."
+      "answer": 1,
+      "rationale": "High vapor pressure and a low boiling point mean the liquid volatilizes rapidly at ambient temperature, producing large vapor volumes quickly."
     },
     {
       "id": "hm-18",
-      "jpr": "7.3.1",
-      "category": "7.3.1 Identify Tactics",
-      "stem": "A delivery driver stumbles out of a warehouse covered in liquid sodium hydroxide, screaming that his eyes and skin are burning. A formal technical decon corridor is not yet built. What is your immediate tactical priority?",
+      "jpr": "7.2.1",
+      "category": "7.2.1 Identify Scope",
+      "stem": "Radiant heat breaks down the chemical inhibitor inside a rail car of styrene monomer, causing molecules to violently chain together and overpressurize the tank. This is:",
       "options": [
-        "Neutralize the base on his skin using a weak vinegar solution before applying water.",
-        "Wait 10 minutes until a three-pool technical decon corridor is fully constructed so runoff is captured.",
-        "Perform immediate emergency decontamination by flushing with large volumes of water and removing contaminated clothing.",
-        "Wrap him dry in a salvage cover and transport immediately to avoid contaminating the apparatus bay."
+        "Spontaneous saponification",
+        "Cryogenic sublimation",
+        "Endothermic neutralization",
+        "Runaway polymerization"
       ],
-      "answer": 2,
-      "rationale": "Life safety overrides runoff containment during Emergency Decontamination. Never chemically neutralize on skin (exothermic heat burns); flush immediately with copious water and remove contaminated garments."
+      "answer": 3,
+      "rationale": "Polymerization is an exothermic reaction where monomer molecules rapidly link into chains; loss of inhibitor or heat exposure can cause violent tank rupture."
     },
     {
       "id": "hm-19",
-      "jpr": "7.3.1",
-      "category": "7.3.1 Identify Tactics",
-      "stem": "Under the APIE response process, after Operations-level responders have Analyzed the incident (identifying material, container behavior, and potential harm), what is the next step?",
+      "jpr": "7.2.1",
+      "category": "7.2.1 Identify Scope",
+      "stem": "Liquid nitrogen spills from a broken Dewar inside a small basement room. Roughly what liquid-to-gas expansion ratio creates an acute oxygen-displacement hazard?",
       "options": [
-        "Evaluate the effectiveness of the Incident Action Plan.",
-        "Terminate command and transfer scene documentation to OSHA.",
-        "Immediately implement defensive diking before selecting PPE.",
-        "Plan the response by establishing response objectives, selecting defensive tactics, and choosing appropriate PPE."
+        "100:1 to 250:1",
+        "10:1 to 25:1",
+        "50:1 to 100:1",
+        "700:1 to 900:1"
       ],
       "answer": 3,
-      "rationale": "APIE runs sequentially: Analyze → Plan → Implement → Evaluate. Selecting response objectives, control options, and PPE happens in Plan before committing personnel."
+      "rationale": "Cryogenic liquids expand roughly 700–900 times in volume when warming to gas (liquid nitrogen ~696:1), rapidly displacing oxygen and causing simple asphyxiation indoors."
     },
     {
       "id": "hm-20",
-      "jpr": "7.3.1",
-      "category": "7.3.1 Identify Tactics",
-      "stem": "Your crew uses a wide water fog pattern from upwind to push and dilute a water-soluble vapor cloud away from an occupied roadway (vapor dispersion). What major operational consequence must you plan for?",
+      "jpr": "7.2.1",
+      "category": "7.2.1 Identify Scope",
+      "stem": "Comparing two toxic substances on their SDS sheets, Substance A has an LD50 of 5 mg/kg and Substance B has an LD50 of 500 mg/kg. Which statement is correct?",
       "options": [
-        "Complete chemical neutralization of the vapor into harmless steam",
-        "Permanent elimination of the liquid pool supplying the vapors",
-        "Large volumes of contaminated water runoff that must be diked or contained",
-        "Immediate creation of an oxygen-enriched atmosphere downwind"
+        "Substance B is 100 times more toxic than A.",
+        "Both share equal toxicity at standard ambient pressure.",
+        "Substance A has a lower flammability rating than B.",
+        "Substance A is far more toxic than B."
       ],
-      "answer": 2,
-      "rationale": "Vapor dispersion uses heavy water volume and converts an airborne hazard into contaminated liquid runoff requiring downstream containment (and must never be used on water-reactive chemicals)."
+      "answer": 3,
+      "rationale": "LD50 is the dose lethal to 50% of a test population. The LOWER the LD50 (or LC50) value, the MORE toxic the chemical."
     },
     {
       "id": "hm-21",
-      "jpr": "7.3.1",
-      "category": "7.3.1 Identify Tactics",
-      "stem": "When consulting an ERG Orange Action Guide, both 'FIRE OR EXPLOSION' and 'HEALTH' appear under Potential Hazards. How do you determine which is the primary hazard for that material?",
+      "jpr": "7.2.1",
+      "category": "7.2.1 Identify Scope",
+      "stem": "Which route of entry is the most common and fastest pathway for hazardous materials to enter a responder's bloodstream during an incident?",
       "options": [
-        "Health is always the primary hazard regardless of print order.",
-        "Fire or Explosion is always the primary hazard unless the guide number is above 150.",
-        "Whichever hazard heading is listed first at the top of the page is the primary hazard.",
-        "The primary hazard is listed only in the White Pages glossary."
+        "Injection",
+        "Absorption",
+        "Inhalation",
+        "Ingestion"
       ],
       "answer": 2,
-      "rationale": "In the ERG Orange Guides, the hazard heading printed first under Potential Hazards always indicates the material's primary threat."
+      "rationale": "Inhalation is the most common and rapid route because the lungs' massive capillary surface transfers gases, vapors, and mists directly into circulation."
     },
     {
       "id": "hm-22",
-      "jpr": "7.3.1",
-      "category": "7.3.1 Identify Tactics",
-      "stem": "Why do the ERG Green Pages provide separate Protective Action Distances for DAY versus NIGHT releases?",
+      "jpr": "7.2.1",
+      "category": "7.2.1 Identify Scope",
+      "stem": "How does a 55-gallon open-head drum differ visually and functionally from a 55-gallon closed-head drum?",
       "options": [
-        "Because nighttime atmospheric inversions and calmer winds reduce vertical mixing, allowing toxic plumes to travel farther downwind in higher concentrations.",
-        "Because chemicals become more flammable after sunset.",
-        "Because daytime sunlight neutralizes all Class 2.3 poison gases.",
-        "Because fire apparatus carry less water at night."
+        "Open-head: two threaded bungs for liquids; closed-head: clamped lid for solids.",
+        "Open-head: glass-lined for strong acids; closed-head: strictly radioactive waste.",
+        "Open-head: high-pressure liquefied gases; closed-head: dry granular powders.",
+        "Open-head: clamped lid for solids; closed-head: bungs for liquids."
       ],
-      "answer": 0,
-      "rationale": "At night, calmer winds and temperature inversions trap dense vapor plumes close to the ground with minimal vertical dispersion, requiring significantly larger downwind protective action distances."
+      "answer": 3,
+      "rationale": "Removable clamping ring lid (open-head) typically holds solids, powders, or sludges; permanently sealed top with 2-in. and ¾-in. bungs (closed-head) holds liquids."
     },
     {
       "id": "hm-23",
-      "jpr": "7.3.1",
-      "category": "7.3.1 Identify Tactics",
-      "stem": "Which decontamination method is designed specifically to process large numbers of potentially contaminated ambulatory civilians rapidly using elevated master streams or parallel engine-company fog curtains?",
+      "jpr": "7.2.1",
+      "category": "7.2.1 Identify Scope",
+      "stem": "At a tank farm, a large flat-bottomed vertical cylinder has a roof that rides directly on the liquid surface to reduce vapor space. What tank type and pressure is this?",
       "options": [
-        "Dry vacuum decontamination",
-        "Technical decontamination",
-        "Mass decontamination",
-        "Equipment-only gross decon"
+        "Hortonsphere high-pressure gas tank (100–250 psi)",
+        "Cone-roof low-pressure chemical tank (15–40 psi)",
+        "Cryogenic vacuum-jacketed storage tank (25–150 psi)",
+        "Floating-roof atmospheric tank (< 0.5 psi)"
       ],
-      "answer": 2,
-      "rationale": "Mass decontamination uses high-volume, low-pressure water delivery (such as two engines creating a walk-through corridor) to rapidly flush large crowds of exposed civilians."
+      "answer": 3,
+      "rationale": "Floating-roof atmospheric tanks (< 0.5 psi) reduce vapor accumulation above bulk flammable liquids like crude oil and gasoline."
     },
     {
       "id": "hm-24",
-      "jpr": "7.3.1",
-      "category": "7.3.1 Identify Tactics",
-      "stem": "A ruptured tanker is spilling a hazardous liquid that is NOT highlighted in green in the ERG, and it is NOT on fire. Where do you find the recommended initial isolation distance?",
+      "jpr": "7.2.1",
+      "category": "7.2.1 Identify Scope",
+      "stem": "You spot a solid BLUE DOT diamond placard displaying a white flame symbol at the top and the number '4' at the bottom. Which DOT hazard division is this?",
       "options": [
-        "In the Table of Placards in the White Pages only",
-        "In the 'Public Safety' section of the assigned Orange Action Guide",
-        "By multiplying the UN number by 10 feet",
-        "In Table 1 of the Green Pages"
+        "Division 4.2 — Spontaneously Combustible",
+        "Division 4.3 — Dangerous When Wet",
+        "Division 2.2 — Non-Flammable Compressed Gas",
+        "Division 4.1 — Flammable Solid"
       ],
       "answer": 1,
-      "rationale": "Non-green-highlighted materials are not listed in the Green Pages; their standard isolation and evacuation distances are printed directly inside the Public Safety section of their assigned Orange Guide."
+      "rationale": "Solid blue + flame + 4 = Division 4.3 Dangerous When Wet (water-reactive solids that evolve flammable/toxic gas on contact with water)."
     },
     {
       "id": "hm-25",
-      "jpr": "7.3.1",
-      "category": "7.3.1 Identify Tactics",
-      "stem": "What is the key tactical difference between defensive operations and offensive operations at a hazardous materials incident?",
+      "jpr": "7.2.1",
+      "category": "7.2.1 Identify Scope",
+      "stem": "What are the correct shipping paper names and required locations for highway tractor-trailers versus freight trains?",
       "options": [
-        "Defensive operations require Level A ensembles; offensive operations are performed in station uniforms.",
-        "There is no distinction between defensive and offensive modes under NFPA 1072.",
-        "Defensive operations involve entering the Hot Zone to plug leaks; offensive operations involve staging upwind.",
-        "Defensive operations confine the release from a safe distance without directly contacting the material or container; offensive operations take direct action on the container/leak to stop the release."
+        "Highway: Dangerous Cargo Manifest (cab); Rail: Air Bill (engine)",
+        "Highway: Consist (trailer door); Rail: Bill of Lading (caboose)",
+        "Highway: Bill of Lading (cab); Rail: Waybill/Consist (locomotive)",
+        "Highway: Waybill (sleeper berth); Rail: Bill of Lading (boxcar)"
       ],
-      "answer": 3,
-      "rationale": "Operations-level personnel work defensively (confinement—diking, damming, diversion, vapor suppression) away from the point of release. Offensive containment (plugging, patching, overpacking) is Technician-level."
+      "answer": 2,
+      "rationale": "Highway = Bill of Lading (cab door/driver reach); Rail = Waybill/Consist (locomotive/conductor); Water = Dangerous Cargo Manifest (bridge); Air = Air Bill (cockpit)."
     },
     {
       "id": "hm-26",
-      "jpr": "7.3.1",
-      "category": "7.3.1 Identify Tactics",
-      "stem": "When selecting an evacuation tactic for a residential neighborhood threatened by a slow-leaking, persistent toxic gas expected to last 12+ hours, what is the most critical factor in deciding to evacuate rather than shelter-in-place?",
+      "jpr": "7.2.1",
+      "category": "7.2.1 Identify Scope",
+      "stem": "What distinguishes an acute chemical health effect from a chronic chemical health effect?",
       "options": [
-        "Whether the incident occurs on a weekday or weekend",
-        "Whether residents have enough time to leave the area safely before the plume reaches them",
-        "Whether the chemical has a specific gravity above 1.0",
-        "Whether the fire department has enough traffic cones for every driveway"
+        "Acute appears rapidly; chronic develops over months or years.",
+        "Acute affects only intact skin; chronic affects only the nervous system.",
+        "Acute is always mild and reversible; chronic is always immediately fatal.",
+        "Acute requires repeated low doses; chronic appears after one breath."
       ],
-      "answer": 1,
-      "rationale": "Evacuation is preferred for long-duration hazards ONLY when there is sufficient time to move people out safely before exposure. If the plume is already upon them, sheltering-in-place is safer."
+      "answer": 0,
+      "rationale": "Acute effects have rapid onset after brief exposure (e.g., chlorine airway burns); chronic effects develop over months or years, often from repeated exposures (e.g., cancer)."
     },
     {
       "id": "hm-27",
       "jpr": "7.3.1",
       "category": "7.3.1 Identify Tactics",
-      "stem": "A hazmat technician team is exiting the Hot Zone after sealing a leaking sulfuric acid flange. Which decontamination method is required to systematically clean their suits, tools, and SCBA before doffing?",
+      "stem": "In the ERG Green Pages, what geometric shapes define the Initial Isolation Zone versus the Protective Action Zone?",
       "options": [
-        "Mass decontamination",
-        "Emergency decontamination",
-        "Air-drying in the Cold Zone",
-        "Technical decontamination"
+        "Isolation: 360° circle; Protective Action: downwind square",
+        "Isolation: downwind square; Protective Action: 360° perimeter ring",
+        "Isolation: downwind triangle; Protective Action: 360° circle",
+        "Isolation: upwind semicircle; Protective Action: downwind circle"
       ],
-      "answer": 3,
-      "rationale": "Technical decontamination is a planned, multi-station process (tool drop, gross wash, detergent scrub, rinse, suit/SCBA doff, medical eval) used for entry personnel and equipment leaving the Hot Zone."
+      "answer": 0,
+      "rationale": "The Initial Isolation Zone is a full circle surrounding the spill in all directions; the Protective Action Zone extends downwind as a square/rectangle."
     },
     {
       "id": "hm-28",
       "jpr": "7.3.1",
       "category": "7.3.1 Identify Tactics",
-      "stem": "At a rural highway crash, you cannot identify the leaking chemical because the placards burned off and the driver is unresponsive inside the hazard zone. Which ERG Action Guide serves as the default fallback for an unknown hazardous material?",
+      "stem": "A fast-moving, short-duration toxic vapor plume drifts toward a 60-bed skilled nursing facility 400 yards downwind. What is the best public protective action?",
       "options": [
-        "Guide 111 (Mixed Load / Unidentified Cargo)",
-        "Guide 128 (Flammable Liquids)",
-        "Guide 115 (Gases — Flammable)",
-        "Guide 154 (Toxic/Corrosive Substances)"
+        "Shelter-in-place: HVAC off, close openings, interior rooms",
+        "Order staff to walk residents crosswind across the highway",
+        "Evacuate all non-ambulatory residents onto open transit buses",
+        "Deploy wide fog streams inside hallways to absorb incoming vapors"
       ],
       "answer": 0,
-      "rationale": "Guide 111 is the universal ERG fallback guide for unidentified cargo or mixed loads until positive identification can be safely confirmed."
+      "rationale": "Shelter-in-place is preferred for short-duration/fast-moving plumes and non-ambulatory populations (nursing homes, hospitals) that cannot evacuate safely before plume arrival."
     },
     {
       "id": "hm-29",
       "jpr": "7.3.1",
       "category": "7.3.1 Identify Tactics",
-      "stem": "During a hazardous materials incident involving a potential explosive or radiological device (suspected terrorism/criminal act), what tactical consideration must operations-level responders maintain?",
+      "stem": "Your Operations-level engine arrives first at a rail yard where chlorine gas vents from a cracked tank valve. No Technicians are on scene. Which response mode applies?",
       "options": [
-        "Watch for secondary devices, minimize personnel in the hazard area, and preserve evidence while prioritizing life safety.",
-        "Move suspicious containers into the Cold Zone for closer inspection.",
-        "Transmit continuously on high-power handheld radios directly next to suspicious packages.",
-        "Cancel law enforcement until fire suppression is complete."
+        "Defensive: apply Class B AR-AFFF foam directly over the valve",
+        "Non-intervention: isolate, notify Techs, protect downwind public",
+        "Offensive: don structural PPE and SCBA to tighten the packing nut",
+        "Defensive: build clay dikes around the rail ties to confine vapor"
       ],
-      "answer": 0,
-      "rationale": "Suspected criminal/terrorist hazmat scenes require vigilance for secondary devices, standoff distances, radio-silence precautions near suspected IEDs, and evidence preservation alongside life safety."
+      "answer": 1,
+      "rationale": "Operations personnel do not perform offensive leak control (valve tightening/patching), and chlorine gas cannot be diked or foamed. Non-intervention and public protection apply."
     },
     {
       "id": "hm-30",
       "jpr": "7.3.1",
       "category": "7.3.1 Identify Tactics",
-      "stem": "Which three principles govern tactical protection against external ionizing radiation exposure?",
+      "stem": "When establishing hazardous materials control zones, where should the decontamination corridor be positioned?",
       "options": [
-        "Isolation, Venting, and Ignition",
-        "Dilution, Absorption, and Neutralization",
-        "Time, Distance, and Shielding",
-        "Cooling, Smothering, and Starvation"
+        "Hot Zone immediately adjacent to the leaking container",
+        "Warm Zone, upwind and uphill of the Hot Zone",
+        "Cold Zone directly beside the Incident Command Post",
+        "Downwind of the Hot Zone to aid natural vapor dispersion"
       ],
-      "answer": 2,
-      "rationale": "Minimize Time spent near the source, maximize Distance from the source (inverse square law), and place appropriate Shielding between responders and the source."
+      "answer": 1,
+      "rationale": "The decon corridor belongs in the Warm Zone (Contamination Reduction Zone), positioned upwind and uphill of the Hot Zone whenever terrain permits."
     },
     {
       "id": "hm-31",
       "jpr": "7.3.1",
       "category": "7.3.1 Identify Tactics",
-      "stem": "Where should the Incident Command Post (ICP) and Staging Area be located relative to the hazardous materials release?",
+      "stem": "A worker stumbles out drenched in liquid sodium hydroxide, screaming that his eyes and skin are burning. No technical decon line exists yet. What is your immediate priority?",
       "options": [
-        "Inside the Warm Zone directly behind the decon line",
-        "Inside the Hot Zone to maintain direct visual contact with the container",
-        "Downwind of the Hot Zone so Command can smell any change in vapor concentration",
-        "Inside the Cold Zone, upwind, uphill, and at a safe distance from the Hot Zone"
+        "Apply dilute acetic acid (vinegar) to neutralize base before water",
+        "Hold victim 10 minutes until three containment pools are inflated",
+        "Wrap victim dry in a salvage cover and transport immediately",
+        "Emergency decon: strip clothing and flush with copious water"
       ],
       "answer": 3,
-      "rationale": "Command, Staging, Rehab, and EMS treatment areas belong strictly in the Cold Zone—upwind, uphill, and upstream of the hazard."
+      "rationale": "Life safety overrides runoff containment during emergency decon. Strip clothing and flush immediately with large volumes of water; never neutralize chemically on skin (exothermic heat burns)."
     },
     {
       "id": "hm-32",
-      "jpr": "7.4.1",
-      "category": "7.4.1 Perform Assigned Tasks",
-      "stem": "During defensive diking operations in the Warm Zone, a sudden wind shift blows visible fumes directly across your crew's work area while the Incident Commander is briefing law enforcement. Who has direct authority to immediately halt the operation?",
+      "jpr": "7.3.1",
+      "category": "7.3.1 Identify Tactics",
+      "stem": "Under the APIE response framework, what step occurs immediately after Operations-level responders Analyze the incident?",
       "options": [
-        "The Public Information Officer",
-        "Only the Logistics Section Chief",
-        "Only the state environmental regulator",
-        "The Safety Officer (or Assistant Safety Officer–HazMat)"
+        "Evaluate: critique the Incident Action Plan after demobilization",
+        "Implement: deploy dikes and vapor streams before choosing PPE",
+        "Plan: set objectives, defensive tactics, and proper PPE",
+        "Terminate: transfer scene custody and complete exposure reports"
       ],
-      "answer": 3,
-      "rationale": "Under NIMS/ICS, the Safety Officer has independent authority to immediately alter, suspend, or terminate any unsafe operation, then notify the IC immediately."
+      "answer": 2,
+      "rationale": "APIE runs in strict order: Analyze → Plan → Implement → Evaluate."
     },
     {
       "id": "hm-33",
-      "jpr": "7.4.1",
-      "category": "7.4.1 Perform Assigned Tasks",
-      "stem": "Simply removing a contaminated victim's outer clothing during emergency decontamination typically eliminates approximately what percentage of surface contamination?",
+      "jpr": "7.3.1",
+      "category": "7.3.1 Identify Tactics",
+      "stem": "Your crew uses wide upwind fog streams for vapor dispersion on a water-soluble gas cloud. What major secondary tactical problem must you plan for?",
       "options": [
-        "80% to 90%",
-        "25% to 35%",
-        "10% to 20%",
-        "45% to 55%"
+        "Permanent elimination of the liquid pool feeding the vapors",
+        "Exothermic polymerization of the airborne gas into crystals",
+        "Heavy contaminated runoff requiring downstream containment",
+        "Immediate oxygen enrichment downwind of the fog curtain"
       ],
-      "answer": 0,
-      "rationale": "Stripping contaminated outer clothing removes roughly 80%–90% of surface contamination before water flushing even begins."
+      "answer": 2,
+      "rationale": "Vapor dispersion uses heavy water volume and converts an airborne hazard into contaminated liquid runoff that must be diked/contained (and is forbidden on water-reactive chemicals)."
     },
     {
       "id": "hm-34",
-      "jpr": "7.4.1",
-      "category": "7.4.1 Perform Assigned Tasks",
-      "stem": "While executing an assigned defensive retention tactic under the Incident Action Plan (IAP), your crew discovers that leaking liquid is undermining the earthen berm and heading toward a creek. What is your first required action under the Evaluate phase of APIE?",
+      "jpr": "7.3.1",
+      "category": "7.3.1 Identify Tactics",
+      "stem": "On an ERG Orange Action Guide, both 'FIRE OR EXPLOSION' and 'HEALTH' appear under Potential Hazards. How do you identify the material's PRIMARY hazard?",
       "options": [
-        "Immediately report the failure and changing conditions to Command/Operations so the IAP can be modified.",
-        "Enter the Hot Zone to attempt an offensive patch on the container.",
-        "Abandon your assigned area without radio notification and relocate to Staging.",
-        "Wait until the next scheduled 30-minute operational briefing to report the breach."
+        "Whichever hazard heading is printed first",
+        "Health is always primary on guides above 150",
+        "Primary hazard is listed solely in the White Pages",
+        "Fire or Explosion is primary unless highlighted green"
       ],
       "answer": 0,
-      "rationale": "Continuous progress reporting is essential in the Evaluate phase; immediately reporting a tactic failure lets Command revise objectives and redirect resources."
+      "rationale": "On every ERG Orange Guide, the first-listed heading under Potential Hazards always indicates the primary hazard."
     },
     {
       "id": "hm-35",
-      "jpr": "7.4.1",
-      "category": "7.4.1 Perform Assigned Tasks",
-      "stem": "Under NIMS/ICS, what is the optimal span of control (number of subordinates reporting directly to one supervisor) during a hazardous materials incident?",
+      "jpr": "7.3.1",
+      "category": "7.3.1 Identify Tactics",
+      "stem": "Why are ERG Green Page Protective Action Distances significantly larger at NIGHT than during the DAY?",
       "options": [
-        "Unlimited, provided everyone shares one radio channel",
-        "3 to 7 individuals, with 5 being optimal",
-        "1 to 2 individuals maximum",
-        "10 to 15 individuals"
+        "Lower nighttime temperatures widen chemical flammability limits.",
+        "Daytime ultraviolet sunlight chemically neutralizes TIH gases.",
+        "Nighttime inversions and calm winds limit vertical mixing.",
+        "Darkness slows evacuation traffic and emergency unit response."
       ],
-      "answer": 1,
-      "rationale": "Manageable span of control under NIMS/ICS is 3 to 7 subordinates per supervisor, with 5 considered optimal."
+      "answer": 2,
+      "rationale": "At night, calmer winds and atmospheric temperature inversions trap toxic plumes close to the ground with minimal vertical dispersion, carrying lethal concentrations farther downwind."
     },
     {
       "id": "hm-36",
-      "jpr": "7.4.1",
-      "category": "7.4.1 Perform Assigned Tasks",
-      "stem": "At a multi-agency highway tanker crash involving fire, law enforcement, state DOT, and environmental cleanup contractors, which ICS structure allows all agencies with jurisdictional authority to establish common objectives together?",
+      "jpr": "7.3.1",
+      "category": "7.3.1 Identify Tactics",
+      "stem": "Which decontamination method rapidly flushes large crowds of ambulatory exposed civilians using parallel engine-company fog curtains or elevated master streams?",
       "options": [
-        "Unified Command",
-        "Single-Agency Solo Command",
-        "Freelance Command",
-        "Logistics Branch Transfer"
+        "Mass decontamination",
+        "Gross equipment decontamination",
+        "Dry vacuum decontamination",
+        "Technical decontamination"
       ],
       "answer": 0,
-      "rationale": "Unified Command brings together agency representatives with jurisdictional or functional authority to set shared incident objectives and a single IAP without surrendering agency authority."
+      "rationale": "Mass decontamination uses high-volume, low-pressure water delivery to rapidly process large numbers of potentially contaminated civilians."
     },
     {
       "id": "hm-37",
-      "jpr": "7.4.1",
-      "category": "7.4.1 Perform Assigned Tasks",
-      "stem": "When assisting in a technical decontamination corridor, in what direction should contaminated wash water and runoff be controlled?",
+      "jpr": "7.3.1",
+      "category": "7.3.1 Identify Tactics",
+      "stem": "A leaking chemical is NOT highlighted in green in the ERG Yellow/Blue Pages and is not on fire. Where do you find its recommended initial isolation distance?",
       "options": [
-        "Directed downhill into the Cold Zone rehab area",
-        "Captured in containment pools/dikes inside the Warm Zone so it does not migrate into the Cold Zone or waterways",
-        "Allowed to evaporate freely across the roadway",
-        "Drained directly into the nearest municipal storm sewer"
+        "Table 1 of the Green-Bordered Isolation Pages",
+        "Public Safety section of its Orange Action Guide",
+        "Table of Rail Car Profiles in the White Pages",
+        "Table 2 of the Green-Bordered Water-Reactive Pages"
       ],
       "answer": 1,
-      "rationale": "Technical decon captures contaminated wash water in pools/dikes inside the Warm Zone to prevent secondary contamination of the Cold Zone and environmental waterways."
+      "rationale": "Non-green-highlighted materials do not appear in the Green Pages; their standard isolation distances are listed in the Public Safety section of their Orange Action Guide."
     },
     {
       "id": "hm-38",
-      "jpr": "7.4.1",
-      "category": "7.4.1 Perform Assigned Tasks",
-      "stem": "Before any responder enters a hazardous materials work zone in chemical protective clothing, what baseline medical check is required as part of entry/rehab procedures?",
+      "jpr": "7.3.1",
+      "category": "7.3.1 Identify Tactics",
+      "stem": "What distinguishes defensive operations from offensive operations at a hazardous materials release?",
       "options": [
-        "A full hospital chest X-ray",
-        "Only a blood glucose check",
-        "No medical check is needed unless a Level A suit is worn",
-        "Baseline vital signs (pulse, blood pressure, respirations, temperature) and hydration/mental status check"
+        "Defensive requires Level A entry; offensive stays in Cold Zone.",
+        "Defensive confines remotely; offensive acts on the container.",
+        "Defensive plugs leaking valves; offensive focuses on evacuation.",
+        "Defensive is Technician-level; offensive is Operations-level."
       ],
-      "answer": 3,
-      "rationale": "Pre-entry medical monitoring establishes baseline vitals and screens out personnel who are dehydrated, hypertensive, febrile, or unfit for heat-stressful protective ensembles."
+      "answer": 1,
+      "rationale": "Defensive (Operations) = confinement from a safe distance (diking, damming, diversion, vapor suppression). Offensive (Technician) = containment directly on the container (plugging, patching)."
     },
     {
       "id": "hm-39",
-      "jpr": "9.2.1",
-      "category": "9.2.1 Approved PPE",
-      "stem": "During post-incident inspection, a chemical protective suit shows no rips, punctures, or seam failures, yet chemical vapors passed straight through the intact fabric at the molecular level. What failure mechanism occurred?",
+      "jpr": "7.3.1",
+      "category": "7.3.1 Identify Tactics",
+      "stem": "A slow-leaking toxic gas cloud is expected to persist for 12+ hours downwind of a neighborhood. What is the deciding factor for ordering evacuation instead of shelter-in-place?",
       "options": [
-        "Permeation",
-        "Abrasion",
-        "Penetration",
-        "Degradation"
+        "Whether the fire department has Level A ensembles on scene",
+        "Whether the leak originates from a rail car or highway tanker",
+        "Whether residents can clear the zone before plume arrival",
+        "Whether the chemical has a specific gravity greater than 1.0"
       ],
-      "answer": 0,
-      "rationale": "Permeation is molecular-level movement through intact suit fabric (often invisible). Penetration is bulk flow through openings (seams, zippers, pinholes); degradation is physical breakdown (cracking, swelling, stiffness)."
+      "answer": 2,
+      "rationale": "Evacuation is preferred for persistent, long-duration hazards ONLY if sufficient time exists to move people out safely before exposure occurs."
     },
     {
       "id": "hm-40",
+      "jpr": "7.3.1",
+      "category": "7.3.1 Identify Tactics",
+      "stem": "A HazMat Technician entry team exits the Hot Zone after patching a leaking sulfuric acid flange. Which decon process is required for their suits, tools, and SCBA?",
+      "options": [
+        "Emergency decontamination",
+        "Technical decontamination",
+        "Cold Zone air-drying",
+        "Mass decontamination"
+      ],
+      "answer": 1,
+      "rationale": "Technical decontamination is a planned, multi-station corridor (tool drop, gross wash, detergent scrub, rinse, doff, medical eval) used for entry personnel and equipment."
+    },
+    {
+      "id": "hm-41",
+      "jpr": "7.3.1",
+      "category": "7.3.1 Identify Tactics",
+      "stem": "At a rural highway wreck, fire has destroyed the placards and the driver is unreachable inside the hazard area. Which ERG Action Guide serves as the default fallback?",
+      "options": [
+        "Guide 154 (Substances — Toxic and/or Corrosive)",
+        "Guide 115 (Gases — Flammable, Including LPG)",
+        "Guide 111 (Mixed Load / Unidentified Cargo)",
+        "Guide 128 (Flammable Liquids — Water-Immiscible)"
+      ],
+      "answer": 2,
+      "rationale": "Guide 111 is the universal ERG fallback guide for unknown hazardous materials or mixed loads until positive identification is safely made."
+    },
+    {
+      "id": "hm-42",
+      "jpr": "7.3.1",
+      "category": "7.3.1 Identify Tactics",
+      "stem": "Responding to a suspected criminal or terrorist chemical/explosive release, which tactical precaution is highest priority for Operations-level crews?",
+      "options": [
+        "Move suspicious packages into the Warm Zone for safer inspection",
+        "Delay life-safety rescue until federal investigators clear scene",
+        "Watch for secondary devices, keep standoff, preserve evidence",
+        "Transmit continuously on high-power radios beside the device"
+      ],
+      "answer": 2,
+      "rationale": "Suspected criminal/terrorist scenes require vigilance for secondary devices, standoff distances, radio-silence precautions near suspected IEDs, and evidence preservation alongside life safety."
+    },
+    {
+      "id": "hm-43",
+      "jpr": "7.3.1",
+      "category": "7.3.1 Identify Tactics",
+      "stem": "Which three principles govern tactical protection against external ionizing radiation exposure?",
+      "options": [
+        "Time, Distance, and Shielding",
+        "Diking, Damming, and Diversion",
+        "Dilution, Absorption, and Neutralization",
+        "Isolation, Venting, and Ignition"
+      ],
+      "answer": 0,
+      "rationale": "Minimize Time near the source, maximize Distance (inverse square law), and interpose proper Shielding."
+    },
+    {
+      "id": "hm-44",
+      "jpr": "7.3.1",
+      "category": "7.3.1 Identify Tactics",
+      "stem": "Where must the Incident Command Post (ICP), Staging Area, and Rehab be located at a hazardous materials incident?",
+      "options": [
+        "Cold Zone, upwind, uphill, and upstream",
+        "Hot/Warm boundary for direct visual oversight of entry",
+        "Downwind of the Hot Zone to detect odor shifts early",
+        "Warm Zone directly behind the decontamination pools"
+      ],
+      "answer": 0,
+      "rationale": "Command, Staging, Rehab, and EMS treatment belong strictly in the Cold Zone—upwind, uphill, and upstream of the release."
+    },
+    {
+      "id": "hm-45",
+      "jpr": "7.3.1",
+      "category": "7.3.1 Identify Tactics",
+      "stem": "A green-highlighted ERG entry includes the note '(when spilled in water).' How does this change your use of the Green Pages?",
+      "options": [
+        "Isolation applies only if the spill exceeds 5,000 gallons.",
+        "Standard Orange Guide distances override Green Page distances.",
+        "Water is the recommended neutralizing agent to flush the spill.",
+        "Evolves TIH gas on water contact; check Tables 1 & 2."
+      ],
+      "answer": 3,
+      "rationale": "Green-highlighted entries noting '(when spilled in water)' are water-reactive materials that produce large volumes of Toxic Inhalation Hazard gas (listed in Green Pages Table 2)."
+    },
+    {
+      "id": "hm-46",
+      "jpr": "7.3.1",
+      "category": "7.3.1 Identify Tactics",
+      "stem": "In ERG Green Pages Table 1, what threshold separates a 'Small Spill' from a 'Large Spill'?",
+      "options": [
+        "Single package ≤ 5 gal liquid or ≤ 100 lb solid",
+        "Single package ≤ 55 gal liquid or ≤ 660 lb solid",
+        "Single package ≤ 250 gal liquid or ≤ 2,000 lb solid",
+        "Daytime atmospheric release vs. nighttime inversion release"
+      ],
+      "answer": 1,
+      "rationale": "ERG defines a Small Spill as a single package ≤ 55 gal (200 L) liquid or ≤ 660 lb (300 kg) solid. Anything larger—or multiple small leaking packages—is a Large Spill."
+    },
+    {
+      "id": "hm-47",
+      "jpr": "7.3.1",
+      "category": "7.3.1 Identify Tactics",
+      "stem": "When is 'dry decontamination' (brushing/scraping off bulk product or blotting with pads before wet flushing) tactically critical?",
+      "options": [
+        "HazMat Technician exits Hot Zone in a Level A ensemble",
+        "Contaminant is a water-reactive dry powder or solid",
+        "Victim has liquid hydrofluoric acid splashed in both eyes",
+        "Outdoor ambient air temperature exceeds 85°F on scene"
+      ],
+      "answer": 1,
+      "rationale": "Brushing off dry water-reactive or corrosive powders before copious water flushing prevents violent exothermic reactions and reduces contaminated runoff."
+    },
+    {
+      "id": "hm-48",
+      "jpr": "7.3.1",
+      "category": "7.3.1 Identify Tactics",
+      "stem": "A drum of unknown white powder ruptures inside a mail-sorting facility, dusting three workers. No trauma is present. What is the safest Operations-level priority?",
+      "options": [
+        "Sweep the powder into a lined bag before deconning workers",
+        "Deploy PPV fans at the loading dock to blow dust outdoors",
+        "Release asymptomatic workers to shower at home immediately",
+        "Isolate, shut down HVAC, hold workers, request Techs/LE"
+      ],
+      "answer": 3,
+      "rationale": "Shutting down HVAC stops building-wide spread; never use PPV fans or brooms that re-aerosolize unknown powders, and keep exposed workers isolated to prevent secondary contamination."
+    },
+    {
+      "id": "hm-49",
+      "jpr": "7.3.1",
+      "category": "7.3.1 Identify Tactics",
+      "stem": "Under NFPA 1072, how does 'confinement' differ from 'containment'?",
+      "options": [
+        "Confinement plugs the container; containment builds spill dikes.",
+        "Confinement applies only to gases; containment applies to liquids.",
+        "Confinement bounds spilled product; containment stops the leak.",
+        "Confinement neutralizes pH chemically; containment disperses vapor."
+      ],
+      "answer": 2,
+      "rationale": "Con-FINE-ment = keep released product inside a boundary (defensive/Ops). Con-TAIN-ment = fix the conTAINER itself (offensive/Tech)."
+    },
+    {
+      "id": "hm-50",
+      "jpr": "7.3.1",
+      "category": "7.3.1 Identify Tactics",
+      "stem": "During technical decon of an entry suit coated in an oily, non-water-soluble pesticide, why is plain water rinsing alone insufficient?",
+      "options": [
+        "Mild detergent is needed to emulsify and lift oily product.",
+        "Plain water reacts with pesticides to evolve chlorine gas.",
+        "Plain water dissolves butyl rubber seams on NFPA 1991 suits.",
+        "Detergents chemically neutralize pesticides into potable water."
+      ],
+      "answer": 0,
+      "rationale": "Surfactant/detergent wash solutions break surface tension and emulsify oily, non-miscible contaminants that plain water beads off."
+    },
+    {
+      "id": "hm-51",
+      "jpr": "7.3.1",
+      "category": "7.3.1 Identify Tactics",
+      "stem": "A toxic gas cylinder leaks inside a small enclosed basement utility room. What must the Operations-level IC determine FIRST during the Plan phase?",
+      "options": [
+        "Whether a salvage cover can be tied tightly over the leaking valve",
+        "Whether positive-pressure fans can clear the basement without SCBA",
+        "Whether crews have proper PPE/scope or must use non-intervention",
+        "Whether structural turnout gear suffices to carry the cylinder out"
+      ],
+      "answer": 2,
+      "rationale": "Risk-based response matches PPE and certification level to the hazard; entering an enclosed IDLH basement to move a leaking toxic cylinder is an offensive Technician task."
+    },
+    {
+      "id": "hm-52",
+      "jpr": "7.3.1",
+      "category": "7.3.1 Identify Tactics",
+      "stem": "A bystander walks through a chemical spill puddle to check on the truck driver, then walks up to the Command Post. What hazard does this bystander pose?",
+      "options": [
+        "Secondary contamination of crews, rigs, and hospitals",
+        "Primary container overpressurization from static discharge",
+        "Zero hazard once the bystander exits the Hot Zone",
+        "Vapor-cloud flashback inside the Cold Zone perimeter"
+      ],
+      "answer": 0,
+      "rationale": "Un-decontaminated victims transfer toxins onto responders, rigs, and ED staff (secondary contamination), which can force an entire hospital emergency department to shut down."
+    },
+    {
+      "id": "hm-53",
+      "jpr": "7.3.1",
+      "category": "7.3.1 Identify Tactics",
+      "stem": "A large agricultural pesticide warehouse is fully involved in fire next to a river. Why might Command choose non-intervention (controlled burn) with exposure protection?",
+      "options": [
+        "Water streams cannot extinguish Class A wooden pallets inside.",
+        "Pesticides automatically self-extinguish once roof vents open.",
+        "Heavy suppression runoff could poison the watershed far worse.",
+        "Firefighters are prohibited from pumping water near rivers."
+      ],
+      "answer": 2,
+      "rationale": "Pumping thousands of gallons into a fully involved chemical/pesticide warehouse can create a catastrophic toxic runoff disaster; protecting exposures and letting it burn out cleanly is often the safest tactical choice."
+    },
+    {
+      "id": "hm-54",
+      "jpr": "7.3.1",
+      "category": "7.3.1 Identify Tactics",
+      "stem": "How should first-arriving apparatus stage at a highway Class 3 flammable liquid tanker fire?",
+      "options": [
+        "Nose-to-tail directly behind the tanker to block highway lanes",
+        "Upwind, uphill, upstream, outside isolation with clear egress",
+        "Downwind of the plume so crews can monitor vapor odor shifts",
+        "Downhill and crosswind so gravity assists foam hose advancement"
+      ],
+      "answer": 1,
+      "rationale": "Upwind, uphill, upstream staging with unobstructed egress protects crews from drifting vapors, flowing burning liquids, and sudden tank failure."
+    },
+    {
+      "id": "hm-55",
+      "jpr": "7.3.1",
+      "category": "7.3.1 Identify Tactics",
+      "stem": "When should responders use ERG Green Pages Table 3 instead of Table 1?",
+      "options": [
+        "Any Class 7 radioactive package spill on an interstate highway",
+        "Large spill of six major TIH gases by container and wind",
+        "Any release of an unknown mixed load requiring Guide 111",
+        "Small spill of any flammable liquid under 55 gallons total"
+      ],
+      "answer": 1,
+      "rationale": "ERG Table 3 refines Large Spill distances for six common high-volume TIH gases (ammonia, chlorine, ethylene oxide, HCl, HF, SO2) by container type and wind speed."
+    },
+    {
+      "id": "hm-56",
+      "jpr": "7.3.1",
+      "category": "7.3.1 Identify Tactics",
+      "stem": "Why is chemical neutralization (e.g., applying an acid to a spilled base) excluded from routine Operations-level spill control?",
+      "options": [
+        "Neutralization takes several days before any pH shift occurs.",
+        "Neutralization works only on Class 3 hydrocarbon spills.",
+        "Neutralization requires specialized Class A wildland eductors.",
+        "Violent heat, splattering, and toxic gas require Technicians."
+      ],
+      "answer": 3,
+      "rationale": "Chemical neutralization is an offensive Technician-level tactic because mixing reactive agents can cause violent boiling, spattering, and toxic fumes."
+    },
+    {
+      "id": "hm-57",
+      "jpr": "7.3.1",
+      "category": "7.3.1 Identify Tactics",
+      "stem": "Molten sulfur catches fire on a rail siding, sending toxic sulfur dioxide smoke toward a neighborhood. Which factors govern choosing shelter-in-place versus evacuation?",
+      "options": [
+        "Whether apparatus carry Level C suits or structural gear",
+        "Whether the spill sits on private land or a public easement",
+        "Tank car serial number, rail gauge, and locomotive fuel load",
+        "Plume duration, arrival time, building tightness, mobility"
+      ],
+      "answer": 3,
+      "rationale": "Protective action selection weighs hazard toxicity, plume arrival time, expected duration, weather, building tightness, and whether residents can evacuate safely in time."
+    },
+    {
+      "id": "hm-58",
+      "jpr": "7.3.1",
+      "category": "7.3.1 Identify Tactics",
+      "stem": "An entry technician's chemical suit tears inside the Hot Zone near a corrosive leak. Which decon step occurs immediately upon exit?",
+      "options": [
+        "Standard 10-minute detergent scrub before rinsing bulk liquid",
+        "Slow dry-brushing in the Cold Zone to avoid any runoff",
+        "Immediate transport to the hospital without removing the suit",
+        "Immediate gross/emergency flushing before technical decon"
+      ],
+      "answer": 3,
+      "rationale": "A suit breach requires immediate withdrawal and gross/emergency water flushing to rapidly strip off bulk contaminant and protect skin and airway."
+    },
+    {
+      "id": "hm-59",
+      "jpr": "7.3.1",
+      "category": "7.3.1 Identify Tactics",
+      "stem": "Why must only ONE controlled Access Control Point connect the Hot Zone and Warm Zone?",
+      "options": [
+        "Funnels all exits through decon and enforces accountability",
+        "Eliminates the need for an Assistant Safety Officer–HazMat",
+        "Keeps the Incident Command Post inside the Warm Zone",
+        "Allows multiple entry crews to bypass decon during rotation"
+      ],
+      "answer": 0,
+      "rationale": "A single controlled corridor prevents personnel or victims from bypassing decon into the Cold Zone and lets Entry/Safety officers track air times and accountability."
+    },
+    {
+      "id": "hm-60",
+      "jpr": "7.3.1",
+      "category": "7.3.1 Identify Tactics",
+      "stem": "At a white-powder anthrax threat scene, why can an Operations crew NOT use a standard 4-gas meter to clear the room?",
+      "options": [
+        "4-gas meters detect O2, LEL, CO, H2S—not biological agents.",
+        "4-gas meters only function outdoors in moving air currents.",
+        "Anthrax spores are detected exclusively with pH test strips.",
+        "Biological spores instantly corrode catalytic bead LEL sensors."
+      ],
+      "answer": 0,
+      "rationale": "Recognizing meter limits is critical: 4-gas meters cannot detect biological pathogens, radiation, or most specialized chemical warfare agents."
+    },
+    {
+      "id": "hm-61",
+      "jpr": "7.3.1",
+      "category": "7.3.1 Identify Tactics",
+      "stem": "Under APIE, verifying whether your earthen dike is holding, tracking wind shifts, and expanding control zones if conditions worsen belong to which phase?",
+      "options": [
+        "Plan",
+        "Implement",
+        "Evaluate",
+        "Analyze"
+      ],
+      "answer": 2,
+      "rationale": "Evaluate is continuous throughout the incident—measuring tactical effectiveness, monitoring changing conditions, and modifying the IAP."
+    },
+    {
+      "id": "hm-62",
+      "jpr": "7.3.1",
+      "category": "7.3.1 Identify Tactics",
+      "stem": "A 1-ton chlorine cylinder (UN 1017) leaks outdoors at a water plant. Which ERG sections together provide PPE/spill actions AND exact downwind isolation distances?",
+      "options": [
+        "Orange Action Guide plus Green Pages Tables 1 & 3",
+        "Yellow Pages index plus White Pages rail-car profiles",
+        "Blue Pages alphabetical index plus Guide 111 fallback",
+        "White Pages placard chart plus Orange Guide 128 only"
+      ],
+      "answer": 0,
+      "rationale": "Orange Guides give Potential Hazards, PPE, and fire/spill/first-aid actions; Green Pages (Table 1 and Table 3 for chlorine) give exact isolation and downwind distances."
+    },
+    {
+      "id": "hm-63",
+      "jpr": "7.4.1",
+      "category": "7.4.1 Perform Assigned Tasks",
+      "stem": "While diking in the Warm Zone, a sudden wind shift pushes visible fumes across your crew while the IC is briefing police. Who can immediately halt the operation?",
+      "options": [
+        "Public Information Officer",
+        "Planning Section Chief",
+        "Safety Officer",
+        "Logistics Section Chief"
+      ],
+      "answer": 2,
+      "rationale": "Under NIMS/ICS, the Safety Officer (or Assistant Safety Officer–HazMat) has independent authority to immediately alter, suspend, or terminate unsafe operations, then notify the IC."
+    },
+    {
+      "id": "hm-64",
+      "jpr": "7.4.1",
+      "category": "7.4.1 Perform Assigned Tasks",
+      "stem": "Removing a contaminated victim's outer clothing during emergency decontamination typically eliminates roughly what percentage of surface contamination?",
+      "options": [
+        "80% to 90%",
+        "50% to 60%",
+        "10% to 20%",
+        "25% to 35%"
+      ],
+      "answer": 0,
+      "rationale": "Stripping outer garments removes approximately 80%–90% of surface contamination before water flushing even starts."
+    },
+    {
+      "id": "hm-65",
+      "jpr": "7.4.1",
+      "category": "7.4.1 Perform Assigned Tasks",
+      "stem": "While executing an assigned retention berm under the IAP, leaking chemical undermines the dike and heads toward a creek. What is your FIRST required action?",
+      "options": [
+        "Enter the Hot Zone to attempt an offensive container plug.",
+        "Withdraw silently to Staging without tying up the channel.",
+        "Wait for the next scheduled operational briefing to report.",
+        "Report the breach immediately to Command/Operations."
+      ],
+      "answer": 3,
+      "rationale": "Continuous progress reporting during Evaluate lets Command modify objectives and redirect resources immediately when a tactic fails."
+    },
+    {
+      "id": "hm-66",
+      "jpr": "7.4.1",
+      "category": "7.4.1 Perform Assigned Tasks",
+      "stem": "Under NIMS/ICS, what is the manageable span of control (subordinates per supervisor) at a hazardous materials incident?",
+      "options": [
+        "5 to 10 (8 optimal)",
+        "2 to 4 (2 optimal)",
+        "3 to 7 (5 optimal)",
+        "1 to 12 (10 optimal)"
+      ],
+      "answer": 2,
+      "rationale": "Manageable span of control under NIMS/ICS is 3 to 7 individuals per supervisor, with 5 considered optimal."
+    },
+    {
+      "id": "hm-67",
+      "jpr": "7.4.1",
+      "category": "7.4.1 Perform Assigned Tasks",
+      "stem": "Fire, state police, DOT, and environmental agencies all hold jurisdictional authority at a highway tanker wreck. Which ICS structure unites them under one shared IAP?",
+      "options": [
+        "Single Command",
+        "Unified Command",
+        "Area Logistics",
+        "Branch Transfer"
+      ],
+      "answer": 1,
+      "rationale": "Unified Command allows agencies with jurisdictional or functional authority to establish joint objectives and one IAP without surrendering agency authority."
+    },
+    {
+      "id": "hm-68",
+      "jpr": "7.4.1",
+      "category": "7.4.1 Perform Assigned Tasks",
+      "stem": "When assisting in a technical decontamination corridor, how must contaminated wash water and runoff be managed?",
+      "options": [
+        "Captured in containment pools inside the Warm Zone",
+        "Directed downhill into the Cold Zone rehab perimeter",
+        "Allowed to evaporate naturally across the asphalt road",
+        "Diverted into the nearest municipal storm sewer grate"
+      ],
+      "answer": 0,
+      "rationale": "Technical decon captures wash water in pools/dikes inside the Warm Zone to prevent secondary contamination of the Cold Zone and waterways."
+    },
+    {
+      "id": "hm-69",
+      "jpr": "7.4.1",
+      "category": "7.4.1 Perform Assigned Tasks",
+      "stem": "Before any responder dons chemical protective clothing to enter a hazard zone, what pre-entry medical step is required?",
+      "options": [
+        "Verbal self-clearance unless entering in Level A",
+        "Baseline vitals, hydration, and mental status check",
+        "12-lead ECG and hospital blood chemistry panel",
+        "Blood glucose fingerstick and visual acuity test"
+      ],
+      "answer": 1,
+      "rationale": "Pre-entry medical monitoring records baseline vitals (pulse, BP, respirations, temp) and screens out dehydrated, febrile, or hypertensive personnel before heat-stressful entry."
+    },
+    {
+      "id": "hm-70",
+      "jpr": "7.4.1",
+      "category": "7.4.1 Perform Assigned Tasks",
+      "stem": "Which ICS unit inside the Operations Section directly supervises Entry, Backup, Decontamination, and Site Access Control?",
+      "options": [
+        "Incident Command Liaison Officer",
+        "HazMat Branch / Group Supervisor",
+        "Planning Section Resources Unit Leader",
+        "Logistics Section Support Branch Director"
+      ],
+      "answer": 1,
+      "rationale": "The HazMat Branch/Group operates inside the Operations Section and directs Entry, Backup, Decon, Safe Refuge, and Technical Reference."
+    },
+    {
+      "id": "hm-71",
+      "jpr": "7.4.1",
+      "category": "7.4.1 Perform Assigned Tasks",
+      "stem": "What level of PPE should Decontamination Team personnel operating in the Warm Zone typically wear?",
+      "options": [
+        "Standard cotton station uniforms with work gloves",
+        "One level below entry PPE (or equal if warranted)",
+        "Structural turnout gear with SCBA regulators off",
+        "Level D coveralls with disposable N95 dust masks"
+      ],
+      "answer": 1,
+      "rationale": "Decon personnel handle contaminated people and wash water in the Warm Zone and typically wear one level below entry PPE (or the same level if splash/vapor risk is high)."
+    },
+    {
+      "id": "hm-72",
+      "jpr": "7.4.1",
+      "category": "7.4.1 Perform Assigned Tasks",
+      "stem": "What are the three formal components of hazardous materials incident termination?",
+      "options": [
+        "Debriefing, Post-Incident Critique, and After-Action Report",
+        "Site Abandonment, Media Briefing, and Equipment Disposal",
+        "Unified Command Dissolution, Towing, and Traffic Reopening",
+        "Gross Decon, Apparatus Restocking, and Shift Changeover"
+      ],
+      "answer": 0,
+      "rationale": "Formal hazmat termination comprises on-scene Debriefing (decon/exposure check), Post-Incident Critique/Analysis, and After-Action Reports/Documentation."
+    },
+    {
+      "id": "hm-73",
+      "jpr": "7.4.1",
+      "category": "7.4.1 Perform Assigned Tasks",
+      "stem": "What must occur for every responder exiting a technical decon corridor after working in chemical protective clothing?",
+      "options": [
+        "Immediate reassignment to Entry Team for a second cylinder",
+        "Post-entry medical monitoring, rehydration, and screening",
+        "Verbal self-clearance from the Cold Zone parking perimeter",
+        "Medical evaluation only if the responder collapsed or vomited"
+      ],
+      "answer": 1,
+      "rationale": "Post-entry medical monitoring compares exit vitals to pre-entry baselines to detect heat stress, dehydration, cardiac strain, or delayed chemical symptoms."
+    },
+    {
+      "id": "hm-74",
+      "jpr": "7.4.1",
+      "category": "7.4.1 Perform Assigned Tasks",
+      "stem": "What is the primary purpose of a Safe Refuge Area (SRA) established during a mass-casualty hazmat release?",
+      "options": [
+        "Hold exposed victims upwind safely until decon is ready",
+        "Perform invasive ALS airway procedures inside the Hot Zone",
+        "Load un-decontaminated victims directly into ambulances",
+        "Stage incoming fire engines inside the Warm Zone boundary"
+      ],
+      "answer": 0,
+      "rationale": "A Safe Refuge Area keeps exposed victims safe upwind while preventing them from wandering into the Cold Zone and spreading secondary contamination before decon."
+    },
+    {
+      "id": "hm-75",
+      "jpr": "7.4.1",
+      "category": "7.4.1 Perform Assigned Tasks",
+      "stem": "Why must responders complete formal chemical exposure logs (substance, duration, PPE, symptoms) after a hazmat incident?",
+      "options": [
+        "Documentation is optional whenever SCBA was worn on scene.",
+        "Exposure logs are mandatory only for HazMat Technicians.",
+        "OSHA requires long-term retention (employment + 30 yrs).",
+        "Local agencies purge medical exposure logs every 90 days."
+      ],
+      "answer": 2,
+      "rationale": "Under OSHA 29 CFR 1910.1020 / HAZWOPER, toxic exposure records must be kept for duration of employment plus 30 years to protect responders if delayed chronic diseases appear."
+    },
+    {
+      "id": "hm-76",
+      "jpr": "7.4.1",
+      "category": "7.4.1 Perform Assigned Tasks",
+      "stem": "While working a defensive task in a hazard zone, you learn your designated backup team was reassigned elsewhere. What must you do?",
+      "options": [
+        "Ask a Cold Zone police officer to observe from afar",
+        "Continue working solo until the containment dike is done",
+        "Switch to a simplex channel and finish the task quickly",
+        "Halt hazard-zone work immediately and notify Command"
+      ],
+      "answer": 3,
+      "rationale": "Never operate in a hazardous zone without a dedicated, equally protected backup team ready—halt work and notify Command/Safety."
+    },
+    {
+      "id": "hm-77",
+      "jpr": "9.2.1",
+      "category": "9.2.1 Approved PPE",
+      "stem": "A chemical suit shows zero rips, punctures, or seam defects, yet chemical vapors passed straight through the intact fabric at the molecular level. Which failure occurred?",
+      "options": [
+        "Degradation",
+        "Abrasion",
+        "Penetration",
+        "Permeation"
+      ],
+      "answer": 3,
+      "rationale": "Permeation = molecular-level passage through intact fabric (often invisible). Penetration = bulk flow through openings (zippers/seams/tears). Degradation = physical breakdown."
+    },
+    {
+      "id": "hm-78",
       "jpr": "9.2.1",
       "category": "9.2.1 Approved PPE",
       "stem": "Under which atmospheric condition is an Air-Purifying Respirator (APR) strictly prohibited, requiring SCBA instead?",
       "options": [
-        "The responder is working in the Cold Zone tracking personnel accountability.",
-        "The ambient temperature exceeds 85°F during rehab.",
-        "Ambient oxygen concentration is 18.8%, or the contaminant identity/concentration is unknown or IDLH.",
-        "Ambient oxygen is 20.9% and the known low-level contaminant matches the cartridge rating."
-      ],
-      "answer": 2,
-      "rationale": "APRs filter existing air and supply zero oxygen. They are strictly prohibited whenever oxygen falls below 19.5%, in IDLH atmospheres, or when the chemical identity or concentration is unknown."
-    },
-    {
-      "id": "hm-41",
-      "jpr": "9.2.1",
-      "category": "9.2.1 Approved PPE",
-      "stem": "Responders must conduct defensive liquid-spill control around a known corrosive liquid that poses an IDLH inhalation threat and a liquid splash hazard, but no vapor-tight skin absorption threat. Which EPA protection level is most appropriate?",
-      "options": [
-        "Level B",
-        "Level A",
-        "Level D",
-        "Level C"
+        "O2 at 18.8%, IDLH levels, or unknown chemical",
+        "Cold Zone accountability work upwind of a fuel spill",
+        "Ambient temperature above 85°F during Warm Zone decon",
+        "O2 at 20.9% with a known vapor matching cartridge"
       ],
       "answer": 0,
-      "rationale": "Level B pairs the highest respiratory protection (SCBA) with liquid splash-protective clothing (non-vapor-tight). Level A is for vapor/gas skin hazards; Level C uses an APR (forbidden in IDLH); Level D is a work uniform."
+      "rationale": "APRs supply zero oxygen and are strictly forbidden when O2 < 19.5%, in IDLH atmospheres, or when chemical identity/concentration is unknown."
     },
     {
-      "id": "hm-42",
+      "id": "hm-79",
+      "jpr": "9.2.1",
+      "category": "9.2.1 Approved PPE",
+      "stem": "Crews must perform defensive spill control around a known corrosive liquid posing an IDLH inhalation hazard and liquid splash threat, but NO vapor-tight skin threat. Which EPA level fits?",
+      "options": [
+        "Level D",
+        "Level C",
+        "Level B",
+        "Level A"
+      ],
+      "answer": 2,
+      "rationale": "Level B combines highest respiratory protection (SCBA) with liquid splash-protective clothing (non-vapor-tight). Level C is disqualified by IDLH; Level A is for vapor-tight skin threats."
+    },
+    {
+      "id": "hm-80",
       "jpr": "9.2.1",
       "category": "9.2.1 Approved PPE",
       "stem": "Which NFPA standard governs vapor-protective ensembles (corresponding to EPA Level A protection) for hazardous materials emergencies?",
       "options": [
         "NFPA 1981",
-        "NFPA 1991",
         "NFPA 1971",
+        "NFPA 1991",
         "NFPA 1992"
       ],
-      "answer": 1,
-      "rationale": "NFPA 1991 = Vapor-protective ensembles (Level A); NFPA 1992 = Liquid splash-protective ensembles; NFPA 1971 = Structural firefighting turnout gear; NFPA 1981 = Open-circuit SCBA."
-    },
-    {
-      "id": "hm-43",
-      "jpr": "9.6.1",
-      "category": "9.6.1 Product Control Techniques",
-      "stem": "Diesel fuel (specific gravity 0.85) has entered a slow-moving drainage ditch leading toward a municipal reservoir. You need to trap the floating fuel while allowing clean water underneath to continue flowing downstream. Which dam should you construct?",
-      "options": [
-        "Complete retention dam",
-        "Underflow dam",
-        "Diversion weir",
-        "Overflow dam"
-      ],
-      "answer": 1,
-      "rationale": "An underflow dam uses a submerged pipe or bottom opening so clean water flows underneath while floating products (SG < 1.0) stay trapped on the surface. An overflow dam does the reverse for sinking products (SG > 1.0)."
-    },
-    {
-      "id": "hm-44",
-      "jpr": "9.6.1",
-      "category": "9.6.1 Product Control Techniques",
-      "stem": "What distinguishes adsorption from absorption during defensive spill control?",
-      "options": [
-        "Absorption permanently destroys the chemical so used pads go into regular trash.",
-        "In adsorption, the hazardous liquid adheres to the outer surface of the agent (such as activated carbon) rather than soaking into its interior pores.",
-        "Adsorption uses chemical reactions to neutralize pH; absorption does not.",
-        "Adsorption can only be performed by HazMat Technicians inside the Hot Zone."
-      ],
-      "answer": 1,
-      "rationale": "Absorption = liquid soaks inside the material (like a sponge/vermiculite). Adsorption = molecules stick to the outer surface (like activated charcoal). In both cases, used material remains hazardous waste."
-    },
-    {
-      "id": "hm-45",
-      "jpr": "9.6.1",
-      "category": "9.6.1 Product Control Techniques",
-      "stem": "A bulk spill of ethanol (a water-miscible polar solvent) requires vapor suppression with firefighting foam. Why will standard AFFF fail on this spill?",
-      "options": [
-        "Standard AFFF cannot be proportioned through an in-line eductor.",
-        "Polar solvents strip water out of standard AFFF bubbles, rapidly collapsing the foam blanket unless Alcohol-Resistant (AR-AFFF) foam is used.",
-        "Ethanol has a specific gravity above 2.0 and sinks beneath the foam blanket.",
-        "Standard AFFF reacts explosively with all Class B liquids."
-      ],
-      "answer": 1,
-      "rationale": "Polar solvents mix with water and destroy conventional hydrocarbon foam blankets; they require Alcohol-Resistant (AR-AFFF) concentrates applied gently (bank-down or rain-down)."
-    },
-    {
-      "id": "hm-46",
-      "jpr": "9.6.1",
-      "category": "9.6.1 Product Control Techniques",
-      "stem": "At a bulk fuel-loading rack leak, an intact remote emergency shutoff switch is clearly marked and located 75 feet upwind, well outside the Hot Zone. Operating this remote shutoff to stop product flow is considered:",
-      "options": [
-        "An Awareness-level duty required before calling 911",
-        "An appropriate Operations-level defensive product control action",
-        "Strictly prohibited unless a Level A backup team is standing by",
-        "An offensive Technician-level intervention prohibited for Operations personnel"
-      ],
-      "answer": 1,
-      "rationale": "Operating remote emergency shutoffs located safely outside the hazard area is explicitly an Operations-level product control tactic (unlike entering the Hot Zone to manipulate valves directly on a leaking tank)."
-    },
-    {
-      "id": "hm-47",
-      "jpr": "9.6.1",
-      "category": "9.6.1 Product Control Techniques",
-      "stem": "Which defensive confinement tactic uses barriers, soil, or absorbent booms angled across a roadway to redirect a flowing liquid spill away from a storm drain and toward a safe collection area?",
-      "options": [
-        "Overpacking",
-        "Vapor dispersion",
-        "Diversion",
-        "Neutralization"
-      ],
       "answer": 2,
-      "rationale": "Diversion intentionally redirects the flow path of a hazardous liquid away from vulnerable exposures (waterways, storm drains, populated areas) toward a safer containment area."
-    },
-    {
-      "id": "hm-48",
-      "jpr": "9.6.1",
-      "category": "9.6.1 Product Control Techniques",
-      "stem": "When applying Class B foam to suppress vapors from an unignited flammable liquid pool on level ground, what must responders avoid doing with the foam stream?",
-      "options": [
-        "Approaching from upwind",
-        "Plunging the foam stream directly into the liquid pool, which agitates the fuel and releases more vapors",
-        "Using the roll-on method ahead of the pool",
-        "Monitoring the foam blanket for breakdown and re-applying as needed"
-      ],
-      "answer": 1,
-      "rationale": "Plunging a stream directly into an unignited fuel pool churns the liquid, increases vapor release, and ruins the foam blanket. Use roll-on, bank-down, or rain-down techniques."
-    },
-    {
-      "id": "hm-49",
-      "jpr": "9.6.1",
-      "category": "9.6.1 Product Control Techniques",
-      "stem": "A heavy, water-insoluble chemical with a specific gravity of 1.6 has spilled into a slow-moving creek. Which type of dam traps the sinking chemical on the creek bottom while letting cleaner surface water flow over the top?",
-      "options": [
-        "Overflow dam",
-        "Floating absorbent boom only",
-        "Underflow dam",
-        "Dilution trench"
-      ],
-      "answer": 0,
-      "rationale": "An overflow dam blocks the bottom of the waterway to retain heavy, sinking chemicals (SG > 1.0) while allowing cleaner water near the surface to spill over the top."
-    },
-    {
-      "id": "hm-50",
-      "jpr": "9.6.1",
-      "category": "9.6.1 Product Control Techniques",
-      "stem": "Why is dilution (adding large amounts of water to a spilled liquid) rarely favored as a standalone product control tactic unless specifically recommended?",
-      "options": [
-        "Dilution is classified as an offensive Technician-level skill.",
-        "Water cannot mix with any acid or base.",
-        "Dilution requires Class D dry powder.",
-        "It dramatically increases the total volume of contaminated liquid that must be contained and disposed of, and can cause violent reactions with water-reactive materials."
-      ],
-      "answer": 3,
-      "rationale": "Dilution multiplies runoff volume enormously (creating a much bigger containment/disposal headache) and poses severe exothermic/reactive hazards with concentrated acids or water-reactive substances."
-    },
-    {
-      "id": "hm-51",
-      "jpr": "7.2.1",
-      "category": "7.2.1 Identify Scope",
-      "stem": "A highway tanker involved in a side-impact crash has a circular (round) cross-section, external stiffening rings around the barrel, a single top manway, and a horseshoe-shaped rear end. Which cargo tank type is this?",
-      "options": [
-        "MC-306 / DOT-406 flammable liquid tanker",
-        "MC-307 / DOT-407 low-pressure chemical tanker",
-        "MC-338 cryogenic liquid tanker",
-        "MC-331 high-pressure liquefied gas tanker"
-      ],
-      "answer": 1,
-      "rationale": "MC-307 / DOT-407 low-pressure chemical tankers have a round cross-section with external stiffening rings (or smooth insulated jacket) and often a horseshoe-shaped rear profile."
-    },
-    {
-      "id": "hm-52",
-      "jpr": "7.2.1",
-      "category": "7.2.1 Identify Scope",
-      "stem": "While sizing up a damaged rail flatcar carrying an intermodal container (ISO tank) framed inside a rectangular steel cage, you see a heavily built tank with no bottom outlets and top fittings inside a protective housing. This high-pressure intermodal tank is designated as:",
-      "options": [
-        "55-gallon closed-head carboy",
-        "IMO Type 1 / IM-101 non-pressure tank",
-        "Dry-bulk pneumatic intermodal hopper",
-        "IMO Type 5 / DOT Specification 51 (pressure intermodal tank)"
-      ],
-      "answer": 3,
-      "rationale": "IMO Type 5 (DOT Spec 51) intermodal tanks transport high-pressure liquefied gases (100–500 psi) inside a protective steel frame."
-    },
-    {
-      "id": "hm-53",
-      "jpr": "7.2.1",
-      "category": "7.2.1 Identify Scope",
-      "stem": "In the TRACEM-P mnemonic used to classify hazardous materials harm mechanisms, what does the letter 'E' represent?",
-      "options": [
-        "Electrical shock from overhead power lines",
-        "Etiological (biological agents such as bacteria, viruses, and toxins)",
-        "Environmental runoff into municipal drains",
-        "Exothermic runaway polymerization only"
-      ],
-      "answer": 1,
-      "rationale": "TRACEM-P stands for Thermal, Radiological, Asphyxiation, Chemical, Etiological (biological), Mechanical, and Psychological harm."
-    },
-    {
-      "id": "hm-54",
-      "jpr": "7.2.1",
-      "category": "7.2.1 Identify Scope",
-      "stem": "A liquid chemical has a high vapor pressure and a low boiling point of 95°F (35°C) on a 90°F summer afternoon. What does this physical property tell operations-level responders?",
-      "options": [
-        "The liquid will evaporate rapidly and generate large volumes of vapor at ambient temperature",
-        "The liquid is guaranteed to be non-flammable",
-        "The liquid will immediately freeze upon contacting asphalt",
-        "The liquid is virtually nonvolatile and will produce no airborne hazard"
-      ],
-      "answer": 0,
-      "rationale": "Materials with high vapor pressure and low boiling points volatilize rapidly at normal ambient temperatures, creating large vapor clouds quickly."
-    },
-    {
-      "id": "hm-55",
-      "jpr": "7.2.1",
-      "category": "7.2.1 Identify Scope",
-      "stem": "At a chemical plant fire, a rail tank car labeled with an inhibited monomer (such as styrene) is exposed to radiant heat. If the inhibitor breaks down, the molecules can violently link together into long chains, releasing massive heat and rupturing the tank. This reaction is called:",
-      "options": [
-        "Sublimation",
-        "Cryogenic condensation",
-        "Runaway polymerization",
-        "Cathodic neutralization"
-      ],
-      "answer": 2,
-      "rationale": "Polymerization is an exothermic chemical reaction where monomer molecules rapidly chain together; heat or contamination can cause violent runaway polymerization and container explosion."
-    },
-    {
-      "id": "hm-56",
-      "jpr": "7.2.1",
-      "category": "7.2.1 Identify Scope",
-      "stem": "A spill from a damaged laboratory Dewar flask releases liquid nitrogen. Roughly how much does a cryogenic liquid expand in volume when it warms and converts to a gas?",
-      "options": [
-        "Approximately 2 to 5 times its liquid volume",
-        "Approximately 700 to 900 times its liquid volume, creating a severe simple-asphyxiation oxygen-displacement hazard in enclosed spaces",
-        "It remains permanently liquid at room temperature",
-        "It contracts by 50% as it warms to room temperature"
-      ],
-      "answer": 1,
-      "rationale": "Cryogenic liquids have massive liquid-to-gas expansion ratios (e.g., liquid nitrogen ~696:1), rapidly displacing oxygen in enclosed rooms even though nitrogen itself is nontoxic."
-    },
-    {
-      "id": "hm-57",
-      "jpr": "7.2.1",
-      "category": "7.2.1 Identify Scope",
-      "stem": "When comparing two toxic chemicals listed on Safety Data Sheets, Chemical X has an LD50 of 5 mg/kg and Chemical Y has an LD50 of 500 mg/kg. Which statement is accurate?",
-      "options": [
-        "Chemical X is significantly MORE toxic because a much smaller dose is lethal to 50% of test subjects",
-        "Chemical Y is 100 times more toxic than Chemical X",
-        "LD50 measures the temperature at which a solid melts",
-        "Both chemicals have identical toxicity because LD50 only measures flammability"
-      ],
-      "answer": 0,
-      "rationale": "LD50 (Lethal Dose 50%) is the dose required to kill 50% of a test population. The LOWER the LD50 or LC50 number, the MORE toxic the substance."
-    },
-    {
-      "id": "hm-58",
-      "jpr": "7.2.1",
-      "category": "7.2.1 Identify Scope",
-      "stem": "Which route of chemical entry into the human body is the MOST common and fastest pathway for hazardous materials to cause systemic harm to emergency responders?",
-      "options": [
-        "Injection (puncture through broken skin)",
-        "Ingestion (swallowing contaminated food or water)",
-        "Inhalation (breathing vapors, gases, mists, or dusts into the lungs)",
-        "Intact fingernail absorption"
-      ],
-      "answer": 2,
-      "rationale": "Inhalation is the most common and rapid route of exposure on hazmat scenes because the lungs have a massive, thin-walled capillary surface area that transfers toxins directly into the bloodstream."
-    },
-    {
-      "id": "hm-59",
-      "jpr": "7.2.1",
-      "category": "7.2.1 Identify Scope",
-      "stem": "What is the key visual difference between a 55-gallon open-head drum and a 55-gallon closed-head drum?",
-      "options": [
-        "Closed-head drums hold high-pressure liquefied propane at 300 psi",
-        "Open-head drums are always made of glass; closed-head drums are always made of cardboard",
-        "An open-head drum has a completely removable lid secured by a ring clamp (typically for solids/sludges); a closed-head drum has a permanently sealed top with small bung holes (typically for liquids)",
-        "Open-head drums are only used for radioactive isotopes"
-      ],
-      "answer": 2,
-      "rationale": "Container lid design clues you into physical state: removable clamping ring lid (open-head) = solids/powders/viscous sludges; permanent top with two bungs (closed-head) = liquids."
-    },
-    {
-      "id": "hm-60",
-      "jpr": "7.2.1",
-      "category": "7.2.1 Identify Scope",
-      "stem": "You approach a fixed industrial tank farm and observe a massive, flat-bottomed vertical steel cylinder whose roof visibly rises and falls directly on top of the liquid level inside. What type of tank is this and what pressure does it operate at?",
-      "options": [
-        "An open or internal floating-roof atmospheric storage tank (less than 0.5 psi) typically holding flammable liquids",
-        "A cryogenic vacuum vessel holding liquid helium",
-        "A pressurized chlorine rail tank car",
-        "A high-pressure Hortonsphere storing liquefied natural gas at 250 psi"
-      ],
-      "answer": 0,
-      "rationale": "Floating-roof tanks minimize vapor space above flammable liquids (like crude oil or gasoline) and operate at atmospheric pressure."
-    },
-    {
-      "id": "hm-61",
-      "jpr": "7.2.1",
-      "category": "7.2.1 Identify Scope",
-      "stem": "During highway scene size-up, you spot a solid BLUE DOT diamond placard bearing a white flame symbol at the top and the number '4' at the bottom. What hazard class is this?",
-      "options": [
-        "Class 5.1 — Oxidizer",
-        "Class 2.2 — Non-flammable compressed gas",
-        "Class 8 — Corrosive liquid",
-        "Class 4.3 — Dangerous When Wet (water-reactive flammable solid)"
-      ],
-      "answer": 3,
-      "rationale": "Blue background + flame + Class 4 = Division 4.3 Dangerous When Wet. Applying water can generate flammable/toxic gases or violent explosions."
-    },
-    {
-      "id": "hm-62",
-      "jpr": "7.2.1",
-      "category": "7.2.1 Identify Scope",
-      "stem": "Where are hazardous materials shipping papers legally required to be kept on a highway tractor-trailer versus a freight train?",
-      "options": [
-        "Tractor-trailer: taped inside the rear trailer doors; Freight train: bolted to the caboose bumper",
-        "Both modes store shipping papers exclusively in a locked toolbox under the chassis",
-        "Shipping papers are only required for Class 1 explosives",
-        "Tractor-trailer: Bill of Lading in the cab door pouch or within driver's reach; Freight train: Waybill/Consist in the locomotive cab with the conductor/engineer"
-      ],
-      "answer": 3,
-      "rationale": "Knowing shipping paper names and locations speeds up safe identification: Highway = Bill of Lading (cab door/reach); Rail = Waybill/Consist (engine/conductor); Marine = Dangerous Cargo Manifest (bridge/wheelhouse); Air = Air Bill (cockpit)."
-    },
-    {
-      "id": "hm-63",
-      "jpr": "7.2.1",
-      "category": "7.2.1 Identify Scope",
-      "stem": "What distinguishes an 'acute' chemical health effect from a 'chronic' health effect?",
-      "options": [
-        "Acute effects occur exclusively in Class 9 miscellaneous materials",
-        "Acute effects appear rapidly after a short-term exposure (seconds to hours); chronic effects develop slowly over months or years, often from repeated low-level exposures",
-        "Acute effects are always mild; chronic effects are always instantly fatal",
-        "Chronic effects happen only via ingestion; acute effects happen only via radiation"
-      ],
-      "answer": 1,
-      "rationale": "Acute = immediate/short-term onset (e.g., chlorine airway burns, CO poisoning). Chronic = delayed, long-term onset (e.g., cancer, liver disease, asbestosis)."
-    },
-    {
-      "id": "hm-64",
-      "jpr": "7.3.1",
-      "category": "7.3.1 Identify Tactics",
-      "stem": "You look up a chemical in the ERG Yellow Pages and see it highlighted in green, with the words 'when spilled in water' printed next to the material name. What does this tell you about using the Green Pages?",
-      "options": [
-        "You should ignore the Green Pages and use Guide 111 instead",
-        "Water is the recommended neutralizing agent to flush the spill down a storm drain",
-        "The material produces large quantities of Toxic Inhalation Hazard (TIH) gas when it contacts water, so Green Page Table 1/Table 2 isolation distances apply if it enters water",
-        "The material is safe to handle in standard structural turnout gear without SCBA"
-      ],
-      "answer": 2,
-      "rationale": "Green-highlighted entries with '(when spilled in water)' are Water-Reactive Materials that evolve TIH gases (listed in Table 2 of the Green Pages)."
-    },
-    {
-      "id": "hm-65",
-      "jpr": "7.3.1",
-      "category": "7.3.1 Identify Tactics",
-      "stem": "In ERG Table 1 (Green Pages), what defines the threshold between a 'Small Spill' and a 'Large Spill' for determining Initial Isolation and Protective Action Distances?",
-      "options": [
-        "Small Spill = indoors; Large Spill = outdoors",
-        "Small Spill = from a single package up to 55 gallons (200 L) of liquid or 660 lb (300 kg) of solid; Large Spill = more than 55 gallons (200 L) or multiple leaking small packages",
-        "Small Spill = daytime spill; Large Spill = nighttime spill",
-        "Small Spill = under 5 gallons; Large Spill = over 5,000 gallons only"
-      ],
-      "answer": 1,
-      "rationale": "The ERG defines a Small Spill as a single package ≤ 55 gal (200 L) liquid or ≤ 660 lb (300 kg) solid; anything larger—or multiple small packages—uses Large Spill distances."
-    },
-    {
-      "id": "hm-66",
-      "jpr": "7.3.1",
-      "category": "7.3.1 Identify Tactics",
-      "stem": "When evaluating whether to use 'dry decontamination' (brushing/scraping off dry powder or blotting liquid with absorbent pads before wet washing), when is dry decon tactically essential?",
-      "options": [
-        "Whenever a victim has liquid hydrofluoric acid in their eyes",
-        "Whenever outdoor temperatures are above 80°F",
-        "When the contaminant is a water-reactive solid/powder (such as dry sodium, calcium oxide, or dry corrosive powders) that could react violently or worsen burns if flushed with water first",
-        "Dry decon is never permitted at Operations-level incidents"
-      ],
-      "answer": 2,
-      "rationale": "Brushing off dry powders or blotting bulk liquid before copious water flushing prevents exothermic/water-reactive burns and cuts down contaminated runoff volume."
-    },
-    {
-      "id": "hm-67",
-      "jpr": "7.3.1",
-      "category": "7.3.1 Identify Tactics",
-      "stem": "A 55-gallon drum of unknown white powder breaks open inside a mail-sorting facility, dusting three workers. No immediate life-threatening trauma exists, and no liquid is present. What is the safest tactical priority for Operations-level responders?",
-      "options": [
-        "Isolate the area, shut down building HVAC to stop airborne spread, keep exposed workers together out of the immediate dust cloud, and coordinate dry/emergency decon and HazMat Tech/law enforcement response",
-        "Immediately sweep the powder into a dustpan and carry it outside",
-        "Turn on positive-pressure ventilation fans to blow the powder out the loading dock",
-        "Allow the dusted workers to drive themselves home to shower"
-      ],
-      "answer": 0,
-      "rationale": "Shutting down HVAC prevents building-wide contamination; never use PPV fans or brooms that aerosolize unknown powders, and keep exposed persons isolated to prevent secondary contamination."
-    },
-    {
-      "id": "hm-68",
-      "jpr": "7.3.1",
-      "category": "7.3.1 Identify Tactics",
-      "stem": "Under NFPA 1072, what is the tactical difference between 'confinement' and 'containment' at a hazardous materials release?",
-      "options": [
-        "Containment is Awareness level; Confinement is Technician level",
-        "Confinement uses chemical neutralization; Containment uses only water fog",
-        "Confinement (Operations level) keeps a released material within a defined area from a safe distance (diking, damming, diversion); Containment (Technician level) acts directly on the container to stop the leak (plugging, patching)",
-        "Both terms mean evacuating downwind neighborhoods"
-      ],
-      "answer": 2,
-      "rationale": "Memory hook: Con-FINE-ment = keep it inside a defined boundary (defensive/Ops). Con-TAIN-ment = fix the conTAINER itself (offensive/Tech)."
-    },
-    {
-      "id": "hm-69",
-      "jpr": "7.3.1",
-      "category": "7.3.1 Identify Tactics",
-      "stem": "When planning a decontamination method for a responder whose suit is coated in a sticky, oil-based pesticide, why is plain water rinsing alone often insufficient during technical decon?",
-      "options": [
-        "Plain water freezes instantly when mixed with pesticides",
-        "Detergents chemically neutralize all pesticides into drinking water",
-        "Plain water dissolves NFPA 1991 butyl rubber suits",
-        "Non-water-soluble (oily/greasy) contaminants require a surfactant/detergent wash solution and gentle scrubbing to emulsify and lift the product off the suit"
-      ],
-      "answer": 3,
-      "rationale": "Washing with mild detergent/surfactant solutions breaks surface tension and emulsifies oily, non-miscible contaminants that plain water simply beads off."
-    },
-    {
-      "id": "hm-70",
-      "jpr": "7.3.1",
-      "category": "7.3.1 Identify Tactics",
-      "stem": "A toxic gas cylinder is leaking slowly inside a small basement utility room. Before deciding on a tactical option, what is the FIRST question an Operations-level Incident Commander must answer during the Plan phase?",
-      "options": [
-        "Whether Operations-level personnel have the proper PPE, training, and safe defensive tactics to intervene—or whether non-intervention and isolation is required until HazMat Techs arrive",
-        "How quickly the crew can enter without SCBA to carry the cylinder upstairs",
-        "Which local towing company will haul the cylinder away",
-        "Whether the homeowner has flood insurance"
-      ],
-      "answer": 0,
-      "rationale": "Risk-based response requires matching PPE and capabilities to the hazard; entering an IDLH enclosed basement to move a leaking toxic cylinder is an offensive Technician task, not an Operations task."
-    },
-    {
-      "id": "hm-71",
-      "jpr": "7.3.1",
-      "category": "7.3.1 Identify Tactics",
-      "stem": "At a highway hazmat crash, a citizen approaches the Incident Command Post claiming they walked through the spill puddle to check on the truck driver. What hazard does this citizen now pose to EMS and the hospital?",
-      "options": [
-        "Secondary contamination (transferring hazardous material from their shoes/clothing onto responders, ambulances, and ED staff)",
-        "Primary container overpressurization",
-        "Zero hazard once they step into the Cold Zone",
-        "Radiological half-life decay"
-      ],
-      "answer": 0,
-      "rationale": "Anyone who contacts a hazardous material and leaves the Hot Zone without decontamination can transfer the toxin to responders, ambulances, and hospitals (secondary contamination), potentially shutting down an ED."
-    },
-    {
-      "id": "hm-72",
-      "jpr": "7.3.1",
-      "category": "7.3.1 Identify Tactics",
-      "stem": "Which tactical tactic involves intentionally leaving a burning hazardous materials structure or pesticide warehouse to burn under controlled perimeter protection rather than applying massive water streams?",
-      "options": [
-        "Non-intervention / controlled burn (withdrawal/defensive exposure protection) to prevent catastrophic toxic water runoff from poisoning local watersheds",
-        "Positive-pressure attack",
-        "Direct chemical neutralization",
-        "Offensive interior attack"
-      ],
-      "answer": 0,
-      "rationale": "Fighting a heavily involved agricultural pesticide/chemical warehouse with thousands of gallons of water can create a far worse environmental catastrophe than protecting exposures and letting it burn out cleanly."
-    },
-    {
-      "id": "hm-73",
-      "jpr": "7.3.1",
-      "category": "7.3.1 Identify Tactics",
-      "stem": "When sizing up a highway tanker fire involving a Class 3 flammable liquid, what tactical separation should apparatus maintain during initial staging?",
-      "options": [
-        "Nose-to-tail directly beside the burning trailer",
-        "Directly downhill so gravity assists hose advancement",
-        "Upwind, uphill, and upstream, outside the ERG isolation perimeter with clear egress routes (never blocking in other apparatus)",
-        "Downwind of the smoke plume so responders can monitor odor changes"
-      ],
-      "answer": 2,
-      "rationale": "Upwind, uphill, upstream staging with unobstructed egress protects crews from drifting vapor clouds, flowing burning liquids, and sudden BLEVEs."
-    },
-    {
-      "id": "hm-74",
-      "jpr": "7.3.1",
-      "category": "7.3.1 Identify Tactics",
-      "stem": "In the ERG, when is Table 3 (Initial Isolation and Protective Action Distances for Large Spills for Different Quantities of Six Common TIH Gases) used instead of Table 1?",
-      "options": [
-        "Only for Class 7 radioactive shipping casks",
-        "When a large spill involves one of the six most common high-volume TIH gases (ammonia, chlorine, ethylene oxide, hydrogen chloride, hydrogen fluoride, or sulfur dioxide) and you know the container type and wind speed",
-        "Only when the chemical name is unknown",
-        "Whenever a spill involves less than 5 gallons of diesel fuel"
-      ],
-      "answer": 1,
-      "rationale": "ERG Table 3 refines downwind protective distances for six major industrial TIH gases based on specific container size (rail car, highway tanker, multi-ton cylinder) and wind speed (low/moderate/high)."
-    },
-    {
-      "id": "hm-75",
-      "jpr": "7.3.1",
-      "category": "7.3.1 Identify Tactics",
-      "stem": "Why must an Operations-level crew NOT perform chemical neutralization (e.g., pouring an acid onto a spilled base) during routine spill response?",
-      "options": [
-        "Neutralization is only possible in sub-zero weather",
-        "Neutralization takes 30 days to begin reacting",
-        "Neutralization generates violent exothermic heat, splattering, and potentially toxic gas release, making it a specialized Technician-level tactic",
-        "Neutralization requires Class A wildland foam"
-      ],
-      "answer": 2,
-      "rationale": "Chemical neutralization is an offensive/Technician-level control option because mixing reactive chemicals can cause violent boiling, spattering, and toxic fumes."
-    },
-    {
-      "id": "hm-76",
-      "jpr": "7.3.1",
-      "category": "7.3.1 Identify Tactics",
-      "stem": "A rail car carrying molten sulfur catches fire, producing irritating toxic sulfur dioxide smoke drifting toward a suburban neighborhood. What is the key factor in choosing shelter-in-place versus evacuation?",
-      "options": [
-        "Only the age of the locomotive engineer",
-        "Plume duration, travel time to the neighborhood, structural tightness of buildings, and whether residents can be moved safely before the smoke arrives",
-        "Whether the fire department carries Level D uniforms",
-        "Whether the incident occurs on a state highway or interstate"
-      ],
-      "answer": 1,
-      "rationale": "Protective action selection weighs hazard toxicity, plume arrival time, expected duration, weather, and population mobility."
-    },
-    {
-      "id": "hm-77",
-      "jpr": "7.3.1",
-      "category": "7.3.1 Identify Tactics",
-      "stem": "Which decontamination method is performed immediately on a responder whose protective suit rips inside the Hot Zone, using a quick high-volume water rinse to reduce bulk contamination before full technical decon?",
-      "options": [
-        "No decon is needed if the tear is under 2 inches",
-        "Gross / Emergency decontamination",
-        "Dry vacuuming in the Cold Zone",
-        "Standard station gear washing"
-      ],
-      "answer": 1,
-      "rationale": "A suit breach inside the Hot Zone requires immediate withdrawal and gross/emergency flushing to rapidly strip off bulk contaminant and protect the responder's skin and airway."
-    },
-    {
-      "id": "hm-78",
-      "jpr": "7.3.1",
-      "category": "7.3.1 Identify Tactics",
-      "stem": "What is the primary purpose of establishing a single, controlled 'Access Control Point' between the Hot Zone and Warm Zone?",
-      "options": [
-        "To allow news media closer access for live video",
-        "To eliminate the need for a Safety Officer",
-        "To park reserve fire engines inside the Hot Zone",
-        "To funnel all exiting personnel and victims directly through the decontamination corridor and maintain strict personnel accountability"
-      ],
-      "answer": 3,
-      "rationale": "A single controlled entry/exit corridor ensures nobody bypasses decon (preventing Cold Zone contamination) and lets Entry/Safety officers track air times and accountability."
-    },
-    {
-      "id": "hm-79",
-      "jpr": "7.3.1",
-      "category": "7.3.1 Identify Tactics",
-      "stem": "During an incident involving a suspected biological agent (such as a white powder letter threatening anthrax), why are standard multi-gas air monitors (4-gas meters) ineffective for confirming safety?",
-      "options": [
-        "Biological agents instantly melt 4-gas sensor cells",
-        "Anthrax is detected exclusively by pH paper",
-        "4-gas meters only work outdoors in direct sunlight",
-        "Standard 4-gas meters detect only oxygen, LEL, CO, and H2S—they cannot detect biological pathogens, which require specialized sampling and laboratory analysis"
-      ],
-      "answer": 3,
-      "rationale": "Recognizing monitoring limitations is a key Operations concept: standard 4-gas meters do not detect biological agents, radiological isotopes, or many specialized chemical warfare agents."
-    },
-    {
-      "id": "hm-80",
-      "jpr": "7.3.1",
-      "category": "7.3.1 Identify Tactics",
-      "stem": "When evaluating a leaking container under the APIE process, which phase involves checking whether your dike is holding, monitoring wind shifts, and adjusting control zone boundaries if the release worsens?",
-      "options": [
-        "Dispatch",
-        "Evaluate",
-        "Analyze",
-        "Terminate"
-      ],
-      "answer": 1,
-      "rationale": "The Evaluate phase is continuous throughout the incident: verifying whether tactical objectives are working, monitoring changing conditions, and modifying the IAP as needed."
+      "rationale": "NFPA 1991 = Vapor-protective (Level A); NFPA 1992 = Liquid splash-protective; NFPA 1971 = Structural turnout gear; NFPA 1981 = Open-circuit SCBA."
     },
     {
       "id": "hm-81",
-      "jpr": "7.3.1",
-      "category": "7.3.1 Identify Tactics",
-      "stem": "A small, leaking 1-ton chlorine cylinder is located in an outdoor municipal water treatment yard. Which ERG resource gives you immediate guidance on both fire/spill actions AND recommended protective clothing?",
+      "jpr": "9.2.1",
+      "category": "9.2.1 Approved PPE",
+      "stem": "Why does structural firefighting turnout gear (NFPA 1971) fail to protect responders at most chemical hazardous materials spills?",
       "options": [
-        "Only the White Pages table of rail cars",
-        "The assigned Orange Action Guide (referenced via Yellow UN 1017 or Blue 'Chlorine' pages), paired with the Green Pages for isolation distances",
-        "The back cover glossary",
-        "The NFPA 704 diamond on the front gate alone"
+        "NFPA 1971 gear is rated only for Class 7 radiation.",
+        "Porous thermal liners absorb liquid chemicals and vapors.",
+        "Turnout coats cannot seal over open-circuit SCBA harnesses.",
+        "Outer shells are vapor-tight and trap carbon dioxide inside."
       ],
       "answer": 1,
-      "rationale": "Orange Action Guides provide Potential Hazards, Public Safety (PPE/evacuation), and Emergency Response (fire/spill/first aid), while Green Pages give exact TIH isolation/protective action distances."
+      "rationale": "Structural gear provides thermal protection, not a chemical barrier—liquids and vapors penetrate cuffs/seams and soak into moisture and thermal liners."
     },
     {
       "id": "hm-82",
-      "jpr": "7.4.1",
-      "category": "7.4.1 Perform Assigned Tasks",
-      "stem": "At a complex hazardous materials incident, which ICS Branch or Group inside the Operations Section directly oversees the Entry Team, Backup Team, Decontamination Team, and Site Access Control?",
+      "jpr": "9.2.1",
+      "category": "9.2.1 Approved PPE",
+      "stem": "What is the single most common physiological hazard facing a responder working inside a fully encapsulating EPA Level A suit?",
       "options": [
-        "Logistics Food Unit Leader",
-        "Hazardous Materials Branch / Group Supervisor",
-        "Finance/Administration Section Chief",
-        "Public Information Officer"
+        "Heat stress, dehydration, and rapid exhaustion",
+        "Barotrauma from excessive internal suit overpressure",
+        "Hyperoxia from elevated oxygen levels inside hood",
+        "Hypothermia from cold SCBA exhaust air inside suit"
       ],
-      "answer": 1,
-      "rationale": "Under NIMS-ICS, the HazMat Branch/Group operates inside the Operations Section, coordinating Entry, Backup, Decon, Safe Refuge, and Technical Reference units."
+      "answer": 0,
+      "rationale": "Encapsulating suits block evaporative sweat cooling, driving core temperature and heart rate up rapidly—making strict work/rest cycles and rehab mandatory."
     },
     {
       "id": "hm-83",
-      "jpr": "7.4.1",
-      "category": "7.4.1 Perform Assigned Tasks",
-      "stem": "When assisting in a formal decontamination corridor, what personal protective equipment must the Decontamination Team members wear?",
+      "jpr": "9.2.1",
+      "category": "9.2.1 Approved PPE",
+      "stem": "After chemical contact, nitrile gloves become visibly swollen, discolored, and brittle. Which protective-clothing failure mode has occurred?",
       "options": [
-        "Standard cotton station uniforms and leather work boots",
-        "Typically one level lower than the Hot Zone entry team (or the same level if high splash/vapor risk exists), per the Incident Safety Plan",
-        "Structural turnout gear with SCBA regulators disconnected",
-        "No respiratory protection is ever needed in the Warm Zone"
+        "Vaporization",
+        "Permeation",
+        "Degradation",
+        "Penetration"
       ],
-      "answer": 1,
-      "rationale": "Decon personnel work in the Warm Zone handling contaminated people and wash water; textbook guidance places them at one level below entry PPE (minimum splash/respiratory protection) or equal level when warranted."
+      "answer": 2,
+      "rationale": "Degradation is visible physical breakdown (swelling, cracking, softening, stiffness, discoloration) caused by chemical incompatibility."
     },
     {
       "id": "hm-84",
-      "jpr": "7.4.1",
-      "category": "7.4.1 Perform Assigned Tasks",
-      "stem": "During a protracted hazardous materials incident, what are the three primary components of formal incident termination?",
+      "jpr": "9.2.1",
+      "category": "9.2.1 Approved PPE",
+      "stem": "Which combination of conditions MUST be met before EPA Level C (splash suit + APR) is permitted?",
       "options": [
-        "Debriefing (immediate operational/exposure review), Post-Incident Critique/Analysis (lessons learned), and After-Action Report/Documentation (including exposure logs)",
-        "Transferring command to the media spokesperson",
-        "Washing the engine, refilling fuel tanks, and going off duty",
-        "Releasing all contaminated tools back onto the apparatus without decon"
+        "Any outdoor liquid spill when Level B suits are unavailable",
+        "Known IDLH gas, O2 ≥ 19.5%, taped cuffs, face shield",
+        "Known chemical, non-IDLH, O2 ≥ 19.5%, rated cartridge",
+        "Unknown chemical, faint odor, O2 ≥ 18.0%, multi-gas filter"
       ],
-      "answer": 0,
-      "rationale": "Formal hazmat termination includes on-scene Debriefing (confirming decon, exposure tracking, equipment status), Post-Incident Analysis/Critique, and formal Reporting/Documentation."
+      "answer": 2,
+      "rationale": "Level C uses an APR, requiring a known substance, known non-IDLH concentration within cartridge rating, and at least 19.5% oxygen."
     },
     {
       "id": "hm-85",
-      "jpr": "7.4.1",
-      "category": "7.4.1 Perform Assigned Tasks",
-      "stem": "After exiting a technical decontamination corridor, what must happen to every responder who worked in chemical protective clothing before they are cleared for reassignment or release?",
+      "jpr": "9.6.1",
+      "category": "9.6.1 Product Control Techniques",
+      "stem": "Diesel fuel (SG 0.85) enters a slow drainage ditch heading toward a reservoir. Which dam traps the floating fuel while letting clean water pass underneath?",
       "options": [
-        "Immediate return to the Hot Zone without drinking fluids",
-        "Skipping medical evaluation unless they collapsed",
-        "Only a verbal 'I feel fine' check from across the parking lot",
-        "Post-entry medical monitoring/rehab (vital signs, core temp/heat stress check, rehydration, and exposure symptom screening)"
+        "Diversion weir",
+        "Overflow dam",
+        "Underflow dam",
+        "Retention dam"
       ],
-      "answer": 3,
-      "rationale": "Post-entry medical monitoring compares exit vitals against pre-entry baselines to catch heat exhaustion, dehydration, cardiac strain, or delayed chemical exposure symptoms."
+      "answer": 2,
+      "rationale": "An underflow dam uses a submerged pipe/opening so clean water flows underneath while floating products (SG < 1.0) remain trapped on the surface."
     },
     {
       "id": "hm-86",
-      "jpr": "7.4.1",
-      "category": "7.4.1 Perform Assigned Tasks",
-      "stem": "While assigned to a Safe Refuge Area (SRA) inside the Hot/Warm boundary during a mass-casualty hazmat release, what is your primary task?",
+      "jpr": "9.6.1",
+      "category": "9.6.1 Product Control Techniques",
+      "stem": "How does adsorption differ from absorption during defensive spill control?",
       "options": [
-        "Keep potentially contaminated ambulatory victims grouped in an upwind, protected holding area until emergency/mass decontamination is ready so they do not wander into the Cold Zone",
-        "Dismiss victims who say they only feel mild eye irritation",
-        "Perform invasive ALS procedures without PPE",
-        "Load un-decontaminated victims directly into waiting BLS ambulances"
+        "Adsorption renders waste non-hazardous; absorption requires disposal.",
+        "Adsorption binds to outer surface; absorption soaks inside.",
+        "Adsorption neutralizes pH chemically; absorption dilutes runoff.",
+        "Adsorption is Technician-only; absorption is Operations-level."
       ],
-      "answer": 0,
-      "rationale": "A Safe Refuge Area holds exposed victims upwind/safe from immediate harm while preventing them from self-evacuating and spreading secondary contamination before decon."
+      "answer": 1,
+      "rationale": "Absorption = soaks inside (sponge/vermiculite); Adsorption = sticks to outer surface (activated carbon). Both remain hazardous waste after use."
     },
     {
       "id": "hm-87",
-      "jpr": "7.4.1",
-      "category": "7.4.1 Perform Assigned Tasks",
-      "stem": "Why must responders complete formal chemical exposure documentation (recording chemical name, duration, PPE worn, and symptoms) after a hazardous materials incident?",
+      "jpr": "9.6.1",
+      "category": "9.6.1 Product Control Techniques",
+      "stem": "Why will conventional AFFF fail when applied for vapor suppression on a bulk spill of ethanol (a polar solvent)?",
       "options": [
-        "Exposure logs are discarded after 30 days",
-        "Documentation is optional if the responder wore SCBA",
-        "Only HazMat Technicians are required to log exposures",
-        "OSHA regulations require long-term medical surveillance/exposure records (retained for decades) to protect responders if chronic health issues appear later"
+        "Standard AFFF cannot be proportioned via in-line eductors.",
+        "Ethanol has a specific gravity above 2.0 and sinks deep.",
+        "Ethanol reacts explosively with all water-based foam solutions.",
+        "Polar solvents strip water and collapse standard AFFF."
       ],
       "answer": 3,
-      "rationale": "Under OSHA HAZWOPER / 29 CFR 1910.1020, employee medical and toxic exposure records must be preserved (duration of employment plus 30 years) to track delayed/chronic illness."
+      "rationale": "Water-miscible polar solvents (alcohols, ketones, esters) pull water out of standard hydrocarbon foam; Alcohol-Resistant (AR-AFFF) foam is required."
     },
     {
       "id": "hm-88",
-      "jpr": "7.4.1",
-      "category": "7.4.1 Perform Assigned Tasks",
-      "stem": "When working an assigned defensive task at a hazmat scene, what must an Operations-level responder do immediately if their assigned backup team is pulled away to another task?",
+      "jpr": "9.6.1",
+      "category": "9.6.1 Product Control Techniques",
+      "stem": "At a bulk fuel-rack leak, an intact remote emergency shutoff switch sits 75 feet upwind, well outside the Hot Zone. Operating it is classified as:",
       "options": [
-        "Halt work in the hazard area and notify Command/Safety—never operate in a hazardous zone without a designated backup team ready",
-        "Ask a bystander in the Cold Zone to watch from afar",
-        "Switch off your portable radio to conserve battery",
-        "Continue working solo to finish the dike faster"
+        "Operations-level defensive product control",
+        "Prohibited unless a Level A backup team stands beside it",
+        "Awareness-level duty required before notifying dispatch",
+        "Offensive Technician-level intervention prohibited for Ops"
       ],
       "answer": 0,
-      "rationale": "The buddy system and a dedicated, equally protected backup team are mandatory safety controls whenever personnel operate in hazardous zones."
+      "rationale": "Operating remote emergency shutoffs located safely outside the hazard zone is an approved Operations-level product control action."
     },
     {
       "id": "hm-89",
-      "jpr": "9.2.1",
-      "category": "9.2.1 Approved PPE",
-      "stem": "Why does standard structural firefighting turnout gear (NFPA 1971) provide INADEQUATE protection for most hazardous materials chemical spills?",
+      "jpr": "9.6.1",
+      "category": "9.6.1 Product Control Techniques",
+      "stem": "Which defensive confinement tactic angles soil berms or absorbent booms across pavement to steer a flowing liquid away from a storm drain toward a safe basin?",
       "options": [
-        "Structural gear is designed for thermal heat protection—it is porous/breathable, absorbs liquid chemicals and vapors into the liners, and does not seal out toxic gases or corrosives",
-        "Structural gear cannot be worn with an SCBA",
-        "Structural gear is strictly prohibited at all flammable liquid fires",
-        "Structural gear is completely vapor-tight and causes instant suffocation"
+        "Vapor dispersion",
+        "Retention",
+        "Overpacking",
+        "Diversion"
       ],
-      "answer": 0,
-      "rationale": "Structural turnout gear is built for radiant/convective heat, not chemical barrier resistance—liquids and vapors easily penetrate seams/cuffs and soak into the moisture/thermal barriers."
+      "answer": 3,
+      "rationale": "Diversion intentionally redirects flowing hazardous liquid away from vulnerable exposures (drains, waterways) toward a safer containment area."
     },
     {
       "id": "hm-90",
-      "jpr": "9.2.1",
-      "category": "9.2.1 Approved PPE",
-      "stem": "During a warm-day hazmat response wearing a fully encapsulating vapor-protective suit (EPA Level A), what is the single most common physiological hazard facing the responder inside the suit?",
+      "jpr": "9.6.1",
+      "category": "9.6.1 Product Control Techniques",
+      "stem": "When applying Class B foam to suppress vapors on an unignited flammable liquid pool, what nozzle error must responders avoid?",
       "options": [
-        "Hypothermia from the SCBA exhaust valve",
-        "Excessive oxygen enrichment inside the suit",
-        "Severe heat stress, dehydration, and rapid exhaustion because sweat cannot evaporate inside the sealed ensemble",
-        "Frostbite from ambient air circulation"
+        "Monitoring the blanket for drain-down and re-applying foam",
+        "Approaching the liquid pool from an upwind vantage point",
+        "Using the roll-on method onto pavement ahead of the pool",
+        "Plunging the stream directly into the liquid pool"
       ],
-      "answer": 2,
-      "rationale": "Encapsulating chemical suits trap body heat and block evaporative cooling, causing core body temperature and heart rate to spike rapidly—making strict work/rest cycles and rehab vital."
+      "answer": 3,
+      "rationale": "Plunging a stream directly into the liquid churns the fuel, increases vapor release, and breaks down the foam blanket."
     },
     {
       "id": "hm-91",
-      "jpr": "9.2.1",
-      "category": "9.2.1 Approved PPE",
-      "stem": "During post-use inspection, you notice a pair of nitrile chemical gloves has become brittle, swollen, and discolored after contacting a solvent. Which chemical protective clothing failure mode has occurred?",
+      "jpr": "9.6.1",
+      "category": "9.6.1 Product Control Techniques",
+      "stem": "A water-insoluble chemical with a specific gravity of 1.6 spills into a slow creek. Which dam traps the sinking chemical on the bottom while letting cleaner surface water pass over?",
       "options": [
-        "Penetration",
-        "Sublimation",
-        "Permeation",
-        "Degradation"
+        "Absorbent boom",
+        "Eductor weir",
+        "Overflow dam",
+        "Underflow dam"
       ],
-      "answer": 3,
-      "rationale": "Degradation is visible physical breakdown of the PPE material itself (swelling, shrinking, cracking, discoloration, brittleness, or softening) caused by chemical incompatibility."
+      "answer": 2,
+      "rationale": "An overflow dam retains heavy, sinking liquids (SG > 1.0) on the creek bed while allowing cleaner surface water to spill over the top."
     },
     {
       "id": "hm-92",
-      "jpr": "9.2.1",
-      "category": "9.2.1 Approved PPE",
-      "stem": "When is EPA Level C protective clothing (chemical splash suit + Air-Purifying Respirator) acceptable for responders?",
+      "jpr": "9.6.1",
+      "category": "9.6.1 Product Control Techniques",
+      "stem": "Why is dilution (adding large volumes of water to a liquid spill) rarely favored as a standalone product control tactic?",
       "options": [
-        "Whenever a Level A suit is unavailable on the first-due engine",
-        "Inside a confined space with 17.5% oxygen",
-        "Whenever the chemical identity is unknown but smells faint",
-        "ONLY when the exact chemical and concentration are known, oxygen is at least 19.5%, the atmosphere is non-IDLH, and the APR cartridge is specifically rated for that contaminant"
+        "Multiplies runoff volume and risks water reactivity.",
+        "Dilution is strictly an offensive Technician-level skill.",
+        "Water cannot mix with any acid or caustic solution.",
+        "Dilution requires Class D dry powder to stabilize pH."
       ],
-      "answer": 3,
-      "rationale": "Level C relies on an APR, so all strict APR criteria must be met: known substance, known non-IDLH concentration within cartridge limits, and oxygen ≥ 19.5%."
+      "answer": 0,
+      "rationale": "Dilution dramatically increases total hazardous runoff requiring containment/disposal and can trigger violent exothermic reactions with concentrated acids or water-reactive materials."
     },
     {
       "id": "hm-93",
       "jpr": "9.6.1",
       "category": "9.6.1 Product Control Techniques",
-      "stem": "What is the tactical difference between 'diking' and 'damming' during defensive hazardous liquid confinement?",
+      "stem": "What is the tactical distinction between 'diking' and 'damming' during defensive liquid confinement?",
       "options": [
-        "Damming is strictly an offensive Technician tactic; diking is Awareness level",
-        "Diking is used only for gases; damming is used only for dry powders",
-        "Diking places barriers around a spill on land to prevent spread or protect a drain; damming completely or partially blocks a flowing waterway/ditch (underflow or overflow) to trap product",
-        "There is no difference between diking and damming"
+        "Diking surrounds land spills; damming blocks waterways.",
+        "Diking is Awareness-level; damming is Technician-level.",
+        "Diking is used for gases; damming is used for dry powders.",
+        "Diking blocks flowing creeks; damming surrounds flat spills."
       ],
-      "answer": 2,
-      "rationale": "Diking surrounds/contains a spill on ground surfaces (or rings a storm drain); damming blocks a stream, ditch, or waterway to retain floating or sinking liquids."
+      "answer": 0,
+      "rationale": "Diking places barriers around a spill on land (or rings a storm drain); damming completely or partially blocks a flowing ditch, creek, or waterway."
     },
     {
       "id": "hm-94",
       "jpr": "9.6.1",
       "category": "9.6.1 Product Control Techniques",
-      "stem": "Which defensive product control tactic involves digging a temporary pit or constructing a lined basin downhill of a spill to collect and hold leaking liquid for later vacuum-truck recovery?",
+      "stem": "Which defensive product control tactic uses an excavated pit or lined basin downhill of a leak to temporarily hold liquid for vacuum-truck recovery?",
       "options": [
-        "Overpacking",
-        "Vapor dispersion",
+        "Diversion",
+        "Dispersion",
         "Retention",
         "Dilution"
       ],
       "answer": 2,
-      "rationale": "Retention temporarily holds hazardous liquid in an excavated pit, lined basin, or portable containment pool until cleanup contractors can recover it."
+      "rationale": "Retention temporarily holds hazardous liquid inside a constructed basin, pit, or portable containment pool until cleanup contractors recover it."
     },
     {
       "id": "hm-95",
       "jpr": "9.6.1",
       "category": "9.6.1 Product Control Techniques",
-      "stem": "Before deploying clay absorbent or organic vermiculite pads onto a spilled liquid oxidizer or strong acid, what critical compatibility check must Operations-level responders verify?",
+      "stem": "Before spreading organic absorbents (sawdust, peat, cellulose pads) onto a spilled oxidizer or nitric acid, what critical check is mandatory?",
       "options": [
-        "Wet the absorbent thoroughly with Class A foam first",
-        "All absorbents are universally safe on every chemical",
-        "Confirm the absorbent material is chemically compatible with the spilled product—organic absorbents (sawdust, peat, cellulose) can spontaneously ignite when mixed with strong oxidizers or nitric acid",
-        "Confirm the absorbent matches the color of the DOT placard"
+        "Wet the organic absorbent with Class A foam first.",
+        "Test spill vapor density with a 4-gas LEL monitor.",
+        "Verify compatibility—organic absorbents can ignite.",
+        "Match absorbent bag color to DOT placard background."
       ],
       "answer": 2,
-      "rationale": "Chemical compatibility is critical: putting organic absorbents onto strong oxidizers/acids can trigger spontaneous ignition or violent exothermic reactions."
+      "rationale": "Putting organic absorbents onto strong oxidizers or nitric acid can trigger spontaneous ignition or violent exothermic reactions."
     },
     {
       "id": "hm-96",
       "jpr": "9.6.1",
       "category": "9.6.1 Product Control Techniques",
-      "stem": "Which product control tactic uses a vapor-suppressing foam blanket or plastic sheeting over an unignited spill pool specifically to reduce the emission of flammable or toxic vapors into the air?",
+      "stem": "Which tactic places a Class B foam blanket or compatible plastic sheeting over an unignited spill pool specifically to block vapors from entering the air?",
       "options": [
-        "Dilution",
         "Vapor suppression",
-        "Vapor dispersion",
-        "Neutralization"
+        "Neutralization",
+        "Liquid dilution",
+        "Vapor dispersion"
       ],
-      "answer": 1,
-      "rationale": "Vapor suppression covers the liquid surface (with Class B foam or compatible sheeting) to stop vapors from escaping; vapor dispersion uses fog streams to push/dilute vapors already in the air."
+      "answer": 0,
+      "rationale": "Vapor suppression covers the liquid surface to stop vapors from escaping; vapor dispersion uses fog streams to push/dilute vapors already airborne."
     },
     {
       "id": "hm-97",
       "jpr": "9.6.1",
       "category": "9.6.1 Product Control Techniques",
-      "stem": "A 500-gallon gasoline spill is flowing across a paved parking lot toward an open storm sewer grate. Your engine company has two bags of dry dirt, salvage covers, and absorbent socks. What is the fastest defensive confinement tactic?",
+      "stem": "Gasoline is flowing across a parking lot toward an open storm sewer grate. What is the fastest Operations-level confinement priority?",
       "options": [
-        "Wash the gasoline straight down the storm drain with a 2½-inch hoseline",
-        "Ignite the gasoline with a road flare so it burns off before reaching the drain",
-        "Walk directly into the gasoline pool to scoop it into 5-gallon buckets",
-        "Ring-dike the storm sewer grate (or place a drain cover/mat) and angle a diversion berm uphill to steer fuel away from the drain into a low curb basin"
+        "Ignite the fuel trail with a flare before it reaches the grate.",
+        "Flush the gasoline down the storm drain with a 2½-in. line.",
+        "Scoop the gasoline manually into 5-gallon pails from the pool.",
+        "Ring-dike the grate and angle an uphill diversion berm."
       ],
       "answer": 3,
-      "rationale": "Protecting storm drains (which lead directly to waterways and create underground sewer explosion hazards) using drain mats, diking, and diversion is a top Operations-level priority."
+      "rationale": "Storm drains lead straight to waterways and create underground sewer explosion hazards; drain mats, ring-diking, and uphill diversion are top priorities."
     },
     {
       "id": "hm-98",
       "jpr": "9.6.1",
       "category": "9.6.1 Product Control Techniques",
-      "stem": "When using water fog streams for vapor dispersion on a drifting water-soluble gas cloud (such as anhydrous ammonia), how should nozzle crews be positioned?",
+      "stem": "When deploying fog streams for vapor dispersion on a drifting anhydrous ammonia cloud, how must nozzle crews operate?",
       "options": [
-        "Upwind of the vapor cloud, using wide fog patterns at safe reach while ensuring downstream runoff containment and full respiratory protection",
-        "Directly downwind inside the thickest part of the cloud",
-        "Using a straight solid stream aimed straight into the leaking tank valve",
-        "Without SCBA as long as the fog pattern is wide"
+        "Upwind using Class B AR-AFFF foam instead of water fog",
+        "Upwind in SCBA, wide fog pattern, with runoff control",
+        "Crosswind without SCBA using narrow 15-degree fog cones",
+        "Downwind inside cloud with straight streams at the valve"
       ],
-      "answer": 0,
-      "rationale": "Always operate upwind with full PPE/SCBA, use wide fog patterns to entrain/dilute water-soluble vapors, and plan for contaminated water runoff downstream."
+      "answer": 1,
+      "rationale": "Always operate upwind in full PPE/SCBA with wide fog patterns to entrain water-soluble vapors, and plan downstream containment for contaminated runoff."
     },
     {
       "id": "hm-99",
       "jpr": "9.6.1",
       "category": "9.6.1 Product Control Techniques",
-      "stem": "At a highway crash involving an MC-306 gasoline cargo tank, an Operations-level responder spots the emergency remote shutoff cable box mounted on the front left corner of the trailer—safely away from the leaking rear compartment. Pulling this remote cable activates:",
+      "stem": "At an MC-306 gasoline tanker wreck, an Operations responder pulls the intact emergency remote shutoff cable on the front-left trailer corner. What does this activate?",
       "options": [
-        "The tank's internal emergency shutoff valves, stopping product flow from the cargo compartments into the damaged bottom piping",
-        "An automatic foam deluge system inside the trailer",
-        "The trailer's fifth-wheel unhitching pin",
-        "The truck's air horn and hazard flashers"
+        "Internal shutoff valves stopping flow to bottom piping",
+        "The trailer's pneumatic air brakes and hazard flashers",
+        "An automatic foam deluge manifold inside cargo tanks",
+        "External pressure-relief vents on the top rollover rail"
       ],
       "answer": 0,
-      "rationale": "MC-306/406 and MC-331 cargo tanks have remote emergency shutoffs (often at the front left/driver side and rear right) that close internal valves to stop flow from damaged external piping."
+      "rationale": "Remote emergency shutoffs on MC-306/406 and MC-331 cargo tanks close internal valves to isolate cargo compartments from damaged bottom piping."
     },
     {
       "id": "hm-100",
       "jpr": "9.6.1",
       "category": "9.6.1 Product Control Techniques",
-      "stem": "After deploying a Class B foam blanket to suppress vapors on an unignited hydrocarbon spill, what ongoing responsibility does the Operations-level foam crew have?",
+      "stem": "After establishing a Class B foam blanket over an unignited hydrocarbon spill, what ongoing duty does the foam crew maintain?",
       "options": [
-        "Leave the scene immediately because a single foam blanket lasts permanently for 48 hours",
-        "Spray straight water onto the foam blanket to keep it wet",
-        "Walk across the foam blanket periodically to test its thickness",
-        "Continuously monitor the foam blanket for thinning, drain-down, or wind disruption and re-apply foam as needed to maintain an unbroken vapor seal"
+        "Break down lines immediately; one blanket seals 24 hours.",
+        "Spray straight water periodically to keep the foam moist.",
+        "Walk across the foam blanket to verify depth and coverage.",
+        "Monitor for drain-down and gently replenish the blanket."
       ],
       "answer": 3,
-      "rationale": "Foam blankets gradually drain down and break apart—walking on them or spraying straight water ruins the seal. Crews must monitor and gently replenish the blanket until the product is recovered."
+      "rationale": "Foam blankets drain down and thin over time—walking on them or spraying straight water breaks the vapor seal. Crews must monitor and gently reapply foam."
     }
   ]
 }
