@@ -888,8 +888,12 @@
             </div>
 
             <div>
-              <div class="field-label" style="margin-bottom: 6px;">JPR / Category Filter</div>
+              <div id="filterHeadingLabel" class="field-label" style="margin-bottom: 6px;">JPR / Category Filter</div>
               <div class="pill-row">
+                <div id="filterModeToggle" class="pill-row hidden" style="margin-right: 4px;">
+                  <button type="button" class="pill-btn active" data-filter-by="jpr">By Chapter</button>
+                  <button type="button" class="pill-btn" data-filter-by="subject">By Subject</button>
+                </div>
                 <button id="btnAllJprs" type="button" class="btn btn-secondary btn-sm">Select All</button>
                 <button id="btnClearJprs" type="button" class="btn btn-secondary btn-sm">Clear</button>
               </div>
@@ -1169,7 +1173,7 @@
         title: "Certification CBT Practice Simulator",
         subtitle: "Fire Service & EMS Exam Prep",
         tagline: "Timed Computer-Based Testing • Confidence Diagnostics • JPR Mastery Reports",
-        version: "v2.0 (External JSON Loader)",
+        version: "v2.1 (External JSON + Subject Filter)",
         badgeText: "CBT",
         defaultPassThreshold: 70,
         footerNote: "Certification CBT Practice Simulator • Zero-Dependency Single-File Edition",
@@ -1200,7 +1204,7 @@
             file: "./aaos-midterm-ch01-28.json",
             label: "AAOS 12th Ed. EMT Midterm Prep (Ch. 1–28 • 224 Qs)",
             enabled: true
-}
+          }
         ]
       };
 
@@ -2112,6 +2116,7 @@
         selectedBankId: "tcfp-ff2",
         mode: "exam",             // "exam" | "study"
         questionCount: "all",     // "10" | "15" | "25" | "all"
+        filterBy: "jpr",          // "jpr" (Chapter/JPR) | "subject"
         selectedJprs: new Set(),
         shuffleQ: true,
         shuffleOpts: true,
@@ -2163,6 +2168,8 @@
         chkShuffleOpts: $("chkShuffleOpts"),
         chkStemFirst: $("chkStemFirst"),
         countPicker: $("countPicker"),
+        filterHeadingLabel: $("filterHeadingLabel"),
+        filterModeToggle: $("filterModeToggle"),
         btnAllJprs: $("btnAllJprs"),
         btnClearJprs: $("btnClearJprs"),
         jprChipGrid: $("jprChipGrid"),
@@ -2293,18 +2300,25 @@
 
       function normalizeBank(raw, fallbackLabel, sourceTag) {
         if (!raw || !Array.isArray(raw.questions) || raw.questions.length === 0) return null;
+        const passVal = typeof raw.passThreshold === "number"
+          ? raw.passThreshold
+          : (typeof raw.passScore === "number" ? raw.passScore : BRAND_CONFIG.defaultPassThreshold);
         return {
           id: raw.id || ("bank-" + Math.random().toString(36).slice(2, 8)),
           name: raw.name || raw.title || fallbackLabel || "Practice Bank",
-          standard: raw.standard || "Custom Certification Bank",
+          standard: raw.standard || raw.subtitle || "Custom Certification Bank",
           description: raw.description || "",
-          passThreshold: typeof raw.passThreshold === "number" ? raw.passThreshold : BRAND_CONFIG.defaultPassThreshold,
+          passThreshold: passVal,
           timeLimitMinutes: typeof raw.timeLimitMinutes === "number" ? raw.timeLimitMinutes : Math.max(10, Math.ceil(raw.questions.length * 1.2)),
           source: sourceTag || raw.source || "External JSON",
           questions: raw.questions.map((q, idx) => ({
             id: q.id || ("Q-" + (idx + 1)),
             jpr: q.jpr || "GEN",
             category: q.category || "General",
+            subject: q.subject || "",
+            chapter: q.chapter != null ? q.chapter : null,
+            chapterTitle: q.chapterTitle || "",
+            questionType: q.questionType || "",
             stem: q.stem || "",
             options: Array.isArray(q.options) ? q.options : [],
             answer: typeof q.answer === "number" ? q.answer : (typeof q.correct === "number" ? q.correct : 0),
@@ -2449,9 +2463,20 @@
       /* ======================================================================
          7. LOBBY RENDERING
          ====================================================================== */
+      function bankHasSubjects(bank) {
+        return !!(bank && Array.isArray(bank.questions) && bank.questions.some(q => q.subject && String(q.subject).trim() !== ""));
+      }
+
+      function getFilterKey(q) {
+        return state.filterBy === "subject" ? (q.subject || "General") : q.jpr;
+      }
+
       function syncJprs() {
         const bank = getCurrentBank();
-        state.selectedJprs = new Set(bank.questions.map(q => q.jpr));
+        if (!bankHasSubjects(bank)) {
+          state.filterBy = "jpr";
+        }
+        state.selectedJprs = new Set(bank.questions.map(q => getFilterKey(q)));
       }
 
       function renderBanks() {
@@ -2487,25 +2512,42 @@
 
       function renderJprChips() {
         const bank = getCurrentBank();
+        const hasSubjects = bankHasSubjects(bank);
+
+        el.filterModeToggle.classList.toggle("hidden", !hasSubjects);
+        el.filterHeadingLabel.textContent = hasSubjects
+          ? (state.filterBy === "subject" ? "Subject Matter Filter" : "Chapter Filter")
+          : "JPR / Category Filter";
+
+        el.filterModeToggle.querySelectorAll(".pill-btn").forEach(btn => {
+          btn.classList.toggle("active", btn.dataset.filterBy === state.filterBy);
+        });
+
         const groups = {};
         bank.questions.forEach(q => {
-          if (!groups[q.jpr]) groups[q.jpr] = { jpr: q.jpr, category: q.category, count: 0 };
-          groups[q.jpr].count++;
+          const key = getFilterKey(q);
+          if (!groups[key]) {
+            const label = state.filterBy === "subject"
+              ? key
+              : (q.chapterTitle ? `${q.jpr} · ${q.chapterTitle}` : `${q.jpr} · ${q.category}`);
+            groups[key] = { key, label, count: 0 };
+          }
+          groups[key].count++;
         });
 
         el.jprChipGrid.innerHTML = "";
         Object.values(groups).forEach(g => {
           const chip = document.createElement("button");
           chip.type = "button";
-          const isActive = state.selectedJprs.has(g.jpr);
+          const isActive = state.selectedJprs.has(g.key);
           chip.className = "jpr-chip" + (isActive ? " active" : "");
           chip.innerHTML = `
-            <span>${escapeHtml(g.jpr)} &middot; ${escapeHtml(g.category)}</span>
+            <span>${escapeHtml(g.label)}</span>
             <span class="jpr-chip-count">${g.count}</span>
           `;
           chip.addEventListener("click", () => {
-            if (state.selectedJprs.has(g.jpr)) state.selectedJprs.delete(g.jpr);
-            else state.selectedJprs.add(g.jpr);
+            if (state.selectedJprs.has(g.key)) state.selectedJprs.delete(g.key);
+            else state.selectedJprs.add(g.key);
             renderJprChips();
             updateLobbySummary();
           });
@@ -2515,7 +2557,7 @@
 
       function getMatchingQuestions() {
         const bank = getCurrentBank();
-        return bank.questions.filter(q => state.selectedJprs.has(q.jpr));
+        return bank.questions.filter(q => state.selectedJprs.has(getFilterKey(q)));
       }
 
       function updateLobbySummary() {
@@ -3099,6 +3141,15 @@
         btn.addEventListener("click", () => {
           state.questionCount = btn.dataset.count;
           el.countPicker.querySelectorAll(".pill-btn").forEach(b => b.classList.toggle("active", b.dataset.count === state.questionCount));
+          updateLobbySummary();
+        });
+      });
+
+      el.filterModeToggle.querySelectorAll(".pill-btn").forEach(btn => {
+        btn.addEventListener("click", () => {
+          state.filterBy = btn.dataset.filterBy;
+          syncJprs();
+          renderJprChips();
           updateLobbySummary();
         });
       });
