@@ -1,0 +1,1109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Fire Service Promotional Exam Simulator</title>
+<style>
+  :root {
+    --bg: #0f1115;
+    --surface: #171a21;
+    --surface-2: #1f242d;
+    --border: #2c3340;
+    --text: #eef1f6;
+    --muted: #9aa4b5;
+    --crimson: #c81e2b;
+    --crimson-hover: #e02836;
+    --crimson-soft: rgba(200, 30, 43, 0.14);
+    --green: #22c55e;
+    --green-soft: rgba(34, 197, 94, 0.14);
+    --amber: #f59e0b;
+    --amber-soft: rgba(245, 158, 11, 0.14);
+    --blue: #3b82f6;
+    --blue-soft: rgba(59, 130, 246, 0.14);
+    --radius: 10px;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.5;
+  }
+  header {
+    background: var(--surface);
+    border-bottom: 2px solid var(--crimson);
+    padding: 14px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+  .brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+  .badge-shield {
+    width: 36px;
+    height: 36px;
+    border-radius: 8px;
+    background: var(--crimson);
+    display: grid;
+    place-items: center;
+    font-weight: 800;
+    font-size: 15px;
+    color: #fff;
+    letter-spacing: 0.5px;
+  }
+  .brand h1 {
+    margin: 0;
+    font-size: 18px;
+    font-weight: 700;
+  }
+  .brand p {
+    margin: 0;
+    font-size: 12px;
+    color: var(--muted);
+  }
+  .header-actions {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+  }
+  .container {
+    max-width: 980px;
+    margin: 24px auto;
+    padding: 0 16px 48px;
+  }
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 20px;
+    margin-bottom: 18px;
+  }
+  .card h2 {
+    margin: 0 0 12px;
+    font-size: 16px;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+  }
+  .muted { color: var(--muted); font-size: 13px; }
+  .btn {
+    background: var(--surface-2);
+    color: var(--text);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 9px 15px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.15s ease;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+  }
+  .btn:hover:not(:disabled) { border-color: #4b5563; background: #262c37; }
+  .btn:disabled { opacity: 0.45; cursor: not-allowed; }
+  .btn-primary {
+    background: var(--crimson);
+    border-color: var(--crimson);
+    color: #fff;
+  }
+  .btn-primary:hover:not(:disabled) { background: var(--crimson-hover); border-color: var(--crimson-hover); }
+  .btn-sm { padding: 6px 11px; font-size: 12px; }
+  .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 14px; }
+  .grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 12px; }
+  .grid-4 { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; }
+
+  /* Rank Preset Cards */
+  .preset-btn {
+    background: var(--surface-2);
+    border: 2px solid var(--border);
+    border-radius: var(--radius);
+    padding: 14px;
+    text-align: left;
+    cursor: pointer;
+    color: var(--text);
+    transition: all 0.15s ease;
+  }
+  .preset-btn:hover { border-color: #556070; }
+  .preset-btn.active {
+    border-color: var(--crimson);
+    background: var(--crimson-soft);
+  }
+  .preset-title { font-weight: 700; font-size: 15px; margin-bottom: 4px; }
+  .preset-sub { font-size: 12px; color: var(--muted); }
+
+  /* Pillar Rows */
+  .pillar-row {
+    display: grid;
+    grid-template-columns: auto 1fr auto auto;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 14px;
+    background: var(--surface-2);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    margin-bottom: 8px;
+  }
+  .pillar-row.disabled-bank { opacity: 0.55; }
+  .pill {
+    display: inline-block;
+    padding: 2px 8px;
+    border-radius: 999px;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.3px;
+  }
+  .pill-ok { background: var(--green-soft); color: var(--green); }
+  .pill-warn { background: var(--amber-soft); color: var(--amber); }
+  .pill-err { background: var(--crimson-soft); color: #ff6b76; }
+  .pill-info { background: var(--blue-soft); color: #60a5fa; }
+
+  .allocation-bar {
+    display: flex;
+    height: 12px;
+    border-radius: 999px;
+    overflow: hidden;
+    background: #232833;
+    margin: 12px 0 8px;
+  }
+  .seg-ff12 { background: #ef4444; }
+  .seg-do { background: #3b82f6; }
+  .seg-co { background: #f59e0b; }
+  .seg-sogs { background: #10b981; }
+
+  .seg-legend {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    font-size: 12px;
+    color: var(--muted);
+  }
+  .dot {
+    display: inline-block;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    margin-right: 5px;
+    vertical-align: middle;
+  }
+
+  /* Controls */
+  .chip-group { display: flex; flex-wrap: wrap; gap: 8px; }
+  .chip {
+    background: var(--surface-2);
+    border: 1px solid var(--border);
+    color: var(--text);
+    padding: 7px 14px;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+  }
+  .chip.active {
+    background: var(--crimson);
+    border-color: var(--crimson);
+    color: #fff;
+  }
+  label.toggle {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 13px;
+    cursor: pointer;
+    user-select: none;
+  }
+  input[type="checkbox"] { width: 16px; height: 16px; accent-color: var(--crimson); cursor: pointer; }
+
+  /* Runner */
+  .hidden { display: none !important; }
+  .runner-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 12px;
+  }
+  .progress-track {
+    width: 100%;
+    height: 8px;
+    background: var(--surface-2);
+    border-radius: 999px;
+    overflow: hidden;
+    margin-bottom: 18px;
+  }
+  .progress-fill {
+    height: 100%;
+    background: var(--crimson);
+    transition: width 0.2s ease;
+  }
+  .stem {
+    font-size: 17px;
+    font-weight: 600;
+    margin: 12px 0 18px;
+    line-height: 1.55;
+  }
+  .option-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 13px 14px;
+    background: var(--surface-2);
+    border: 1.5px solid var(--border);
+    border-radius: 8px;
+    margin-bottom: 10px;
+    cursor: pointer;
+    transition: all 0.12s ease;
+  }
+  .option-item:hover { border-color: #556070; }
+  .option-item.selected { border-color: var(--blue); background: var(--blue-soft); }
+  .option-item.correct { border-color: var(--green); background: var(--green-soft); }
+  .option-item.incorrect { border-color: var(--crimson); background: var(--crimson-soft); }
+  .option-item.struck .opt-text { text-decoration: line-through; opacity: 0.45; }
+  .opt-letter {
+    width: 26px;
+    height: 26px;
+    border-radius: 6px;
+    background: #2a313e;
+    display: grid;
+    place-items: center;
+    font-weight: 700;
+    font-size: 13px;
+    flex-shrink: 0;
+  }
+  .opt-text { flex: 1; font-size: 15px; }
+  .strike-btn {
+    background: transparent;
+    border: 1px solid var(--border);
+    color: var(--muted);
+    border-radius: 5px;
+    font-size: 11px;
+    padding: 2px 6px;
+    cursor: pointer;
+    flex-shrink: 0;
+  }
+  .strike-btn:hover { color: var(--text); border-color: var(--muted); }
+
+  .rationale-box {
+    margin-top: 14px;
+    padding: 14px;
+    border-radius: 8px;
+    background: #141b24;
+    border-left: 4px solid var(--blue);
+    font-size: 14px;
+  }
+  .conf-bar {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 14px;
+    padding-top: 14px;
+    border-top: 1px solid var(--border);
+  }
+  .nav-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(36px, 1fr));
+    gap: 6px;
+    margin-top: 10px;
+  }
+  .nav-dot {
+    height: 34px;
+    border-radius: 6px;
+    border: 1px solid var(--border);
+    background: var(--surface-2);
+    color: var(--text);
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+  }
+  .nav-dot.current { border-color: #fff; box-shadow: 0 0 0 1px #fff; }
+  .nav-dot.answered { background: #263650; border-color: var(--blue); }
+  .nav-dot.flagged { border-color: var(--amber); color: var(--amber); }
+
+  /* Results */
+  .score-hero {
+    text-align: center;
+    padding: 24px 16px;
+    border-radius: var(--radius);
+    background: var(--surface-2);
+    border: 1px solid var(--border);
+    margin-bottom: 18px;
+  }
+  .score-big { font-size: 46px; font-weight: 800; margin: 4px 0; }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13px;
+  }
+  th, td {
+    text-align: left;
+    padding: 10px 8px;
+    border-bottom: 1px solid var(--border);
+  }
+  th { color: var(--muted); font-weight: 600; font-size: 12px; text-transform: uppercase; }
+  .bar-bg { width: 100%; height: 8px; background: #232833; border-radius: 999px; overflow: hidden; }
+  .bar-fg { height: 100%; border-radius: 999px; }
+  .review-item {
+    padding: 14px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    background: var(--surface-2);
+    margin-bottom: 12px;
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="brand">
+    <div class="badge-shield">FD</div>
+    <div>
+      <h1>Promotional Exam Simulator</h1>
+      <p>IFSTA Essentials 8th • Driver/Operator 3rd • Company Officer 7th • Dept SOGs</p>
+    </div>
+  </div>
+  <div class="header-actions">
+    <a href="./index.html" class="btn btn-sm">← Main Simulator</a>
+    <button class="btn btn-sm" id="btnReloadBanks">↻ Reload Banks</button>
+  </div>
+</header>
+
+<div class="container">
+  <!-- ================= SETUP VIEW ================= -->
+  <div id="setupView">
+    <!-- 1. Rank Preset -->
+    <div class="card">
+      <h2>1. Select Promotional Track</h2>
+      <div class="grid-3">
+        <button class="preset-btn active" data-preset="lt">
+          <div class="preset-title">Lieutenant Exam</div>
+          <div class="preset-sub">30% FF1/2 • 50% Driver/Operator • 20% SOGs</div>
+        </button>
+        <button class="preset-btn" data-preset="capt">
+          <div class="preset-title">Captain Exam</div>
+          <div class="preset-sub">30% FF1/2 • 50% Company Officer • 20% SOGs</div>
+        </button>
+        <button class="preset-btn" data-preset="custom">
+          <div class="preset-title">Custom Mix</div>
+          <div class="preset-sub">Combine any active pillars with equal or custom splits</div>
+        </button>
+      </div>
+    </div>
+
+    <!-- 2. Pillar Toggles & Auto-Rescaling -->
+    <div class="card">
+      <h2>
+        <span>2. Exam Pillars &amp; Live Weighting</span>
+        <span class="muted" id="totalPoolLabel">Loading banks...</span>
+      </h2>
+      <p class="muted" style="margin-top:-4px;margin-bottom:12px;">
+        Toggle any pillar on or off. Unavailable or unchecked pillars automatically rescale across the remaining active pillars to 100%.
+      </p>
+
+      <div id="pillarList"></div>
+
+      <div class="allocation-bar" id="allocBar"></div>
+      <div class="seg-legend" id="allocLegend"></div>
+
+      <div style="margin-top:14px;padding-top:12px;border-top:1px solid var(--border);display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;">
+        <span class="muted">Testing locally without a server? Load your <code>promo-*.json</code> files manually:</span>
+        <label class="btn btn-sm" style="cursor:pointer;">
+          📂 Load Local JSON File(s)
+          <input type="file" id="localFileInput" accept=".json" multiple style="display:none;" />
+        </label>
+      </div>
+    </div>
+
+    <!-- 3. Exam Configuration -->
+    <div class="card">
+      <h2>3. Exam Settings</h2>
+      <div class="grid-2">
+        <div>
+          <div class="muted" style="margin-bottom:6px;font-weight:600;">Question Count</div>
+          <div class="chip-group" id="countChips">
+            <button class="chip" data-count="25">25 Qs</button>
+            <button class="chip active" data-count="50">50 Qs</button>
+            <button class="chip" data-count="75">75 Qs</button>
+            <button class="chip" data-count="100">100 Qs</button>
+          </div>
+        </div>
+        <div>
+          <div class="muted" style="margin-bottom:6px;font-weight:600;">Simulation Mode</div>
+          <div class="chip-group" id="modeChips">
+            <button class="chip active" data-mode="exam">Exam Mode (Timed)</button>
+            <button class="chip" data-mode="study">Study Mode (Instant Rationale)</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="grid-2" style="margin-top:16px;">
+        <div>
+          <div class="muted" style="margin-bottom:6px;font-weight:600;">Passing Standard</div>
+          <div class="chip-group" id="passChips">
+            <button class="chip" data-pass="70">70%</button>
+            <button class="chip active" data-pass="80">80% (Promotional)</button>
+          </div>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:8px;justify-content:center;">
+          <label class="toggle"><input type="checkbox" id="chkShuffleQ" checked /> Shuffle Question Order</label>
+          <label class="toggle"><input type="checkbox" id="chkShuffleOpt" checked /> Shuffle Answer Choices (A–D)</label>
+          <label class="toggle"><input type="checkbox" id="chkDeptHyd" checked /> Include Custom Dept Hydraulics (Driver/Operator)</label>
+        </div>
+      </div>
+
+      <div style="margin-top:20px;display:flex;justify-content:flex-end;gap:10px;">
+        <button class="btn btn-primary" id="btnStartExam" style="padding:12px 24px;font-size:15px;">Start Promotional Exam →</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= RUNNER VIEW ================= -->
+  <div id="runnerView" class="hidden">
+    <div class="card">
+      <div class="runner-top">
+        <div>
+          <span class="pill pill-info" id="qPillarBadge">PILLAR</span>
+          <span class="muted" id="qChapterLabel" style="margin-left:6px;"></span>
+        </div>
+        <div style="display:flex;gap:10px;align-items:center;">
+          <span id="timerDisplay" style="font-family:monospace;font-size:15px;font-weight:700;color:var(--amber);">00:00</span>
+          <span class="muted" id="qCounter">1 / 50</span>
+          <button class="btn btn-sm" id="btnFlag">⚑ Flag</button>
+          <button class="btn btn-sm" id="btnQuit">Exit</button>
+        </div>
+      </div>
+      <div class="progress-track"><div class="progress-fill" id="progressFill" style="width:0%"></div></div>
+
+      <div class="stem" id="qStem"></div>
+      <div id="optionsContainer"></div>
+
+      <div class="rationale-box hidden" id="instantRationale"></div>
+
+      <div class="conf-bar">
+        <span class="muted" style="font-weight:600;">Confidence:</span>
+        <button class="chip" data-conf="sure">Locked In</button>
+        <button class="chip" data-conf="fifty">50-50</button>
+        <button class="chip" data-conf="guess">Guess</button>
+        <div style="flex:1;"></div>
+        <button class="btn" id="btnPrev">← Prev</button>
+        <button class="btn btn-primary" id="btnNext">Next →</button>
+        <button class="btn btn-primary hidden" id="btnSubmit">Submit Exam ✓</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2 style="font-size:14px;margin-bottom:6px;">Question Navigator</h2>
+      <div class="nav-grid" id="navGrid"></div>
+    </div>
+  </div>
+
+  <!-- ================= RESULTS VIEW ================= -->
+  <div id="resultsView" class="hidden">
+    <div class="score-hero">
+      <div class="muted" id="resSubtitle">Promotional Mock Exam</div>
+      <div class="score-big" id="resScorePct">0%</div>
+      <div id="resPassBadge" style="margin-bottom:8px;"></div>
+      <div class="muted" id="resSummaryLine"></div>
+      <div style="margin-top:16px;display:flex;justify-content:center;gap:10px;flex-wrap:wrap;">
+        <button class="btn btn-primary" id="btnNewExam">Configure New Exam</button>
+        <button class="btn" id="btnRetakeMissed">Retake Missed Questions</button>
+        <button class="btn" id="btnCopySummary">📋 Copy Instructor Summary</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>Pillar Breakdown</h2>
+      <table>
+        <thead>
+          <tr><th>Pillar</th><th>Score</th><th>Accuracy</th><th style="width:35%;">Mastery</th></tr>
+        </thead>
+        <tbody id="pillarResultsBody"></tbody>
+      </table>
+    </div>
+
+    <div class="card">
+      <h2>Confidence Matrix</h2>
+      <div class="grid-4" id="confMatrix"></div>
+    </div>
+
+    <div class="card">
+      <h2>
+        <span>Question Review</span>
+        <div class="chip-group">
+          <button class="chip active" data-rev="missed">Missed Only</button>
+          <button class="chip" data-rev="flagged">Flagged</button>
+          <button class="chip" data-rev="all">All</button>
+        </div>
+      </h2>
+      <div id="reviewList"></div>
+    </div>
+  </div>
+</div>
+
+<script>
+const PILLAR_META = {
+  ff12: { key: "ff12", name: "IFSTA Essentials 8th Ed. (FF1 & FF2)", file: "./promo-ifsta8-ff12.json", colorClass: "seg-ff12", hex: "#ef4444" },
+  do:   { key: "do",   name: "IFSTA Driver/Operator 3rd Ed. (Pumps)", file: "./promo-ifsta3-do.json",   colorClass: "seg-do",   hex: "#3b82f6" },
+  co:   { key: "co",   name: "IFSTA Company Officer 7th Ed. (Officer I)", file: "./promo-ifsta7-co.json", colorClass: "seg-co", hex: "#f59e0b" },
+  sogs: { key: "sogs", name: "Local Department SOGs / SOPs (Optional)", file: "./promo-dept-sogs.json",  colorClass: "seg-sogs", hex: "#10b981" }
+};
+
+const PRESETS = {
+  lt:     { label: "Lieutenant Exam", weights: { ff12: 30, do: 50, co: 0,  sogs: 20 } },
+  capt:   { label: "Captain Exam",    weights: { ff12: 30, do: 0,  co: 50, sogs: 20 } },
+  custom: { label: "Custom Mix",      weights: { ff12: 34, do: 33, co: 33, sogs: 0  } }
+};
+
+const state = {
+  banks: { ff12: null, do: null, co: null, sogs: null },
+  status: { ff12: "loading", do: "loading", co: "loading", sogs: "loading" },
+  preset: "lt",
+  enabled: { ff12: true, do: true, co: false, sogs: true },
+  count: 50,
+  mode: "exam",
+  passThreshold: 80,
+  examQs: [],
+  answers: {},
+  confidences: {},
+  flags: new Set(),
+  struck: {},
+  currentIdx: 0,
+  timerSec: 0,
+  timerInterval: null,
+  reviewFilter: "missed"
+};
+
+function shuffle(arr) {
+  const a = arr.slice();
+  for (let i = a.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [a[i], a[j]] = [a[j], a[i]];
+  }
+  return a;
+}
+
+async function fetchBanks() {
+  for (const key of Object.keys(PILLAR_META)) {
+    state.status[key] = "loading";
+    try {
+      const res = await fetch(PILLAR_META[key].file + "?t=" + Date.now());
+      if (!res.ok) throw new Error("HTTP " + res.status);
+      const data = await res.json();
+      if (!data.questions || !Array.isArray(data.questions)) throw new Error("Invalid JSON");
+      state.banks[key] = data;
+      state.status[key] = "loaded";
+    } catch (err) {
+      state.banks[key] = null;
+      state.status[key] = key === "sogs" ? "optional" : "missing";
+    }
+  }
+  renderSetup();
+}
+
+function getEffectiveAllocation() {
+  const baseWeights = PRESETS[state.preset].weights;
+  const activeKeys = Object.keys(PILLAR_META).filter(k => state.enabled[k] && state.banks[k] && state.banks[k].questions.length > 0);
+  if (activeKeys.length === 0) return { activeKeys: [], pcts: {}, counts: {} };
+
+  let rawSum = 0;
+  const raw = {};
+  for (const k of activeKeys) {
+    const w = baseWeights[k] > 0 ? baseWeights[k] : 25;
+    raw[k] = w;
+    rawSum += w;
+  }
+
+  const pcts = {};
+  const counts = {};
+  let assigned = 0;
+  activeKeys.forEach((k, idx) => {
+    const p = (raw[k] / rawSum) * 100;
+    pcts[k] = p;
+    if (idx === activeKeys.length - 1) {
+      counts[k] = Math.max(0, state.count - assigned);
+    } else {
+      const c = Math.round((raw[k] / rawSum) * state.count);
+      counts[k] = c;
+      assigned += c;
+    }
+  });
+  return { activeKeys, pcts, counts };
+}
+
+function renderSetup() {
+  const list = document.getElementById("pillarList");
+  list.innerHTML = "";
+  const alloc = getEffectiveAllocation();
+  let totalPool = 0;
+
+  for (const key of Object.keys(PILLAR_META)) {
+    const meta = PILLAR_META[key];
+    const bank = state.banks[key];
+    const qCount = bank ? bank.questions.length : 0;
+    totalPool += qCount;
+    const isLoaded = !!bank;
+
+    let badge = `<span class="pill pill-warn">Loading...</span>`;
+    if (state.status[key] === "loaded") badge = `<span class="pill pill-ok">Loaded • ${qCount} Qs</span>`;
+    else if (state.status[key] === "optional") badge = `<span class="pill pill-warn">Not Uploaded Yet (Auto-Rescaled)</span>`;
+    else if (state.status[key] === "missing") badge = `<span class="pill pill-err">Missing File</span>`;
+
+    const effPct = alloc.pcts[key] ? `${alloc.pcts[key].toFixed(1)}% (${alloc.counts[key]} Qs)` : "0%";
+
+    const row = document.createElement("div");
+    row.className = "pillar-row" + (!isLoaded ? " disabled-bank" : "");
+    row.innerHTML = `
+      <input type="checkbox" data-pillar="${key}" ${state.enabled[key] && isLoaded ? "checked" : ""} ${!isLoaded ? "disabled" : ""} />
+      <div>
+        <div style="font-weight:600;font-size:14px;"><span class="dot" style="background:${meta.hex};"></span>${meta.name}</div>
+        <div class="muted" style="font-size:12px;"><code>${meta.file}</code></div>
+      </div>
+      <div>${badge}</div>
+      <div style="font-weight:700;font-size:13px;min-width:105px;text-align:right;">${effPct}</div>
+    `;
+    list.appendChild(row);
+  }
+
+  list.querySelectorAll('input[type="checkbox"]').forEach(cb => {
+    cb.addEventListener("change", e => {
+      state.enabled[e.target.dataset.pillar] = e.target.checked;
+      renderSetup();
+    });
+  });
+
+  document.getElementById("totalPoolLabel").textContent = `Total Loaded Pool: ${totalPool} Questions`;
+
+  const bar = document.getElementById("allocBar");
+  const leg = document.getElementById("allocLegend");
+  bar.innerHTML = "";
+  leg.innerHTML = "";
+  for (const k of alloc.activeKeys) {
+    const meta = PILLAR_META[k];
+    const seg = document.createElement("div");
+    seg.className = meta.colorClass;
+    seg.style.width = alloc.pcts[k] + "%";
+    bar.appendChild(seg);
+
+    const item = document.createElement("span");
+    item.innerHTML = `<span class="dot" style="background:${meta.hex};"></span>${meta.key.toUpperCase()}: <strong>${alloc.counts[k]} Qs</strong> (${alloc.pcts[k].toFixed(0)}%)`;
+    leg.appendChild(item);
+  }
+
+  document.getElementById("btnStartExam").disabled = alloc.activeKeys.length === 0;
+}
+
+function buildExamQuestions() {
+  const alloc = getEffectiveAllocation();
+  const shuffleQ = document.getElementById("chkShuffleQ").checked;
+  const shuffleOpt = document.getElementById("chkShuffleOpt").checked;
+  const includeDeptHyd = document.getElementById("chkDeptHyd").checked;
+
+  let chosen = [];
+  for (const k of alloc.activeKeys) {
+    let pool = state.banks[k].questions.slice();
+    if (k === "do" && !includeDeptHyd) {
+      pool = pool.filter(q => q.subtag !== "dept-hydraulics");
+    }
+    if (shuffleQ) pool = shuffle(pool);
+    const take = Math.min(alloc.counts[k], pool.length);
+    const slice = pool.slice(0, take).map(q => {
+      const clone = JSON.parse(JSON.stringify(q));
+      clone._pillar = k;
+      if (shuffleOpt) {
+        const correctText = clone.options[clone.answer];
+        clone.options = shuffle(clone.options);
+        clone.answer = clone.options.indexOf(correctText);
+      }
+      return clone;
+    });
+    chosen = chosen.concat(slice);
+  }
+  if (shuffleQ) chosen = shuffle(chosen);
+  return chosen;
+}
+
+function startExam(customQs = null) {
+  state.examQs = customQs || buildExamQuestions();
+  if (state.examQs.length === 0) return;
+
+  state.answers = {};
+  state.confidences = {};
+  state.flags = new Set();
+  state.struck = {};
+  state.currentIdx = 0;
+
+  document.getElementById("setupView").classList.add("hidden");
+  document.getElementById("resultsView").classList.add("hidden");
+  document.getElementById("runnerView").classList.remove("hidden");
+
+  clearInterval(state.timerInterval);
+  if (state.mode === "exam") {
+    state.timerSec = Math.round(state.examQs.length * 72); // 1.2 min/question
+    document.getElementById("timerDisplay").classList.remove("hidden");
+    updateTimer();
+    state.timerInterval = setInterval(() => {
+      state.timerSec--;
+      updateTimer();
+      if (state.timerSec <= 0) {
+        clearInterval(state.timerInterval);
+        finishExam();
+      }
+    }, 1000);
+  } else {
+    document.getElementById("timerDisplay").classList.add("hidden");
+  }
+
+  renderQuestion();
+}
+
+function updateTimer() {
+  const m = Math.floor(Math.max(0, state.timerSec) / 60);
+  const s = Math.max(0, state.timerSec) % 60;
+  document.getElementById("timerDisplay").textContent = `${String(m).padStart(2,"0")}:${String(s).padStart(2,"0")}`;
+}
+
+function renderQuestion() {
+  const q = state.examQs[state.currentIdx];
+  const total = state.examQs.length;
+  const meta = PILLAR_META[q._pillar] || { name: q.pillar, hex: "#3b82f6" };
+
+  const badge = document.getElementById("qPillarBadge");
+  badge.textContent = q._pillar.toUpperCase();
+  badge.style.background = meta.hex + "26";
+  badge.style.color = meta.hex;
+
+  document.getElementById("qChapterLabel").textContent = q.category || q.subject || "";
+  document.getElementById("qCounter").textContent = `${state.currentIdx + 1} / ${total}`;
+  document.getElementById("progressFill").style.width = `${((state.currentIdx + 1) / total) * 100}%`;
+  document.getElementById("qStem").textContent = q.stem;
+
+  const flagBtn = document.getElementById("btnFlag");
+  flagBtn.style.borderColor = state.flags.has(state.currentIdx) ? "var(--amber)" : "";
+  flagBtn.style.color = state.flags.has(state.currentIdx) ? "var(--amber)" : "";
+
+  const container = document.getElementById("optionsContainer");
+  container.innerHTML = "";
+  const letters = ["A", "B", "C", "D"];
+  const selected = state.answers[state.currentIdx];
+  const struckSet = state.struck[state.currentIdx] || new Set();
+  const showStudyFeedback = state.mode === "study" && selected !== undefined;
+
+  q.options.forEach((opt, i) => {
+    const div = document.createElement("div");
+    div.className = "option-item";
+    if (struckSet.has(i)) div.classList.add("struck");
+    if (showStudyFeedback) {
+      if (i === q.answer) div.classList.add("correct");
+      else if (i === selected) div.classList.add("incorrect");
+    } else if (i === selected) {
+      div.classList.add("selected");
+    }
+
+    div.innerHTML = `
+      <div class="opt-letter">${letters[i]}</div>
+      <div class="opt-text">${opt}</div>
+      <button class="strike-btn" title="Cross out option">✕</button>
+    `;
+
+    div.addEventListener("click", (e) => {
+      if (e.target.classList.contains("strike-btn")) {
+        if (!state.struck[state.currentIdx]) state.struck[state.currentIdx] = new Set();
+        if (state.struck[state.currentIdx].has(i)) state.struck[state.currentIdx].delete(i);
+        else state.struck[state.currentIdx].add(i);
+        renderQuestion();
+        return;
+      }
+      state.answers[state.currentIdx] = i;
+      renderQuestion();
+    });
+
+    container.appendChild(div);
+  });
+
+  const ratBox = document.getElementById("instantRationale");
+  if (showStudyFeedback) {
+    const isRight = selected === q.answer;
+    ratBox.classList.remove("hidden");
+    ratBox.style.borderLeftColor = isRight ? "var(--green)" : "var(--crimson)";
+    ratBox.innerHTML = `<strong>${isRight ? "Correct" : "Incorrect — Answer: " + letters[q.answer]}</strong><br>${q.rationale || ""}`;
+  } else {
+    ratBox.classList.add("hidden");
+  }
+
+  document.querySelectorAll('[data-conf]').forEach(btn => {
+    btn.classList.toggle("active", state.confidences[state.currentIdx] === btn.dataset.conf);
+  });
+
+  document.getElementById("btnPrev").disabled = state.currentIdx === 0;
+  const isLast = state.currentIdx === total - 1;
+  document.getElementById("btnNext").classList.toggle("hidden", isLast);
+  document.getElementById("btnSubmit").classList.toggle("hidden", !isLast);
+
+  renderNavGrid();
+}
+
+function renderNavGrid() {
+  const grid = document.getElementById("navGrid");
+  grid.innerHTML = "";
+  state.examQs.forEach((_, idx) => {
+    const b = document.createElement("button");
+    b.className = "nav-dot";
+    if (idx === state.currentIdx) b.classList.add("current");
+    if (state.answers[idx] !== undefined) b.classList.add("answered");
+    if (state.flags.has(idx)) b.classList.add("flagged");
+    b.textContent = idx + 1;
+    b.addEventListener("click", () => { state.currentIdx = idx; renderQuestion(); });
+    grid.appendChild(b);
+  });
+}
+
+function finishExam() {
+  clearInterval(state.timerInterval);
+  document.getElementById("runnerView").classList.add("hidden");
+  document.getElementById("resultsView").classList.remove("hidden");
+
+  const total = state.examQs.length;
+  let correct = 0;
+  const pillarStats = {};
+  const confStats = { priority: 0, verify: 0, needs: 0, solid: 0 };
+
+  state.examQs.forEach((q, i) => {
+    const ans = state.answers[i];
+    const ok = ans === q.answer;
+    if (ok) correct++;
+
+    const p = q._pillar;
+    if (!pillarStats[p]) pillarStats[p] = { ok: 0, total: 0 };
+    pillarStats[p].total++;
+    if (ok) pillarStats[p].ok++;
+
+    const c = state.confidences[i] || "fifty";
+    if (!ok && c === "sure") confStats.priority++;
+    else if (ok && c !== "sure") confStats.verify++;
+    else if (!ok && c !== "sure") confStats.needs++;
+    else confStats.solid++;
+  });
+
+  const pct = Math.round((correct / total) * 100);
+  const passed = pct >= state.passThreshold;
+
+  document.getElementById("resSubtitle").textContent = `${PRESETS[state.preset].label} • ${total} Questions • Pass Line: ${state.passThreshold}%`;
+  const scoreEl = document.getElementById("resScorePct");
+  scoreEl.textContent = pct + "%";
+  scoreEl.style.color = passed ? "var(--green)" : "#ff6b76";
+  document.getElementById("resPassBadge").innerHTML = passed
+    ? `<span class="pill pill-ok" style="font-size:13px;padding:4px 12px;">PASSING SCORE (≥${state.passThreshold}%)</span>`
+    : `<span class="pill pill-err" style="font-size:13px;padding:4px 12px;">BELOW PROMOTIONAL BENCHMARK (${state.passThreshold}%)</span>`;
+  document.getElementById("resSummaryLine").textContent = `${correct} correct out of ${total} questions (${total - correct} missed)`;
+
+  const tbody = document.getElementById("pillarResultsBody");
+  tbody.innerHTML = "";
+  Object.keys(pillarStats).forEach(k => {
+    const st = pillarStats[k];
+    const pp = Math.round((st.ok / st.total) * 100);
+    const meta = PILLAR_META[k];
+    const tr = document.createElement("tr");
+    tr.innerHTML = `
+      <td><span class="dot" style="background:${meta.hex};"></span><strong>${meta.name}</strong></td>
+      <td>${st.ok} / ${st.total}</td>
+      <td style="font-weight:700;color:${pp >= state.passThreshold ? "var(--green)" : "#ff6b76"};">${pp}%</td>
+      <td><div class="bar-bg"><div class="bar-fg" style="width:${pp}%;background:${meta.hex};"></div></div></td>
+    `;
+    tbody.appendChild(tr);
+  });
+
+  document.getElementById("confMatrix").innerHTML = `
+    <div class="card" style="margin:0;padding:12px;border-color:var(--crimson);">
+      <div class="muted">Priority Review</div>
+      <div style="font-size:24px;font-weight:800;color:#ff6b76;">${confStats.priority}</div>
+      <div class="muted" style="font-size:11px;">Locked In + Missed</div>
+    </div>
+    <div class="card" style="margin:0;padding:12px;border-color:var(--amber);">
+      <div class="muted">Verify Knowledge</div>
+      <div style="font-size:24px;font-weight:800;color:var(--amber);">${confStats.verify}</div>
+      <div class="muted" style="font-size:11px;">50-50 / Guess + Right</div>
+    </div>
+    <div class="card" style="margin:0;padding:12px;border-color:var(--blue);">
+      <div class="muted">Needs Study</div>
+      <div style="font-size:24px;font-weight:800;color:#60a5fa;">${confStats.needs}</div>
+      <div class="muted" style="font-size:11px;">50-50 / Guess + Missed</div>
+    </div>
+    <div class="card" style="margin:0;padding:12px;border-color:var(--green);">
+      <div class="muted">Solid Mastery</div>
+      <div style="font-size:24px;font-weight:800;color:var(--green);">${confStats.solid}</div>
+      <div class="muted" style="font-size:11px;">Locked In + Right</div>
+    </div>
+  `;
+
+  document.getElementById("btnRetakeMissed").disabled = (total - correct) === 0;
+  renderReviewList();
+}
+
+function renderReviewList() {
+  const list = document.getElementById("reviewList");
+  list.innerHTML = "";
+  const letters = ["A", "B", "C", "D"];
+  let shown = 0;
+
+  state.examQs.forEach((q, i) => {
+    const ans = state.answers[i];
+    const ok = ans === q.answer;
+    if (state.reviewFilter === "missed" && ok) return;
+    if (state.reviewFilter === "flagged" && !state.flags.has(i)) return;
+    shown++;
+
+    const div = document.createElement("div");
+    div.className = "review-item";
+    div.innerHTML = `
+      <div style="display:flex;justify-content:space-between;gap:8px;margin-bottom:6px;">
+        <span class="muted"><strong>#${i + 1}</strong> • ${q._pillar.toUpperCase()} • ${q.category || ""}</span>
+        <span class="pill ${ok ? "pill-ok" : "pill-err"}">${ok ? "Correct" : "Missed"}</span>
+      </div>
+      <div style="font-weight:600;margin-bottom:8px;">${q.stem}</div>
+      <div class="muted" style="margin-bottom:4px;">Your Answer: <strong style="color:${ok ? "var(--green)" : "#ff6b76"};">${ans !== undefined ? letters[ans] + ". " + q.options[ans] : "Unanswered"}</strong></div>
+      ${!ok ? `<div class="muted" style="margin-bottom:6px;">Correct Answer: <strong style="color:var(--green);">${letters[q.answer]}. ${q.options[q.answer]}</strong></div>` : ""}
+      <div style="font-size:13px;color:#cbd5e1;margin-top:6px;padding-top:6px;border-top:1px solid var(--border);">${q.rationale || ""}</div>
+    `;
+    list.appendChild(div);
+  });
+
+  if (shown === 0) {
+    list.innerHTML = `<p class="muted">No questions match this filter.</p>`;
+  }
+}
+
+// Event Listeners
+document.querySelectorAll("[data-preset]").forEach(btn => {
+  btn.addEventListener("click", () => {
+    document.querySelectorAll("[data-preset]").forEach(b => b.classList.remove("active"));
+    btn.classList.add("active");
+    state.preset = btn.dataset.preset;
+    const w = PRESETS[state.preset].weights;
+    for (const k of Object.keys(PILLAR_META)) {
+      state.enabled[k] = w[k] > 0;
+    }
+    renderSetup();
+  });
+});
+
+document.querySelectorAll("[data-count]").forEach(btn => {
+  btn.addEventListener("click", () => {
+    document.querySelectorAll("[data-count]").forEach(b => b.classList.remove("active"));
+    btn.classList.add("active");
+    state.count = parseInt(btn.dataset.count, 10);
+    renderSetup();
+  });
+});
+
+document.querySelectorAll("[data-mode]").forEach(btn => {
+  btn.addEventListener("click", () => {
+    document.querySelectorAll("[data-mode]").forEach(b => b.classList.remove("active"));
+    btn.classList.add("active");
+    state.mode = btn.dataset.mode;
+  });
+});
+
+document.querySelectorAll("[data-pass]").forEach(btn => {
+  btn.addEventListener("click", () => {
+    document.querySelectorAll("[data-pass]").forEach(b => b.classList.remove("active"));
+    btn.classList.add("active");
+    state.passThreshold = parseInt(btn.dataset.pass, 10);
+  });
+});
+
+document.getElementById("localFileInput").addEventListener("change", async (e) => {
+  for (const file of e.target.files) {
+    try {
+      const text = await file.text();
+      const data = JSON.parse(text);
+      const p = data.pillar || (file.name.includes("ff12") ? "ff12" : file.name.includes("do") ? "do" : file.name.includes("co") ? "co" : "sogs");
+      if (PILLAR_META[p] && Array.isArray(data.questions)) {
+        state.banks[p] = data;
+        state.status[p] = "loaded";
+      }
+    } catch (err) {
+      alert("Could not parse " + file.name);
+    }
+  }
+  renderSetup();
+});
+
+document.getElementById("btnReloadBanks").addEventListener("click", fetchBanks);
+document.getElementById("btnStartExam").addEventListener("click", () => startExam());
+document.getElementById("btnPrev").addEventListener("click", () => { if (state.currentIdx > 0) { state.currentIdx--; renderQuestion(); } });
+document.getElementById("btnNext").addEventListener("click", () => { if (state.currentIdx < state.examQs.length - 1) { state.currentIdx++; renderQuestion(); } });
+document.getElementById("btnSubmit").addEventListener("click", () => {
+  const unanswered = state.examQs.length - Object.keys(state.answers).length;
+  if (unanswered > 0 && !confirm(`You have ${unanswered} unanswered question(s). Submit exam anyway?`)) return;
+  finishExam();
+});
+document.getElementById("btnQuit").addEventListener("click", () => {
+  if (!confirm("Exit this exam and return to setup?")) return;
+  clearInterval(state.timerInterval);
+  document.getElementById("runnerView").classList.add("hidden");
+  document.getElementById("setupView").classList.remove("hidden");
+});
+document.getElementById("btnFlag").addEventListener("click", () => {
+  if (state.flags.has(state.currentIdx)) state.flags.delete(state.currentIdx);
+  else state.flags.add(state.currentIdx);
+  renderQuestion();
+});
+document.querySelectorAll("[data-conf]").forEach(btn => {
+  btn.addEventListener("click", () => {
+    state.confidences[state.currentIdx] = btn.dataset.conf;
+    renderQuestion();
+  });
+});
+document.querySelectorAll("[data-rev]").forEach(btn => {
+  btn.addEventListener("click", () => {
+    document.querySelectorAll("[data-rev]").forEach(b => b.classList.remove("active"));
+    btn.classList.add("active");
+    state.reviewFilter = btn.dataset.rev;
+    renderReviewList();
+  });
+});
+document.getElementById("btnNewExam").addEventListener("click", () => {
+  document.getElementById("resultsView").classList.add("hidden");
+  document.getElementById("setupView").classList.remove("hidden");
+});
+document.getElementById("btnRetakeMissed").addEventListener("click", () => {
+  const missed = state.examQs.filter((q, i) => state.answers[i] !== q.answer);
+  if (missed.length) startExam(missed);
+});
+document.getElementById("btnCopySummary").addEventListener("click", () => {
+  const total = state.examQs.length;
+  const correct = state.examQs.filter((q, i) => state.answers[i] === q.answer).length;
+  const pct = Math.round((correct / total) * 100);
+  const lines = [
+    `PROMOTIONAL EXAM SUMMARY — ${PRESETS[state.preset].label}`,
+    `Score: ${correct}/${total} (${pct}%) | Pass Line: ${state.passThreshold}%`,
+    `Mode: ${state.mode.toUpperCase()}`,
+    `--- Pillar Breakdown ---`
+  ];
+  const ps = {};
+  state.examQs.forEach((q, i) => {
+    if (!ps[q._pillar]) ps[q._pillar] = { ok: 0, total: 0 };
+    ps[q._pillar].total++;
+    if (state.answers[i] === q.answer) ps[q._pillar].ok++;
+  });
+  Object.keys(ps).forEach(k => {
+    lines.push(`${PILLAR_META[k].name}: ${ps[k].ok}/${ps[k].total} (${Math.round(ps[k].ok/ps[k].total*100)}%)`);
+  });
+  navigator.clipboard.writeText(lines.join("\n")).then(() => alert("Instructor summary copied to clipboard!"));
+});
+
+fetchBanks();
+</script>
+</body>
+</html>
