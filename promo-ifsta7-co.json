@@ -1,0 +1,2861 @@
+{
+  "id": "promo-ifsta7-co",
+  "title": "Promotional Exam Bank 3 — IFSTA Company Officer 7th Ed. (Officer I)",
+  "subtitle": "NFPA 1020 / 1021 • 150 Questions • 10 Chapters",
+  "pillar": "co",
+  "passScore": 80,
+  "passThreshold": 80,
+  "timeLimitMinutes": 120,
+  "questions": [
+    {
+      "id": "co-001",
+      "pillar": "co",
+      "chapter": 1,
+      "chapterTitle": "The Company Officer & Leadership",
+      "subject": "Role Transition & Expectations",
+      "category": "Ch. 01 — The Company Officer & Leadership",
+      "jpr": "NFPA 1020",
+      "type": "definition",
+      "stem": "What is the most common personal challenge a newly promoted Fire Officer I faces immediately after transitioning from firefighter to company officer?",
+      "options": [
+        "Learning how to operate a 1¾-inch attack line during residential interior fire suppression",
+        "Memorizing the hydraulic friction loss coefficients for all municipal water mains",
+        "Shifting from being a peer and friend to serving as a formal supervisor responsible for enforcing policies and holding former peers accountable",
+        "Obtaining a commercial driver's license to operate municipal water tenders"
+      ],
+      "answer": 2,
+      "rationale": "Transitioning from 'one of the crew' to the formal company supervisor requires setting fair, consistent boundaries while maintaining trust and respect."
+    },
+    {
+      "id": "co-002",
+      "pillar": "co",
+      "chapter": 1,
+      "chapterTitle": "The Company Officer & Leadership",
+      "subject": "Role Transition & Expectations",
+      "category": "Ch. 01 — The Company Officer & Leadership",
+      "jpr": "NFPA 1020",
+      "type": "definition",
+      "stem": "What are the three primary roles of a Fire Officer I as defined in IFSTA Company Officer, 7th Edition?",
+      "options": [
+        "Supervisor (managing personnel and daily duties), Commander (leading emergency scene operations), and Trainer (developing crew skills and readiness)",
+        "Union Steward, Code Enforcement Judge, and Logistics Section Chief",
+        "Fire Chief, Municipal Budget Director, and Criminal Arson Prosecutor",
+        "Apparatus Mechanic, Dispatch Supervisor, and Public Information Officer"
+      ],
+      "answer": 0,
+      "rationale": "Company officers wear three core hats every shift: Supervisor (station/admin), Commander (emergency scene), and Trainer (drills and crew development)."
+    },
+    {
+      "id": "co-003",
+      "pillar": "co",
+      "chapter": 1,
+      "chapterTitle": "The Company Officer & Leadership",
+      "subject": "Leadership Styles",
+      "category": "Ch. 01 — The Company Officer & Leadership",
+      "jpr": "NFPA 1020",
+      "type": "definition",
+      "stem": "Which leadership style is MOST appropriate during a rapidly escalating, high-risk emergency scene where immediate life-safety decisions must be executed without debate?",
+      "options": [
+        "Laissez-faire (hands-off) leadership—allowing each firefighter to pick their own tactical assignment",
+        "Servant-only consensus leadership—waiting until all neighboring mutual-aid chiefs agree",
+        "Autocratic (directive) leadership—giving clear, direct, unambiguous orders to ensure rapid, coordinated action",
+        "Democratic (participative) leadership—holding a crew vote on whether to ventilate the roof"
+      ],
+      "answer": 2,
+      "rationale": "Autocratic leadership is essential during immediate emergency operations; democratic/participative styles work best during routine station planning, projects, and non-emergent problem solving."
+    },
+    {
+      "id": "co-004",
+      "pillar": "co",
+      "chapter": 1,
+      "chapterTitle": "The Company Officer & Leadership",
+      "subject": "Leadership Styles",
+      "category": "Ch. 01 — The Company Officer & Leadership",
+      "jpr": "NFPA 1020",
+      "type": "scenario",
+      "stem": "A company officer wants to reorganize the engine's tool compartments to improve efficiency and build crew buy-in. Which leadership style is MOST effective for this non-emergent task?",
+      "options": [
+        "Coercive leadership—threatening written reprimands if anyone questions the current layout",
+        "Laissez-faire leadership—telling the crew to move tools wherever they want without any final review",
+        "Autocratic leadership—reorganizing the compartments overnight without consulting the crew",
+        "Democratic (participative) leadership—soliciting input from the crew, evaluating ideas together, and making a shared decision"
+      ],
+      "answer": 3,
+      "rationale": "Democratic leadership leverages crew experience, builds ownership, and improves morale during routine, non-emergent projects."
+    },
+    {
+      "id": "co-005",
+      "pillar": "co",
+      "chapter": 1,
+      "chapterTitle": "The Company Officer & Leadership",
+      "subject": "Leadership Styles",
+      "category": "Ch. 01 — The Company Officer & Leadership",
+      "jpr": "NFPA 1020",
+      "type": "definition",
+      "stem": "How does 'transformational leadership' differ from 'transactional leadership' in fire service supervision?",
+      "options": [
+        "Transactional leaders work only in volunteer departments; transformational leaders work only in career departments",
+        "Transformational leaders inspire and motivate personnel toward a shared vision and personal growth; transactional leaders rely primarily on structured exchanges of rewards and discipline for compliance",
+        "There is no practical difference; both rely exclusively on punitive disciplinary actions",
+        "Transformational leaders never enforce SOPs; transactional leaders never praise good performance"
+      ],
+      "answer": 1,
+      "rationale": "Effective company officers use transactional tools for clear standards/accountability while using transformational leadership to inspire pride, ownership, and high performance."
+    },
+    {
+      "id": "co-006",
+      "pillar": "co",
+      "chapter": 1,
+      "chapterTitle": "The Company Officer & Leadership",
+      "subject": "Power Bases",
+      "category": "Ch. 01 — The Company Officer & Leadership",
+      "jpr": "NFPA 1020",
+      "type": "definition",
+      "stem": "In French and Raven's bases of power, what is the difference between 'legitimate (formal) power' and 'referent power'?",
+      "options": [
+        "Legitimate power comes from the officer's official rank/position in the organization; referent power is earned through personal respect, integrity, and admiration from subordinates",
+        "Referent power relies on threatening suspension; legitimate power relies on offering overtime pay",
+        "Legitimate power is earned through firefighting skill; referent power is granted by municipal ordinance",
+        "Legitimate power applies only during fires; referent power applies only in the station"
+      ],
+      "answer": 0,
+      "rationale": "Rank gives an officer legitimate power, but referent power (respect) and expert power (competence) are what make crews genuinely want to follow."
+    },
+    {
+      "id": "co-007",
+      "pillar": "co",
+      "chapter": 1,
+      "chapterTitle": "The Company Officer & Leadership",
+      "subject": "Power Bases",
+      "category": "Ch. 01 — The Company Officer & Leadership",
+      "jpr": "NFPA 1020",
+      "type": "definition",
+      "stem": "Which base of power is derived from a company officer's proven technical competence, tactical knowledge, and mastery of fireground skills?",
+      "options": [
+        "Reward power",
+        "Expert power",
+        "Legitimate power",
+        "Coercive power"
+      ],
+      "answer": 1,
+      "rationale": "Expert power is earned through deep knowledge and competence—crews trust officers who know their craft."
+    },
+    {
+      "id": "co-008",
+      "pillar": "co",
+      "chapter": 1,
+      "chapterTitle": "The Company Officer & Leadership",
+      "subject": "Power Bases",
+      "category": "Ch. 01 — The Company Officer & Leadership",
+      "jpr": "NFPA 1020",
+      "type": "definition",
+      "stem": "Why is relying predominantly on 'coercive power' (fear of punishment) ineffective for long-term company leadership?",
+      "options": [
+        "Coercive power causes firefighters to work too fast during routine apparatus checks",
+        "It breeds resentment, minimum-effort compliance, hidden mistakes, and low morale—eroding trust and initiative when the officer isn't watching",
+        "Coercive power is legally prohibited under all municipal fire department charters",
+        "Coercive power eliminates the officer's legitimate authority on emergency scenes"
+      ],
+      "answer": 1,
+      "rationale": "Coercive power may force short-term compliance, but it destroys trust, psychological safety, and proactive teamwork over time."
+    },
+    {
+      "id": "co-009",
+      "pillar": "co",
+      "chapter": 1,
+      "chapterTitle": "The Company Officer & Leadership",
+      "subject": "Ethics & Command Presence",
+      "category": "Ch. 01 — The Company Officer & Leadership",
+      "jpr": "NFPA 1020",
+      "type": "definition",
+      "stem": "What is 'command presence' for a Fire Officer I?",
+      "options": [
+        "Wearing a polished dress uniform on every emergency medical response",
+        "Refusing to accept tactical input from senior firefighters or mutual-aid officers",
+        "Shouting louder than everyone else on the fireground so crews know who is in charge",
+        "The ability to project calm confidence, decisiveness, control, and professionalism under stress—instilling trust in both the crew and the public"
+      ],
+      "answer": 3,
+      "rationale": "Command presence is calm, composed, decisive leadership under pressure—not volume or arrogance."
+    },
+    {
+      "id": "co-010",
+      "pillar": "co",
+      "chapter": 1,
+      "chapterTitle": "The Company Officer & Leadership",
+      "subject": "Ethics & Command Presence",
+      "category": "Ch. 01 — The Company Officer & Leadership",
+      "jpr": "NFPA 1020",
+      "type": "scenario",
+      "stem": "While shopping for station groceries on duty, a store manager offers your crew a 50% personal discount on groceries they plan to take home to their families. What is the ethically appropriate response?",
+      "options": [
+        "Accept the discount quietly as long as the crew is not wearing dress uniforms",
+        "Politely decline the personal benefit to avoid any conflict of interest or appearance of misusing public office for private gain, per department ethics policy",
+        "Ask the manager to apply the discount to the department's municipal credit card instead",
+        "Accept the discount for the firefighters but decline it for the company officer"
+      ],
+      "answer": 1,
+      "rationale": "Public trust requires strict adherence to ethics policies—never accept personal gifts, gratuities, or special favors tied to official position."
+    },
+    {
+      "id": "co-011",
+      "pillar": "co",
+      "chapter": 1,
+      "chapterTitle": "The Company Officer & Leadership",
+      "subject": "Emotional Intelligence & Motivation",
+      "category": "Ch. 01 — The Company Officer & Leadership",
+      "jpr": "NFPA 1020",
+      "type": "definition",
+      "stem": "What are the core components of Emotional Intelligence (EI) that help a company officer lead effectively?",
+      "options": [
+        "Self-awareness, self-regulation, motivation, empathy, and social skills",
+        "Strict detachment, emotional suppression, rigid enforcement, and zero personal rapport",
+        "Physical strength, mechanical aptitude, typing speed, and hydraulic math",
+        "Seniority, academic degrees, political connections, and budget authority"
+      ],
+      "answer": 0,
+      "rationale": "High Emotional Intelligence enables an officer to manage their own stress, read crew morale accurately, de-escalate conflict, and build cohesive teams."
+    },
+    {
+      "id": "co-012",
+      "pillar": "co",
+      "chapter": 1,
+      "chapterTitle": "The Company Officer & Leadership",
+      "subject": "Emotional Intelligence & Motivation",
+      "category": "Ch. 01 — The Company Officer & Leadership",
+      "jpr": "NFPA 1020",
+      "type": "definition",
+      "stem": "According to Maslow's Hierarchy of Needs as applied to fire service motivation, which level must be satisfied before firefighters can focus on higher-level self-actualization and professional growth?",
+      "options": [
+        "Maslow's theory states that money is the sole motivator for all fire service personnel",
+        "Lower-level foundational needs—physiological needs, safety/security, and social belonging—must be reasonably met first",
+        "Esteem needs are the only needs relevant to career emergency responders",
+        "Self-actualization must be met first before safety or physiological needs matter"
+      ],
+      "answer": 1,
+      "rationale": "Maslow's hierarchy progresses from Physiological → Safety → Social/Belonging → Esteem → Self-Actualization."
+    },
+    {
+      "id": "co-013",
+      "pillar": "co",
+      "chapter": 1,
+      "chapterTitle": "The Company Officer & Leadership",
+      "subject": "Leadership Styles",
+      "category": "Ch. 01 — The Company Officer & Leadership",
+      "jpr": "NFPA 1020",
+      "type": "definition",
+      "stem": "What is 'situational leadership' (Hersey-Blanchard model) in the firehouse?",
+      "options": [
+        "Using the exact same rigid leadership style for both a 1-month probationary firefighter and a 20-year senior engineer",
+        "Changing department SOPs on every shift based on the officer's personal mood",
+        "Adapting your leadership style (directing, coaching, supporting, or delegating) to match the specific task and the competence/commitment level of the individual firefighter",
+        "Delegating all emergency command decisions to the newest member of the crew"
+      ],
+      "answer": 2,
+      "rationale": "Situational leadership matches supervision to readiness: new firefighters need more direction/coaching, while veteran self-starters thrive with supporting/delegating."
+    },
+    {
+      "id": "co-014",
+      "pillar": "co",
+      "chapter": 1,
+      "chapterTitle": "The Company Officer & Leadership",
+      "subject": "Ethics & Command Presence",
+      "category": "Ch. 01 — The Company Officer & Leadership",
+      "jpr": "NFPA 1020",
+      "type": "scenario",
+      "stem": "A newly promoted Lieutenant notices a senior firefighter routinely skipping the morning SCBA cylinder check. The firefighter is a longtime friend who says, 'Don't worry, I checked it last shift.' What is the proper leadership action?",
+      "options": [
+        "Publicly berate the firefighter in front of the entire station during morning roll call",
+        "Complete the SCBA check secretly yourself every morning so the firefighter doesn't get upset",
+        "Address the expectation calmly and directly in private, reinforce that daily SCBA checks are non-negotiable for crew safety, and verify completion consistently for everyone",
+        "Ignore the shortcut for a few weeks to avoid awkwardness with a longtime friend"
+      ],
+      "answer": 2,
+      "rationale": "Consistent, fair enforcement—handled privately and respectfully—establishes credibility and protects crew safety without playing favorites."
+    },
+    {
+      "id": "co-015",
+      "pillar": "co",
+      "chapter": 1,
+      "chapterTitle": "The Company Officer & Leadership",
+      "subject": "Role Transition & Expectations",
+      "category": "Ch. 01 — The Company Officer & Leadership",
+      "jpr": "NFPA 1020",
+      "type": "definition",
+      "stem": "What is the primary distinction between 'leadership' and 'management' for a company officer?",
+      "options": [
+        "Leadership is only for Fire Chiefs; management is only for civilian finance clerks",
+        "Management applies only on the fireground; leadership applies only during station chores",
+        "Leadership focuses on inspiring, influencing, and guiding people toward a vision; management focuses on planning, organizing, coordinating, and controlling resources and processes",
+        "Leadership and management are mutually exclusive—an officer must choose only one"
+      ],
+      "answer": 2,
+      "rationale": "Company officers must be both leaders (inspiring and developing people) and managers (organizing schedules, budgets, records, and apparatus)."
+    },
+    {
+      "id": "co-016",
+      "pillar": "co",
+      "chapter": 2,
+      "chapterTitle": "Organizational Structure & Management Principles",
+      "subject": "Organizational Principles",
+      "category": "Ch. 02 — Organizational Structure & Management Principles",
+      "jpr": "NFPA 1020",
+      "type": "definition",
+      "stem": "In fire department organizational structure, what is the 'scalar structure' (chain of command)?",
+      "options": [
+        "A temporary mutual-aid agreement used exclusively during wildland fires",
+        "An uninterrupted line of authority flowing from the top executive (Fire Chief) down through each rank to the individual firefighter, with accountability flowing back upward",
+        "A budget spreadsheet comparing station utility costs across fiscal years",
+        "A flat committee structure where every firefighter votes on operational orders"
+      ],
+      "answer": 1,
+      "rationale": "The scalar chain of command ensures clear authority, orderly communication, and accountability at every level."
+    },
+    {
+      "id": "co-017",
+      "pillar": "co",
+      "chapter": 2,
+      "chapterTitle": "Organizational Structure & Management Principles",
+      "subject": "Organizational Principles",
+      "category": "Ch. 02 — Organizational Structure & Management Principles",
+      "jpr": "NFPA 1020",
+      "type": "definition",
+      "stem": "What is 'Unity of Command', and why is it critical to both station supervision and fireground safety?",
+      "options": [
+        "Every firefighter in the department must belong to the same labor union",
+        "All agencies in a county must use the same brand of fire apparatus",
+        "One officer must supervise at least 15 firefighters to maximize efficiency",
+        "Each subordinate reports to only ONE direct supervisor, preventing conflicting orders, confusion, and accountability gaps"
+      ],
+      "answer": 3,
+      "rationale": "Unity of Command guarantees every firefighter knows exactly who gives them orders and who accounts for their safety."
+    },
+    {
+      "id": "co-018",
+      "pillar": "co",
+      "chapter": 2,
+      "chapterTitle": "Organizational Structure & Management Principles",
+      "subject": "Organizational Principles",
+      "category": "Ch. 02 — Organizational Structure & Management Principles",
+      "jpr": "NFPA 1020",
+      "type": "definition",
+      "stem": "What is the recommended 'Span of Control' in fire service management and NIMS-ICS?",
+      "options": [
+        "Unlimited subordinates as long as everyone carries a portable radio",
+        "Exactly 2 subordinates maximum per company officer at all times",
+        "3 to 7 subordinates reporting to one supervisor, with 5 being the optimum ratio",
+        "10 to 15 subordinates reporting to one supervisor, with 12 being the optimum"
+      ],
+      "answer": 2,
+      "rationale": "Span of control (3–7, ideal 5) prevents supervisor overload; when exceeded, delegate or subdivide into Divisions/Groups."
+    },
+    {
+      "id": "co-019",
+      "pillar": "co",
+      "chapter": 2,
+      "chapterTitle": "Organizational Structure & Management Principles",
+      "subject": "Organizational Principles",
+      "category": "Ch. 02 — Organizational Structure & Management Principles",
+      "jpr": "NFPA 1020",
+      "type": "definition",
+      "stem": "What is 'Division of Labor' in a fire and emergency services organization?",
+      "options": [
+        "Splitting the department's annual budget equally between fire suppression and EMS",
+        "Separating career firefighters from volunteer firefighters into different stations",
+        "Rotating firefighters to a different fire station every 30 days",
+        "Dividing large, complex operational or administrative jobs into smaller, specific tasks assigned to individuals or companies to prevent duplication of effort and assign clear responsibility"
+      ],
+      "answer": 3,
+      "rationale": "Division of labor prevents chaos and wasted effort by assigning distinct, clear responsibilities (e.g., Engine = attack, Truck = search/ventilation)."
+    },
+    {
+      "id": "co-020",
+      "pillar": "co",
+      "chapter": 2,
+      "chapterTitle": "Organizational Structure & Management Principles",
+      "subject": "Organizational Principles",
+      "category": "Ch. 02 — Organizational Structure & Management Principles",
+      "jpr": "NFPA 1020",
+      "type": "definition",
+      "stem": "In fire department organizational charts, what is the difference between 'Line Personnel' and 'Staff Personnel'?",
+      "options": [
+        "Line personnel deliver emergency services directly to the public (suppression, EMS, rescue); Staff personnel provide internal support functions (training, HR, logistics, finance, prevention)",
+        "Line personnel work Monday–Friday 8–5; Staff personnel work 24-hour shifts on engines",
+        "Staff personnel hold emergency command authority over Line Chiefs on the fireground",
+        "Line personnel are volunteers; Staff personnel are exclusively sworn career officers"
+      ],
+      "answer": 0,
+      "rationale": "Line = frontline emergency service delivery; Staff = administrative, logistical, and technical support keeping line crews operational."
+    },
+    {
+      "id": "co-021",
+      "pillar": "co",
+      "chapter": 2,
+      "chapterTitle": "Organizational Structure & Management Principles",
+      "subject": "Organizational Principles",
+      "category": "Ch. 02 — Organizational Structure & Management Principles",
+      "jpr": "NFPA 1020",
+      "type": "definition",
+      "stem": "What is 'sidestepping' (bypassing the chain of command), and when is bypassing an immediate supervisor justified?",
+      "options": [
+        "Transferring command to a Battalion Chief who arrives on a working structure fire",
+        "Going around an immediate supervisor to a higher authority—generally prohibited EXCEPT in cases of imminent safety danger, illegal/unethical conduct, or harassment involving that supervisor",
+        "Bypassing is encouraged daily so the Fire Chief hears every station grievance directly",
+        "Asking a fellow Lieutenant from another station for advice on a training drill"
+      ],
+      "answer": 1,
+      "rationale": "Respecting the chain of command maintains order, but ethics/harassment policies and imminent life-safety threats always provide a protected bypass path."
+    },
+    {
+      "id": "co-022",
+      "pillar": "co",
+      "chapter": 2,
+      "chapterTitle": "Organizational Structure & Management Principles",
+      "subject": "Policies, Procedures & Rules",
+      "category": "Ch. 02 — Organizational Structure & Management Principles",
+      "jpr": "NFPA 1020",
+      "type": "definition",
+      "stem": "How do 'Policies', 'Standard Operating Procedures (SOPs)', 'Standard Operating Guidelines (SOGs)', and 'Rules/Regulations' differ?",
+      "options": [
+        "Policies are criminal laws; SOPs are informal verbal habits; Rules are optional suggestions",
+        "SOGs are stricter than Rules/Regulations and carry mandatory termination for any deviation",
+        "Policies are broad organizational guides to decision-making; SOPs are strict step-by-step directives; SOGs allow flexible tactical judgment; Rules/Regulations are mandatory standards with no room for discretion",
+        "All four terms are legally identical and prohibit any officer discretion on emergency scenes"
+      ],
+      "answer": 2,
+      "rationale": "Knowing the hierarchy of written directives helps company officers apply rules consistently while exercising appropriate judgment under SOGs."
+    },
+    {
+      "id": "co-023",
+      "pillar": "co",
+      "chapter": 2,
+      "chapterTitle": "Organizational Structure & Management Principles",
+      "subject": "Policies, Procedures & Rules",
+      "category": "Ch. 02 — Organizational Structure & Management Principles",
+      "jpr": "NFPA 1020",
+      "type": "scenario",
+      "stem": "Upper administration issues a new department policy that your crew strongly dislikes. As a Fire Officer I, how should you present and implement the policy to your crew?",
+      "options": [
+        "Refuse to implement the policy until the Fire Chief comes to the station to explain it personally",
+        "Tell your crew you think the policy is ridiculous and agree to ignore it unless a Chief visits the station",
+        "Present the policy professionally as an organizational directive, explain its purpose/rationale without undermining administration, and enforce it consistently while channeling constructive feedback upward",
+        "Post the policy on the bulletin board without mentioning it and hope nobody asks questions"
+      ],
+      "answer": 2,
+      "rationale": "Company officers represent management to the crew and the crew to management—undermining policy publicly destroys organizational unity and your own credibility."
+    },
+    {
+      "id": "co-024",
+      "pillar": "co",
+      "chapter": 2,
+      "chapterTitle": "Organizational Structure & Management Principles",
+      "subject": "Aid Agreements & Governance",
+      "category": "Ch. 02 — Organizational Structure & Management Principles",
+      "jpr": "NFPA 1020",
+      "type": "definition",
+      "stem": "What is the operational difference between 'Automatic Aid' and 'Mutual Aid' agreements between neighboring fire departments?",
+      "options": [
+        "Automatic Aid is billed per hour; Mutual Aid is always legally prohibited across county lines",
+        "Mutual Aid dispatches automatically on every box alarm; Automatic Aid requires Fire Chief approval per call",
+        "Automatic Aid requires a signed federal disaster declaration; Mutual Aid is used only for EMS calls",
+        "Automatic Aid dispatches neighboring units immediately on the initial alarm based on closest-unit/pre-planned response; Mutual Aid requires a formal on-scene request for assistance from the Incident Commander"
+      ],
+      "answer": 3,
+      "rationale": "Automatic Aid = pre-programmed immediate dispatch on initial alarm; Mutual Aid = requested on demand when local resources are overwhelmed."
+    },
+    {
+      "id": "co-025",
+      "pillar": "co",
+      "chapter": 2,
+      "chapterTitle": "Organizational Structure & Management Principles",
+      "subject": "Aid Agreements & Governance",
+      "category": "Ch. 02 — Organizational Structure & Management Principles",
+      "jpr": "NFPA 1020",
+      "type": "definition",
+      "stem": "What is an 'Outside Aid' agreement?",
+      "options": [
+        "An informal handshake between two engine companies at a county fair",
+        "A mutual-aid pact exclusively between two airport ARFF stations",
+        "Federal FEMA funding granted only after a Category 5 hurricane",
+        "A formal contract where a fire department provides emergency services to an adjacent jurisdiction or facility that has no fire department of its own, typically for a fee or tax payment"
+      ],
+      "answer": 3,
+      "rationale": "Outside aid covers contract service to unincorporated areas, private industrial complexes, or neighboring towns lacking their own fire service."
+    },
+    {
+      "id": "co-026",
+      "pillar": "co",
+      "chapter": 2,
+      "chapterTitle": "Organizational Structure & Management Principles",
+      "subject": "Management Functions",
+      "category": "Ch. 02 — Organizational Structure & Management Principles",
+      "jpr": "NFPA 1020",
+      "type": "definition",
+      "stem": "What are the four classic functions of management that a Fire Officer I applies daily?",
+      "options": [
+        "Dispatching, Driving, Pumping, and Overhauling",
+        "Planning, Organizing, Leading (Directing), and Controlling (Evaluating)",
+        "Sizing up, Ventilating, Searching, and Salvaging",
+        "Hiring, Firing, Budgeting, and Prosecuting"
+      ],
+      "answer": 1,
+      "rationale": "Planning (setting goals), Organizing (arranging resources), Leading (guiding people), and Controlling (measuring results against standards) form the core management cycle."
+    },
+    {
+      "id": "co-027",
+      "pillar": "co",
+      "chapter": 2,
+      "chapterTitle": "Organizational Structure & Management Principles",
+      "subject": "Organizational Principles",
+      "category": "Ch. 02 — Organizational Structure & Management Principles",
+      "jpr": "NFPA 1020",
+      "type": "definition",
+      "stem": "What is 'centralized authority' versus 'decentralized authority' in a fire department?",
+      "options": [
+        "Centralized authority is used only in volunteer agencies; decentralized is used only in federal agencies",
+        "Centralized authority concentrates decision-making at the top executive level; decentralized authority delegates decision-making power downward to company officers and battalion chiefs",
+        "Decentralized authority eliminates the Fire Chief position entirely",
+        "Centralized authority allows every firefighter to buy apparatus independently; decentralized authority forbids delegation"
+      ],
+      "answer": 1,
+      "rationale": "Effective departments balance both: policy/budget control is centralized, while daily station and tactical company decisions are decentralized to officers."
+    },
+    {
+      "id": "co-028",
+      "pillar": "co",
+      "chapter": 2,
+      "chapterTitle": "Organizational Structure & Management Principles",
+      "subject": "Organizational Principles",
+      "category": "Ch. 02 — Organizational Structure & Management Principles",
+      "jpr": "NFPA 1020",
+      "type": "definition",
+      "stem": "What is the 'Authority Having Jurisdiction' (AHJ) as referenced in NFPA standards?",
+      "options": [
+        "The private insurance underwriter who inspects commercial warehouses",
+        "The organization, office, or individual responsible for enforcing the requirements of a code or standard, or for approving equipment, materials, installations, or procedures",
+        "Exclusively the federal Occupational Safety and Health Administration (OSHA)",
+        "The senior firefighter riding the tailboard of the first-due engine company"
+      ],
+      "answer": 1,
+      "rationale": "The AHJ can be a Fire Chief, Fire Marshal, Building Official, or State agency depending on the code or standard being enforced."
+    },
+    {
+      "id": "co-029",
+      "pillar": "co",
+      "chapter": 2,
+      "chapterTitle": "Organizational Structure & Management Principles",
+      "subject": "Management Functions",
+      "category": "Ch. 02 — Organizational Structure & Management Principles",
+      "jpr": "NFPA 1020",
+      "type": "definition",
+      "stem": "What is 'delegation of authority', and what remains with the company officer after delegating a task to a firefighter?",
+      "options": [
+        "Transferring all legal blame to the firefighter if the delegated task goes wrong",
+        "Giving away the officer's rank and pay for the duration of the shift",
+        "Dumping unpleasant station chores on the newest firefighter without providing instructions",
+        "Assigning a task and the authority to complete it to a subordinate—while the company officer ALWAYS retains ultimate accountability/responsibility for the outcome"
+      ],
+      "answer": 3,
+      "rationale": "You can delegate authority and tasks, but a supervisor can NEVER delegate away ultimate accountability."
+    },
+    {
+      "id": "co-030",
+      "pillar": "co",
+      "chapter": 2,
+      "chapterTitle": "Organizational Structure & Management Principles",
+      "subject": "Organizational Principles",
+      "category": "Ch. 02 — Organizational Structure & Management Principles",
+      "jpr": "NFPA 1020",
+      "type": "definition",
+      "stem": "What is the primary purpose of a fire department's 'Mission Statement'?",
+      "options": [
+        "A concise, clear declaration defining the organization's core purpose, whom it serves, and the fundamental services it provides to the community",
+        "A confidential disciplinary record kept in the Fire Chief's locked safe",
+        "A list of all apparatus VIN numbers and hydrant flow ratings in the district",
+        "A 200-page technical manual detailing pump friction loss calculations"
+      ],
+      "answer": 0,
+      "rationale": "The mission statement anchors organizational identity and guides strategic planning, budgeting, and daily company-level decisions."
+    },
+    {
+      "id": "co-031",
+      "pillar": "co",
+      "chapter": 3,
+      "chapterTitle": "Communications & Interpersonal Dynamics",
+      "subject": "Communication Process",
+      "category": "Ch. 03 — Communications & Interpersonal Dynamics",
+      "jpr": "NFPA 1020",
+      "type": "definition",
+      "stem": "What are the five essential elements of the basic interpersonal communication model?",
+      "options": [
+        "Memo, Email, Policy, Signature, and Filing Cabinet",
+        "Rank, Authority, Discipline, Evaluation, and Promotion",
+        "Sender, Message, Medium (channel), Receiver, and Feedback (with 'interference/noise' potentially disrupting any stage)",
+        "Radio, Repeater, Antenna, Battery, and Dispatch Center"
+      ],
+      "answer": 2,
+      "rationale": "Without feedback confirming understanding, communication is incomplete—especially in high-noise fireground or emotionally charged station conversations."
+    },
+    {
+      "id": "co-032",
+      "pillar": "co",
+      "chapter": 3,
+      "chapterTitle": "Communications & Interpersonal Dynamics",
+      "subject": "Active Listening",
+      "category": "Ch. 03 — Communications & Interpersonal Dynamics",
+      "jpr": "NFPA 1020",
+      "type": "definition",
+      "stem": "What is 'active listening', and how does a company officer demonstrate it during a one-on-one conversation with a firefighter?",
+      "options": [
+        "Fully concentrating on, understanding, and responding to the speaker—eliminating distractions, maintaining open body language, avoiding interruptions, and paraphrasing key points to confirm understanding",
+        "Checking your phone or computer screen while nodding occasionally to save time",
+        "Waiting silently for the firefighter to pause so you can immediately lecture them on department policy",
+        "Finishing the firefighter's sentences for them so the meeting ends faster"
+      ],
+      "answer": 0,
+      "rationale": "Active listening builds trust and uncovers the real root cause of crew issues rather than just surface symptoms."
+    },
+    {
+      "id": "co-033",
+      "pillar": "co",
+      "chapter": 3,
+      "chapterTitle": "Communications & Interpersonal Dynamics",
+      "subject": "Written Communications",
+      "category": "Ch. 03 — Communications & Interpersonal Dynamics",
+      "jpr": "NFPA 1020",
+      "type": "definition",
+      "stem": "What is the primary purpose of an internal department 'memorandum' (memo) written by a Fire Officer I?",
+      "options": [
+        "To replace all verbal face-to-face briefings between shift officers",
+        "To issue legally binding fire code citations to commercial business owners",
+        "To provide a concise, formal written record of internal information, requests, directives, or documentation within the organization",
+        "To serve as a press release distributed directly to local television stations"
+      ],
+      "answer": 2,
+      "rationale": "Memos follow a clear internal format (TO, FROM, DATE, SUBJECT, BODY) and create an auditable administrative record."
+    },
+    {
+      "id": "co-034",
+      "pillar": "co",
+      "chapter": 3,
+      "chapterTitle": "Communications & Interpersonal Dynamics",
+      "subject": "Written Communications",
+      "category": "Ch. 03 — Communications & Interpersonal Dynamics",
+      "jpr": "NFPA 1020",
+      "type": "definition",
+      "stem": "When writing an official incident report, injury report, or administrative memo, what are the '5 Cs' (or core hallmarks) of effective fire service writing?",
+      "options": [
+        "Confidential, Coded, Cryptic, Condensed, and Critical",
+        "Creative, Conversational, Casual, Colorful, and Complex",
+        "Clear, Concise, Complete, Correct (accurate/objective), and Courteous/Professional—free of jargon, speculation, and personal opinions",
+        "Lengthy, Emotional, Speculative, Informal, and Subjective"
+      ],
+      "answer": 2,
+      "rationale": "Every written fire service document is a potential public record or courtroom exhibit—stick to objective, verifiable facts."
+    },
+    {
+      "id": "co-035",
+      "pillar": "co",
+      "chapter": 3,
+      "chapterTitle": "Communications & Interpersonal Dynamics",
+      "subject": "Written Communications",
+      "category": "Ch. 03 — Communications & Interpersonal Dynamics",
+      "jpr": "NFPA 1020",
+      "type": "scenario",
+      "stem": "A company officer is preparing a written request to the Battalion Chief for a replacement thermal imaging camera. What structure makes the administrative report most persuasive?",
+      "options": [
+        "Submit the request anonymously through the municipal suggestion box",
+        "State the purpose/request clearly upfront, present objective facts/data (current defect, repair cost vs. replacement, safety impact), offer options, and close with a specific recommendation",
+        "Send a one-line text message saying 'Need new TIC ASAP, ours broke'",
+        "Write a three-page emotional narrative complaining about how old the station's equipment is"
+      ],
+      "answer": 1,
+      "rationale": "Decision-makers respond to concise, data-backed proposals: Problem → Objective Facts/Cost → Options → Clear Recommendation."
+    },
+    {
+      "id": "co-036",
+      "pillar": "co",
+      "chapter": 3,
+      "chapterTitle": "Communications & Interpersonal Dynamics",
+      "subject": "Conflict Resolution",
+      "category": "Ch. 03 — Communications & Interpersonal Dynamics",
+      "jpr": "NFPA 1020",
+      "type": "definition",
+      "stem": "In the Thomas-Kilmann Conflict Mode Instrument (conflict resolution styles), which approach seeks a 'win-win' solution that fully satisfies the concerns of BOTH parties?",
+      "options": [
+        "Competing—using rank to force one side's solution over the other",
+        "Avoiding—ignoring the conflict in hopes it disappears on its own",
+        "Accommodating—giving in completely to the other party to keep temporary peace",
+        "Collaborating—working together openly to find an integrative solution that meets both sides' core needs"
+      ],
+      "answer": 3,
+      "rationale": "Collaborating (win-win) builds long-term trust and solves root issues; Compromising is give-and-take (lose-some/win-some); Competing is win-lose."
+    },
+    {
+      "id": "co-037",
+      "pillar": "co",
+      "chapter": 3,
+      "chapterTitle": "Communications & Interpersonal Dynamics",
+      "subject": "Conflict Resolution",
+      "category": "Ch. 03 — Communications & Interpersonal Dynamics",
+      "jpr": "NFPA 1020",
+      "type": "scenario",
+      "stem": "Two firefighters on your shift have been arguing loudly in the kitchen over station chore assignments, creating tension across the crew. What is your FIRST step in resolving this interpersonal conflict?",
+      "options": [
+        "Meet with the involved individuals privately in a neutral setting, listen objectively to both sides without taking sides prematurely, and define the core issue clearly",
+        "Immediately write up both firefighters for insubordination without hearing their perspectives",
+        "Transfer one of the firefighters to another station before the end of the shift",
+        "Ignore the argument because adults should work out their own station disagreements"
+      ],
+      "answer": 0,
+      "rationale": "Early, private, objective intervention prevents small station friction from poisoning crew morale and fireground teamwork."
+    },
+    {
+      "id": "co-038",
+      "pillar": "co",
+      "chapter": 3,
+      "chapterTitle": "Communications & Interpersonal Dynamics",
+      "subject": "Communication Barriers",
+      "category": "Ch. 03 — Communications & Interpersonal Dynamics",
+      "jpr": "NFPA 1020",
+      "type": "definition",
+      "stem": "What is 'semantics' as a barrier to effective communication in the fire service?",
+      "options": [
+        "Misunderstandings caused when words, acronyms, or regional jargon mean different things to the sender and receiver (e.g., 'truck' vs. 'engine' or local 10-codes)",
+        "Static interference on a portable VHF radio inside a concrete basement",
+        "Background siren noise drowning out a radio transmission",
+        "A firefighter forgetting to turn on their portable radio before entering a building"
+      ],
+      "answer": 0,
+      "rationale": "Using NIMS-compliant plain language eliminates semantic confusion, especially during multi-agency mutual-aid incidents."
+    },
+    {
+      "id": "co-039",
+      "pillar": "co",
+      "chapter": 3,
+      "chapterTitle": "Communications & Interpersonal Dynamics",
+      "subject": "Interpersonal Dynamics",
+      "category": "Ch. 03 — Communications & Interpersonal Dynamics",
+      "jpr": "NFPA 1020",
+      "type": "definition",
+      "stem": "What is the 'grapevine' (informal communication network) inside a fire department, and how should a company officer manage it?",
+      "options": [
+        "A redundant backup radio frequency used when the primary repeater fails",
+        "An illegal communication channel that requires immediate termination of anyone who uses it",
+        "An unofficial, rapid rumor/information network among personnel—officers cannot eliminate it, so they should combat rumors with timely, accurate, transparent official communication",
+        "A formal chain-of-command email distribution list managed by the Fire Chief"
+      ],
+      "answer": 2,
+      "rationale": "Rumors thrive in information vacuums; sharing accurate facts promptly keeps the grapevine from undermining morale."
+    },
+    {
+      "id": "co-040",
+      "pillar": "co",
+      "chapter": 3,
+      "chapterTitle": "Communications & Interpersonal Dynamics",
+      "subject": "Communication Process",
+      "category": "Ch. 03 — Communications & Interpersonal Dynamics",
+      "jpr": "NFPA 1020",
+      "type": "definition",
+      "stem": "Approximately what proportion of face-to-face interpersonal communication meaning is conveyed through nonverbal cues (body language, posture, facial expression, and vocal tone) compared to the literal words alone?",
+      "options": [
+        "The vast majority (often cited as 65%–93% combined body language and tone)—meaning an officer's posture and tone must match their words to be credible",
+        "Exactly 50% words and 50% written handouts",
+        "Nonverbal cues have zero impact in paramilitary fire service organizations",
+        "Less than 5%—only the literal dictionary definition of words matters"
+      ],
+      "answer": 0,
+      "rationale": "If your words say 'My door is always open' while your arms are crossed and you stare at your watch, crews believe the nonverbal message every time."
+    },
+    {
+      "id": "co-041",
+      "pillar": "co",
+      "chapter": 3,
+      "chapterTitle": "Communications & Interpersonal Dynamics",
+      "subject": "Public Speaking & Presentations",
+      "category": "Ch. 03 — Communications & Interpersonal Dynamics",
+      "jpr": "NFPA 1020",
+      "type": "definition",
+      "stem": "When a Fire Officer I prepares to deliver a brief fire-safety presentation to a local civic group or school, what are the three standard structural parts of an effective speech?",
+      "options": [
+        "Size-Up, Tactical Assignment, and Post-Incident Analysis",
+        "Introduction (hook + preview), Body (main points supported by clear examples), and Conclusion (summary + call to action)",
+        "Roll Call, Equipment Inspection, and Disciplinary Warning",
+        "Abstract, Bibliography, and Financial Appendix"
+      ],
+      "answer": 1,
+      "rationale": "Classic public speaking structure: Tell them what you're going to tell them (Intro), tell them (Body), and tell them what you told them (Conclusion)."
+    },
+    {
+      "id": "co-042",
+      "pillar": "co",
+      "chapter": 3,
+      "chapterTitle": "Communications & Interpersonal Dynamics",
+      "subject": "Communication Process",
+      "category": "Ch. 03 — Communications & Interpersonal Dynamics",
+      "jpr": "NFPA 1020",
+      "type": "definition",
+      "stem": "In fireground radio communications, why does NIMS-ICS mandate 'plain text' (clear text) instead of local 10-codes?",
+      "options": [
+        "10-codes cannot be transmitted through modern trunked digital repeaters",
+        "Plain text uses fewer syllables than 10-codes on every transmission",
+        "10-codes are banned by the FCC on all VHF frequencies",
+        "Different agencies and jurisdictions assign conflicting meanings to 10-codes; plain language ensures instant, unambiguous understanding during multi-agency incidents"
+      ],
+      "answer": 3,
+      "rationale": "Clear text prevents dangerous misunderstandings when mutual-aid fire, EMS, and law enforcement agencies operate together."
+    },
+    {
+      "id": "co-043",
+      "pillar": "co",
+      "chapter": 3,
+      "chapterTitle": "Communications & Interpersonal Dynamics",
+      "subject": "Interpersonal Dynamics",
+      "category": "Ch. 03 — Communications & Interpersonal Dynamics",
+      "jpr": "NFPA 1020",
+      "type": "definition",
+      "stem": "What is 'groupthink' in a firehouse or officer meeting, and why is it hazardous?",
+      "options": [
+        "The ability of an experienced engine crew to stretch a hoseline without speaking",
+        "A phenomenon where a cohesive group suppresses dissenting viewpoints to preserve harmony—leading to unchallenged blind spots and flawed safety or tactical decisions",
+        "A structured brainstorming session where every member contributes diverse ideas",
+        "A formal NIMS-ICS unified command briefing between three agencies"
+      ],
+      "answer": 1,
+      "rationale": "Officers prevent groupthink by actively inviting constructive critique and encouraging crew members to speak up when they spot a hazard."
+    },
+    {
+      "id": "co-044",
+      "pillar": "co",
+      "chapter": 3,
+      "chapterTitle": "Communications & Interpersonal Dynamics",
+      "subject": "Written Communications",
+      "category": "Ch. 03 — Communications & Interpersonal Dynamics",
+      "jpr": "NFPA 1020",
+      "type": "definition",
+      "stem": "Why must a company officer exercise strict caution when sending work-related emails or text messages on department devices (or personal devices used for public business)?",
+      "options": [
+        "Text messages are legally exempt from subpoenas in all civil lawsuits",
+        "Electronic communications are generally subject to state Public Records / Freedom of Information (FOIA) requests and legal discovery—never write anything you wouldn't want read aloud in court",
+        "Department emails are automatically deleted permanently after 24 hours",
+        "Only paper memos signed in ink can be reviewed by municipal attorneys"
+      ],
+      "answer": 1,
+      "rationale": "Emails and work texts are permanent public records; keep all digital communications professional, factual, and free of sarcasm or confidential patient data."
+    },
+    {
+      "id": "co-045",
+      "pillar": "co",
+      "chapter": 3,
+      "chapterTitle": "Communications & Interpersonal Dynamics",
+      "subject": "Conflict Resolution",
+      "category": "Ch. 03 — Communications & Interpersonal Dynamics",
+      "jpr": "NFPA 1020",
+      "type": "definition",
+      "stem": "When delivering difficult feedback or resolving a conflict, why should a company officer use 'I-statements' (e.g., 'I noticed the morning truck check wasn't logged') instead of accusatory 'You-statements'?",
+      "options": [
+        "I-statements guarantee the firefighter will never disagree with the officer",
+        "I-statements focus objectively on observable behavior and impact, reducing defensiveness and keeping the conversation constructive",
+        "You-statements are prohibited by NFPA 1020 during emergency radio traffic",
+        "I-statements allow the officer to avoid taking any supervisory responsibility"
+      ],
+      "answer": 1,
+      "rationale": "Focusing on observable facts and behavior rather than personal attacks lowers emotional defensiveness and speeds up real behavior change."
+    },
+    {
+      "id": "co-046",
+      "pillar": "co",
+      "chapter": 4,
+      "chapterTitle": "Human Resource Management & Supervision",
+      "subject": "Coaching, Counseling & Mentoring",
+      "category": "Ch. 04 — Human Resource Management & Supervision",
+      "jpr": "NFPA 1020",
+      "type": "definition",
+      "stem": "How do 'coaching', 'counseling', and 'mentoring' differ in fire service supervision?",
+      "options": [
+        "Coaching guides hands-on skill/task improvement; counseling addresses specific performance or behavioral problems; mentoring is a long-term career-development relationship",
+        "All three terms refer exclusively to formal written reprimands placed in a personnel file",
+        "Mentoring addresses tardiness; coaching addresses family crises; counseling teaches ladder raises",
+        "Coaching is punitive discipline; counseling is formal clinical psychotherapy; mentoring is only for Fire Chiefs"
+      ],
+      "answer": 0,
+      "rationale": "Knowing when to coach (skills), counsel (correcting behavior/referring to EAP), or mentor (long-term career growth) is a core Fire Officer I competency."
+    },
+    {
+      "id": "co-047",
+      "pillar": "co",
+      "chapter": 4,
+      "chapterTitle": "Human Resource Management & Supervision",
+      "subject": "Progressive Discipline",
+      "category": "Ch. 04 — Human Resource Management & Supervision",
+      "jpr": "NFPA 1020",
+      "type": "definition",
+      "stem": "What is the primary purpose of 'positive (progressive) discipline' in a fire department?",
+      "options": [
+        "To correct unacceptable behavior, reinforce organizational standards, and help the employee succeed—escalating severity only if lower-level interventions fail",
+        "To avoid documenting minor infractions so morale stays artificially high",
+        "To punish employees as harshly as possible on the very first minor infraction",
+        "To create a paper trail designed solely to terminate firefighters before probation ends"
+      ],
+      "answer": 0,
+      "rationale": "Progressive discipline aims to correct behavior fairly and consistently: Coaching/Verbal Counseling → Written Reprimand → Suspension → Demotion/Termination (serious offenses may bypass early steps)."
+    },
+    {
+      "id": "co-048",
+      "pillar": "co",
+      "chapter": 4,
+      "chapterTitle": "Human Resource Management & Supervision",
+      "subject": "Progressive Discipline",
+      "category": "Ch. 04 — Human Resource Management & Supervision",
+      "jpr": "NFPA 1020",
+      "type": "definition",
+      "stem": "What is the standard progression of 'corrective (progressive) discipline' steps for minor, repeated infractions?",
+      "options": [
+        "Immediate termination → Suspension → Written reprimand → Verbal warning",
+        "Written reprimand → Transfer to another shift → Verbal warning → Promotion",
+        "Informal verbal coaching/counseling → Formal written reprimand → Suspension (without pay) → Demotion or Termination",
+        "Public humiliation → Extra station chores → Loss of vacation → Verbal coaching"
+      ],
+      "answer": 2,
+      "rationale": "Progressive discipline escalates proportionately and documents each step clearly—while severe misconduct (theft, violence, DUI on duty) can jump directly to suspension/termination."
+    },
+    {
+      "id": "co-049",
+      "pillar": "co",
+      "chapter": 4,
+      "chapterTitle": "Human Resource Management & Supervision",
+      "subject": "Progressive Discipline",
+      "category": "Ch. 04 — Human Resource Management & Supervision",
+      "jpr": "NFPA 1020",
+      "type": "definition",
+      "stem": "Under the classic 'praise in public, reprimand in private' supervisory rule, how should a company officer handle corrective discipline?",
+      "options": [
+        "Deliver corrective feedback promptly, privately, objectively (focusing on the behavior/policy, not the person), and document the session per department SOP",
+        "Send a group text to the entire shift pointing out the firefighter's mistake",
+        "Wait 6 months until the annual performance evaluation to bring up repeated tardiness",
+        "Correct the firefighter loudly on the apparatus bay floor so the rest of the crew learns a lesson"
+      ],
+      "answer": 0,
+      "rationale": "Private, timely, objective counseling preserves dignity, prevents resentment, and ensures the firefighter actually absorbs the correction."
+    },
+    {
+      "id": "co-050",
+      "pillar": "co",
+      "chapter": 4,
+      "chapterTitle": "Human Resource Management & Supervision",
+      "subject": "Performance Evaluations",
+      "category": "Ch. 04 — Human Resource Management & Supervision",
+      "jpr": "NFPA 1020",
+      "type": "definition",
+      "stem": "What is the 'halo effect' (and its opposite, the 'horns effect') bias during annual employee performance evaluations?",
+      "options": [
+        "Rating only the firefighter's performance during the last two weeks before the review",
+        "Rating every firefighter strictly in the middle of the scale to avoid conflict",
+        "Comparing firefighters against each other rather than against written job standards",
+        "Allowing one standout positive trait (halo) or one negative incident (horns) to unfairly skew the officer's ratings across all other unrelated performance categories"
+      ],
+      "answer": 3,
+      "rationale": "Common rater biases to avoid: Halo/Horns (one trait skews all), Recency (only recent events), Central Tendency (all average), Leniency/Severity, and Contrast error."
+    },
+    {
+      "id": "co-051",
+      "pillar": "co",
+      "chapter": 4,
+      "chapterTitle": "Human Resource Management & Supervision",
+      "subject": "Performance Evaluations",
+      "category": "Ch. 04 — Human Resource Management & Supervision",
+      "jpr": "NFPA 1020",
+      "type": "definition",
+      "stem": "What is the 'recency effect' error in performance appraisals, and how does a Fire Officer I prevent it?",
+      "options": [
+        "Allowing the firefighter to write their own final evaluation without officer review",
+        "Conducting performance evaluations only once every 5 years",
+        "Giving higher scores to firefighters who were hired most recently",
+        "Basing an entire annual evaluation solely on events from the past few weeks; prevented by keeping brief, objective shift-log notes throughout the entire rating period"
+      ],
+      "answer": 3,
+      "rationale": "Ongoing shift documentation (both commendations and coaching notes) ensures fair, accurate annual reviews with zero surprises."
+    },
+    {
+      "id": "co-052",
+      "pillar": "co",
+      "chapter": 4,
+      "chapterTitle": "Human Resource Management & Supervision",
+      "subject": "HR Law & Workplace Environment",
+      "category": "Ch. 04 — Human Resource Management & Supervision",
+      "jpr": "NFPA 1020",
+      "type": "scenario",
+      "stem": "A firefighter privately reports to you that another crew member has been making repeated, unwelcome sexual jokes and displaying offensive images in the bunkroom. What is your MANDATORY duty as a Fire Officer I?",
+      "options": [
+        "Wait to see if a second firefighter complains before taking any supervisory action",
+        "Tell the firefighter to toughen up because firehouse humor is part of department tradition",
+        "Promise the firefighter complete secrecy and agree not to report it to HR or Command",
+        "Take the report seriously immediately, ensure the behavior stops, document the complaint objectively, and report it promptly through HR/chain of command per department anti-harassment policy"
+      ],
+      "answer": 3,
+      "rationale": "Supervisors have an affirmative legal duty under Title VII / EEOC to act immediately on hostile work environment complaints—never ignore them and never promise illegal secrecy."
+    },
+    {
+      "id": "co-053",
+      "pillar": "co",
+      "chapter": 4,
+      "chapterTitle": "Human Resource Management & Supervision",
+      "subject": "HR Law & Workplace Environment",
+      "category": "Ch. 04 — Human Resource Management & Supervision",
+      "jpr": "NFPA 1020",
+      "type": "definition",
+      "stem": "What is the legal difference between 'Quid Pro Quo' harassment and 'Hostile Work Environment' harassment?",
+      "options": [
+        "Both terms apply exclusively to wage and overtime disputes under the FLSA",
+        "Quid Pro Quo ('this for that') ties job benefits/decisions to unwelcome sexual favors; Hostile Work Environment involves severe or pervasive unwelcome conduct that interferes with work performance",
+        "Quid Pro Quo applies only to civilians; Hostile Work Environment applies only to supervisors",
+        "Hostile Work Environment requires physical assault; Quid Pro Quo involves only verbal jokes"
+      ],
+      "answer": 1,
+      "rationale": "Company officers must prevent both forms of harassment and maintain a respectful, professional firehouse environment for all personnel."
+    },
+    {
+      "id": "co-054",
+      "pillar": "co",
+      "chapter": 4,
+      "chapterTitle": "Human Resource Management & Supervision",
+      "subject": "HR Law & Workplace Environment",
+      "category": "Ch. 04 — Human Resource Management & Supervision",
+      "jpr": "NFPA 1020",
+      "type": "definition",
+      "stem": "What is the purpose of an Employee Assistance Program (EAP), and how should a Fire Officer I utilize it?",
+      "options": [
+        "A disciplinary board that issues suspensions for firefighters who miss training",
+        "A mandatory public log of every firefighter's medical diagnosis",
+        "A confidential professional support service for personal, family, financial, substance, or behavioral health issues—officers should recommend/refer firefighters early without attempting to act as clinical therapists",
+        "A municipal loan program for buying personal vehicles"
+      ],
+      "answer": 2,
+      "rationale": "Officers are supervisors, not licensed counselors—recognize warning signs (declining performance, withdrawal, substance issues) and connect personnel to confidential EAP/peer support."
+    },
+    {
+      "id": "co-055",
+      "pillar": "co",
+      "chapter": 4,
+      "chapterTitle": "Human Resource Management & Supervision",
+      "subject": "HR Law & Workplace Environment",
+      "category": "Ch. 04 — Human Resource Management & Supervision",
+      "jpr": "NFPA 1020",
+      "type": "definition",
+      "stem": "Under federal labor law (Weingarten Rights, where applicable in unionized agencies), what right does a unionized firefighter have during an investigatory interview that could reasonably lead to discipline?",
+      "options": [
+        "The right to refuse to respond to emergency alarms during the investigation",
+        "The right to request and have a union representative present during the investigatory questioning",
+        "The right to receive double overtime pay for attending the meeting",
+        "The right to select which Battalion Chief conducts the interview"
+      ],
+      "answer": 1,
+      "rationale": "If a union employee requests representation during an investigatory interview that may lead to discipline, the officer must pause questioning until a rep is present (or end the interview)."
+    },
+    {
+      "id": "co-056",
+      "pillar": "co",
+      "chapter": 4,
+      "chapterTitle": "Human Resource Management & Supervision",
+      "subject": "Coaching, Counseling & Mentoring",
+      "category": "Ch. 04 — Human Resource Management & Supervision",
+      "jpr": "NFPA 1020",
+      "type": "scenario",
+      "stem": "A reliable veteran firefighter suddenly arrives late twice in one week, seems irritable, and makes an uncharacteristic mistake during an apparatus check. What is the BEST initial supervisory response?",
+      "options": [
+        "Ignore the mistakes indefinitely because the firefighter has 15 years of good service",
+        "Discuss the firefighter's personal problems openly with the rest of the shift to see what they know",
+        "Hold a private, supportive counseling conversation to address the observable performance drop, express concern, listen, and offer EAP/support resources while clarifying expectations",
+        "Immediately recommend a 3-day suspension without asking if anything is wrong"
+      ],
+      "answer": 2,
+      "rationale": "Sudden behavioral changes in a strong performer often signal personal/behavioral health stress—address the standard privately with empathy and offer EAP."
+    },
+    {
+      "id": "co-057",
+      "pillar": "co",
+      "chapter": 4,
+      "chapterTitle": "Human Resource Management & Supervision",
+      "subject": "Supervision & Crew Dynamics",
+      "category": "Ch. 04 — Human Resource Management & Supervision",
+      "jpr": "NFPA 1020",
+      "type": "definition",
+      "stem": "In Bruce Tuckman's stages of group/team development, what are the five stages a newly formed fire company typically moves through?",
+      "options": [
+        "Forming, Storming, Norming, Performing, and Adjourning",
+        "Planning, Organizing, Directing, Controlling, and Budgeting",
+        "Dispatch, Response, Size-Up, Extinguishment, and Overhaul",
+        "Analyze, Plan, Implement, Evaluate, and Terminate"
+      ],
+      "answer": 0,
+      "rationale": "Understanding Forming → Storming (friction/roles) → Norming (cohesion) → Performing (high output) → Adjourning helps officers guide new crews smoothly."
+    },
+    {
+      "id": "co-058",
+      "pillar": "co",
+      "chapter": 4,
+      "chapterTitle": "Human Resource Management & Supervision",
+      "subject": "Supervision & Crew Dynamics",
+      "category": "Ch. 04 — Human Resource Management & Supervision",
+      "jpr": "NFPA 1020",
+      "type": "definition",
+      "stem": "What is 'management by walking around' (MBWA) for a Fire Officer I?",
+      "options": [
+        "Micromanaging every single motion a firefighter makes during routine station cleaning",
+        "Pacing around the outside of a burning building without a portable radio",
+        "Actively engaging with the crew on the apparatus floor, during chores, and in training—observing, listening, and coaching informally rather than hiding behind a closed office door",
+        "Leaving the station unattended to walk through neighboring commercial districts"
+      ],
+      "answer": 2,
+      "rationale": "Visible, approachable officers spot problems early, build rapport, and reinforce standards naturally."
+    },
+    {
+      "id": "co-059",
+      "pillar": "co",
+      "chapter": 4,
+      "chapterTitle": "Human Resource Management & Supervision",
+      "subject": "HR Law & Workplace Environment",
+      "category": "Ch. 04 — Human Resource Management & Supervision",
+      "jpr": "NFPA 1020",
+      "type": "definition",
+      "stem": "Which federal law prohibits employment discrimination based on race, color, religion, sex, or national origin?",
+      "options": [
+        "Title VII of the Civil Rights Act of 1964 (enforced by the EEOC)",
+        "The Family and Medical Leave Act (FMLA)",
+        "The Americans with Disabilities Act (ADA)",
+        "The Fair Labor Standards Act (FLSA)"
+      ],
+      "answer": 0,
+      "rationale": "Title VII = anti-discrimination/harassment; FLSA = wages/overtime (7k fire exemption); FMLA = protected family/medical leave; ADA = disability accommodations."
+    },
+    {
+      "id": "co-060",
+      "pillar": "co",
+      "chapter": 4,
+      "chapterTitle": "Human Resource Management & Supervision",
+      "subject": "Performance Evaluations",
+      "category": "Ch. 04 — Human Resource Management & Supervision",
+      "jpr": "NFPA 1020",
+      "type": "definition",
+      "stem": "When a firefighter disagrees with a rating on their annual performance evaluation, what should the Fire Officer I do?",
+      "options": [
+        "Force the firefighter to sign that they agree before leaving the office",
+        "Tear up the evaluation and skip the review for that year",
+        "Listen respectfully, review the objective documentation supporting the rating, allow the firefighter to attach written comments/rebuttal per policy, and explain the formal appeal process",
+        "Raise the rating artificially just to end the uncomfortable meeting"
+      ],
+      "answer": 2,
+      "rationale": "A signature on an evaluation acknowledges receipt—not necessarily agreement; objective documentation and a fair rebuttal process protect both the employee and the department."
+    },
+    {
+      "id": "co-061",
+      "pillar": "co",
+      "chapter": 5,
+      "chapterTitle": "Company-Level Training & Crew Development",
+      "subject": "4-Step Method of Instruction",
+      "category": "Ch. 05 — Company-Level Training & Crew Development",
+      "jpr": "NFPA 1020",
+      "type": "definition",
+      "stem": "What are the four sequential steps of the standard IFSTA Four-Step Method of Instruction used by company officers for crew training?",
+      "options": [
+        "Lecture, Video, Written Exam, and Graduation",
+        "Size-Up, Strategy, Tactics, and Overhaul",
+        "Forming, Storming, Norming, and Performing",
+        "Preparation, Presentation, Application, and Evaluation"
+      ],
+      "answer": 3,
+      "rationale": "Preparation (motivate/ready the crew) → Presentation (explain & demonstrate) → Application (hands-on crew practice) → Evaluation (verify mastery against the standard)."
+    },
+    {
+      "id": "co-062",
+      "pillar": "co",
+      "chapter": 5,
+      "chapterTitle": "Company-Level Training & Crew Development",
+      "subject": "4-Step Method of Instruction",
+      "category": "Ch. 05 — Company-Level Training & Crew Development",
+      "jpr": "NFPA 1020",
+      "type": "definition",
+      "stem": "During which step of the Four-Step Method of Instruction do firefighters actually practice hands-on psychomotor skills under the company officer's coaching and supervision?",
+      "options": [
+        "Step 3 — Application",
+        "Step 2 — Presentation",
+        "Step 4 — Evaluation",
+        "Step 1 — Preparation"
+      ],
+      "answer": 0,
+      "rationale": "Application is where real skill retention happens—the officer watches, coaches, corrects technique safely, and builds muscle memory."
+    },
+    {
+      "id": "co-063",
+      "pillar": "co",
+      "chapter": 5,
+      "chapterTitle": "Company-Level Training & Crew Development",
+      "subject": "4-Step Method of Instruction",
+      "category": "Ch. 05 — Company-Level Training & Crew Development",
+      "jpr": "NFPA 1020",
+      "type": "definition",
+      "stem": "What is the best technique for a company officer to demonstrate a complex psychomotor skill (such as a 24-foot ladder raise or forcible entry evolution) during the Presentation step?",
+      "options": [
+        "Demonstrate it first at full normal speed, then break it down slowly step-by-step with explanation, and finally allow crew members to perform it while coaching",
+        "Demonstrate it only once at maximum speed so the drill finishes in 5 minutes",
+        "Have the newest probationary firefighter demonstrate it cold without prior instruction",
+        "Read the textbook chapter aloud in the classroom without touching any equipment"
+      ],
+      "answer": 0,
+      "rationale": "Whole → Part → Whole (normal speed, slow step-by-step breakdown, then supervised crew execution) is the proven psychomotor training method."
+    },
+    {
+      "id": "co-064",
+      "pillar": "co",
+      "chapter": 5,
+      "chapterTitle": "Company-Level Training & Crew Development",
+      "subject": "Training Safety & NFPA 1403",
+      "category": "Ch. 05 — Company-Level Training & Crew Development",
+      "jpr": "NFPA 1020",
+      "type": "definition",
+      "stem": "Which NFPA standard establishes the mandatory safety requirements for all Live Fire Training Evolutions?",
+      "options": [
+        "NFPA 1403 (Standard on Live Fire Training Evolutions)",
+        "NFPA 1584 (Standard on the Rehabilitation Process for Members During Emergency Operations)",
+        "NFPA 170 (Standard for Fire Safety and Emergency Symbols)",
+        "NFPA 1962 (Standard for the Care, Use, Inspection, and Service Testing of Fire Hose)"
+      ],
+      "answer": 0,
+      "rationale": "NFPA 1403 strictly governs live fire training—including pre-burn plans, fuel restrictions (no Class B accelerants in acquired structures), water supply, Safety Officer, RIT, and student-to-instructor ratios."
+    },
+    {
+      "id": "co-065",
+      "pillar": "co",
+      "chapter": 5,
+      "chapterTitle": "Company-Level Training & Crew Development",
+      "subject": "Training Safety & NFPA 1403",
+      "category": "Ch. 05 — Company-Level Training & Crew Development",
+      "jpr": "NFPA 1020",
+      "type": "definition",
+      "stem": "Under NFPA 1403, what is the maximum allowable student-to-instructor ratio for functional crews participating in a live fire training evolution?",
+      "options": [
+        "Exactly 1 student per 1 instructor (1:1 ratio) at all times",
+        "No more than 10 students per 1 instructor (10:1 ratio)",
+        "No more than 12 students per 1 instructor (12:1 ratio)",
+        "No more than 5 students per 1 instructor (5:1 ratio)"
+      ],
+      "answer": 3,
+      "rationale": "NFPA 1403 caps functional live-fire training crews at 5 students to 1 instructor to maintain tight accountability and immediate safety intervention."
+    },
+    {
+      "id": "co-066",
+      "pillar": "co",
+      "chapter": 5,
+      "chapterTitle": "Company-Level Training & Crew Development",
+      "subject": "Training Safety & NFPA 1403",
+      "category": "Ch. 05 — Company-Level Training & Crew Development",
+      "jpr": "NFPA 1020",
+      "type": "scenario",
+      "stem": "During a routine company-level hose advancement drill in the station parking lot, a firefighter begins performing an unsafe shortcut that could cause a back injury. What should the company officer do?",
+      "options": [
+        "Wait until the end of the 2-hour drill to mention the safety issue so you don't interrupt momentum",
+        "Stop the evolution immediately, correct the unsafe technique constructively on the spot, explain the safety rationale, and have the firefighter repeat the skill properly",
+        "Cancel all company training for the rest of the month",
+        "Let the firefighter get slightly hurt so they remember the lesson next time"
+      ],
+      "answer": 1,
+      "rationale": "Never allow unsafe practices to continue during training—immediate, calm correction builds safe habits before an actual fire."
+    },
+    {
+      "id": "co-067",
+      "pillar": "co",
+      "chapter": 5,
+      "chapterTitle": "Company-Level Training & Crew Development",
+      "subject": "Adult Learning Principles",
+      "category": "Ch. 05 — Company-Level Training & Crew Development",
+      "jpr": "NFPA 1020",
+      "type": "definition",
+      "stem": "According to adult learning principles (andragogy), how do experienced firefighters learn most effectively during company-level drills?",
+      "options": [
+        "When sitting passively through 3-hour PowerPoint lectures with zero hands-on application",
+        "When training is relevant to real-world job duties, hands-on, problem-centered, and builds upon their existing field experience",
+        "When threatened with disciplinary action before every drill begins",
+        "When training topics are chosen randomly with no connection to district hazards"
+      ],
+      "answer": 1,
+      "rationale": "Adults are practical, self-directed learners—tie drills to actual first-due buildings, recent calls, and hands-on reps."
+    },
+    {
+      "id": "co-068",
+      "pillar": "co",
+      "chapter": 5,
+      "chapterTitle": "Company-Level Training & Crew Development",
+      "subject": "Training Domains & Objectives",
+      "category": "Ch. 05 — Company-Level Training & Crew Development",
+      "jpr": "NFPA 1020",
+      "type": "definition",
+      "stem": "What are the three domains of learning addressed in fire service training?",
+      "options": [
+        "Visual, Auditory, and Kinesthetic",
+        "Administrative, Operational, and Logistical",
+        "Offensive, Defensive, and Transitional",
+        "Cognitive (knowledge/thinking), Psychomotor (physical/hands-on skills), and Affective (attitudes, values, and safety culture)"
+      ],
+      "answer": 3,
+      "rationale": "Cognitive = what you know; Psychomotor = what you can physically do; Affective = your attitude, ethics, and commitment to safety."
+    },
+    {
+      "id": "co-069",
+      "pillar": "co",
+      "chapter": 5,
+      "chapterTitle": "Company-Level Training & Crew Development",
+      "subject": "Training Records & Documentation",
+      "category": "Ch. 05 — Company-Level Training & Crew Development",
+      "jpr": "NFPA 1020",
+      "type": "definition",
+      "stem": "Why is accurate, complete documentation of all company-level training drills legally and operationally critical for a Fire Officer I?",
+      "options": [
+        "Training records are destroyed automatically at the end of every calendar month",
+        "Training records verify NFPA/ISO/OSHA compliance, defend the department against negligence lawsuits, and track individual crew readiness and recertification hours",
+        "Training records are used solely to calculate station utility budgets",
+        "Training records are optional for company drills and required only for recruit academies"
+      ],
+      "answer": 1,
+      "rationale": "In court or an ISO audit, undocumented training legally never happened—log date, topic, objectives, hours, instructor, and attendees accurately."
+    },
+    {
+      "id": "co-070",
+      "pillar": "co",
+      "chapter": 5,
+      "chapterTitle": "Company-Level Training & Crew Development",
+      "subject": "Company Training Planning",
+      "category": "Ch. 05 — Company-Level Training & Crew Development",
+      "jpr": "NFPA 1020",
+      "type": "definition",
+      "stem": "What is the best way for a Fire Officer I to identify high-priority topics for monthly company-level training?",
+      "options": [
+        "Let the crew watch television whenever no chief officer is scheduled to visit",
+        "Analyze recent Post-Incident Analyses (PIAs), near-misses, new equipment/SOPs, district target hazards, seasonal risks, and individual crew skill gaps",
+        "Only train on topics that the crew already performs at 100% proficiency",
+        "Repeat the exact same 15-minute hydrant drill every week because it is easy to set up"
+      ],
+      "answer": 1,
+      "rationale": "Targeted, needs-based training closes real operational gaps and keeps crews sharp on low-frequency, high-risk events."
+    },
+    {
+      "id": "co-071",
+      "pillar": "co",
+      "chapter": 5,
+      "chapterTitle": "Company-Level Training & Crew Development",
+      "subject": "Training Safety & NFPA 1403",
+      "category": "Ch. 05 — Company-Level Training & Crew Development",
+      "jpr": "NFPA 1020",
+      "type": "definition",
+      "stem": "What is a 'training evolution safety briefing' that a company officer must conduct before starting any hands-on drill?",
+      "options": [
+        "Reviewing drill objectives, required PPE, specific hazards, emergency stop signal/word ('STOP' or 'FREEZE'), rehab/hydration plan, and communication channels",
+        "Reading the municipal budget ordinance aloud before pulling hose",
+        "Asking firefighters to sign a waiver releasing the city from workers' compensation",
+        "Skipping PPE requirements because there is no real fire involved"
+      ],
+      "answer": 0,
+      "rationale": "Establishing a clear safety briefing and universal 'STOP' command prevents training injuries (which account for a significant share of firefighter LODDs/injuries)."
+    },
+    {
+      "id": "co-072",
+      "pillar": "co",
+      "chapter": 5,
+      "chapterTitle": "Company-Level Training & Crew Development",
+      "subject": "Coaching, Counseling & Mentoring",
+      "category": "Ch. 05 — Company-Level Training & Crew Development",
+      "jpr": "NFPA 1020",
+      "type": "scenario",
+      "stem": "A probationary firefighter struggles repeatedly with tying a clove hitch around a tool during a company drill and grows visibly frustrated. How should the company officer respond?",
+      "options": [
+        "Immediately initiate termination paperwork for failing a basic knot",
+        "Tell the probationary firefighter to figure it out on their own time after shift",
+        "Laugh with the senior crew members to lighten the mood",
+        "Stay patient and supportive, break the knot down into smaller visual steps, practice side-by-side without rushing, and praise incremental progress"
+      ],
+      "answer": 3,
+      "rationale": "Patient, structured coaching builds competence and confidence; shaming a struggling learner shuts down retention."
+    },
+    {
+      "id": "co-073",
+      "pillar": "co",
+      "chapter": 5,
+      "chapterTitle": "Company-Level Training & Crew Development",
+      "subject": "Company Training Planning",
+      "category": "Ch. 05 — Company-Level Training & Crew Development",
+      "jpr": "NFPA 1020",
+      "type": "definition",
+      "stem": "What is 'cross-training' within a fire company, and why is it valuable?",
+      "options": [
+        "Requiring firefighters to run 5 miles daily while wearing structural turnout gear",
+        "Trading fire engines with a neighboring city every 6 months",
+        "Assigning firefighters to work part-time shifts in the city accounting department",
+        "Training personnel to perform roles outside their primary assignment (e.g., training firefighters to act as Driver/Operator or Acting Officer) to ensure seamless continuity during absences or emergencies"
+      ],
+      "answer": 3,
+      "rationale": "Cross-training builds bench strength, improves mutual understanding of roles, and prepares personnel for promotion."
+    },
+    {
+      "id": "co-074",
+      "pillar": "co",
+      "chapter": 5,
+      "chapterTitle": "Company-Level Training & Crew Development",
+      "subject": "Training Domains & Objectives",
+      "category": "Ch. 05 — Company-Level Training & Crew Development",
+      "jpr": "NFPA 1020",
+      "type": "definition",
+      "stem": "In a well-written training lesson plan, what does a 'learning objective' specify?",
+      "options": [
+        "A vague statement such as 'The crew will have a good understanding of ladders'",
+        "The names of firefighters who are excused from attending the drill",
+        "A clear, measurable statement of what the firefighter will be able to do after training, under what conditions, and to what minimum performance standard",
+        "The exact retail price of the equipment used during the drill"
+      ],
+      "answer": 2,
+      "rationale": "Measurable objectives (Performance + Conditions + Standard) make evaluation objective and fair."
+    },
+    {
+      "id": "co-075",
+      "pillar": "co",
+      "chapter": 5,
+      "chapterTitle": "Company-Level Training & Crew Development",
+      "subject": "Training Safety & NFPA 1403",
+      "category": "Ch. 05 — Company-Level Training & Crew Development",
+      "jpr": "NFPA 1020",
+      "type": "definition",
+      "stem": "Under NFPA 1403, what is strictly prohibited as a fuel source during live fire training inside an acquired structure?",
+      "options": [
+        "Thermal imaging cameras used by safety officers",
+        "Standard municipal hydrant water supplied through 5-inch LDH",
+        "Untreated wooden pallets and dry straw",
+        "Flammable/combustible liquids (Class B fuels like gasoline/diesel), pressure-treated lumber, plastics, tires, and hazardous materials—only approved Class A wood/straw/pallets are permitted"
+      ],
+      "answer": 3,
+      "rationale": "Class B accelerants and toxic synthetics create unpredictable flashover/explosion hazards and extreme carcinogen exposure—strictly banned under NFPA 1403."
+    },
+    {
+      "id": "co-076",
+      "pillar": "co",
+      "chapter": 6,
+      "chapterTitle": "Administration, Budgeting & Records Management",
+      "subject": "Budgeting & Purchasing",
+      "category": "Ch. 06 — Administration, Budgeting & Records Management",
+      "jpr": "NFPA 1020",
+      "type": "definition",
+      "stem": "What is the fundamental difference between a fire department's 'Capital Budget' and its 'Operating Budget'?",
+      "options": [
+        "Operating budgets cover 10-year spans; Capital budgets cover only 30-day cycles",
+        "Capital budgets are funded solely by bake sales; Operating budgets are funded solely by federal grants",
+        "Operating budgets fund new fire stations; Capital budgets pay hourly firefighter overtime",
+        "Capital budgets fund major, long-term, high-cost assets (fire apparatus, new stations, major SCBA fleet replacements); Operating budgets fund recurring day-to-day expenses (salaries, fuel, utilities, routine supplies)"
+      ],
+      "answer": 3,
+      "rationale": "Capital = major long-life assets (typically >$5,000–$10,000+ and multi-year life). Operating = recurring annual personnel, maintenance, fuel, and consumable costs."
+    },
+    {
+      "id": "co-077",
+      "pillar": "co",
+      "chapter": 6,
+      "chapterTitle": "Administration, Budgeting & Records Management",
+      "subject": "Budgeting & Purchasing",
+      "category": "Ch. 06 — Administration, Budgeting & Records Management",
+      "jpr": "NFPA 1020",
+      "type": "definition",
+      "stem": "What is the primary role of a Fire Officer I in the municipal budgeting process?",
+      "options": [
+        "Eliminating all budget input from station crews until the fiscal year ends",
+        "Signing multi-million-dollar fire apparatus contracts independently without competitive bids",
+        "Setting municipal property tax rates and approving the entire city's annual budget",
+        "Identifying company-level equipment/supply needs, gathering supporting cost/usage data, and submitting well-justified budget requests up the chain of command"
+      ],
+      "answer": 3,
+      "rationale": "Fire Officer I provides frontline needs assessment and justification (while Fire Officer II/Chief Officers draft and defend larger division/department budgets)."
+    },
+    {
+      "id": "co-078",
+      "pillar": "co",
+      "chapter": 6,
+      "chapterTitle": "Administration, Budgeting & Records Management",
+      "subject": "Budgeting & Purchasing",
+      "category": "Ch. 06 — Administration, Budgeting & Records Management",
+      "jpr": "NFPA 1020",
+      "type": "definition",
+      "stem": "What is a 'Line-Item Budget' (the most common municipal fire department budget format)?",
+      "options": [
+        "A budget used exclusively for purchasing 1¾-inch attack hose",
+        "A budget where the Fire Chief spends all funds from one single uncategorized checking account",
+        "A budget that starts every single account at zero dollars each year regardless of prior spending",
+        "A budget that categorizes all projected expenses into specific, itemized accounts (e.g., Salaries, Fuel, Hose Replacement, Station Supplies) for clear tracking and control"
+      ],
+      "answer": 3,
+      "rationale": "Line-item budgets are simple, transparent, and easy to audit; Zero-Based Budgeting (ZBB) requires justifying every expense from $0 each cycle."
+    },
+    {
+      "id": "co-079",
+      "pillar": "co",
+      "chapter": 6,
+      "chapterTitle": "Administration, Budgeting & Records Management",
+      "subject": "Budgeting & Purchasing",
+      "category": "Ch. 06 — Administration, Budgeting & Records Management",
+      "jpr": "NFPA 1020",
+      "type": "definition",
+      "stem": "Why do most municipalities require competitive sealed bidding or Requests for Proposals (RFPs) for major fire department purchases?",
+      "options": [
+        "To guarantee the department always buys the absolute cheapest product even if it fails NFPA standards",
+        "To allow vendors to set whatever price they want without written specifications",
+        "To ensure fair competition, prevent favoritism/corruption, and secure the best value for taxpayer funds",
+        "To delay purchasing replacement turnout gear for at least 3 years"
+      ],
+      "answer": 2,
+      "rationale": "Written technical specifications paired with competitive bidding/RFPs protect public funds while ensuring equipment meets NFPA performance requirements."
+    },
+    {
+      "id": "co-080",
+      "pillar": "co",
+      "chapter": 6,
+      "chapterTitle": "Administration, Budgeting & Records Management",
+      "subject": "Records & Public Disclosure",
+      "category": "Ch. 06 — Administration, Budgeting & Records Management",
+      "jpr": "NFPA 1020",
+      "type": "definition",
+      "stem": "Which federal law strictly protects the privacy and confidentiality of Protected Health Information (PHI) documented on EMS Patient Care Reports (PCRs)?",
+      "options": [
+        "FLSA (Fair Labor Standards Act)",
+        "HIPAA (Health Insurance Portability and Accountability Act)",
+        "FOIA (Freedom of Information Act)",
+        "OSHA (Occupational Safety and Health Act)"
+      ],
+      "answer": 1,
+      "rationale": "HIPAA safeguards patient medical records; officers must never leave PCRs lying open in station dayrooms or discuss identifiable patient details with unauthorized people."
+    },
+    {
+      "id": "co-081",
+      "pillar": "co",
+      "chapter": 6,
+      "chapterTitle": "Administration, Budgeting & Records Management",
+      "subject": "Records & Public Disclosure",
+      "category": "Ch. 06 — Administration, Budgeting & Records Management",
+      "jpr": "NFPA 1020",
+      "type": "scenario",
+      "stem": "A local newspaper reporter walks into your fire station asking for copies of last night's house fire incident report and the homeowner's EMS medical record. How should a Fire Officer I respond?",
+      "options": [
+        "Give the reporter only the homeowner's medical diagnosis verbally without printing anything",
+        "Treat the reporter courteously, do NOT hand over raw records or PHI directly, and refer the request to the department's PIO/Records Custodian per public records and HIPAA policies",
+        "Print out both the NFIRS fire report and the EMS medical chart immediately to maintain good media relations",
+        "Tell the reporter to get off city property immediately because fire records are top secret"
+      ],
+      "answer": 1,
+      "rationale": "Fire incident reports are typically public records released through the official Records Custodian/PIO; EMS medical records are strictly protected under HIPAA."
+    },
+    {
+      "id": "co-082",
+      "pillar": "co",
+      "chapter": 6,
+      "chapterTitle": "Administration, Budgeting & Records Management",
+      "subject": "Records & Public Disclosure",
+      "category": "Ch. 06 — Administration, Budgeting & Records Management",
+      "jpr": "NFPA 1020",
+      "type": "definition",
+      "stem": "What is the primary purpose of the National Fire Incident Reporting System (NFIRS / transitioning to NERIS)?",
+      "options": [
+        "Tracking individual firefighter vacation balances and shift trades",
+        "Collecting standardized nationwide incident data to analyze fire trends, justify budgets/grants (like AFG/SAFER), guide Community Risk Reduction, and improve firefighter safety",
+        "Issuing traffic tickets to motorists who block fire hydrants",
+        "Replacing the need for local apparatus maintenance logs"
+      ],
+      "answer": 1,
+      "rationale": "Accurate company-level NFIRS/NERIS reporting directly drives local funding, federal grant eligibility, and national fire safety research."
+    },
+    {
+      "id": "co-083",
+      "pillar": "co",
+      "chapter": 6,
+      "chapterTitle": "Administration, Budgeting & Records Management",
+      "subject": "Records & Public Disclosure",
+      "category": "Ch. 06 — Administration, Budgeting & Records Management",
+      "jpr": "NFPA 1020",
+      "type": "definition",
+      "stem": "What types of company-level records is a Fire Officer I typically responsible for maintaining accurately?",
+      "options": [
+        "Company journals/daily logs, apparatus/equipment inspection & maintenance logs, attendance/payroll logs, training records, pre-incident surveys, and incident reports",
+        "Federal IRS tax returns for all station personnel",
+        "Municipal court criminal dockets and city property tax assessments",
+        "Private homeowner insurance policies and mortgage deeds"
+      ],
+      "answer": 0,
+      "rationale": "Thorough, objective company records prove operational readiness, support budget requests, and protect the agency legally."
+    },
+    {
+      "id": "co-084",
+      "pillar": "co",
+      "chapter": 6,
+      "chapterTitle": "Administration, Budgeting & Records Management",
+      "subject": "Records & Public Disclosure",
+      "category": "Ch. 06 — Administration, Budgeting & Records Management",
+      "jpr": "NFPA 1020",
+      "type": "definition",
+      "stem": "What is the proper way to correct a factual error discovered in an official written logbook or paper record?",
+      "options": [
+        "Cover the mistake with white-out fluid and write over it neatly",
+        "Tear the entire page out of the station logbook and throw it in the trash",
+        "Black out the mistake completely with a thick permanent marker so nobody can read it",
+        "Draw a single clean line through the incorrect entry so it remains legible, write the correct information nearby, and initial and date the correction—never erase or use correction fluid"
+      ],
+      "answer": 3,
+      "rationale": "Erasing, tearing pages, or using white-out looks like tampering/cover-up in court; single-line + initials + date preserves legal integrity."
+    },
+    {
+      "id": "co-085",
+      "pillar": "co",
+      "chapter": 6,
+      "chapterTitle": "Administration, Budgeting & Records Management",
+      "subject": "Records & Public Disclosure",
+      "category": "Ch. 06 — Administration, Budgeting & Records Management",
+      "jpr": "NFPA 1020",
+      "type": "definition",
+      "stem": "Why must personnel records (evaluations, medical/exposure records, disciplinary files) be stored securely with restricted access?",
+      "options": [
+        "Because station filing cabinets are not allowed to hold paper documents",
+        "To protect employee privacy rights, comply with federal/state confidentiality laws (ADA, HIPAA, personnel statutes), and prevent unauthorized disclosure",
+        "Because personnel records are destroyed every 30 days by state law",
+        "So firefighters can never review their own performance evaluations"
+      ],
+      "answer": 1,
+      "rationale": "Medical and personnel files must be locked/secured (and medical records kept separate from general personnel files per ADA)."
+    },
+    {
+      "id": "co-086",
+      "pillar": "co",
+      "chapter": 6,
+      "chapterTitle": "Administration, Budgeting & Records Management",
+      "subject": "Budgeting & Purchasing",
+      "category": "Ch. 06 — Administration, Budgeting & Records Management",
+      "jpr": "NFPA 1020",
+      "type": "definition",
+      "stem": "What is a 'sole-source' purchase in municipal fire department procurement?",
+      "options": [
+        "Splitting a $20,000 purchase into four $5,000 invoices to dodge the bidding limit",
+        "Purchasing equipment using a firefighter's personal credit card without approval",
+        "Buying a specific product or service from only ONE vendor without competitive bidding—permitted only when documented justification proves no other vendor can meet the unique technical/compatibility requirement",
+        "Buying all station groceries from whichever store is closest to the firehouse"
+      ],
+      "answer": 2,
+      "rationale": "Sole-source purchasing requires strict written justification (e.g., proprietary SCBA parts matching existing fleet); splitting invoices to bypass bid thresholds is illegal ('bid splitting')."
+    },
+    {
+      "id": "co-087",
+      "pillar": "co",
+      "chapter": 6,
+      "chapterTitle": "Administration, Budgeting & Records Management",
+      "subject": "Records & Public Disclosure",
+      "category": "Ch. 06 — Administration, Budgeting & Records Management",
+      "jpr": "NFPA 1020",
+      "type": "definition",
+      "stem": "How long must firefighter occupational exposure records (toxic smoke, HazMat, bloodborne pathogens) typically be retained under OSHA standards?",
+      "options": [
+        "For exactly 90 days after the incident date",
+        "For 2 years unless the firefighter requests an extension",
+        "For the duration of employment PLUS 30 years (per OSHA 29 CFR 1910.1020)",
+        "Until the end of the current municipal fiscal year"
+      ],
+      "answer": 2,
+      "rationale": "Because occupational cancers and chronic illnesses can appear decades later, OSHA mandates retaining exposure and medical records for employment duration + 30 years."
+    },
+    {
+      "id": "co-088",
+      "pillar": "co",
+      "chapter": 6,
+      "chapterTitle": "Administration, Budgeting & Records Management",
+      "subject": "Budgeting & Purchasing",
+      "category": "Ch. 06 — Administration, Budgeting & Records Management",
+      "jpr": "NFPA 1020",
+      "type": "definition",
+      "stem": "What is the primary purpose of an 'inventory management' and preventative maintenance tracking system at the company level?",
+      "options": [
+        "Ensuring all tools, PPE, medical supplies, and apparatus are accounted for, in-service, compliant with NFPA testing schedules, and replaced before failure",
+        "Preventing firefighters from using expensive equipment during actual structure fires",
+        "Eliminating the need for daily morning apparatus inspections",
+        "Allowing neighboring stations to borrow equipment without logging it"
+      ],
+      "answer": 0,
+      "rationale": "Accurate inventory and maintenance logs prevent out-of-service surprises on the fireground and justify replacement budgets."
+    },
+    {
+      "id": "co-089",
+      "pillar": "co",
+      "chapter": 6,
+      "chapterTitle": "Administration, Budgeting & Records Management",
+      "subject": "Administration & Scheduling",
+      "category": "Ch. 06 — Administration, Budgeting & Records Management",
+      "jpr": "NFPA 1020",
+      "type": "scenario",
+      "stem": "A firefighter on your shift requests an emergency shift trade with a qualified peer from another shift. What must the Fire Officer I verify before approving or forwarding the trade?",
+      "options": [
+        "Approve the trade verbally without checking whether the replacement can drive the engine",
+        "Allow the trade without notifying dispatch or updating the shift roster",
+        "Deny all shift trades automatically because they create extra paperwork",
+        "Verify both personnel hold equivalent required qualifications/certifications (e.g., Driver/Operator or Paramedic), confirm no excessive fatigue/hours-worked violation, and log the trade per department SOP"
+      ],
+      "answer": 3,
+      "rationale": "Maintaining minimum staffing qualifications (driver, medic, officer) and accurate accountability rosters is essential whenever approving shift trades."
+    },
+    {
+      "id": "co-090",
+      "pillar": "co",
+      "chapter": 6,
+      "chapterTitle": "Administration, Budgeting & Records Management",
+      "subject": "Budgeting & Purchasing",
+      "category": "Ch. 06 — Administration, Budgeting & Records Management",
+      "jpr": "NFPA 1020",
+      "type": "definition",
+      "stem": "What is a 'grant' (such as FEMA's AFG or SAFER program) as a fire department revenue source?",
+      "options": [
+        "Unrestricted petty cash that a company officer can spend on any station item",
+        "External funding awarded by federal, state, or private entities for specific approved purposes (equipment, training, staffing) that generally does not have to be repaid if compliance terms are met",
+        "A high-interest bank loan that must be repaid within 12 months from station dues",
+        "A municipal fine collected from residential homeowners with false alarms"
+      ],
+      "answer": 1,
+      "rationale": "Grants (AFG, SAFER, FP&S) supplement local tax revenue for targeted safety, apparatus, prevention, and staffing needs—and require strict data/NFIRS compliance."
+    },
+    {
+      "id": "co-091",
+      "pillar": "co",
+      "chapter": 7,
+      "chapterTitle": "Community Relations & Community Risk Reduction (CRR)",
+      "subject": "Handling Citizen Complaints",
+      "category": "Ch. 07 — Community Relations & Community Risk Reduction (CRR)",
+      "jpr": "NFPA 1020",
+      "type": "scenario",
+      "stem": "An angry homeowner arrives at your fire station complaining loudly that your engine crew broke their front door unnecessarily during a medical alarm last night. What is the BEST initial response by the Fire Officer I?",
+      "options": [
+        "Listen calmly and empathetically without becoming defensive, acknowledge their frustration, gather objective facts, explain department policy courteously, and document/route the complaint per SOP",
+        "Blame the dispatch center and the neighboring police officer for the mistake",
+        "Argue back loudly that the crew had every legal right to smash the door and tell them to leave",
+        "Promise immediately that the fire department will pay $5,000 cash out of pocket today"
+      ],
+      "answer": 0,
+      "rationale": "Stay calm, listen actively, never make unauthorized financial promises or get defensive, document accurately, and follow department complaint resolution procedures."
+    },
+    {
+      "id": "co-092",
+      "pillar": "co",
+      "chapter": 7,
+      "chapterTitle": "Community Relations & Community Risk Reduction (CRR)",
+      "subject": "Community Risk Reduction (CRR)",
+      "category": "Ch. 07 — Community Relations & Community Risk Reduction (CRR)",
+      "jpr": "NFPA 1020",
+      "type": "definition",
+      "stem": "What are the 'Five E's' of Community Risk Reduction (CRR) taught in IFSTA Company Officer, 7th Edition?",
+      "options": [
+        "Entry, Egress, Elevation, Exposure, and Exhaust",
+        "Engines, Equipment, Expenses, Employees, and Ethics",
+        "Education, Engineering, Enforcement, Economic Incentives, and Emergency Response",
+        "Extinguish, Evacuate, Evaluate, Enforce, and Equip"
+      ],
+      "answer": 2,
+      "rationale": "The 5 E's work together to reduce community risk: Education (public teaching), Engineering (sprinklers/smoke alarms), Enforcement (codes), Economic Incentives (insurance breaks/free alarms), and Emergency Response."
+    },
+    {
+      "id": "co-093",
+      "pillar": "co",
+      "chapter": 7,
+      "chapterTitle": "Community Relations & Community Risk Reduction (CRR)",
+      "subject": "Community Risk Reduction (CRR)",
+      "category": "Ch. 07 — Community Relations & Community Risk Reduction (CRR)",
+      "jpr": "NFPA 1020",
+      "type": "definition",
+      "stem": "What is the FIRST step in developing an effective Community Risk Reduction (CRR) plan for a fire station's response district?",
+      "options": [
+        "Conducting a Community Risk Assessment (CRA) to identify local hazards, demographics, call history, and vulnerable populations using objective data",
+        "Purchasing 10,000 plastic fire helmets for elementary schools before looking at call data",
+        "Canceling all commercial fire inspections to focus solely on parades",
+        "Writing new municipal criminal laws without consulting the Fire Chief"
+      ],
+      "answer": 0,
+      "rationale": "CRR starts with data-driven Community Risk Assessment (CRA)—you must know what is actually hurting your community (e.g., senior falls, cooking fires, drownings) before designing interventions."
+    },
+    {
+      "id": "co-094",
+      "pillar": "co",
+      "chapter": 7,
+      "chapterTitle": "Community Relations & Community Risk Reduction (CRR)",
+      "subject": "Community Relations",
+      "category": "Ch. 07 — Community Relations & Community Risk Reduction (CRR)",
+      "jpr": "NFPA 1020",
+      "type": "definition",
+      "stem": "Why is a fire company's everyday public behavior (driving courteously, keeping stations/apparatus clean, treating citizens respectfully) critical to community relations?",
+      "options": [
+        "Public opinion has no effect on municipal fire department funding or staffing",
+        "Citizens only judge a fire department by how fast engines drive with sirens on",
+        "Every interaction shapes public trust, taxpayer support for budgets/bonds, and community cooperation during emergencies—company personnel are the daily face of the department",
+        "Community relations is solely the job of the Fire Chief and Public Information Officer"
+      ],
+      "answer": 2,
+      "rationale": "Every medical call, grocery trip, and station tour builds (or erodes) the public trust that sustains the fire service."
+    },
+    {
+      "id": "co-095",
+      "pillar": "co",
+      "chapter": 7,
+      "chapterTitle": "Community Relations & Community Risk Reduction (CRR)",
+      "subject": "Public Fire & Life Safety Education",
+      "category": "Ch. 07 — Community Relations & Community Risk Reduction (CRR)",
+      "jpr": "NFPA 1020",
+      "type": "scenario",
+      "stem": "During a residential smoke alarm installation visit, a homeowner asks where smoke alarms should be installed in their two-story home. What is the NFPA 72 / IFSTA recommendation?",
+      "options": [
+        "One single smoke alarm in the first-floor living room is sufficient for any two-story home",
+        "Inside every bedroom, outside each separate sleeping area, and on every level of the home (including the basement), interconnected if possible",
+        "Only in the attic and inside the laundry room closet",
+        "Only inside the kitchen directly above the stove and inside the attached garage"
+      ],
+      "answer": 1,
+      "rationale": "NFPA 72: inside every sleeping room, outside each sleeping area, and on every level including basements (avoid placing directly inside kitchens/bathrooms to prevent nuisance alarms)."
+    },
+    {
+      "id": "co-096",
+      "pillar": "co",
+      "chapter": 7,
+      "chapterTitle": "Community Relations & Community Risk Reduction (CRR)",
+      "subject": "Community Relations",
+      "category": "Ch. 07 — Community Relations & Community Risk Reduction (CRR)",
+      "jpr": "NFPA 1020",
+      "type": "definition",
+      "stem": "How should a Fire Officer I handle a request from a television news crew at the scene of a working apartment fire?",
+      "options": [
+        "Give an impromptu on-camera interview speculating that the fire was probably arson",
+        "Physically confiscate the reporter's camera because filming fires is illegal",
+        "Invite the reporter inside the active collapse zone to get better footage",
+        "Remain courteous, direct the media to the designated Public Information Officer (PIO) or Incident Commander, and ensure media stay safely outside the incident perimeter"
+      ],
+      "answer": 3,
+      "rationale": "Never speculate on cause or release victim names; keep media safe outside the perimeter and route interviews through the PIO/IC per SOP."
+    },
+    {
+      "id": "co-097",
+      "pillar": "co",
+      "chapter": 7,
+      "chapterTitle": "Community Relations & Community Risk Reduction (CRR)",
+      "subject": "Community Risk Reduction (CRR)",
+      "category": "Ch. 07 — Community Relations & Community Risk Reduction (CRR)",
+      "jpr": "NFPA 1020",
+      "type": "definition",
+      "stem": "In Community Risk Reduction, what is an example of the 'Engineering' intervention strategy?",
+      "options": [
+        "Residential fire sprinkler systems, interconnected smoke alarms, child-resistant lighters, and self-closing fire doors",
+        "Issuing a fine to a nightclub for locking its rear emergency exit",
+        "Offering a homeowner insurance discount for installing a monitored alarm",
+        "Teaching third-graders 'Stop, Drop, and Roll' during Fire Prevention Week"
+      ],
+      "answer": 0,
+      "rationale": "Engineering uses physical technology/design to eliminate or mitigate a hazard automatically (sprinklers, alarms, fire-safe cigarettes, guardrails)."
+    },
+    {
+      "id": "co-098",
+      "pillar": "co",
+      "chapter": 7,
+      "chapterTitle": "Community Relations & Community Risk Reduction (CRR)",
+      "subject": "Community Risk Reduction (CRR)",
+      "category": "Ch. 07 — Community Relations & Community Risk Reduction (CRR)",
+      "jpr": "NFPA 1020",
+      "type": "definition",
+      "stem": "In Community Risk Reduction, what is an example of the 'Economic Incentives' strategy?",
+      "options": [
+        "Arresting a property owner for failing to test a standpipe riser",
+        "Insurance premium discounts for sprinklered buildings, free smoke-alarm giveaways, or tax credits for safety upgrades",
+        "Dispatching two additional engines on a commercial box alarm",
+        "Hosting a station open house with free hot dogs"
+      ],
+      "answer": 1,
+      "rationale": "Economic incentives motivate safe behavior financially—positive incentives (discounts, rebates, free alarms) or negative incentives (fines/fees for repeat false alarms)."
+    },
+    {
+      "id": "co-099",
+      "pillar": "co",
+      "chapter": 7,
+      "chapterTitle": "Community Relations & Community Risk Reduction (CRR)",
+      "subject": "Public Fire & Life Safety Education",
+      "category": "Ch. 07 — Community Relations & Community Risk Reduction (CRR)",
+      "jpr": "NFPA 1020",
+      "type": "definition",
+      "stem": "When conducting a station tour for a group of preschool children, what safety precaution must the Fire Officer I enforce?",
+      "options": [
+        "Allow children to handle sharp forcible entry axes and rotary saws",
+        "Start the diesel fire engine inside the closed bay so children can hear the siren",
+        "Let children climb freely onto the apparatus roof without supervision",
+        "Keep children closely supervised with adult chaperones, ensure apparatus are chocked/keys out, keep clear of open pits/equipment hazards, and have a clear plan if an emergency alarm sounds"
+      ],
+      "answer": 3,
+      "rationale": "Station tours are great outreach, but safety is paramount—chock rigs, supervise closely, and brief chaperones where to move if tones drop."
+    },
+    {
+      "id": "co-100",
+      "pillar": "co",
+      "chapter": 7,
+      "chapterTitle": "Community Relations & Community Risk Reduction (CRR)",
+      "subject": "Community Relations",
+      "category": "Ch. 07 — Community Relations & Community Risk Reduction (CRR)",
+      "jpr": "NFPA 1020",
+      "type": "definition",
+      "stem": "Why should a company officer understand the cultural diversity and demographics (languages, age groups, socioeconomic factors) of their first-due district?",
+      "options": [
+        "To tailor public education, emergency communication, and community outreach respectfully and effectively to the actual residents they serve",
+        "Demographic data is used solely by the federal census bureau and has no value to fire stations",
+        "Because NFPA 1020 requires all company officers to be fluent in five languages",
+        "To decide which neighborhoods receive faster emergency response times"
+      ],
+      "answer": 0,
+      "rationale": "Understanding your district's demographics (e.g., high senior population, non-English speakers, multi-family housing) directly improves both CRR impact and emergency response."
+    },
+    {
+      "id": "co-101",
+      "pillar": "co",
+      "chapter": 7,
+      "chapterTitle": "Community Relations & Community Risk Reduction (CRR)",
+      "subject": "Handling Citizen Complaints",
+      "category": "Ch. 07 — Community Relations & Community Risk Reduction (CRR)",
+      "jpr": "NFPA 1020",
+      "type": "definition",
+      "stem": "What is the difference between a 'citizen inquiry' and a 'citizen complaint'?",
+      "options": [
+        "Inquiries must be answered by the Fire Chief; complaints are ignored by company officers",
+        "An inquiry is a neutral request for information or service (e.g., burn permit rules, car seat checks); a complaint expresses dissatisfaction with department service, conduct, or policy",
+        "Complaints are always written lawsuits; inquiries are always 911 emergency calls",
+        "There is no difference—both require immediate disciplinary action against the crew"
+      ],
+      "answer": 1,
+      "rationale": "Company officers handle most routine inquiries directly with accurate info, and follow structured de-escalation and documentation protocols for complaints."
+    },
+    {
+      "id": "co-102",
+      "pillar": "co",
+      "chapter": 7,
+      "chapterTitle": "Community Relations & Community Risk Reduction (CRR)",
+      "subject": "Community Risk Reduction (CRR)",
+      "category": "Ch. 07 — Community Relations & Community Risk Reduction (CRR)",
+      "jpr": "NFPA 1020",
+      "type": "scenario",
+      "stem": "Your station's call data reveals a sharp spike in preventable ground-level falls among elderly residents in two senior apartment complexes. Under CRR principles, what is the BEST company-level initiative?",
+      "options": [
+        "Ignore the trend because falls are EMS calls rather than structure fires",
+        "Post a generic wildfire brochure on the fire station's exterior bulletin board",
+        "Partner with property management and local health agencies to deliver a targeted senior fall-prevention and home-safety education program",
+        "Request a second ladder truck for the station to lift fallen patients faster"
+      ],
+      "answer": 2,
+      "rationale": "Modern CRR is all-hazards—targeting the actual top call driver (senior falls) reduces community injuries and preserves 911 unit availability."
+    },
+    {
+      "id": "co-103",
+      "pillar": "co",
+      "chapter": 7,
+      "chapterTitle": "Community Relations & Community Risk Reduction (CRR)",
+      "subject": "Public Fire & Life Safety Education",
+      "category": "Ch. 07 — Community Relations & Community Risk Reduction (CRR)",
+      "jpr": "NFPA 1020",
+      "type": "definition",
+      "stem": "What is the recommended minimum replacement age for standard residential smoke alarms and carbon monoxide (CO) alarms?",
+      "options": [
+        "Replace smoke alarms every 6 months regardless of battery type",
+        "Replace smoke alarms every 10 years (and CO alarms every 5 to 7–10 years per manufacturer instructions), testing monthly",
+        "Replace smoke alarms only after they fail to sound during an actual house fire",
+        "Replace smoke alarms every 25 years as long as the plastic housing isn't yellowed"
+      ],
+      "answer": 1,
+      "rationale": "Smoke alarm sensors degrade over time—replace units at 10 years (test monthly; replace non-sealed batteries annually)."
+    },
+    {
+      "id": "co-104",
+      "pillar": "co",
+      "chapter": 7,
+      "chapterTitle": "Community Relations & Community Risk Reduction (CRR)",
+      "subject": "Community Relations",
+      "category": "Ch. 07 — Community Relations & Community Risk Reduction (CRR)",
+      "jpr": "NFPA 1020",
+      "type": "definition",
+      "stem": "What is the primary role of a Fire Officer I in interacting with elected local government officials (such as city council members or county commissioners)?",
+      "options": [
+        "Maintain professional, respectful transparency while following department chain-of-command policies—never lobbying elected officials directly behind the Fire Chief's back",
+        "Bypass the Fire Chief regularly to ask council members directly for a new fire engine",
+        "Refuse to speak to elected officials if they visit the fire station",
+        "Campaign in uniform for specific political candidates while on duty"
+      ],
+      "answer": 0,
+      "rationale": "Respect the chain of command and municipal Hatch Act / political-activity restrictions—represent the department professionally without end-running leadership."
+    },
+    {
+      "id": "co-105",
+      "pillar": "co",
+      "chapter": 7,
+      "chapterTitle": "Community Relations & Community Risk Reduction (CRR)",
+      "subject": "Community Risk Reduction (CRR)",
+      "category": "Ch. 07 — Community Relations & Community Risk Reduction (CRR)",
+      "jpr": "NFPA 1020",
+      "type": "definition",
+      "stem": "In the CRR process, why is 'Evaluation' (measuring outcomes after launching a prevention program) essential?",
+      "options": [
+        "Evaluation is optional and rarely used in modern fire service management",
+        "To prove that emergency response apparatus are no longer needed",
+        "To verify whether the intervention actually reduced incidents, injuries, or losses—allowing the department to refine or redirect resources effectively",
+        "To punish citizens who did not attend the community fire safety class"
+      ],
+      "answer": 2,
+      "rationale": "Measuring outcomes (e.g., drop in cooking fires or senior falls) proves program value and guides continuous improvement."
+    },
+    {
+      "id": "co-106",
+      "pillar": "co",
+      "chapter": 8,
+      "chapterTitle": "Fire Inspections, Code Enforcement & Pre-Incident Planning",
+      "subject": "Company-Level Inspections",
+      "category": "Ch. 08 — Fire Inspections, Code Enforcement & Pre-Incident Planning",
+      "jpr": "NFPA 1020",
+      "type": "definition",
+      "stem": "What is the primary purpose of a company-level fire and life safety inspection conducted by a Fire Officer I?",
+      "options": [
+        "Designing architectural blueprints for new high-rise office towers",
+        "Identifying and correcting common fire/life-safety hazards (blocked exits, extinguisher/sprinkler maintenance, electrical/storage hazards) in commercial occupancies before a fire occurs",
+        "Replacing the need for a municipal Building Official during new construction",
+        "Arresting business owners on the spot for minor housekeeping clutter"
+      ],
+      "answer": 1,
+      "rationale": "Company inspections catch everyday life-safety hazards, familiarize crews with first-due buildings, and build positive relationships with local business owners."
+    },
+    {
+      "id": "co-107",
+      "pillar": "co",
+      "chapter": 8,
+      "chapterTitle": "Fire Inspections, Code Enforcement & Pre-Incident Planning",
+      "subject": "Company-Level Inspections",
+      "category": "Ch. 08 — Fire Inspections, Code Enforcement & Pre-Incident Planning",
+      "jpr": "NFPA 1020",
+      "type": "scenario",
+      "stem": "While conducting a routine company fire inspection of a retail store, the store manager refuses to let your crew enter the back stockroom. What is the legally required action?",
+      "options": [
+        "Force the stockroom door open with a Halligan bar because firefighters have unlimited right of entry",
+        "Threaten to shut down the store's water supply immediately unless they let you in",
+        "Enter the stockroom through the rear alley door while the manager isn't looking",
+        "Do NOT force entry—remain courteous, explain the purpose of the inspection, leave the premises peacefully, and notify the Fire Marshal/AHJ to obtain an administrative inspection warrant if needed"
+      ],
+      "answer": 3,
+      "rationale": "Under the 4th Amendment (Camara v. Municipal Court), non-emergency administrative inspections require owner consent or an administrative search warrant."
+    },
+    {
+      "id": "co-108",
+      "pillar": "co",
+      "chapter": 8,
+      "chapterTitle": "Fire Inspections, Code Enforcement & Pre-Incident Planning",
+      "subject": "Company-Level Inspections",
+      "category": "Ch. 08 — Fire Inspections, Code Enforcement & Pre-Incident Planning",
+      "jpr": "NFPA 1020",
+      "type": "definition",
+      "stem": "During a company-level inspection of a restaurant, you discover the rear emergency exit door is chained and padlocked shut during business hours. What is the proper classification and required action?",
+      "options": [
+        "Note it privately in your pocket notebook without telling the manager",
+        "A minor housekeeping issue—give the owner 60 days to unlock the door",
+        "An imminent life-safety hazard—require immediate correction (unlock/remove chain on the spot) before leaving, document it, and notify the Fire Marshal per SOP",
+        "Ignore it because the front entrance door is still unlocked"
+      ],
+      "answer": 2,
+      "rationale": "Blocked or locked means of egress during occupied hours is a critical, immediate life-safety violation that must be corrected on the spot."
+    },
+    {
+      "id": "co-109",
+      "pillar": "co",
+      "chapter": 8,
+      "chapterTitle": "Fire Inspections, Code Enforcement & Pre-Incident Planning",
+      "subject": "Means of Egress",
+      "category": "Ch. 08 — Fire Inspections, Code Enforcement & Pre-Incident Planning",
+      "jpr": "NFPA 1020",
+      "type": "definition",
+      "stem": "What are the three continuous, unobstructed components of a complete 'Means of Egress' under NFPA 101 (Life Safety Code)?",
+      "options": [
+        "Hallway, Sprinkler Riser, and Fire Department Connection",
+        "Lobby, Parking Garage, and Alleyway",
+        "Front Door, Elevator Shaft, and Roof Hatch",
+        "Exit Access (path to the exit), Exit (protected separation such as an enclosed stairwell or exterior door), and Exit Discharge (safe path from the exit to a public way)"
+      ],
+      "answer": 3,
+      "rationale": "A valid means of egress must be clear, illuminated, and unlocked from any occupied point all the way to the public way: Exit Access → Exit → Exit Discharge."
+    },
+    {
+      "id": "co-110",
+      "pillar": "co",
+      "chapter": 8,
+      "chapterTitle": "Fire Inspections, Code Enforcement & Pre-Incident Planning",
+      "subject": "Occupancy Classifications",
+      "category": "Ch. 08 — Fire Inspections, Code Enforcement & Pre-Incident Planning",
+      "jpr": "NFPA 1020",
+      "type": "definition",
+      "stem": "Under NFPA 101 / IBC occupancy classifications, a nightclub, church, theater, or restaurant holding 50 or more people is classified as which occupancy group?",
+      "options": [
+        "Industrial occupancy",
+        "Mercantile occupancy",
+        "Assembly occupancy",
+        "Business occupancy"
+      ],
+      "answer": 2,
+      "rationale": "Assembly = 50+ persons gathering for worship, dining, entertainment, or recreation (high life-safety priority for egress, occupant load, and sprinklers)."
+    },
+    {
+      "id": "co-111",
+      "pillar": "co",
+      "chapter": 8,
+      "chapterTitle": "Fire Inspections, Code Enforcement & Pre-Incident Planning",
+      "subject": "Occupancy Classifications",
+      "category": "Ch. 08 — Fire Inspections, Code Enforcement & Pre-Incident Planning",
+      "jpr": "NFPA 1020",
+      "type": "definition",
+      "stem": "How does a 'Mercantile' occupancy differ from a 'Business' occupancy?",
+      "options": [
+        "There is no distinction—both terms refer to single-family residential homes",
+        "Mercantile occupancies are exclusively factories; Business occupancies are exclusively hotels",
+        "Mercantile occupancies display and sell merchandise to the public (grocery stores, retail shops, malls); Business occupancies transact services/records (offices, banks, doctor/dentist clinics)",
+        "Business occupancies store bulk gasoline; Mercantile occupancies house hospital patients"
+      ],
+      "answer": 2,
+      "rationale": "Mercantile = retail goods/merchandise (high fuel loads); Business = offices/professional services."
+    },
+    {
+      "id": "co-112",
+      "pillar": "co",
+      "chapter": 8,
+      "chapterTitle": "Fire Inspections, Code Enforcement & Pre-Incident Planning",
+      "subject": "Fire Protection Systems Inspection",
+      "category": "Ch. 08 — Fire Inspections, Code Enforcement & Pre-Incident Planning",
+      "jpr": "NFPA 1020",
+      "type": "definition",
+      "stem": "During a company inspection of a sprinklered warehouse, what is the minimum required vertical clearance between the top of stored stock/boxes and the ceiling sprinkler deflectors?",
+      "options": [
+        "Boxes may be stacked right against the sprinkler heads as long as they are cardboard",
+        "At least 2 inches of clear space is sufficient",
+        "At least 6 feet of clear space is required in every room",
+        "At least 18 inches of clear space below sprinkler deflectors so spray patterns are not obstructed"
+      ],
+      "answer": 3,
+      "rationale": "NFPA 13 / fire codes mandate a minimum 18-inch clearance below sprinkler deflectors so the water umbrella can distribute properly."
+    },
+    {
+      "id": "co-113",
+      "pillar": "co",
+      "chapter": 8,
+      "chapterTitle": "Fire Inspections, Code Enforcement & Pre-Incident Planning",
+      "subject": "Fire Protection Systems Inspection",
+      "category": "Ch. 08 — Fire Inspections, Code Enforcement & Pre-Incident Planning",
+      "jpr": "NFPA 1020",
+      "type": "definition",
+      "stem": "What minimum clear working space must be maintained in front of electrical service panels/breaker boxes during a commercial fire inspection?",
+      "options": [
+        "At least 36 inches (3 feet) of unobstructed clearance in front of electrical panels (and 30 inches wide)",
+        "Storage is permitted directly against electrical panels if the breakers are labeled",
+        "At least 6 inches of clearance so the metal door can crack open",
+        "At least 10 feet of clearance in all directions"
+      ],
+      "answer": 0,
+      "rationale": "NEC / NFPA 70 requires 36 inches of clear working depth (30 in. wide) in front of electrical panels for safe emergency shutoff and to prevent ignition of combustibles."
+    },
+    {
+      "id": "co-114",
+      "pillar": "co",
+      "chapter": 8,
+      "chapterTitle": "Fire Inspections, Code Enforcement & Pre-Incident Planning",
+      "subject": "Company-Level Inspections",
+      "category": "Ch. 08 — Fire Inspections, Code Enforcement & Pre-Incident Planning",
+      "jpr": "NFPA 1020",
+      "type": "definition",
+      "stem": "What is the proper sequence for conducting a systematic commercial fire inspection?",
+      "options": [
+        "Leave a list of violations on the counter without speaking to the business owner",
+        "Skip the exterior FDC and hydrant check and inspect only the front reception desk",
+        "Start with exterior/site check (access, hydrants, FDC, address, exposures), then inspect interior systematically from roof/top floor down to the basement (or perimeter to interior), and hold a closing exit interview",
+        "Walk randomly through whichever rooms the manager wants to show you"
+      ],
+      "answer": 2,
+      "rationale": "A systematic top-down / exterior-to-interior pattern ensures nothing is missed, and a courteous exit interview explains findings clearly and sets realistic correction timelines."
+    },
+    {
+      "id": "co-115",
+      "pillar": "co",
+      "chapter": 8,
+      "chapterTitle": "Fire Inspections, Code Enforcement & Pre-Incident Planning",
+      "subject": "Pre-Incident Planning",
+      "category": "Ch. 08 — Fire Inspections, Code Enforcement & Pre-Incident Planning",
+      "jpr": "NFPA 1020",
+      "type": "definition",
+      "stem": "What is the primary difference between a 'Pre-Incident Plan' (NFPA 1620 / 1660) and a 'Fire Code Inspection'?",
+      "options": [
+        "Pre-incident plans are completed only after a building has been destroyed by fire",
+        "Pre-incident plans are used to issue legal fines; code inspections are strictly optional",
+        "A pre-incident plan gathers tactical/operational intelligence (construction, water supply, hazards, tactics) to fight a future emergency safely; a code inspection enforces legal fire-safety ordinances",
+        "Code inspections are performed only on single-family homes"
+      ],
+      "answer": 2,
+      "rationale": "Pre-incident planning is tactical preparation; code enforcement is legal hazard abatement (though both can often be coordinated during a visit)."
+    },
+    {
+      "id": "co-116",
+      "pillar": "co",
+      "chapter": 8,
+      "chapterTitle": "Fire Inspections, Code Enforcement & Pre-Incident Planning",
+      "subject": "Pre-Incident Planning",
+      "category": "Ch. 08 — Fire Inspections, Code Enforcement & Pre-Incident Planning",
+      "jpr": "NFPA 1020",
+      "type": "definition",
+      "stem": "Which critical elements must a Fire Officer I capture on a commercial Pre-Incident Plan?",
+      "options": [
+        "Only the business owner's home phone number and annual gross sales revenue",
+        "Only the color of the exterior paint and number of employee parking spaces",
+        "Only the date the building was originally constructed",
+        "Building construction/collapse hazards, occupancy/life-safety profile, fire protection systems (sprinklers/standpipes/FDC/valves), water supply/hydrants, utility shutoffs, access/exposures, and special/HazMat hazards"
+      ],
+      "answer": 3,
+      "rationale": "Good pre-plans give incoming companies instant, actionable fireground intel—construction, water, protection systems, shutoffs, and life/special hazards."
+    },
+    {
+      "id": "co-117",
+      "pillar": "co",
+      "chapter": 8,
+      "chapterTitle": "Fire Inspections, Code Enforcement & Pre-Incident Planning",
+      "subject": "Fire Protection Systems Inspection",
+      "category": "Ch. 08 — Fire Inspections, Code Enforcement & Pre-Incident Planning",
+      "jpr": "NFPA 1020",
+      "type": "definition",
+      "stem": "During a company inspection, what should you check on portable fire extinguishers mounted inside a commercial occupancy?",
+      "options": [
+        "Verify the extinguisher is locked inside a padlocked janitor's closet",
+        "Only that the extinguisher cylinder is painted bright red",
+        "Proper class/rating for the hazard, unobstructed visibility/access, intact tamper seal/pin, pressure gauge in the green operable range, no physical damage, and current annual inspection tag (NFPA 10)",
+        "Test-discharge every extinguisher for 2 seconds into the hallway to verify pressure"
+      ],
+      "answer": 2,
+      "rationale": "Never test-discharge stored-pressure extinguishers during an inspection—check gauge, pin/seal, hose/nozzle, mounting/access, and annual NFPA 10 service tag."
+    },
+    {
+      "id": "co-118",
+      "pillar": "co",
+      "chapter": 8,
+      "chapterTitle": "Fire Inspections, Code Enforcement & Pre-Incident Planning",
+      "subject": "Company-Level Inspections",
+      "category": "Ch. 08 — Fire Inspections, Code Enforcement & Pre-Incident Planning",
+      "jpr": "NFPA 1020",
+      "type": "definition",
+      "stem": "What is a 'follow-up (re-inspection)' visit after a company inspection identifies non-imminent fire code violations?",
+      "options": [
+        "Not needed once the written notice is handed to the store manager",
+        "An unannounced midnight raid conducted by SWAT teams",
+        "A courtesy phone call 1 year later without ever visually verifying the fix",
+        "A scheduled return visit after the given abatement period (e.g., 14–30 days) to verify that all cited violations have been corrected, escalating unresolved issues to the Fire Marshal"
+      ],
+      "answer": 3,
+      "rationale": "An inspection without follow-up verification leaves hazards uncorrected; document compliance or escalate persistent violations through the Fire Marshal."
+    },
+    {
+      "id": "co-119",
+      "pillar": "co",
+      "chapter": 8,
+      "chapterTitle": "Fire Inspections, Code Enforcement & Pre-Incident Planning",
+      "subject": "Pre-Incident Planning",
+      "category": "Ch. 08 — Fire Inspections, Code Enforcement & Pre-Incident Planning",
+      "jpr": "NFPA 1020",
+      "type": "definition",
+      "stem": "Why is calculating 'Needed Fire Flow' (NFF) an important part of pre-incident planning for large commercial or target-hazard buildings?",
+      "options": [
+        "It estimates the GPM water supply and number of companies/hydrants required to control a major fire in that structure BEFORE an alarm ever sounds",
+        "It calculates the exact water bill the business owner owes the city each month",
+        "It determines how many portable fire extinguishers the business must buy",
+        "It measures the static pressure of the building's drinking fountains"
+      ],
+      "answer": 0,
+      "rationale": "Knowing whether a target hazard needs 1,500 gpm or 3,000 gpm lets officers pre-plan hydrant assignments, LDH relays, or tender shuttles in advance."
+    },
+    {
+      "id": "co-120",
+      "pillar": "co",
+      "chapter": 8,
+      "chapterTitle": "Fire Inspections, Code Enforcement & Pre-Incident Planning",
+      "subject": "Company-Level Inspections",
+      "category": "Ch. 08 — Fire Inspections, Code Enforcement & Pre-Incident Planning",
+      "jpr": "NFPA 1020",
+      "type": "definition",
+      "stem": "What is the difference between a 'Model Code' (such as IFC or NFPA 1) and a 'Local Ordinance'?",
+      "options": [
+        "A model code automatically overrides all state and federal laws without adoption",
+        "A local ordinance is strictly optional guidance written by a company officer",
+        "A model code is a consensus standard developed by national organizations; it only becomes legally enforceable locally once formally adopted into law as a local/state ordinance",
+        "Model codes apply only to federal military bases"
+      ],
+      "answer": 2,
+      "rationale": "NFPA and ICC publish model codes—they gain legal enforcement power when adopted by the state or municipal AHJ."
+    },
+    {
+      "id": "co-121",
+      "pillar": "co",
+      "chapter": 9,
+      "chapterTitle": "Emergency Scene Operations, Size-Up & NIMS-ICS",
+      "subject": "Size-Up & Incident Priorities",
+      "category": "Ch. 09 — Emergency Scene Operations, Size-Up & NIMS-ICS",
+      "jpr": "NFPA 1020",
+      "type": "definition",
+      "stem": "What are the three universal tactical incident priorities (LIP) that guide every Fire Officer I decision on the emergency scene, in strict order?",
+      "options": [
+        "1. Incident Stabilization, 2. Public Relations, and 3. Overhaul",
+        "1. Property Conservation, 2. Origin & Cause, and 3. Life Safety",
+        "1. Life Safety (civilians and responders), 2. Incident Stabilization, and 3. Property Conservation",
+        "1. Salvage, 2. Ventilation, and 3. Water Supply"
+      ],
+      "answer": 2,
+      "rationale": "LIP (Life Safety → Incident Stabilization → Property Conservation) is the non-negotiable priority hierarchy on every call."
+    },
+    {
+      "id": "co-122",
+      "pillar": "co",
+      "chapter": 9,
+      "chapterTitle": "Emergency Scene Operations, Size-Up & NIMS-ICS",
+      "subject": "Size-Up & Incident Priorities",
+      "category": "Ch. 09 — Emergency Scene Operations, Size-Up & NIMS-ICS",
+      "jpr": "NFPA 1020",
+      "type": "definition",
+      "stem": "What does Layman's classic 5-step size-up process (or ongoing size-up) require a company officer to evaluate?",
+      "options": [
+        "Facts (what is known/observed), Probabilities (what is likely to happen next), Own Situation (resources/water/crews), Decision (strategy/tactics), and Plan of Operation",
+        "Wait until the Battalion Chief arrives before gathering any scene facts",
+        "Only what is visible from the front windshield on Side Alpha without doing a 360",
+        "Dispatch time, Mileage, Hydrant paint color, Insurance value, and Weather forecast"
+      ],
+      "answer": 0,
+      "rationale": "Continuous size-up (including a 360-degree lap whenever possible) drives sound strategy and catches hidden hazards like walkout basements or rear fire."
+    },
+    {
+      "id": "co-123",
+      "pillar": "co",
+      "chapter": 9,
+      "chapterTitle": "Emergency Scene Operations, Size-Up & NIMS-ICS",
+      "subject": "Command Modes & Transfer",
+      "category": "Ch. 09 — Emergency Scene Operations, Size-Up & NIMS-ICS",
+      "jpr": "NFPA 1020",
+      "type": "definition",
+      "stem": "What are the three standard Command Modes available to a first-arriving Fire Officer I at a working structure fire?",
+      "options": [
+        "Offensive, Defensive, and Non-Intervention",
+        "Primary, Secondary, and Tertiary",
+        "Simplex, Duplex, and Multiplex",
+        "Nothing Showing (Investigative mode), Fast-Attack (mobile company officer leading initial crew briefly on a quick knockdown/rescue), and Command (stationary formal Command Post outside)"
+      ],
+      "answer": 3,
+      "rationale": "Fast-Attack is short-term only when immediate officer-led interior action makes a critical difference (e.g., quick rescue/small fire); complex or escalating fires demand formal stationary Command."
+    },
+    {
+      "id": "co-124",
+      "pillar": "co",
+      "chapter": 9,
+      "chapterTitle": "Emergency Scene Operations, Size-Up & NIMS-ICS",
+      "subject": "Strategy & Tactics",
+      "category": "Ch. 09 — Emergency Scene Operations, Size-Up & NIMS-ICS",
+      "jpr": "NFPA 1020",
+      "type": "definition",
+      "stem": "What is the fundamental difference between 'Strategy' and 'Tactics' on the fireground?",
+      "options": [
+        "Strategy and Tactics are identical terms for hose deployment",
+        "Strategy is the overarching plan/mode to achieve incident objectives (Offensive vs. Defensive); Tactics are the specific operational actions/assignments used to execute that strategy (e.g., stretch 1¾\" line to Floor 2, cut 4×4 vent hole)",
+        "Tactics are decided by the Fire Chief; Strategy is decided by the nozzle firefighter",
+        "Strategy applies only to defensive fires; Tactics apply only to offensive fires"
+      ],
+      "answer": 1,
+      "rationale": "Strategy = the big-picture mode/goal (Offensive vs. Defensive). Tactics = the specific company tasks that accomplish the strategy."
+    },
+    {
+      "id": "co-125",
+      "pillar": "co",
+      "chapter": 9,
+      "chapterTitle": "Emergency Scene Operations, Size-Up & NIMS-ICS",
+      "subject": "Strategy & Tactics",
+      "category": "Ch. 09 — Emergency Scene Operations, Size-Up & NIMS-ICS",
+      "jpr": "NFPA 1020",
+      "type": "scenario",
+      "stem": "You are the first-arriving company officer at a vacant, boarded-up two-story wood-frame house with heavy fire blowing through the roof and sagging exterior walls. Which strategic mode is appropriate?",
+      "options": [
+        "Defensive mode—protect exposures, establish a 1.5× collapse zone, and apply exterior master streams; risk nothing to save what is already lost",
+        "Fast-attack interior search mode without a charged hoseline",
+        "Marginal mode—place half the crew inside and flow a deck gun into the same room",
+        "Offensive mode—force the boarded door and advance a 1¾-inch line to the second floor"
+      ],
+      "answer": 0,
+      "rationale": "Never mix offensive and defensive operations in the same fire area ('marginal' ops kill firefighters); heavy roof involvement + vacant structure = strictly Defensive."
+    },
+    {
+      "id": "co-126",
+      "pillar": "co",
+      "chapter": 9,
+      "chapterTitle": "Emergency Scene Operations, Size-Up & NIMS-ICS",
+      "subject": "NIMS-ICS & Command",
+      "category": "Ch. 09 — Emergency Scene Operations, Size-Up & NIMS-ICS",
+      "jpr": "NFPA 1020",
+      "type": "definition",
+      "stem": "What is 'Unified Command' in NIMS-ICS, and when is it used?",
+      "options": [
+        "Transferring fireground command permanently to a civilian utility supervisor",
+        "Allowing each agency to operate independently on separate plans without talking",
+        "Combining two engine companies from the same station onto one hoseline",
+        "A joint command structure where agencies with different legal/geographic jurisdictions (e.g., Fire, Police, EMS, HazMat, or neighboring cities) work together at one Command Post to develop a single shared Incident Action Plan (IAP)"
+      ],
+      "answer": 3,
+      "rationale": "Unified Command preserves each agency's legal authority while uniting them under one coordinated IAP and shared objectives."
+    },
+    {
+      "id": "co-127",
+      "pillar": "co",
+      "chapter": 9,
+      "chapterTitle": "Emergency Scene Operations, Size-Up & NIMS-ICS",
+      "subject": "NIMS-ICS & Command",
+      "category": "Ch. 09 — Emergency Scene Operations, Size-Up & NIMS-ICS",
+      "jpr": "NFPA 1020",
+      "type": "definition",
+      "stem": "In NIMS-ICS, what are the four 'General Staff' sections that can be activated as an incident grows in complexity?",
+      "options": [
+        "Engine, Truck, Rescue, and Tanker",
+        "Safety, Public Information, Liaison, and Intelligence",
+        "Operations, Planning, Logistics, and Finance/Administration",
+        "Attack, Ventilation, Search, and Rehab"
+      ],
+      "answer": 2,
+      "rationale": "Command Staff = Safety, PIO, Liaison. General Staff = Operations (doers), Planning (thinkers/IAP), Logistics (getters/supplies), Finance/Admin (payers)."
+    },
+    {
+      "id": "co-128",
+      "pillar": "co",
+      "chapter": 9,
+      "chapterTitle": "Emergency Scene Operations, Size-Up & NIMS-ICS",
+      "subject": "Size-Up & Incident Priorities",
+      "category": "Ch. 09 — Emergency Scene Operations, Size-Up & NIMS-ICS",
+      "jpr": "NFPA 1020",
+      "type": "definition",
+      "stem": "What does the tactical acronym 'SLICE-RS' (developed from UL FSRI fire dynamics research) stand for?",
+      "options": [
+        "Size-up, Locate the fire, Identify/Control the flow path, Cool from a safe location, Extinguish — plus Rescue and Salvage (as actions of opportunity)",
+        "Search, Ladder, Isolate, Cut, Evacuate, Rehab, Salvage",
+        "Stop, Look, Inspect, Charge, Enter, Report, Secure",
+        "Supply, Line, Interior, Command, Extinguish, Roll-up, Service"
+      ],
+      "answer": 0,
+      "rationale": "SLICE-RS integrates modern flow-path control and transitional cooling directly into company officer tactical decision-making."
+    },
+    {
+      "id": "co-129",
+      "pillar": "co",
+      "chapter": 9,
+      "chapterTitle": "Emergency Scene Operations, Size-Up & NIMS-ICS",
+      "subject": "Origin & Cause Preservation",
+      "category": "Ch. 09 — Emergency Scene Operations, Size-Up & NIMS-ICS",
+      "jpr": "NFPA 1020",
+      "type": "scenario",
+      "stem": "As the first-in Fire Officer I on a residential fire, you notice forced entry marks on a rear window, multiple disconnected points of origin, and a strong odor of gasoline. What is your responsibility regarding origin and cause?",
+      "options": [
+        "Collect the gasoline-soaked carpet samples yourself in plastic grocery bags",
+        "Preserve the scene and physical evidence undisturbed in place, restrict unnecessary overhaul/foot traffic, maintain custody of the premises, and request a qualified Fire Investigator immediately",
+        "Conduct a full criminal interrogation of the homeowner in the front yard",
+        "Complete aggressive overhaul to wash away the gasoline odor before the investigator arrives"
+      ],
+      "answer": 1,
+      "rationale": "Fire Officer I is responsible for securing the scene, observing/documenting early clues, preventing spoliation, and requesting certified Fire Investigators."
+    },
+    {
+      "id": "co-130",
+      "pillar": "co",
+      "chapter": 9,
+      "chapterTitle": "Emergency Scene Operations, Size-Up & NIMS-ICS",
+      "subject": "Post-Incident Analysis (PIA)",
+      "category": "Ch. 09 — Emergency Scene Operations, Size-Up & NIMS-ICS",
+      "jpr": "NFPA 1020",
+      "type": "definition",
+      "stem": "What is the primary purpose of a Post-Incident Analysis (PIA) / After-Action Review (AAR) conducted after a significant emergency?",
+      "options": [
+        "To objectively review what went well and what needs improvement in training, tactics, communications, or SOPs—focusing on organizational learning rather than blaming individuals",
+        "To rewrite the official NFIRS incident report so it looks better to the media",
+        "To identify which firefighter to suspend or demote for making a mistake",
+        "To replace the need for annual firefighter performance evaluations"
+      ],
+      "answer": 0,
+      "rationale": "A blame-free, constructive PIA captures lessons learned while memories are fresh and drives real improvements in crew safety and performance."
+    },
+    {
+      "id": "co-131",
+      "pillar": "co",
+      "chapter": 9,
+      "chapterTitle": "Emergency Scene Operations, Size-Up & NIMS-ICS",
+      "subject": "NIMS-ICS & Command",
+      "category": "Ch. 09 — Emergency Scene Operations, Size-Up & NIMS-ICS",
+      "jpr": "NFPA 1020",
+      "type": "definition",
+      "stem": "When should a Personnel Accountability Report (PAR) be ordered on the fireground?",
+      "options": [
+        "After a sudden hazardous event (collapse, flashover, Mayday), a change in strategic mode (offensive to defensive), an evacuation order, a fire declared under control, or at regular elapsed-time benchmarks",
+        "Only when a civilian bystander cannot be located",
+        "Every 60 seconds throughout the entire incident regardless of conditions",
+        "Only after all apparatus have returned to their fire stations"
+      ],
+      "answer": 0,
+      "rationale": "PARs verify 100% crew accountability at critical milestones and immediately after any sudden hazard or strategic shift."
+    },
+    {
+      "id": "co-132",
+      "pillar": "co",
+      "chapter": 9,
+      "chapterTitle": "Emergency Scene Operations, Size-Up & NIMS-ICS",
+      "subject": "NIMS-ICS & Command",
+      "category": "Ch. 09 — Emergency Scene Operations, Size-Up & NIMS-ICS",
+      "jpr": "NFPA 1020",
+      "type": "definition",
+      "stem": "In NIMS-ICS, what is the primary difference between 'Level I Staging' and 'Level II Staging'?",
+      "options": [
+        "Level II Staging parks all apparatus directly in front of the burning building",
+        "Level I Staging applies to initial-response units holding ~1 block away in their direction of travel awaiting assignment; Level II Staging designates a formal Staging Area (with a Staging Area Manager) for large multi-alarm incidents",
+        "Level I Staging requires a Battalion Chief to manage 20+ mutual-aid units",
+        "Level I Staging is for EMS units only; Level II Staging is for aerial ladders only"
+      ],
+      "answer": 1,
+      "rationale": "Level I prevents apparatus gridlock on initial alarms; Level II organizes large reserves under a dedicated Staging Area Manager."
+    },
+    {
+      "id": "co-133",
+      "pillar": "co",
+      "chapter": 9,
+      "chapterTitle": "Emergency Scene Operations, Size-Up & NIMS-ICS",
+      "subject": "Emergency Scene Operations",
+      "category": "Ch. 09 — Emergency Scene Operations, Size-Up & NIMS-ICS",
+      "jpr": "NFPA 1020",
+      "type": "definition",
+      "stem": "What is a 'CAN Report' transmitted by a company officer operating inside an assigned division or group?",
+      "options": [
+        "A radio code used exclusively to cancel incoming mutual-aid companies",
+        "A post-incident medical clearance form signed by a paramedic",
+        "A formal written budget request for new station appliances",
+        "A concise progress report stating Conditions (what you see), Actions (what you are doing), and Needs (additional resources or support required)"
+      ],
+      "answer": 3,
+      "rationale": "CAN (Conditions, Actions, Needs) gives the Incident Commander crisp, actionable situational awareness without cluttering the tactical channel."
+    },
+    {
+      "id": "co-134",
+      "pillar": "co",
+      "chapter": 9,
+      "chapterTitle": "Emergency Scene Operations, Size-Up & NIMS-ICS",
+      "subject": "Emergency Scene Operations",
+      "category": "Ch. 09 — Emergency Scene Operations, Size-Up & NIMS-ICS",
+      "jpr": "NFPA 1020",
+      "type": "definition",
+      "stem": "In standard fireground building side designations (NIMS/IFSTA), how are the four sides of a structure labeled?",
+      "options": [
+        "Side Alpha = whichever side the fire is burning on; moving counterclockwise",
+        "Side Alpha = front/address side; moving clockwise: Side Bravo = left, Side Charlie = rear, Side Delta = right",
+        "Side 1 = rear, Side 2 = right, Side 3 = front, Side 4 = left",
+        "Side Alpha = North, Side Bravo = East, Side Charlie = South, Side Delta = West"
+      ],
+      "answer": 1,
+      "rationale": "Alpha = address/front, then clockwise: Bravo (left), Charlie (rear), Delta (right); corners are labeled A/B, B/C, C/D, D/A."
+    },
+    {
+      "id": "co-135",
+      "pillar": "co",
+      "chapter": 9,
+      "chapterTitle": "Emergency Scene Operations, Size-Up & NIMS-ICS",
+      "subject": "Command Modes & Transfer",
+      "category": "Ch. 09 — Emergency Scene Operations, Size-Up & NIMS-ICS",
+      "jpr": "NFPA 1020",
+      "type": "scenario",
+      "stem": "A Battalion Chief arrives on scene of a working strip-mall fire where you established Command as Engine 1. How must Transfer of Command be executed?",
+      "options": [
+        "Deliver a concise transfer briefing (scene conditions, IAP/strategy, active crew locations/assignments, hazards, and resource needs), confirm the Chief accepts Command, and announce the transfer over the tactical radio",
+        "Wait until the Chief takes over on the radio without giving any briefing",
+        "Leave the Command Post immediately as soon as you see the Chief's buggy pull up",
+        "Refuse to transfer Command because Engine 1 arrived first on scene"
+      ],
+      "answer": 0,
+      "rationale": "Smooth Transfer of Command prevents gaps in accountability and ensures the incoming IC has full situational awareness before taking the helm."
+    },
+    {
+      "id": "co-136",
+      "pillar": "co",
+      "chapter": 10,
+      "chapterTitle": "Firefighter Health, Safety, Wellness & Risk Management",
+      "subject": "Risk Management Process",
+      "category": "Ch. 10 — Firefighter Health, Safety, Wellness & Risk Management",
+      "jpr": "NFPA 1020",
+      "type": "definition",
+      "stem": "What are the five sequential steps of the Organizational Risk Management Process (NFPA 1500 / IFSTA 7th Ed.)?",
+      "options": [
+        "1. Inspection, 2. Citation, 3. Fine, 4. Hearing, and 5. Closure",
+        "1. Budgeting, 2. Purchasing, 3. Training, 4. Discipline, and 5. Retirement",
+        "1. Risk Identification, 2. Risk Evaluation (frequency & severity), 3. Establishment of Priorities, 4. Risk Control Techniques, and 5. Risk Management Monitoring",
+        "1. Dispatch, 2. Size-Up, 3. Attack, 4. Overhaul, and 5. Rehab"
+      ],
+      "answer": 2,
+      "rationale": "The 5-step risk management model systematically identifies hazards, evaluates frequency/severity, prioritizes action, applies controls (avoid/transfer/mitigate), and monitors effectiveness."
+    },
+    {
+      "id": "co-137",
+      "pillar": "co",
+      "chapter": 10,
+      "chapterTitle": "Firefighter Health, Safety, Wellness & Risk Management",
+      "subject": "Health & Wellness Standards",
+      "category": "Ch. 10 — Firefighter Health, Safety, Wellness & Risk Management",
+      "jpr": "NFPA 1020",
+      "type": "definition",
+      "stem": "Which NFPA standard establishes the requirements for Comprehensive Occupational Medical Programs for Fire Departments (annual physicals, candidate medicals, return-to-duty)?",
+      "options": [
+        "NFPA 1403",
+        "NFPA 1582",
+        "NFPA 1962",
+        "NFPA 1584"
+      ],
+      "answer": 1,
+      "rationale": "Key safety/health trio: NFPA 1500 = overall safety & health program; NFPA 1582 = occupational medical exams; NFPA 1584 = incident rehabilitation (consolidated under NFPA 1550 in newer editions)."
+    },
+    {
+      "id": "co-138",
+      "pillar": "co",
+      "chapter": 10,
+      "chapterTitle": "Firefighter Health, Safety, Wellness & Risk Management",
+      "subject": "Health & Wellness Standards",
+      "category": "Ch. 10 — Firefighter Health, Safety, Wellness & Risk Management",
+      "jpr": "NFPA 1020",
+      "type": "definition",
+      "stem": "What is the leading cause of on-duty firefighter fatalities (LODDs) in the United States, and what daily role does a Fire Officer I play in preventing it?",
+      "options": [
+        "Sudden cardiac arrest / cardiovascular events (overexertion & stress)—officers promote daily physical fitness, annual NFPA 1582 medicals, strict rehab/hydration, and stress management",
+        "Hazardous materials chemical burns during industrial spills",
+        "Structural roof collapses during residential attic fires",
+        "Electrocution from downed residential power lines"
+      ],
+      "answer": 0,
+      "rationale": "Cardiovascular events (stress/overexertion) remain the #1 killer of firefighters, followed closely by vehicle crashes and occupational cancer—daily wellness leadership saves lives."
+    },
+    {
+      "id": "co-139",
+      "pillar": "co",
+      "chapter": 10,
+      "chapterTitle": "Firefighter Health, Safety, Wellness & Risk Management",
+      "subject": "Accident & Near-Miss Investigation",
+      "category": "Ch. 10 — Firefighter Health, Safety, Wellness & Risk Management",
+      "jpr": "NFPA 1020",
+      "type": "definition",
+      "stem": "What is the primary purpose of conducting a company-level Accident, Injury, or Near-Miss Investigation?",
+      "options": [
+        "To prove the injured firefighter was careless so workers' compensation can be denied",
+        "To determine the root cause(s) of the event so corrective actions (training, SOP updates, equipment fixes) can prevent recurrence—NOT to assign personal blame",
+        "To keep the incident secret from the Fire Chief and Safety Officer",
+        "To issue an automatic suspension to anyone involved in a near-miss"
+      ],
+      "answer": 1,
+      "rationale": "Root-cause analysis of accidents and near-misses (like the Firefighter Near-Miss Reporting System) uncovers systemic hazards before someone gets killed."
+    },
+    {
+      "id": "co-140",
+      "pillar": "co",
+      "chapter": 10,
+      "chapterTitle": "Firefighter Health, Safety, Wellness & Risk Management",
+      "subject": "Accident & Near-Miss Investigation",
+      "category": "Ch. 10 — Firefighter Health, Safety, Wellness & Risk Management",
+      "jpr": "NFPA 1020",
+      "type": "scenario",
+      "stem": "During a station training drill, a firefighter twists their ankle stepping off the apparatus tailboard and feels mild pain, saying 'I'm fine, don't write it up.' What is the Fire Officer I's mandatory action?",
+      "options": [
+        "Send the firefighter home early without logging the on-duty injury",
+        "Agree not to document it so the station's safety record stays spotless",
+        "Tell the firefighter to take ibuprofen and wait until next shift to see if it swells",
+        "Ensure medical evaluation as needed, document the injury promptly on the official injury/exposure report per SOP, and notify the Battalion Chief/Safety Officer"
+      ],
+      "answer": 3,
+      "rationale": "Every on-duty injury or exposure MUST be documented immediately—unreported minor injuries can worsen into major medical issues and jeopardize workers' compensation protection."
+    },
+    {
+      "id": "co-141",
+      "pillar": "co",
+      "chapter": 10,
+      "chapterTitle": "Firefighter Health, Safety, Wellness & Risk Management",
+      "subject": "Behavioral Health & Resilience",
+      "category": "Ch. 10 — Firefighter Health, Safety, Wellness & Risk Management",
+      "jpr": "NFPA 1020",
+      "type": "definition",
+      "stem": "What warning signs might indicate a crew member is struggling with cumulative operational stress, PTSD, or a behavioral health crisis?",
+      "options": [
+        "Drinking water regularly during summer rehab periods",
+        "Consistently arriving 15 minutes early for shift and completing all apparatus checks",
+        "Social withdrawal/isolation, uncharacteristic irritability or anger, declining job performance, sleep disruption, increased alcohol/substance use, or expressions of hopelessness",
+        "Asking to attend additional fireground leadership training classes"
+      ],
+      "answer": 2,
+      "rationale": "Recognizing early behavioral health warning signs, checking in privately without stigma, and connecting members to Peer Support/EAP is a vital Fire Officer I duty."
+    },
+    {
+      "id": "co-142",
+      "pillar": "co",
+      "chapter": 10,
+      "chapterTitle": "Firefighter Health, Safety, Wellness & Risk Management",
+      "subject": "Cancer Prevention & Decon",
+      "category": "Ch. 10 — Firefighter Health, Safety, Wellness & Risk Management",
+      "jpr": "NFPA 1020",
+      "type": "definition",
+      "stem": "What are the core company-level cancer-prevention practices a Fire Officer I must enforce after every structure fire?",
+      "options": [
+        "On-scene gross decon of PPE, immediate skin wiping (neck/face/hands), bagging contaminated gear out of the cab, 'shower within the hour', and washing turnout gear in dedicated extractors",
+        "Removing SCBA during overhaul as soon as visible flames disappear",
+        "Keeping smoky turnout coats in the cab so the crew stays warm riding back to the station",
+        "Wearing soiled helmets proudly as a 'badge of honor' without washing them"
+      ],
+      "answer": 0,
+      "rationale": "Occupational cancer is a leading threat to firefighters—officers set the cultural standard by enforcing clean-cab, gross decon, SCBA during overhaul, and shower-within-the-hour."
+    },
+    {
+      "id": "co-143",
+      "pillar": "co",
+      "chapter": 10,
+      "chapterTitle": "Firefighter Health, Safety, Wellness & Risk Management",
+      "subject": "Infection Control",
+      "category": "Ch. 10 — Firefighter Health, Safety, Wellness & Risk Management",
+      "jpr": "NFPA 1020",
+      "type": "definition",
+      "stem": "Which NFPA standard governs Fire Department Infection Control Programs (bloodborne/airborne pathogens, vaccinations, post-exposure protocols)?",
+      "options": [
+        "NFPA 1581 (Standard on Fire Department Infection Control Program)",
+        "NFPA 1901 (Standard for Automotive Fire Apparatus)",
+        "NFPA 1021 (Standard for Fire Officer Professional Qualifications)",
+        "NFPA 1981 (Standard on Open-Circuit SCBA)"
+      ],
+      "answer": 0,
+      "rationale": "NFPA 1581 (alongside OSHA 29 CFR 1910.1030 Bloodborne Pathogens) sets standards for station decon areas, PPE, sharps disposal, and Designated Infection Control Officer (DICO) procedures."
+    },
+    {
+      "id": "co-144",
+      "pillar": "co",
+      "chapter": 10,
+      "chapterTitle": "Firefighter Health, Safety, Wellness & Risk Management",
+      "subject": "Incident Safety Officer",
+      "category": "Ch. 10 — Firefighter Health, Safety, Wellness & Risk Management",
+      "jpr": "NFPA 1020",
+      "type": "definition",
+      "stem": "Under NFPA 1521 and NIMS-ICS, what independent authority does the Incident Safety Officer (ISO) hold on the emergency scene?",
+      "options": [
+        "Immediate authority to alter, suspend, or terminate any unsafe act or imminent-danger operation without waiting for Incident Commander approval—then immediately notify the IC",
+        "Authority to override the Incident Commander's overall strategic plan during non-emergency overhaul",
+        "Authority only to inspect apparatus tire pressures in the staging area",
+        "Authority only to take notes and submit a written report 3 days after the fire"
+      ],
+      "answer": 0,
+      "rationale": "The ISO has stop-work authority for imminent life-safety hazards, immediately reporting the intervention to the IC."
+    },
+    {
+      "id": "co-145",
+      "pillar": "co",
+      "chapter": 10,
+      "chapterTitle": "Firefighter Health, Safety, Wellness & Risk Management",
+      "subject": "Incident Rehabilitation",
+      "category": "Ch. 10 — Firefighter Health, Safety, Wellness & Risk Management",
+      "jpr": "NFPA 1020",
+      "type": "definition",
+      "stem": "Under NFPA 1584, what are the key components of a formal on-scene Firefighter Rehabilitation (Rehab) area?",
+      "options": [
+        "A 2-minute standing break at the pump panel without removing turnout coats",
+        "Caffeinated energy drinks and heavy fried meals served inside the fire apparatus cab",
+        "A folding chair placed directly downwind inside the smoke plume",
+        "Relief from climatic conditions (shade/cooling or shelter/warming), rest/recovery, active/passive cooling, rehydration/nutrition, medical vital-sign monitoring, and crew accountability"
+      ],
+      "answer": 3,
+      "rationale": "Proper NFPA 1584 rehab protects against heat stroke, rhabdomyolysis, and cardiac events—requiring gear removal, cooling, hydration, medical monitoring, and accountability."
+    },
+    {
+      "id": "co-146",
+      "pillar": "co",
+      "chapter": 10,
+      "chapterTitle": "Firefighter Health, Safety, Wellness & Risk Management",
+      "subject": "Risk Management Process",
+      "category": "Ch. 10 — Firefighter Health, Safety, Wellness & Risk Management",
+      "jpr": "NFPA 1020",
+      "type": "definition",
+      "stem": "In risk management, what are the three primary 'Risk Control Techniques' used to manage identified hazards?",
+      "options": [
+        "Risk Avoidance (eliminating the hazard), Risk Transfer (shifting risk via insurance/contracts), and Control Measures/Mitigation (training, SOPs, PPE, engineering controls)",
+        "Ventilation, Salvage, and Overhaul",
+        "Ignoring, Delaying, and Denying",
+        "Budgeting, Hiring, and Firing"
+      ],
+      "answer": 0,
+      "rationale": "When a hazard cannot be avoided completely (like firefighting itself), departments rely on layered control measures: training, SOPs, PPE, accountability, and wellness."
+    },
+    {
+      "id": "co-147",
+      "pillar": "co",
+      "chapter": 10,
+      "chapterTitle": "Firefighter Health, Safety, Wellness & Risk Management",
+      "subject": "Apparatus & Roadway Safety",
+      "category": "Ch. 10 — Firefighter Health, Safety, Wellness & Risk Management",
+      "jpr": "NFPA 1020",
+      "type": "definition",
+      "stem": "Why is enforcing seatbelt use and apparatus backing spotters one of the highest-impact safety duties of a Fire Officer I?",
+      "options": [
+        "Because vehicle crashes are covered automatically without any investigation",
+        "Because seatbelts are only required when driving on federal interstate highways",
+        "Because backing spotters are required only for aerial ladder trucks",
+        "Vehicle collisions and backing/struck-by incidents are among the top causes of preventable firefighter fatalities, injuries, and municipal liability"
+      ],
+      "answer": 3,
+      "rationale": "Zero-tolerance enforcement of seatbelts, safe speeds, red-light stops, and backing spotters prevents the most avoidable tragedies in the fire service."
+    },
+    {
+      "id": "co-148",
+      "pillar": "co",
+      "chapter": 10,
+      "chapterTitle": "Firefighter Health, Safety, Wellness & Risk Management",
+      "subject": "Safety Culture",
+      "category": "Ch. 10 — Firefighter Health, Safety, Wellness & Risk Management",
+      "jpr": "NFPA 1020",
+      "type": "definition",
+      "stem": "What is the single most powerful way a Fire Officer I builds a strong 'safety culture' within their fire company?",
+      "options": [
+        "Talking about safety only after a serious firefighter injury occurs",
+        "Leading by visible personal example every shift—consistently wearing seatbelts, PPE, SCBA during overhaul, and reinforcing safe habits rather than tolerating shortcuts",
+        "Delegating all safety enforcement solely to the Battalion Chief",
+        "Hanging a laminated safety poster on the station bulletin board while ignoring rules themselves"
+      ],
+      "answer": 1,
+      "rationale": "Crews mirror what the officer DOES, not just what the officer says—visible modeling builds genuine safety culture."
+    },
+    {
+      "id": "co-149",
+      "pillar": "co",
+      "chapter": 10,
+      "chapterTitle": "Firefighter Health, Safety, Wellness & Risk Management",
+      "subject": "Infection Control",
+      "category": "Ch. 10 — Firefighter Health, Safety, Wellness & Risk Management",
+      "jpr": "NFPA 1020",
+      "type": "scenario",
+      "stem": "A firefighter sustains a needlestick injury while assisting EMS on a medical call. What is the Fire Officer I's immediate responsibility?",
+      "options": [
+        "Squeeze the wound aggressively and apply undiluted bleach",
+        "Tell the firefighter to wash it with soap and wait until their next annual physical",
+        "Ensure immediate wound washing/first aid, notify the Designated Infection Control Officer (DICO) immediately, arrange prompt confidential medical evaluation/post-exposure prophylaxis, and complete exposure documentation",
+        "Announce the patient's HIV/hepatitis status over the station intercom"
+      ],
+      "answer": 2,
+      "rationale": "Time-sensitive post-exposure prophylaxis (PEP) and strict confidentiality require immediate washing, DICO notification, medical evaluation, and proper documentation."
+    },
+    {
+      "id": "co-150",
+      "pillar": "co",
+      "chapter": 10,
+      "chapterTitle": "Firefighter Health, Safety, Wellness & Risk Management",
+      "subject": "Health & Wellness Standards",
+      "category": "Ch. 10 — Firefighter Health, Safety, Wellness & Risk Management",
+      "jpr": "NFPA 1020",
+      "type": "definition",
+      "stem": "What is the purpose of the '16 Firefighter Life Safety Initiatives' championed by the National Fallen Firefighters Foundation (Everyone Goes Home)?",
+      "options": [
+        "A 16-step checklist for rebuilding centrifugal fire pumps",
+        "A federal tax code governing volunteer fire department stipends",
+        "A list of 16 mandatory hydrant spacing distances for suburban subdivisions",
+        "A national framework of 16 actionable principles aimed at changing fire service culture, improving accountability, risk management, training, wellness, and reducing preventable firefighter line-of-duty deaths"
+      ],
+      "answer": 3,
+      "rationale": "The 16 Life Safety Initiatives (starting with #1: Define and advocate the need for a cultural change relating to safety) are a cornerstone of modern company officer leadership."
+    }
+  ]
+}
