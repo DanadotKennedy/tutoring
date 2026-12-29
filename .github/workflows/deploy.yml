@@ -1,0 +1,108 @@
+name: Build Bank Manifest & Deploy to GitHub Pages
+
+on:
+  push:
+    branches: ["main", "master"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "pages"
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+
+      - name: Generate banks.json manifest from repo JSON files
+        run: |
+          python3 - <<'PY'
+          import glob, json, os
+          from datetime import datetime, timezone
+
+          IGNORE_NAMES = {
+              "banks.json",
+              "manifest.json",
+              "package.json",
+              "package-lock.json",
+              "tsconfig.json",
+          }
+
+          # Scan both root folder (*.json) and optional banks/ folder (banks/*.json).
+          # Files placed in archive/ or renamed (e.g., .json.off) are automatically excluded.
+          candidates = sorted(set(glob.glob("*.json") + glob.glob("banks/*.json")))
+          manifest_entries = []
+
+          for path in candidates:
+              base = os.path.basename(path)
+              if base.lower() in IGNORE_NAMES or base.startswith(".") or base.startswith("_"):
+                  continue
+              try:
+                  with open(path, "r", encoding="utf-8") as f:
+                      data = json.load(f)
+              except Exception as exc:
+                  print(f"SKIP invalid JSON ({path}): {exc}")
+                  continue
+
+              items = data if isinstance(data, list) else [data]
+              valid_items = [
+                  x for x in items
+                  if isinstance(x, dict) and isinstance(x.get("questions"), list) and len(x["questions"]) > 0
+              ]
+              if not valid_items:
+                  print(f"SKIP non-bank JSON ({path}): no non-empty questions array")
+                  continue
+
+              first = valid_items[0]
+              total_qs = sum(len(x["questions"]) for x in valid_items)
+              label = first.get("name") or first.get("title") or os.path.splitext(base)[0]
+              rel_path = "./" + path.replace("\\", "/")
+
+              manifest_entries.append({
+                  "file": rel_path,
+                  "label": label,
+                  "count": total_qs,
+                  "enabled": True,
+                  "sortOrder": first.get("sortOrder", 999)
+              })
+              print(f"ADDED {rel_path} -> {label} ({total_qs} Qs)")
+
+          manifest_entries.sort(key=lambda x: (x["sortOrder"], x["label"].lower()))
+          for entry in manifest_entries:
+              entry.pop("sortOrder", None)
+
+          manifest = {
+              "generatedAt": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+              "banks": manifest_entries
+          }
+          with open("banks.json", "w", encoding="utf-8") as f:
+              json.dump(manifest, f, indent=2, ensure_ascii=False)
+
+          print(f"Generated banks.json with {len(manifest_entries)} bank(s).")
+          PY
+
+      - name: Setup GitHub Pages
+        uses: actions/configure-pages@v6
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: "."
+
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    needs: build
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v5
