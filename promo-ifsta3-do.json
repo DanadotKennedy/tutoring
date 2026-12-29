@@ -1,0 +1,2876 @@
+{
+  "id": "promo-ifsta3-do",
+  "title": "Promotional Exam Bank 2 — IFSTA Driver/Operator 3rd Ed. (Pumps Only)",
+  "subtitle": "NFPA 1002 • 150 Questions • 10 Chapters + Custom Department Hydraulics",
+  "pillar": "do",
+  "passScore": 80,
+  "passThreshold": 80,
+  "timeLimitMinutes": 120,
+  "questions": [
+    {
+      "id": "do-001",
+      "pillar": "do",
+      "chapter": 1,
+      "chapterTitle": "Qualifications, Apparatus Types & Inspection/Maintenance",
+      "subject": "Apparatus Standards & Types",
+      "category": "Ch. 01 — Qualifications, Apparatus Types & Inspection/Maintenance",
+      "jpr": "NFPA 1002",
+      "type": "definition",
+      "stem": "Under NFPA 1901, what are the minimum rated fire pump capacity and minimum onboard water tank capacity required for a standard fire department pumper?",
+      "options": [
+        "Minimum 500 gpm fire pump and a minimum 150-gallon onboard water tank",
+        "Minimum 1,250 gpm fire pump and a minimum 750-gallon onboard water tank",
+        "Minimum 1,000 gpm fire pump and a minimum 500-gallon onboard water tank",
+        "Minimum 750 gpm fire pump and a minimum 300-gallon onboard water tank"
+      ],
+      "answer": 3,
+      "rationale": "NFPA 1901 specifies a minimum 750 gpm pump and 300-gallon water tank for a standard pumper (though most municipal engines carry 1,250–1,500 gpm pumps and 500–1,000 gal tanks)."
+    },
+    {
+      "id": "do-002",
+      "pillar": "do",
+      "chapter": 1,
+      "chapterTitle": "Qualifications, Apparatus Types & Inspection/Maintenance",
+      "subject": "Apparatus Standards & Types",
+      "category": "Ch. 01 — Qualifications, Apparatus Types & Inspection/Maintenance",
+      "jpr": "NFPA 1002",
+      "type": "definition",
+      "stem": "Under NFPA 1901, what is the minimum onboard water tank capacity required for a fire apparatus to be classified as a Mobile Water Supply Apparatus (tender/tanker)?",
+      "options": [
+        "At least 750 gallons of onboard water capacity",
+        "At least 1,000 gallons of onboard water capacity",
+        "At least 2,500 gallons of onboard water capacity",
+        "At least 500 gallons of onboard water capacity"
+      ],
+      "answer": 1,
+      "rationale": "NFPA 1901 defines a Mobile Water Supply Apparatus (tender) as having a minimum tank capacity of 1,000 gallons; if it also has a ≥750 gpm pump, it is a pumper-tender."
+    },
+    {
+      "id": "do-003",
+      "pillar": "do",
+      "chapter": 1,
+      "chapterTitle": "Qualifications, Apparatus Types & Inspection/Maintenance",
+      "subject": "Apparatus Standards & Types",
+      "category": "Ch. 01 — Qualifications, Apparatus Types & Inspection/Maintenance",
+      "jpr": "NFPA 1002",
+      "type": "definition",
+      "stem": "What distinguishes a 'quint' fire apparatus from a standard municipal pumper under NFPA 1901?",
+      "options": [
+        "A quint carries five independent booster tanks and five separate foam proportioning systems",
+        "A quint carries only an aerial ladder and ground ladders with no fire pump or water tank",
+        "A quint combines five functions: fire pump, water tank, fire hose, ground ladders, and an aerial device",
+        "A quint is equipped with five rear drive axles for heavy off-road wildland brush operations"
+      ],
+      "answer": 2,
+      "rationale": "Quint = five functions: pump, water tank, fire hose, ground ladders, and aerial device."
+    },
+    {
+      "id": "do-004",
+      "pillar": "do",
+      "chapter": 1,
+      "chapterTitle": "Qualifications, Apparatus Types & Inspection/Maintenance",
+      "subject": "Apparatus Standards & Types",
+      "category": "Ch. 01 — Qualifications, Apparatus Types & Inspection/Maintenance",
+      "jpr": "NFPA 1002",
+      "type": "definition",
+      "stem": "Which NFPA standard defines the professional qualifications (JPRs) specifically for Fire Apparatus Driver/Operator?",
+      "options": [
+        "NFPA 1500 (Standard on Fire Department Occupational Safety, Health, and Wellness)",
+        "NFPA 1911 (Standard for the Inspection, Maintenance, Testing, and Retirement of In-Service Apparatus)",
+        "NFPA 1002 (Standard for Fire Apparatus Driver/Operator Professional Qualifications)",
+        "NFPA 1901 (Standard for Automotive Fire Apparatus Design and Manufacturing)"
+      ],
+      "answer": 2,
+      "rationale": "NFPA 1002 sets Driver/Operator JPRs (now consolidated into NFPA 1010 in newer cycles, tested as NFPA 1002 in IFSTA 3rd Ed.); NFPA 1911 covers maintenance/testing."
+    },
+    {
+      "id": "do-005",
+      "pillar": "do",
+      "chapter": 1,
+      "chapterTitle": "Qualifications, Apparatus Types & Inspection/Maintenance",
+      "subject": "Apparatus Inspection & Maintenance",
+      "category": "Ch. 01 — Qualifications, Apparatus Types & Inspection/Maintenance",
+      "jpr": "NFPA 1002",
+      "type": "definition",
+      "stem": "According to NFPA 1911 and IFSTA 3rd Ed., what is the maximum allowable air-pressure drop during a 1-minute applied-brake air leakage test on a single-unit fire apparatus with the engine off?",
+      "options": [
+        "No more than 10 psi in 1 minute (and no more than 5 psi in 1 minute with brakes released)",
+        "No more than 1 psi in 5 minutes (and zero measurable drop with brakes released)",
+        "No more than 15 psi in 1 minute (and no more than 8 psi in 1 minute with brakes released)",
+        "No more than 3 psi in 1 minute (and no more than 2 psi in 1 minute with brakes released)"
+      ],
+      "answer": 3,
+      "rationale": "Standard single-vehicle air brake leak limits: ≤2 psi/min static (brakes released) and ≤3 psi/min with service brake fully applied."
+    },
+    {
+      "id": "do-006",
+      "pillar": "do",
+      "chapter": 1,
+      "chapterTitle": "Qualifications, Apparatus Types & Inspection/Maintenance",
+      "subject": "Apparatus Inspection & Maintenance",
+      "category": "Ch. 01 — Qualifications, Apparatus Types & Inspection/Maintenance",
+      "jpr": "NFPA 1002",
+      "type": "definition",
+      "stem": "During a daily pre-trip air brake inspection, at what minimum pressure must the low-air warning buzzer/light activate, and within what range should the spring parking brake pop out automatically?",
+      "options": [
+        "Low-air warning activates at or above 75 psi; spring parking brake applies automatically only at 0 psi",
+        "Low-air warning activates at or above 60 psi; spring parking brake applies automatically between 20 and 45 psi",
+        "Low-air warning activates at or above 90 psi; spring parking brake applies automatically between 55 and 70 psi",
+        "Low-air warning activates at or below 40 psi; spring parking brake applies automatically between 5 and 15 psi"
+      ],
+      "answer": 1,
+      "rationale": "Low-air warning must activate by 60 psi (typically 60–65 psi), and the tractor/apparatus spring brake valve must pop out between 20 and 45 psi."
+    },
+    {
+      "id": "do-007",
+      "pillar": "do",
+      "chapter": 1,
+      "chapterTitle": "Qualifications, Apparatus Types & Inspection/Maintenance",
+      "subject": "Apparatus Inspection & Maintenance",
+      "category": "Ch. 01 — Qualifications, Apparatus Types & Inspection/Maintenance",
+      "jpr": "NFPA 1002",
+      "type": "definition",
+      "stem": "How fast must an apparatus air-brake compressor build air pressure from 85 psi to 100 psi (or 50 to 90 psi on older systems) during a routine pre-trip check?",
+      "options": [
+        "Within 45 seconds (typically 85 to 100 psi within 45 seconds at fast idle)",
+        "Within 5 minutes at standard road cruising RPM",
+        "Within 10 seconds at base engine idle without touching the throttle",
+        "Within 3 minutes after draining both wet and dry air reservoirs"
+      ],
+      "answer": 0,
+      "rationale": "NFPA 1911 / CDL air build-up check requires 85 to 100 psi within 45 seconds (governor cut-in ~100 psi, cut-out ~120–125 psi)."
+    },
+    {
+      "id": "do-008",
+      "pillar": "do",
+      "chapter": 1,
+      "chapterTitle": "Qualifications, Apparatus Types & Inspection/Maintenance",
+      "subject": "Apparatus Inspection & Maintenance",
+      "category": "Ch. 01 — Qualifications, Apparatus Types & Inspection/Maintenance",
+      "jpr": "NFPA 1002",
+      "type": "definition",
+      "stem": "What is the minimum legal tread depth for steering (front) axle tires versus rear drive-axle tires on an in-service fire apparatus under NFPA 1911?",
+      "options": [
+        "2/32 inch minimum on front steering tires and 4/32 inch minimum on rear tires",
+        "4/32 inch minimum on front steering tires and 2/32 inch minimum on rear tires",
+        "8/32 inch minimum on front steering tires and 6/32 inch minimum on rear tires",
+        "6/32 inch minimum on all axles regardless of tire position or weight rating"
+      ],
+      "answer": 1,
+      "rationale": "Front steer tires require at least 4/32 inch of tread depth; rear tires require at least 2/32 inch (and tires must be replaced if sidewall damage or >7 years old per NFPA 1911)."
+    },
+    {
+      "id": "do-009",
+      "pillar": "do",
+      "chapter": 1,
+      "chapterTitle": "Qualifications, Apparatus Types & Inspection/Maintenance",
+      "subject": "Apparatus Inspection & Maintenance",
+      "category": "Ch. 01 — Qualifications, Apparatus Types & Inspection/Maintenance",
+      "jpr": "NFPA 1002",
+      "type": "definition",
+      "stem": "Why should a Driver/Operator drain the air-brake reservoirs (or verify automatic moisture ejectors) regularly during apparatus checks?",
+      "options": [
+        "To lower the air governor cut-out pressure from 125 psi down to 90 psi",
+        "To remove condensed water and oil sludge that can freeze in air lines or corrode brake valves",
+        "To relieve pressure on the hydraulic power-steering pump before starting the engine",
+        "To bleed excess diesel exhaust fluid out of the pneumatic suspension bags"
+      ],
+      "answer": 1,
+      "rationale": "Compressing air condenses moisture; water and oil in air tanks freeze in winter and foul brake valves."
+    },
+    {
+      "id": "do-010",
+      "pillar": "do",
+      "chapter": 1,
+      "chapterTitle": "Qualifications, Apparatus Types & Inspection/Maintenance",
+      "subject": "Apparatus Inspection & Maintenance",
+      "category": "Ch. 01 — Qualifications, Apparatus Types & Inspection/Maintenance",
+      "jpr": "NFPA 1002",
+      "type": "scenario",
+      "stem": "During a morning walk-around inspection, you discover a loose lug nut with rust streaks radiating from the stud hole on the rear dual wheel. What is your required action?",
+      "options": [
+        "Continue operating the apparatus at reduced speed until the end of the 24-hour shift",
+        "Tighten the lug nut with a standard hydrant wrench and place the engine back in front-line service",
+        "Report the defect immediately, place the apparatus out of service per SOP, and notify maintenance before driving",
+        "Note the rust streaks on the monthly log and monitor the wheel after the next emergency response"
+      ],
+      "answer": 2,
+      "rationale": "Rust streaks around lug nuts indicate a loose wheel/stud failure—an immediate NFPA 1911 out-of-service safety defect."
+    },
+    {
+      "id": "do-011",
+      "pillar": "do",
+      "chapter": 1,
+      "chapterTitle": "Qualifications, Apparatus Types & Inspection/Maintenance",
+      "subject": "Apparatus Inspection & Maintenance",
+      "category": "Ch. 01 — Qualifications, Apparatus Types & Inspection/Maintenance",
+      "jpr": "NFPA 1002",
+      "type": "definition",
+      "stem": "What is the maximum allowable steering wheel free play (lash) on a 20-inch steering wheel before an apparatus fails inspection?",
+      "options": [
+        "No more than 4 inches (approximately 20 degrees) of free play at the rim of a 20-inch wheel",
+        "No more than 2 inches (approximately 10 degrees) of free play at the rim of a 20-inch wheel",
+        "Zero measurable movement is allowed even when the power-steering pump is off",
+        "No more than 6 inches (approximately 30 degrees) of free play at the rim of a 20-inch wheel"
+      ],
+      "answer": 1,
+      "rationale": "Exceeding 10 degrees (~2 inches on a 20-inch wheel) indicates worn steering linkages, tie rods, or steering gear."
+    },
+    {
+      "id": "do-012",
+      "pillar": "do",
+      "chapter": 1,
+      "chapterTitle": "Qualifications, Apparatus Types & Inspection/Maintenance",
+      "subject": "Apparatus Inspection & Maintenance",
+      "category": "Ch. 01 — Qualifications, Apparatus Types & Inspection/Maintenance",
+      "jpr": "NFPA 1002",
+      "type": "definition",
+      "stem": "When inspecting a fire apparatus equipped with a diesel engine and automatic transmission, how should the automatic transmission fluid level be checked?",
+      "options": [
+        "With the engine completely cold and shut off for at least 8 hours overnight",
+        "Only during annual NFPA 1911 pump service testing by a certified EVT mechanic",
+        "With the engine running at normal operating temperature, transmission in neutral/park, and apparatus on level ground per manufacturer specs",
+        "With the apparatus shifted into pump gear and the fire pump spinning at 150 psi"
+      ],
+      "answer": 2,
+      "rationale": "Automatic transmission fluid expands when warm and circulates when running; checking hot at idle in neutral/park on level ground prevents false low/high readings."
+    },
+    {
+      "id": "do-013",
+      "pillar": "do",
+      "chapter": 1,
+      "chapterTitle": "Qualifications, Apparatus Types & Inspection/Maintenance",
+      "subject": "Apparatus Inspection & Maintenance",
+      "category": "Ch. 01 — Qualifications, Apparatus Types & Inspection/Maintenance",
+      "jpr": "NFPA 1002",
+      "type": "definition",
+      "stem": "What is the primary purpose of Diesel Exhaust Fluid (DEF) in modern fire apparatus equipped with Selective Catalytic Reduction (SCR) emissions systems?",
+      "options": [
+        "It lubricates the diesel turbocharger bearings during high-RPM fire pumping operations",
+        "It is mixed directly into the diesel fuel tank to prevent fuel gelling in sub-zero weather",
+        "It is injected into the exhaust stream to chemically reduce harmful nitrogen oxide (NOx) emissions into nitrogen and water",
+        "It acts as an automatic fire suppressant inside the apparatus engine compartment"
+      ],
+      "answer": 2,
+      "rationale": "DEF (urea/deionized water) treats exhaust gases in the SCR catalyst—never pour DEF into the diesel fuel tank."
+    },
+    {
+      "id": "do-014",
+      "pillar": "do",
+      "chapter": 1,
+      "chapterTitle": "Qualifications, Apparatus Types & Inspection/Maintenance",
+      "subject": "Apparatus Inspection & Maintenance",
+      "category": "Ch. 01 — Qualifications, Apparatus Types & Inspection/Maintenance",
+      "jpr": "NFPA 1002",
+      "type": "definition",
+      "stem": "What is the difference between 'preventive maintenance' and 'corrective maintenance' for fire apparatus?",
+      "options": [
+        "Preventive maintenance is performed only by certified EVTs; corrective maintenance is performed only by shift firefighters",
+        "Preventive maintenance is optional for reserve pumpers; corrective maintenance is required daily",
+        "Preventive maintenance keeps apparatus operating reliably through scheduled servicing; corrective maintenance repairs specific failures or defects after they occur",
+        "Corrective maintenance includes washing and waxing; preventive maintenance includes rebuilding diesel engines"
+      ],
+      "answer": 2,
+      "rationale": "Preventive maintenance (fluids, lubrication, filters, adjustments) prevents breakdowns; corrective maintenance fixes broken or out-of-spec components."
+    },
+    {
+      "id": "do-015",
+      "pillar": "do",
+      "chapter": 1,
+      "chapterTitle": "Qualifications, Apparatus Types & Inspection/Maintenance",
+      "subject": "Apparatus Standards & Types",
+      "category": "Ch. 01 — Qualifications, Apparatus Types & Inspection/Maintenance",
+      "jpr": "NFPA 1002",
+      "type": "definition",
+      "stem": "What is the maximum steering-wheel height and gross vehicle weight factor that makes fire apparatus more prone to rollover than passenger vehicles?",
+      "options": [
+        "Oversized front disc brakes that lock the front wheels before the rear axle slows down",
+        "High center of gravity combined with heavy liquid surge (free-surface effect) inside partially filled booster water tanks",
+        "Low ground clearance and narrow wheelbase designed exclusively for interstate highways",
+        "Excessive downward aerodynamic force generated by lightbars at speeds above 35 mph"
+      ],
+      "answer": 1,
+      "rationale": "High center of gravity plus liquid surge in partially full tanks (even with baffles) creates severe rollover risk during sharp turns or road-edge drop-offs."
+    },
+    {
+      "id": "do-016",
+      "pillar": "do",
+      "chapter": 2,
+      "chapterTitle": "Apparatus Safety, Emergency Driving & Positioning",
+      "subject": "Emergency Vehicle Driving",
+      "category": "Ch. 02 — Apparatus Safety, Emergency Driving & Positioning",
+      "jpr": "NFPA 1002",
+      "type": "definition",
+      "stem": "Under state motor vehicle laws and IFSTA 3rd Ed., what does the legal doctrine of 'due regard for the safety of all others' mean for an emergency vehicle Driver/Operator?",
+      "options": [
+        "Operating with emergency lights and siren automatically transfers legal fault to any civilian driver involved in a crash",
+        "Due regard applies only when returning non-emergent to the fire station without lights and sirens",
+        "Drivers may pass through red traffic lights at up to 25 mph without coming to a complete stop if the siren is wailing",
+        "Emergency exemptions (red lights, speed) never grant absolute right-of-way; the driver remains legally liable for reckless or negligent operation"
+      ],
+      "answer": 3,
+      "rationale": "Emergency lights and sirens only REQUEST right-of-way; true right-of-way is given by other motorists, and drivers must always exercise due regard."
+    },
+    {
+      "id": "do-017",
+      "pillar": "do",
+      "chapter": 2,
+      "chapterTitle": "Apparatus Safety, Emergency Driving & Positioning",
+      "subject": "Emergency Vehicle Driving",
+      "category": "Ch. 02 — Apparatus Safety, Emergency Driving & Positioning",
+      "jpr": "NFPA 1002",
+      "type": "scenario",
+      "stem": "Responding emergent to a reported structure fire, your pumper approaches a multi-lane intersection with a solid red traffic light. What is the mandatory action under NFPA 1500?",
+      "options": [
+        "Come to a complete stop, account for every lane of traffic visually, and proceed only after all cross-traffic has yielded",
+        "Switch the siren from wail to yelp and maintain 20 mph so momentum carries the heavy apparatus through",
+        "Slow to 10 mph, sound the air horn twice, and roll smoothly through if the nearest lane stops",
+        "Proceed immediately if the Opticom preemption strobe has been flashing for at least 3 seconds"
+      ],
+      "answer": 0,
+      "rationale": "NFPA 1500 requires a complete stop at all red lights, stop signs, negative right-of-way intersections, and blind intersections."
+    },
+    {
+      "id": "do-018",
+      "pillar": "do",
+      "chapter": 2,
+      "chapterTitle": "Apparatus Safety, Emergency Driving & Positioning",
+      "subject": "Emergency Vehicle Driving",
+      "category": "Ch. 02 — Apparatus Safety, Emergency Driving & Positioning",
+      "jpr": "NFPA 1002",
+      "type": "definition",
+      "stem": "What is the 'total stopping distance' of a fire apparatus, and what three components make it up?",
+      "options": [
+        "Sight distance + siren audibility distance + mirror blind-spot distance",
+        "Perception distance + reaction distance + braking distance (which increases dramatically with vehicle weight and speed)",
+        "Air-brake lag time + tire tread depth + road grade percentage",
+        "Engine braking distance + Jake-brake distance + auxiliary retarder distance"
+      ],
+      "answer": 1,
+      "rationale": "Total stopping distance = perception + reaction + braking distance. Doubling speed quadruples braking distance because kinetic energy varies with $v^2$."
+    },
+    {
+      "id": "do-019",
+      "pillar": "do",
+      "chapter": 2,
+      "chapterTitle": "Apparatus Safety, Emergency Driving & Positioning",
+      "subject": "Emergency Vehicle Driving",
+      "category": "Ch. 02 — Apparatus Safety, Emergency Driving & Positioning",
+      "jpr": "NFPA 1002",
+      "type": "definition",
+      "stem": "How does the 'free-surface effect' (liquid surge) affect fire apparatus handling during emergency driving?",
+      "options": [
+        "Internal tank baffles completely eliminate 100% of weight transfer during sudden lane changes",
+        "Water shifting rapidly inside a partially full tank transfers weight suddenly forward, backward, or sideways, lengthening braking distance and inducing rollovers",
+        "Air trapped above the water tank increases downward traction on wet pavement during hard cornering",
+        "Full water tanks surge more violently than half-full tanks because there is more total water mass"
+      ],
+      "answer": 1,
+      "rationale": "A partially full tank allows water to slosh freely (free-surface effect), shifting the center of gravity violently; baffles reduce but never eliminate surge."
+    },
+    {
+      "id": "do-020",
+      "pillar": "do",
+      "chapter": 2,
+      "chapterTitle": "Apparatus Safety, Emergency Driving & Positioning",
+      "subject": "Emergency Vehicle Driving",
+      "category": "Ch. 02 — Apparatus Safety, Emergency Driving & Positioning",
+      "jpr": "NFPA 1002",
+      "type": "definition",
+      "stem": "Why should a Driver/Operator disengage an auxiliary braking device (such as an engine/Jacobs brake or driveline retarder) when driving on snow, ice, or slick wet pavement?",
+      "options": [
+        "Auxiliary brakes automatically shut off the anti-lock braking system (ABS) on the front steering axle",
+        "Auxiliary brakes overheat the diesel coolant when ambient temperatures drop below 32°F",
+        "Auxiliary brakes consume compressed air faster than the engine compressor can replenish it",
+        "Auxiliary brakes act only on the rear drive axle and can lock the rear wheels suddenly, causing a loss of traction and spinout/jackknife"
+      ],
+      "answer": 3,
+      "rationale": "Retarders/engine brakes apply heavy braking force solely to the drive wheels; on slick surfaces this breaks rear traction and causes skids."
+    },
+    {
+      "id": "do-021",
+      "pillar": "do",
+      "chapter": 2,
+      "chapterTitle": "Apparatus Safety, Emergency Driving & Positioning",
+      "subject": "Emergency Vehicle Driving",
+      "category": "Ch. 02 — Apparatus Safety, Emergency Driving & Positioning",
+      "jpr": "NFPA 1002",
+      "type": "scenario",
+      "stem": "While driving a 45,000-pound pumper at 45 mph on a narrow two-lane rural road, the right-side tires drop off the paved edge onto a soft gravel shoulder. What is the safest recovery procedure?",
+      "options": [
+        "Ease off the accelerator, maintain a firm grip steering straight ahead until speed drops safely, then steer smoothly back onto the pavement",
+        "Immediately jerk the steering wheel sharply to the left to climb back onto the asphalt before losing speed",
+        "Accelerate briskly while turning left so the rear drive tires pull the front axle over the pavement lip",
+        "Slam the service brakes fully to the floor while turning left to stop the truck within 50 feet"
+      ],
+      "answer": 0,
+      "rationale": "Jerking back onto a pavement lip at speed causes tire scrub followed by violent overcorrection and rollover—slow down straight first, then ease back onto the road."
+    },
+    {
+      "id": "do-022",
+      "pillar": "do",
+      "chapter": 2,
+      "chapterTitle": "Apparatus Safety, Emergency Driving & Positioning",
+      "subject": "Emergency Vehicle Driving",
+      "category": "Ch. 02 — Apparatus Safety, Emergency Driving & Positioning",
+      "jpr": "NFPA 1002",
+      "type": "definition",
+      "stem": "When approaching a stopped school bus displaying flashing red lights and an extended stop arm while responding emergent, what is the mandatory action?",
+      "options": [
+        "Pass on the right shoulder if the red lights have been flashing for more than 30 seconds",
+        "Pass the school bus cautiously in the opposing lane at 15 mph with siren sounding",
+        "Come to a complete stop and wait until the bus driver retracts the stop arm and signals that all children are safely clear",
+        "Sound the air horn continuously so children stay on the sidewalk while you pass slowly"
+      ],
+      "answer": 2,
+      "rationale": "Never pass a stopped school bus with flashing red lights—children dart unpredictably into roadways."
+    },
+    {
+      "id": "do-023",
+      "pillar": "do",
+      "chapter": 2,
+      "chapterTitle": "Apparatus Safety, Emergency Driving & Positioning",
+      "subject": "Emergency Vehicle Driving",
+      "category": "Ch. 02 — Apparatus Safety, Emergency Driving & Positioning",
+      "jpr": "NFPA 1002",
+      "type": "definition",
+      "stem": "When responding emergent in a multi-unit convoy (e.g., Engine 1 followed closely by Engine 2), how should the trailing Driver/Operator manage following distance and siren tones?",
+      "options": [
+        "Follow within 50 feet of the lead engine's rear bumper so both trucks clear red lights on one cycle",
+        "Turn off the trailing engine's siren completely so the lead engine's siren is easier to hear",
+        "Maintain at least 300–500 feet of following distance and use a different siren tone so motorists do not pull back into traffic after the first unit passes",
+        "Drive in the opposing lane parallel to the lead engine so civilians see both apparatus at once"
+      ],
+      "answer": 2,
+      "rationale": "The 'wake effect' causes motorists to pull right back out after one truck passes; spacing 300–500 ft back and varying siren tones breaks motorist tunnel vision."
+    },
+    {
+      "id": "do-024",
+      "pillar": "do",
+      "chapter": 2,
+      "chapterTitle": "Apparatus Safety, Emergency Driving & Positioning",
+      "subject": "Emergency Vehicle Driving",
+      "category": "Ch. 02 — Apparatus Safety, Emergency Driving & Positioning",
+      "jpr": "NFPA 1002",
+      "type": "definition",
+      "stem": "Why is 'outrunning the siren' a critical hazard when driving a fire apparatus at high speeds?",
+      "options": [
+        "Electronic sirens automatically mute themselves whenever road speed exceeds 55 mph",
+        "Siren sound projection drops rapidly ahead of the truck at speeds above 50 mph, leaving motorists inside soundproofed cars with almost zero warning time",
+        "High speeds physically bend sound waves backward into the apparatus cab",
+        "Air friction against the siren speaker melts the electronic amplifier above 60 mph"
+      ],
+      "answer": 1,
+      "rationale": "Inside modern insulated vehicles with music/AC running, sirens often cannot be heard until the apparatus is dangerously close—especially above 50 mph."
+    },
+    {
+      "id": "do-025",
+      "pillar": "do",
+      "chapter": 2,
+      "chapterTitle": "Apparatus Safety, Emergency Driving & Positioning",
+      "subject": "Apparatus Positioning",
+      "category": "Ch. 02 — Apparatus Safety, Emergency Driving & Positioning",
+      "jpr": "NFPA 1002",
+      "type": "scenario",
+      "stem": "Arriving first on scene of a working fire in a two-story Type III commercial building with a tall brick parapet wall, where should you spot the first-due engine?",
+      "options": [
+        "Blocking the only narrow alleyway entrance so no other apparatus can enter the block",
+        "Outside the collapse zone (at least 1.5× building height) near a corner if possible, leaving front-of-building access clear for the incoming aerial/truck company",
+        "Directly centered in front of the main storefront entrance 10 feet from the brick parapet wall",
+        "Downwind of the building so thick smoke conceals the apparatus from curious bystanders"
+      ],
+      "answer": 1,
+      "rationale": "Spot outside the 1.5× collapse zone, protect the truck company's aerial turf, and avoid positioning directly in front of unreinforced masonry wall centers."
+    },
+    {
+      "id": "do-026",
+      "pillar": "do",
+      "chapter": 2,
+      "chapterTitle": "Apparatus Safety, Emergency Driving & Positioning",
+      "subject": "Apparatus Positioning",
+      "category": "Ch. 02 — Apparatus Safety, Emergency Driving & Positioning",
+      "jpr": "NFPA 1002",
+      "type": "scenario",
+      "stem": "Your pumper is assigned to pump into the Fire Department Connection (FDC) of a 5-story sprinklered commercial building. What is the ideal positioning principle?",
+      "options": [
+        "Connect directly to the building's interior Class II standpipe cabinet instead of the exterior FDC",
+        "Position at least 1,000 feet away from the hydrant so friction loss moderates pump pressure",
+        "Park directly beneath the fire-floor windows so you can watch flames while pumping the FDC",
+        "Position outside the collapse zone near a reliable hydrant (leaving aerial access clear) where you can supply the FDC efficiently with short, large-diameter hose"
+      ],
+      "answer": 3,
+      "rationale": "Keep the apparatus safe from collapse/falling glass, near a hydrant, clear of ladder company placement, and close enough for efficient FDC supply."
+    },
+    {
+      "id": "do-027",
+      "pillar": "do",
+      "chapter": 2,
+      "chapterTitle": "Apparatus Safety, Emergency Driving & Positioning",
+      "subject": "Apparatus Positioning",
+      "category": "Ch. 02 — Apparatus Safety, Emergency Driving & Positioning",
+      "jpr": "NFPA 1002",
+      "type": "scenario",
+      "stem": "While positioning a pumper at a nighttime motor vehicle crash on a four-lane divided highway, what three roadway safety actions protect operating crews?",
+      "options": [
+        "Angle apparatus upstream as a physical block with front wheels turned away from the scene, wear ANSI high-vis vests, and reduce blinding white front lights facing traffic",
+        "Leave the pump transmission engaged with the apparatus chocked only on the downhill front tire",
+        "Park downstream of the crash, aim all front scene floodlights into oncoming headlights, and keep all emergency flashers on maximum daytime intensity",
+        "Park parallel in the far shoulder without blocking a lane so highway traffic continues at 70 mph"
+      ],
+      "answer": 0,
+      "rationale": "Upstream angled blocking shields the work zone; turning front wheels away prevents being shoved into crews; dimming blinding white forward lights reduces 'moth effect' crashes."
+    },
+    {
+      "id": "do-028",
+      "pillar": "do",
+      "chapter": 2,
+      "chapterTitle": "Apparatus Safety, Emergency Driving & Positioning",
+      "subject": "Apparatus Safety",
+      "category": "Ch. 02 — Apparatus Safety, Emergency Driving & Positioning",
+      "jpr": "NFPA 1002",
+      "type": "definition",
+      "stem": "When must wheel chocks be placed on a fire apparatus during emergency scene operations?",
+      "options": [
+        "Only after all hoselines have been charged and pressurized to 150 psi",
+        "Only when the apparatus is left unattended at the fire station wash bay",
+        "Only when parking on slopes steeper than 15 degrees during icy winter storms",
+        "Immediately upon parking and setting the parking brake—before engaging the pump or beginning exterior operations (especially on any grade)"
+      ],
+      "answer": 3,
+      "rationale": "Chocking wheels prevents apparatus movement if parking brakes fail or pump vibration shifts the vehicle."
+    },
+    {
+      "id": "do-029",
+      "pillar": "do",
+      "chapter": 2,
+      "chapterTitle": "Apparatus Safety, Emergency Driving & Positioning",
+      "subject": "Apparatus Safety",
+      "category": "Ch. 02 — Apparatus Safety, Emergency Driving & Positioning",
+      "jpr": "NFPA 1002",
+      "type": "definition",
+      "stem": "What is the proper procedure when backing a fire apparatus into a station bay or tight fireground location?",
+      "options": [
+        "Use at least one (ideally two) trained spotters visible in the side mirrors, roll windows down, turn off radios, and stop IMMEDIATELY if visual contact is lost",
+        "Rely exclusively on the rear backup camera while backing at 10 mph with cab windows rolled up",
+        "Back continuously while sounding the air horn so pedestrians move out of the way",
+        "Have a firefighter ride on the rear tailboard step to shout directions through the rear cab glass"
+      ],
+      "answer": 0,
+      "rationale": "Never ride the tailboard; always use visible spotters, open windows, and stop immediately the instant a spotter disappears from your mirror."
+    },
+    {
+      "id": "do-030",
+      "pillar": "do",
+      "chapter": 2,
+      "chapterTitle": "Apparatus Safety, Emergency Driving & Positioning",
+      "subject": "Apparatus Safety",
+      "category": "Ch. 02 — Apparatus Safety, Emergency Driving & Positioning",
+      "jpr": "NFPA 1002",
+      "type": "definition",
+      "stem": "Under NFPA 1500, when may a firefighter ride unseated or without a fastened seatbelt inside a moving fire apparatus?",
+      "options": [
+        "Whenever the apparatus is traveling less than 15 mph while laying 5-inch supply hose",
+        "Never—all personnel must be seated in approved riding positions with seatbelts fastened whenever the apparatus is in motion (narrow EMS patient-care exception only)",
+        "Whenever firefighters are dressing into turnout gear and SCBA while responding to a working fire",
+        "Whenever the company officer grants verbal permission on residential side streets"
+      ],
+      "answer": 1,
+      "rationale": "NFPA 1500 strictly mandates seated and belted riding at all times while in motion; donning gear while standing in a moving cab causes severe ejection and impact injuries."
+    },
+    {
+      "id": "do-031",
+      "pillar": "do",
+      "chapter": 3,
+      "chapterTitle": "Principles of Water & Fireground Water Supply",
+      "subject": "Properties of Water",
+      "category": "Ch. 03 — Principles of Water & Fireground Water Supply",
+      "jpr": "NFPA 1002",
+      "type": "definition",
+      "stem": "What is the standard weight of 1 gallon of fresh water, and how much does a full 750-gallon apparatus booster tank of water weigh (water weight alone)?",
+      "options": [
+        "6.25 lb/gal; a 750-gallon tank holds approximately 4,688 lb of water",
+        "10.0 lb/gal; a 750-gallon tank holds exactly 7,500 lb of water",
+        "8.33 lb/gal (approx. 8.35 lb/gal); a 750-gallon tank holds approximately 6,248 lb (over 3.1 tons) of water",
+        "4.18 lb/gal; a 750-gallon tank holds approximately 3,135 lb of water"
+      ],
+      "answer": 2,
+      "rationale": "Fresh water weighs 8.33–8.35 lb/gal (62.4 lb/cu ft). $750 \\times 8.33 = 6,247.5\\text{ lb}$—a huge mass affecting braking and center of gravity."
+    },
+    {
+      "id": "do-032",
+      "pillar": "do",
+      "chapter": 3,
+      "chapterTitle": "Principles of Water & Fireground Water Supply",
+      "subject": "Properties of Water",
+      "category": "Ch. 03 — Principles of Water & Fireground Water Supply",
+      "jpr": "NFPA 1002",
+      "type": "definition",
+      "stem": "What is the standard hydrostatic pressure exerted at the base of a 1-foot-tall column of water, and how many feet of water equal 1 psi?",
+      "options": [
+        "0.434 psi per foot of vertical height; 2.304 feet of elevation equals 1 psi (fireground rule of thumb: 0.5 psi/ft or 5 psi per story)",
+        "1.434 psi per foot of vertical height; 0.70 feet of elevation equals 1 psi",
+        "0.250 psi per foot of vertical height; 4.00 feet of elevation equals 1 psi",
+        "1.000 psi per foot of vertical height; 1.00 foot of elevation equals 1 psi"
+      ],
+      "answer": 0,
+      "rationale": "Exact theoretical head pressure is $0.434\\text{ psi/ft}$ ($1 / 0.434 = 2.304\\text{ ft/psi}$). On the fireground, we round to $0.5\\text{ psi/ft}$ (5 psi per 10-ft floor)."
+    },
+    {
+      "id": "do-033",
+      "pillar": "do",
+      "chapter": 3,
+      "chapterTitle": "Principles of Water & Fireground Water Supply",
+      "subject": "Properties of Water",
+      "category": "Ch. 03 — Principles of Water & Fireground Water Supply",
+      "jpr": "NFPA 1002",
+      "type": "definition",
+      "stem": "At standard sea-level atmospheric pressure (14.7 psi), what is the theoretical maximum height a perfect vacuum can lift water, and what is the practical fireground maximum lift?",
+      "options": [
+        "50.0 feet theoretical maximum lift; approximately 35 feet practical fireground maximum lift",
+        "14.7 feet theoretical maximum lift; approximately 8 feet practical fireground maximum lift",
+        "33.8 feet theoretical maximum lift; approximately 20 feet practical fireground maximum lift (14.7 ft dependable at rated capacity)",
+        "20.0 feet theoretical maximum lift; approximately 10 feet practical fireground maximum lift"
+      ],
+      "answer": 2,
+      "rationale": "$14.7\\text{ psi} \\times 2.304\\text{ ft/psi} = 33.87\\text{ ft}$ theoretical max. Because pumps cannot create a 100% vacuum and friction loss occurs in suction hose, ~20 ft is practical max (~10 ft is standard NFPA rated lift)."
+    },
+    {
+      "id": "do-034",
+      "pillar": "do",
+      "chapter": 3,
+      "chapterTitle": "Principles of Water & Fireground Water Supply",
+      "subject": "Properties of Water",
+      "category": "Ch. 03 — Principles of Water & Fireground Water Supply",
+      "jpr": "NFPA 1002",
+      "type": "definition",
+      "stem": "How much heat does 1 pound of water absorb when converting from liquid at 212°F to steam at 212°F (latent heat of vaporization)?",
+      "options": [
+        "970 BTU per pound of water vaporized (compared to only 1 BTU per pound per °F raised as liquid)",
+        "180 BTU per pound of water vaporized (identical to raising water from 32°F to 212°F)",
+        "1,700 BTU per pound of water vaporized (matching its 1,700:1 steam expansion ratio)",
+        "212 BTU per pound of water vaporized (1 BTU for every degree Fahrenheit)"
+      ],
+      "answer": 0,
+      "rationale": "Liquid water absorbs 1 BTU/lb/°F (152 BTU from 60°F to 212°F), then absorbs a massive 970 BTU/lb during phase change to steam."
+    },
+    {
+      "id": "do-035",
+      "pillar": "do",
+      "chapter": 3,
+      "chapterTitle": "Principles of Water & Fireground Water Supply",
+      "subject": "Water Distribution Systems",
+      "category": "Ch. 03 — Principles of Water & Fireground Water Supply",
+      "jpr": "NFPA 1002",
+      "type": "definition",
+      "stem": "In a municipal water distribution system, what are the three main sizes/tiers of underground piping from largest to smallest?",
+      "options": [
+        "Booster mains (largest), gravity siphons (intermediate), and wet-barrel conduits (smallest)",
+        "Distributors (largest trunks), secondary risers (medium mains), and primary feeders (smallest service taps)",
+        "Primary feeders (large main arteries), secondary feeders (intermediate network), and distributors (small grid pipes feeding individual hydrants and buildings)",
+        "High-pressure trunks (12-in. max), standpipe mains (6-in.), and residential laterals (2-in.)"
+      ],
+      "answer": 2,
+      "rationale": "Primary feeders carry massive volume across the city, secondary feeders reinforce the grid, and distributors (minimum 6-in. residential / 8-in. commercial) supply hydrants."
+    },
+    {
+      "id": "do-036",
+      "pillar": "do",
+      "chapter": 3,
+      "chapterTitle": "Principles of Water & Fireground Water Supply",
+      "subject": "Water Distribution Systems",
+      "category": "Ch. 03 — Principles of Water & Fireground Water Supply",
+      "jpr": "NFPA 1002",
+      "type": "definition",
+      "stem": "What is the operational difference between 'static pressure', 'normal operating pressure', 'residual pressure', and 'flow pressure'?",
+      "options": [
+        "Static = no flow; Normal operating = routine daily use; Residual = remaining pressure in the main while flowing; Flow (pitot) = forward velocity pressure leaving a discharge orifice",
+        "Static = pressure while flowing 1,000 gpm; Residual = pressure at the nozzle tip; Flow = pressure inside a closed hydrant barrel",
+        "Normal operating = peak fire flow; Static = vacuum reading; Residual = friction loss inside the attack line",
+        "Residual = pressure before opening the hydrant; Static = pressure lost to elevation; Flow = pressure at the water treatment plant"
+      ],
+      "answer": 0,
+      "rationale": "Mastering these four pressure terms is foundational for NFPA 1002 hydrant capacity testing and pump panel monitoring."
+    },
+    {
+      "id": "do-037",
+      "pillar": "do",
+      "chapter": 3,
+      "chapterTitle": "Principles of Water & Fireground Water Supply",
+      "subject": "Water Distribution Systems",
+      "category": "Ch. 03 — Principles of Water & Fireground Water Supply",
+      "jpr": "NFPA 1002",
+      "type": "scenario",
+      "stem": "Your pumper is connected to a municipal hydrant showing 60 psi static pressure. When you flow a single 250 gpm attack line, the intake gauge drops to 54 psi (a 10% drop). Using the IFSTA percentage-drop method, approximately how many additional lines of the same size can this hydrant supply?",
+      "options": [
+        "One more line of the same flow (total of 2 lines / ~500 gpm), because any drop indicates half capacity is gone",
+        "Three more lines of the same flow (total of 4 lines / ~1,000 gpm), because a ≤10% pressure drop indicates 3× additional capacity available",
+        "Two more lines of the same flow (total of 3 lines / ~750 gpm)",
+        "Zero additional lines—the hydrant is already at its maximum safe yield"
+      ],
+      "answer": 1,
+      "rationale": "IFSTA First-Line Drop Method: 0–10% drop = 3 more lines (4 total); 11–15% drop = 2 more lines (3 total); 16–25% drop = 1 more line (2 total); >25% drop = at/near max capacity."
+    },
+    {
+      "id": "do-038",
+      "pillar": "do",
+      "chapter": 3,
+      "chapterTitle": "Principles of Water & Fireground Water Supply",
+      "subject": "Water Distribution Systems",
+      "category": "Ch. 03 — Principles of Water & Fireground Water Supply",
+      "jpr": "NFPA 1002",
+      "type": "scenario",
+      "stem": "Connected to a hydrant with 80 psi static pressure, you open a 500 gpm master stream and the intake residual gauge drops to 64 psi (a 20% drop). Using the IFSTA percentage-drop rule, how much additional flow can this hydrant safely provide?",
+      "options": [
+        "Three additional 500 gpm flows (total 2,000 gpm)",
+        "One additional 500 gpm flow (an 16%–25% drop indicates capacity for 1 more equal flow)",
+        "Two additional 500 gpm flows (total 1,500 gpm)",
+        "No additional water can be drawn without collapsing the municipal water main"
+      ],
+      "answer": 1,
+      "rationale": "$80 - 64 = 16\\text{ psi}$; $16 / 80 = 20\\%$ drop. A 16%–25% drop means you can add 1 more equal flow (total 1,000 gpm)."
+    },
+    {
+      "id": "do-039",
+      "pillar": "do",
+      "chapter": 3,
+      "chapterTitle": "Principles of Water & Fireground Water Supply",
+      "subject": "Water Distribution Systems",
+      "category": "Ch. 03 — Principles of Water & Fireground Water Supply",
+      "jpr": "NFPA 1002",
+      "type": "definition",
+      "stem": "What minimum residual intake pressure should a Driver/Operator maintain when pumping from a municipal fire hydrant?",
+      "options": [
+        "0 psi residual pressure is acceptable as long as the compound gauge does not enter vacuum",
+        "At least 20 psi residual pressure to prevent cavitating the pump, collapsing soft intake hose, or creating negative pressure/contamination in the water main",
+        "At least 5 psi residual pressure so the pump stays barely primed",
+        "At least 50 psi residual pressure at all times regardless of static main pressure"
+      ],
+      "answer": 1,
+      "rationale": "Maintaining ≥20 psi residual protects the municipal water system from backflow contamination and keeps the fire pump from cavitating."
+    },
+    {
+      "id": "do-040",
+      "pillar": "do",
+      "chapter": 3,
+      "chapterTitle": "Principles of Water & Fireground Water Supply",
+      "subject": "Water Distribution Systems",
+      "category": "Ch. 03 — Principles of Water & Fireground Water Supply",
+      "jpr": "NFPA 1002",
+      "type": "definition",
+      "stem": "Why must a dry-barrel fire hydrant ALWAYS be opened completely (until the operating nut stops) and never throttled partially open to control flow?",
+      "options": [
+        "Dry-barrel hydrants cannot flow any water until the stem reaches its final quarter-turn",
+        "Partially opening the hydrant causes the wet barrel to freeze solid within 60 seconds",
+        "A partially open dry-barrel hydrant leaves its bottom drain valve open, forcing pressurized water into the surrounding soil and eroding/undermining the hydrant base",
+        "Partially opening a dry-barrel hydrant reverses the threads on the 4½-inch steamer outlet"
+      ],
+      "answer": 2,
+      "rationale": "Full open seals the drain port completely; throttling a dry-barrel hydrant washes out the thrust block and street foundation."
+    },
+    {
+      "id": "do-041",
+      "pillar": "do",
+      "chapter": 3,
+      "chapterTitle": "Principles of Water & Fireground Water Supply",
+      "subject": "Water Distribution Systems",
+      "category": "Ch. 03 — Principles of Water & Fireground Water Supply",
+      "jpr": "NFPA 1002",
+      "type": "definition",
+      "stem": "What is the primary operational difference between a 'gravity' water supply system, a 'direct pumping' system, and a 'combination' system?",
+      "options": [
+        "Direct pumping relies solely on mountain lakes; gravity systems require diesel pumps at every street corner",
+        "Gravity uses elevated reservoirs/towers; direct pumping uses mechanical pumps pushing directly into mains; combination (most common) pairs pumps with elevated storage tanks",
+        "Combination systems mix municipal potable water with untreated river water inside the same pipes",
+        "Gravity systems cannot produce more than 15 psi static pressure in residential neighborhoods"
+      ],
+      "answer": 1,
+      "rationale": "Most modern municipalities use combination systems—pumps fill elevated storage towers during low demand, providing steady gravity pressure and fire-flow backup if power fails."
+    },
+    {
+      "id": "do-042",
+      "pillar": "do",
+      "chapter": 3,
+      "chapterTitle": "Principles of Water & Fireground Water Supply",
+      "subject": "Water Distribution Systems",
+      "category": "Ch. 03 — Principles of Water & Fireground Water Supply",
+      "jpr": "NFPA 1002",
+      "type": "definition",
+      "stem": "What is the purpose of a 'Four-Way Hydrant Valve' (Humant valve) connected to a hydrant by the first-arriving engine during a forward hose lay?",
+      "options": [
+        "It lets the first engine flow direct hydrant pressure immediately while allowing a later-arriving supply engine to hook up and boost pressure/volume without shutting down the hydrant",
+        "It divides one 2½-inch hydrant outlet into four 1¾-inch attack lines simultaneously",
+        "It allows a pumper to draft water upward out of a pressurized municipal water main",
+        "It automatically reduces 150 psi hydrant static pressure down to 50 psi for smooth-bore nozzles"
+      ],
+      "answer": 0,
+      "rationale": "A four-way hydrant valve enables seamless transition from direct hydrant supply to boosted relay pumping without ever interrupting water to interior attack crews."
+    },
+    {
+      "id": "do-043",
+      "pillar": "do",
+      "chapter": 3,
+      "chapterTitle": "Principles of Water & Fireground Water Supply",
+      "subject": "Properties of Water",
+      "category": "Ch. 03 — Principles of Water & Fireground Water Supply",
+      "jpr": "NFPA 1002",
+      "type": "definition",
+      "stem": "What is 'cavitation' inside a centrifugal fire pump, and what are its primary audible and gauge symptoms?",
+      "options": [
+        "Formation and violent collapse of vapor bubbles when intake water cannot meet pump demand—sounding like gravel rattling in the pump while RPM rises without discharge pressure increasing",
+        "Air bubbles escaping from a leaking discharge relief valve—causing discharge pressure to spike above 300 psi",
+        "Freezing of water inside the impeller casing—causing the engine throttle to drop automatically to idle",
+        "Normal smooth humming of a two-stage pump operating in pressure mode at 200 psi"
+      ],
+      "answer": 0,
+      "rationale": "Cavitation occurs when the pump tries to discharge more water than it receives (low intake pressure, kinked supply, clogged strainer, excessive lift). Throttle down immediately to stop impeller damage."
+    },
+    {
+      "id": "do-044",
+      "pillar": "do",
+      "chapter": 3,
+      "chapterTitle": "Principles of Water & Fireground Water Supply",
+      "subject": "Water Distribution Systems",
+      "category": "Ch. 03 — Principles of Water & Fireground Water Supply",
+      "jpr": "NFPA 1002",
+      "type": "definition",
+      "stem": "When conducting a hydrant flow test with a Pitot tube and gauge on a 2½-inch smooth-rounded hydrant butt, how should the Pitot blade be positioned?",
+      "options": [
+        "Pressed tightly inside the hydrant barrel 6 inches behind the threaded outlet",
+        "Touching the bottom edge of the brass threads so the gauge does not vibrate",
+        "Centered directly in the water stream at a distance equal to half the orifice diameter (1¼ inches for a 2½-inch outlet) from the butt face",
+        "Held 12 inches away from the outlet at a 45-degree angle to the ground"
+      ],
+      "answer": 2,
+      "rationale": "Holding the Pitot blade centered at $D/2$ (1¼ in. from a 2½-in. butt) captures accurate velocity pressure in the vena contracta."
+    },
+    {
+      "id": "do-045",
+      "pillar": "do",
+      "chapter": 3,
+      "chapterTitle": "Principles of Water & Fireground Water Supply",
+      "subject": "Properties of Water",
+      "category": "Ch. 03 — Principles of Water & Fireground Water Supply",
+      "jpr": "NFPA 1002",
+      "type": "definition",
+      "stem": "According to the principles of fluid pressure, how does water pressure act on the walls of a closed container or fire hose?",
+      "options": [
+        "Fluid pressure increases proportionally with the width of a storage tank even if water depth stays constant",
+        "Fluid pressure acts perpendicular to any surface it contacts, equally in all directions at any given point, and independently of the container's shape",
+        "Fluid pressure acts only downward toward gravity and is doubled in square tanks compared to round tanks",
+        "Fluid pressure is highest at the top of a closed water tank and zero along the vertical side walls"
+      ],
+      "answer": 1,
+      "rationale": "Pascal's Law / fluid pressure principles: pressure depends on depth (head) and density—not container shape or width—and pushes equally in all directions."
+    },
+    {
+      "id": "do-046",
+      "pillar": "do",
+      "chapter": 4,
+      "chapterTitle": "Theoretical & Fireground Hydraulics (IFSTA Standard)",
+      "subject": "Theoretical Hydraulics",
+      "category": "Ch. 04 — Theoretical & Fireground Hydraulics (IFSTA Standard)",
+      "jpr": "NFPA 1002",
+      "type": "definition",
+      "stem": "What is the standard IFSTA theoretical formula for calculating Friction Loss ($FL$) in a single fire hoseline?",
+      "options": [
+        "$FL = 29.7 \\times d^2 \\times \\sqrt{NP}$ (where $d$ is hose diameter in inches)",
+        "$FL = C \\times Q^2 \\times L$ (where $C$ = friction loss coefficient, $Q$ = flow in hundreds of gpm, and $L$ = hose length in hundreds of feet)",
+        "$FL = C \\times Q \\times L^2$ (where $L$ is squared to account for coupling turbulence)",
+        "$FL = (NP + EP) / (C \\times L)$ (where $EP$ is elevation pressure in psi)"
+      ],
+      "answer": 1,
+      "rationale": "$FL = CQ^2L$ is the universal fire service friction loss equation. Notice that $Q$ is in hundreds of gpm (e.g., 250 gpm = 2.5) and $L$ is in hundreds of feet (e.g., 200 ft = 2)."
+    },
+    {
+      "id": "do-047",
+      "pillar": "do",
+      "chapter": 4,
+      "chapterTitle": "Theoretical & Fireground Hydraulics (IFSTA Standard)",
+      "subject": "Theoretical Hydraulics",
+      "category": "Ch. 04 — Theoretical & Fireground Hydraulics (IFSTA Standard)",
+      "jpr": "NFPA 1002",
+      "type": "definition",
+      "stem": "What is the standard IFSTA formula for calculating Pump Discharge Pressure ($PDP$)?",
+      "options": [
+        "$PDP = (NP \\times Q) + \\text{Residual Pressure}$",
+        "$PDP = NP - FL + \\text{Static Intake Pressure}$",
+        "$PDP = FL + \\text{Appliance Loss} - NP$",
+        "$PDP = NP + TPL$ (where Total Pressure Loss $TPL = FL + \\text{Appliance Loss} \\pm \\text{Elevation Pressure}$)"
+      ],
+      "answer": 3,
+      "rationale": "$PDP = NP + FL + AL \\pm EP$. Add elevation pressure when pumping uphill (nozzle above pump); subtract elevation pressure when pumping downhill (nozzle below pump)."
+    },
+    {
+      "id": "do-048",
+      "pillar": "do",
+      "chapter": 4,
+      "chapterTitle": "Theoretical & Fireground Hydraulics (IFSTA Standard)",
+      "subject": "Theoretical Hydraulics",
+      "category": "Ch. 04 — Theoretical & Fireground Hydraulics (IFSTA Standard)",
+      "jpr": "NFPA 1002",
+      "type": "definition",
+      "stem": "What is the standard IFSTA discharge formula for calculating flow rate ($GPM$) from a smooth-bore nozzle tip?",
+      "options": [
+        "$GPM = 15.7 \\times d \\times NP$ (where $d$ = hose diameter in inches)",
+        "$GPM = 1.57 \\times d^2 \\times NP$ (the same equation used for nozzle reaction)",
+        "$GPM = C \\times Q^2 \\times L$ (using the nozzle tip friction coefficient)",
+        "$GPM = 29.7 \\times d^2 \\times \\sqrt{NP}$ (where $d$ = tip diameter in inches and $NP$ = nozzle pressure in psi)"
+      ],
+      "answer": 3,
+      "rationale": "Freeman's formula: $GPM = 29.7 d^2 \\sqrt{NP}$. (For a hydrant outlet with coefficient $c$, it is $29.83 c d^2 \\sqrt{P}$.)"
+    },
+    {
+      "id": "do-049",
+      "pillar": "do",
+      "chapter": 4,
+      "chapterTitle": "Theoretical & Fireground Hydraulics (IFSTA Standard)",
+      "subject": "Theoretical Hydraulics",
+      "category": "Ch. 04 — Theoretical & Fireground Hydraulics (IFSTA Standard)",
+      "jpr": "NFPA 1002",
+      "type": "scenario",
+      "stem": "Using the IFSTA theoretical smooth-bore flow formula ($GPM = 29.7 d^2 \\sqrt{NP}$), what is the approximate flow from a 1-inch smooth-bore tip operated at 50 psi nozzle pressure?",
+      "options": [
+        "Approximately 210 gpm ($29.7 \\times 1^2 \\times \\sqrt{50} = 29.7 \\times 7.07 \\approx 210\\text{ gpm}$)",
+        "Approximately 325 gpm ($29.7 \\times 1.56 \\times 7.07 \\approx 325\\text{ gpm}$)",
+        "Approximately 265 gpm ($29.7 \\times 1.26 \\times 7.07 \\approx 265\\text{ gpm}$)",
+        "Approximately 150 gpm ($29.7 \\times 1 \\times 5 \\approx 149\\text{ gpm}$)"
+      ],
+      "answer": 0,
+      "rationale": "Key smooth-bore handline flows at 50 psi: 7/8\" = 160 gpm, 15/16\" = 185 gpm, 1\" = 210 gpm, 1-1/8\" = 265 gpm, 1-1/4\" = 325 gpm."
+    },
+    {
+      "id": "do-050",
+      "pillar": "do",
+      "chapter": 4,
+      "chapterTitle": "Theoretical & Fireground Hydraulics (IFSTA Standard)",
+      "subject": "Theoretical Hydraulics",
+      "category": "Ch. 04 — Theoretical & Fireground Hydraulics (IFSTA Standard)",
+      "jpr": "NFPA 1002",
+      "type": "scenario",
+      "stem": "What is the approximate flow rate from a 1½-inch master stream smooth-bore tip operated at its standard 80 psi nozzle pressure?",
+      "options": [
+        "Approximately 1,000 gpm ($29.7 \\times 2.0^2 \\times \\sqrt{80} \\approx 1,062\\text{ gpm}$)",
+        "Approximately 800 gpm ($29.7 \\times 1.75^2 \\times \\sqrt{80} \\approx 813\\text{ gpm}$)",
+        "Approximately 400 gpm ($29.7 \\times 1.25^2 \\times \\sqrt{80} \\approx 415\\text{ gpm}$)",
+        "Approximately 600 gpm ($29.7 \\times 1.5^2 \\times \\sqrt{80} = 29.7 \\times 2.25 \\times 8.944 \\approx 598\\text{ gpm}$)"
+      ],
+      "answer": 3,
+      "rationale": "Master stream smooth-bore tips at 80 psi: 1-3/8\" = 500 gpm, 1-1/2\" = 600 gpm, 1-3/4\" = 800 gpm, 2\" = 1,000 gpm."
+    },
+    {
+      "id": "do-051",
+      "pillar": "do",
+      "chapter": 4,
+      "chapterTitle": "Theoretical & Fireground Hydraulics (IFSTA Standard)",
+      "subject": "Theoretical Hydraulics",
+      "category": "Ch. 04 — Theoretical & Fireground Hydraulics (IFSTA Standard)",
+      "jpr": "NFPA 1002",
+      "type": "definition",
+      "stem": "According to IFSTA 3rd Ed. fireground hydraulics rules of thumb, what standard appliance friction losses should a Driver/Operator add?",
+      "options": [
+        "5 psi per 50-foot hose coupling, 15 psi for gated wyes, and 40 psi for deck guns",
+        "25 psi for every wye regardless of flow rate, 10 psi for master streams, and 50 psi for all standpipes",
+        "Appliance friction loss is always ignored on the fireground because it never exceeds 3 psi",
+        "10 psi for wyes/siameses/valves when flowing ≥350 gpm (0 psi below 350 gpm), 25 psi for master stream devices, and 25 psi for standpipe/sprinkler systems"
+      ],
+      "answer": 3,
+      "rationale": "IFSTA fireground appliance losses: 10 psi for appliances at ≥350 gpm; 25 psi for master stream appliances; 25 psi for standpipes/sprinklers."
+    },
+    {
+      "id": "do-052",
+      "pillar": "do",
+      "chapter": 4,
+      "chapterTitle": "Theoretical & Fireground Hydraulics (IFSTA Standard)",
+      "subject": "Theoretical Hydraulics",
+      "category": "Ch. 04 — Theoretical & Fireground Hydraulics (IFSTA Standard)",
+      "jpr": "NFPA 1002",
+      "type": "scenario",
+      "stem": "An attack crew advances a hoseline up to the 5th floor of an office building. Using the standard IFSTA fireground elevation rule of thumb (5 psi per story, excluding the ground floor), how much Elevation Pressure ($EP$) must you add to $PDP$?",
+      "options": [
+        "25 psi (5 stories × 5 psi per story = 25 psi)",
+        "20 psi (4 stories above ground × 5 psi per story = 20 psi)",
+        "50 psi (10 psi per floor × 5 floors = 50 psi)",
+        "10 psi (2.5 psi per floor above ground = 10 psi)"
+      ],
+      "answer": 1,
+      "rationale": "Subtract 1 from the floor number because the 1st floor is at ground level: $(5 - 1) \\times 5 = 20\\text{ psi}$ (approx. 40 ft × 0.5 psi/ft)."
+    },
+    {
+      "id": "do-053",
+      "pillar": "do",
+      "chapter": 4,
+      "chapterTitle": "Theoretical & Fireground Hydraulics (IFSTA Standard)",
+      "subject": "Theoretical Hydraulics",
+      "category": "Ch. 04 — Theoretical & Fireground Hydraulics (IFSTA Standard)",
+      "jpr": "NFPA 1002",
+      "type": "definition",
+      "stem": "What are the four fundamental principles of friction loss in fire hose according to IFSTA 3rd Ed.?",
+      "options": [
+        "FL varies directly with length; FL varies with the square of velocity/flow; for the same discharge, FL varies inversely as the 5th power of diameter; and for a given velocity, FL is independent of pressure",
+        "FL depends exclusively on water temperature and elevation gain, not on hose diameter or flow rate",
+        "FL varies inversely with length; FL doubles when flow doubles; FL is independent of hose diameter; and FL increases with water pressure",
+        "FL varies with the square of hose length; FL is unaffected by couplings or kinks; and FL decreases as flow velocity increases"
+      ],
+      "answer": 0,
+      "rationale": "The 4 principles of friction loss explain why going from 1¾\" to 2½\" or 5\" slashes friction loss dramatically (5th power of diameter) and why doubling GPM quadruples FL."
+    },
+    {
+      "id": "do-054",
+      "pillar": "do",
+      "chapter": 4,
+      "chapterTitle": "Theoretical & Fireground Hydraulics (IFSTA Standard)",
+      "subject": "Theoretical Hydraulics",
+      "category": "Ch. 04 — Theoretical & Fireground Hydraulics (IFSTA Standard)",
+      "jpr": "NFPA 1002",
+      "type": "definition",
+      "stem": "What is the IFSTA formula for calculating Nozzle Reaction ($NR$) in pounds for a smooth-bore nozzle versus a fog nozzle?",
+      "options": [
+        "Smooth-bore: $NR = 0.5 \\times GPM \\times NP$; Fog nozzle: $NR = 1.57 \\times d^2 \\times NP$",
+        "Both smooth-bore and fog nozzles use $NR = 0.434 \\times GPM$ regardless of pressure",
+        "Smooth-bore: $NR = 29.7 \\times d^2 \\times \\sqrt{NP}$; Fog nozzle: $NR = C \\times Q^2 \\times L$",
+        "Smooth-bore: $NR = 1.57 \\times d^2 \\times NP$; Fog nozzle: $NR = 0.0505 \\times GPM \\times \\sqrt{NP}$"
+      ],
+      "answer": 3,
+      "rationale": "Example: A 1-1/8\" SB at 50 psi gives $1.57 \\times 1.125^2 \\times 50 \\approx 99\\text{ lb}$ reaction; a 150 gpm fog at 100 psi gives $0.0505 \\times 150 \\times 10 \\approx 76\\text{ lb}$."
+    },
+    {
+      "id": "do-055",
+      "pillar": "do",
+      "chapter": 4,
+      "chapterTitle": "Theoretical & Fireground Hydraulics (IFSTA Standard)",
+      "subject": "Theoretical Hydraulics",
+      "category": "Ch. 04 — Theoretical & Fireground Hydraulics (IFSTA Standard)",
+      "jpr": "NFPA 1002",
+      "type": "scenario",
+      "stem": "A Driver/Operator pumps a single 2½-inch hoseline (standard IFSTA $C = 2$) that is 400 feet long, flowing 300 gpm through a fog nozzle (NP = 100 psi) on level ground. What is the required $PDP$?",
+      "options": [
+        "136 psi ($FL = 2 \\times 3 \\times 6 = 36\\text{ psi}$; $PDP = 100 + 36 = 136\\text{ psi}$)",
+        "154 psi ($FL = 2 \\times 3^2 \\times 3 = 54\\text{ psi}$; $PDP = 100 + 54 = 154\\text{ psi}$)",
+        "172 psi ($FL = 2 \\times 3^2 \\times 4 = 72\\text{ psi}$; $PDP = 100 + 72 = 172\\text{ psi}$)",
+        "190 psi ($FL = 2 \\times 3^2 \\times 5 = 90\\text{ psi}$; $PDP = 100 + 90 = 190\\text{ psi}$)"
+      ],
+      "answer": 2,
+      "rationale": "$FL = C Q^2 L = 2 \\times (3.0)^2 \\times 4 = 2 \\times 9 \\times 4 = 72\\text{ psi}$. $PDP = 100 + 72 = 172\\text{ psi}$."
+    },
+    {
+      "id": "do-056",
+      "pillar": "do",
+      "chapter": 4,
+      "chapterTitle": "Theoretical & Fireground Hydraulics (IFSTA Standard)",
+      "subject": "Theoretical Hydraulics",
+      "category": "Ch. 04 — Theoretical & Fireground Hydraulics (IFSTA Standard)",
+      "jpr": "NFPA 1002",
+      "type": "scenario",
+      "stem": "When pumping two parallel (siamesed) equal-length 2½-inch supply lines to a master stream, how does the combined friction loss compare to a single 2½-inch line carrying the same total GPM?",
+      "options": [
+        "Friction loss doubles because twice as much hose surface contacts the water",
+        "Friction loss drops to ONE-HALF (1/2) of the single-line friction loss (effective $C$ drops from 2.0 to 1.0)",
+        "Friction loss stays identical because both lines have the same 2½-inch diameter",
+        "Friction loss drops to ONE-QUARTER (1/4) of the single-line friction loss (effective $C$ drops from 2.0 to 0.5)"
+      ],
+      "answer": 3,
+      "rationale": "Splitting flow in half through two identical lines cuts $Q$ by 1/2, so $Q^2$ drops to $(1/2)^2 = 1/4$. Thus dual 2½\" lines have a combined $C$ of $2 / 4 = 0.5$."
+    },
+    {
+      "id": "do-057",
+      "pillar": "do",
+      "chapter": 4,
+      "chapterTitle": "Theoretical & Fireground Hydraulics (IFSTA Standard)",
+      "subject": "Theoretical Hydraulics",
+      "category": "Ch. 04 — Theoretical & Fireground Hydraulics (IFSTA Standard)",
+      "jpr": "NFPA 1002",
+      "type": "definition",
+      "stem": "When pumping two different attack lines simultaneously from the same fire pump—Line A requiring 135 psi PDP and Line B requiring 165 psi PDP—how must the Driver/Operator set the pump?",
+      "options": [
+        "Set the main pump discharge pressure for the HIGHEST-pressure line (165 psi) and gate down (partially close) the discharge valve on Line A until its gauge reads 135 psi",
+        "Set the main pump discharge pressure to the average of both lines (150 psi) with both valves fully open",
+        "Pump Line A on the first impeller stage and Line B on the second impeller stage independently",
+        "Set the main pump discharge pressure to 135 psi and ask the Line B crew to switch to a smaller tip"
+      ],
+      "answer": 0,
+      "rationale": "Always pump to the highest required PDP and throttle back (gate down) lower-pressure discharges using their individual discharge valves and gauges."
+    },
+    {
+      "id": "do-058",
+      "pillar": "do",
+      "chapter": 4,
+      "chapterTitle": "Theoretical & Fireground Hydraulics (IFSTA Standard)",
+      "subject": "Theoretical Hydraulics",
+      "category": "Ch. 04 — Theoretical & Fireground Hydraulics (IFSTA Standard)",
+      "jpr": "NFPA 1002",
+      "type": "definition",
+      "stem": "What is the IFSTA 'Condensed Q Formula' used for rapid mental estimation of friction loss in 2½-inch hose?",
+      "options": [
+        "$FL \\text{ per 100 ft} = 15.5 \\times Q$",
+        "$FL \\text{ per 100 ft} = 2Q^2 + Q$ (or simply $2Q^2$ using $C=2$ in modern IFSTA 3rd Ed.)",
+        "$FL \\text{ per 100 ft} = 5 \\times Q + 10$",
+        "$FL \\text{ per 100 ft} = Q^2 / 2$"
+      ],
+      "answer": 1,
+      "rationale": "In IFSTA 3rd Ed., $C = 2$ for 2½\" hose ($FL = 2Q^2L$) is standard; older condensed Q used $2Q^2 + Q$ for flows over 100 gpm."
+    },
+    {
+      "id": "do-059",
+      "pillar": "do",
+      "chapter": 4,
+      "chapterTitle": "Theoretical & Fireground Hydraulics (IFSTA Standard)",
+      "subject": "Theoretical Hydraulics",
+      "category": "Ch. 04 — Theoretical & Fireground Hydraulics (IFSTA Standard)",
+      "jpr": "NFPA 1002",
+      "type": "scenario",
+      "stem": "An attack crew operates a handline 40 feet BELOW the fire engine down a steep highway embankment. How does this downhill elevation affect Pump Discharge Pressure ($PDP$)?",
+      "options": [
+        "Elevation below the pump has zero effect on nozzle pressure or $PDP$",
+        "Subtract 40 psi from $PDP$ because downhill flow loses 1 psi per foot",
+        "Subtract 20 psi from $PDP$ ($40\\text{ ft} \\times 0.5\\text{ psi/ft} = 20\\text{ psi}$ elevation gain assisting the stream)",
+        "Add 20 psi to $PDP$ to overcome gravity pulling water backward toward the pump"
+      ],
+      "answer": 2,
+      "rationale": "Gravity adds pressure when pumping downhill: $40\\text{ ft} \\times 0.5\\text{ psi/ft} = 20\\text{ psi}$ (exact: $40 \\times 0.434 = 17.4\\text{ psi}$), so subtract it from $PDP$ to avoid over-pressurizing the nozzle."
+    },
+    {
+      "id": "do-060",
+      "pillar": "do",
+      "chapter": 4,
+      "chapterTitle": "Theoretical & Fireground Hydraulics (IFSTA Standard)",
+      "subject": "Theoretical Hydraulics",
+      "category": "Ch. 04 — Theoretical & Fireground Hydraulics (IFSTA Standard)",
+      "jpr": "NFPA 1002",
+      "type": "definition",
+      "stem": "What is 'Net Pump Discharge Pressure' ($NPDP$) when pumping from a pressurized municipal hydrant?",
+      "options": [
+        "The maximum pressure rating of the relief valve before it opens",
+        "The pressure reading at the nozzle tip after subtracting all friction loss",
+        "The sum of Pump Discharge Pressure plus Hydrant Static Pressure: $NPDP = PDP + \\text{Static}$",
+        "The actual work/pressure being added by the fire pump itself: $NPDP = PDP - \\text{Intake Residual Pressure}$"
+      ],
+      "answer": 3,
+      "rationale": "If your hydrant provides 50 psi intake residual and you pump at 150 psi PDP, the pump is only doing 100 psi of net work ($NPDP = 150 - 50 = 100\\text{ psi}$)."
+    },
+    {
+      "id": "do-061",
+      "pillar": "do",
+      "chapter": 5,
+      "chapterTitle": "Department Attack Packages & Applied Hydraulics",
+      "subject": "Department Attack Packages",
+      "category": "Ch. 05 — Department Attack Packages & Applied Hydraulics",
+      "jpr": "NFPA 1002",
+      "type": "scenario",
+      "stem": "Your crew deploys the 150-foot 1¾-inch Key Hose front bumper line ($C = 7.5$) flowing 150 gpm through its combination nozzle (NP = 100 psi) on level ground. What is the required Pump Discharge Pressure ($PDP$)?",
+      "options": [
+        "134 psi ($FL = 7.5 \\times 1.5^2 \\times 2.0 = 33.8 \\approx 34\\text{ psi}$; $PDP = 100 + 34 = 134\\text{ psi}$)",
+        "152 psi ($FL = 15.5 \\times 1.5^2 \\times 1.5 = 52.3 \\approx 52\\text{ psi}$; $PDP = 100 + 52 = 152\\text{ psi}$)",
+        "117 psi ($FL = 7.5 \\times 1.5 \\times 1.5 = 16.9 \\approx 17\\text{ psi}$; $PDP = 100 + 17 = 117\\text{ psi}$)",
+        "125 psi ($FL = 7.5 \\times 1.5^2 \\times 1.5 = 25.3 \\approx 25\\text{ psi}$; $PDP = 100 + 25 = 125\\text{ psi}$)"
+      ],
+      "answer": 3,
+      "rationale": "Using your department's 1¾\" Key Hose coefficient ($C = 7.5$): $FL = 7.5 \\times (1.5)^2 \\times 1.5 = 25.3\\text{ psi} \\rightarrow 25\\text{ psi}$. $PDP = 100 + 25 = 125\\text{ psi}$.",
+      "subtag": "dept-hydraulics"
+    },
+    {
+      "id": "do-062",
+      "pillar": "do",
+      "chapter": 5,
+      "chapterTitle": "Department Attack Packages & Applied Hydraulics",
+      "subject": "Department Attack Packages",
+      "category": "Ch. 05 — Department Attack Packages & Applied Hydraulics",
+      "jpr": "NFPA 1002",
+      "type": "scenario",
+      "stem": "Engine 1 stretches a 200-foot 1¾-inch Key Hose speedlay/crosslay ($C = 7.5$) flowing 150 gpm through its combination nozzle (NP = 100 psi) into a single-story house on level ground. What is the required $PDP$?",
+      "options": [
+        "125 psi ($FL = 7.5 \\times 1.5^2 \\times 1.5 = 25.3 \\approx 25\\text{ psi}$; $PDP = 100 + 25 = 125\\text{ psi}$)",
+        "123 psi ($FL = 7.5 \\times 1.5 \\times 2 = 22.5 \\approx 23\\text{ psi}$; $PDP = 100 + 23 = 123\\text{ psi}$)",
+        "170 psi ($FL = 15.5 \\times 1.5^2 \\times 2 = 69.75 \\approx 70\\text{ psi}$; $PDP = 100 + 70 = 170\\text{ psi}$)",
+        "134 psi ($FL = 7.5 \\times 1.5^2 \\times 2 = 33.75 \\approx 34\\text{ psi}$; $PDP = 100 + 34 = 134\\text{ psi}$)"
+      ],
+      "answer": 3,
+      "rationale": "Department 200' speedlay/crosslay ($C = 7.5$): $FL = 7.5 \\times 2.25 \\times 2 = 33.75 \\approx 34\\text{ psi}$. $PDP = 100 + 34 = 134\\text{ psi}$.",
+      "subtag": "dept-hydraulics"
+    },
+    {
+      "id": "do-063",
+      "pillar": "do",
+      "chapter": 5,
+      "chapterTitle": "Department Attack Packages & Applied Hydraulics",
+      "subject": "Department Attack Packages",
+      "category": "Ch. 05 — Department Attack Packages & Applied Hydraulics",
+      "jpr": "NFPA 1002",
+      "type": "scenario",
+      "stem": "Your crew pulls the 300-foot rear 1¾-inch Key Hose attack line ($C = 7.5$) equipped with its 15/16-inch smooth-bore nozzle (185 gpm at 50 psi NP) for a deep residential setback on level ground. What is the required $PDP$?",
+      "options": [
+        "127 psi ($FL = 7.5 \\times 1.85^2 \\times 3 = 77.0\\text{ psi}$; $PDP = 50 + 77 = 127\\text{ psi}$)",
+        "142 psi ($FL = 7.5 \\times 1.85^2 \\times 3 = 77.0\\text{ psi}$ plus 15 psi appliance loss = 142 psi)",
+        "177 psi ($FL = 7.5 \\times 1.85^2 \\times 3 = 77.0\\text{ psi}$; $PDP = 100 + 77 = 177\\text{ psi}$)",
+        "101 psi ($FL = 7.5 \\times 1.85^2 \\times 2 = 51.3\\text{ psi}$; $PDP = 50 + 51 = 101\\text{ psi}$)"
+      ],
+      "answer": 0,
+      "rationale": "Department 300' rear 1¾\" line ($C = 7.5$, 15/16\" SB = 185 gpm @ 50 psi NP): $FL = 7.5 \\times 3.4225 \\times 3 = 77.0\\text{ psi}$. $PDP = 50 + 77 = 127\\text{ psi}$.",
+      "subtag": "dept-hydraulics"
+    },
+    {
+      "id": "do-064",
+      "pillar": "do",
+      "chapter": 5,
+      "chapterTitle": "Department Attack Packages & Applied Hydraulics",
+      "subject": "Department Attack Packages",
+      "category": "Ch. 05 — Department Attack Packages & Applied Hydraulics",
+      "jpr": "NFPA 1002",
+      "type": "scenario",
+      "stem": "A crew stretches the 200-foot 1¾-inch Key Hose crosslay ($C = 7.5$, 150 gpm, NP = 100 psi) up an exterior stairwell to a fire on the 3rd floor (20 feet elevation). What is the required $PDP$?",
+      "options": [
+        "134 psi ($FL = 34\\text{ psi} + NP = 100\\text{ psi}$, ignoring 3rd-floor elevation)",
+        "124 psi ($FL = 34\\text{ psi} - EP = 10\\text{ psi} + NP = 100\\text{ psi} = 124\\text{ psi}$)",
+        "149 psi ($FL = 34\\text{ psi} + EP = 15\\text{ psi} + NP = 100\\text{ psi} = 149\\text{ psi}$)",
+        "144 psi ($FL = 34\\text{ psi} + EP = 10\\text{ psi} + NP = 100\\text{ psi} = 144\\text{ psi}$)"
+      ],
+      "answer": 3,
+      "rationale": "Base 200' crosslay PDP = 134 psi. 3rd floor = 2 stories up = $+10\\text{ psi}$ EP. $134 + 10 = 144\\text{ psi}$.",
+      "subtag": "dept-hydraulics"
+    },
+    {
+      "id": "do-065",
+      "pillar": "do",
+      "chapter": 5,
+      "chapterTitle": "Department Attack Packages & Applied Hydraulics",
+      "subject": "Department Attack Packages",
+      "category": "Ch. 05 — Department Attack Packages & Applied Hydraulics",
+      "jpr": "NFPA 1002",
+      "type": "scenario",
+      "stem": "The 300-foot rear 1¾-inch Key Hose line ($C = 7.5$, 15/16-inch SB, 185 gpm @ 50 psi NP) is advanced up to the 4th floor (30 feet elevation) of an apartment building. What is the required $PDP$?",
+      "options": [
+        "142 psi ($FL = 77\\text{ psi} + EP = 15\\text{ psi} + NP = 50\\text{ psi} = 142\\text{ psi}$)",
+        "127 psi ($FL = 77\\text{ psi} + NP = 50\\text{ psi}$, with zero elevation adjustment)",
+        "147 psi ($FL = 77\\text{ psi} + EP = 20\\text{ psi} + NP = 50\\text{ psi} = 147\\text{ psi}$)",
+        "192 psi ($FL = 77\\text{ psi} + EP = 15\\text{ psi} + NP = 100\\text{ psi} = 192\\text{ psi}$)"
+      ],
+      "answer": 0,
+      "rationale": "Base 300' rear line PDP = 127 psi. 4th floor = 3 stories up = $+15\\text{ psi}$ EP. $127 + 15 = 142\\text{ psi}$.",
+      "subtag": "dept-hydraulics"
+    },
+    {
+      "id": "do-066",
+      "pillar": "do",
+      "chapter": 5,
+      "chapterTitle": "Department Attack Packages & Applied Hydraulics",
+      "subject": "Department Attack Packages",
+      "category": "Ch. 05 — Department Attack Packages & Applied Hydraulics",
+      "jpr": "NFPA 1002",
+      "type": "scenario",
+      "stem": "You pull the 300 feet of 2½-inch hose ($C = 2.0$) from the rear hose bed to supply a 250 gpm combination nozzle (NP = 100 psi) on level ground. What is the required $PDP$?",
+      "options": [
+        "125 psi ($FL = 2.0 \\times 2.5^2 \\times 2 = 25.0\\text{ psi}$; $PDP = 100 + 25 = 125\\text{ psi}$)",
+        "115 psi ($FL = 2.0 \\times 2.5 \\times 3 = 15.0\\text{ psi}$; $PDP = 100 + 15 = 115\\text{ psi}$)",
+        "150 psi ($FL = 2.0 \\times 2.5^2 \\times 4 = 50.0\\text{ psi}$; $PDP = 100 + 50 = 150\\text{ psi}$)",
+        "138 psi ($FL = 2.0 \\times 2.5^2 \\times 3 = 37.5 \\approx 38\\text{ psi}$; $PDP = 100 + 38 = 138\\text{ psi}$)"
+      ],
+      "answer": 3,
+      "rationale": "300' of 2½\" ($C = 2.0$) @ 250 gpm: $FL = 2.0 \\times 6.25 \\times 3 = 37.5 \\approx 38\\text{ psi}$. $PDP = 100 + 38 = 138\\text{ psi}$.",
+      "subtag": "dept-hydraulics"
+    },
+    {
+      "id": "do-067",
+      "pillar": "do",
+      "chapter": 5,
+      "chapterTitle": "Department Attack Packages & Applied Hydraulics",
+      "subject": "Department Attack Packages",
+      "category": "Ch. 05 — Department Attack Packages & Applied Hydraulics",
+      "jpr": "NFPA 1002",
+      "type": "scenario",
+      "stem": "Your crew stretches the 300 feet of 2½-inch hose ($C = 2.0$) from the rear bed equipped with a 1-1/8-inch smooth-bore nozzle flowing 265 gpm (NP = 50 psi) on level ground. What is the required $PDP$?",
+      "options": [
+        "78 psi ($FL = 2.0 \\times 2.65^2 \\times 2 = 28.1 \\approx 28\\text{ psi}$; $PDP = 50 + 28 = 78\\text{ psi}$)",
+        "106 psi ($FL = 2.0 \\times 2.65^2 \\times 4 = 56.2 \\approx 56\\text{ psi}$; $PDP = 50 + 56 = 106\\text{ psi}$)",
+        "92 psi ($FL = 2.0 \\times 2.65^2 \\times 3 = 42.1 \\approx 42\\text{ psi}$; $PDP = 50 + 42 = 92\\text{ psi}$)",
+        "142 psi ($FL = 2.0 \\times 2.65^2 \\times 3 = 42.1 \\approx 42\\text{ psi}$; $PDP = 100 + 42 = 142\\text{ psi}$)"
+      ],
+      "answer": 2,
+      "rationale": "300' of 2½\" ($C = 2.0$) @ 265 gpm: $FL = 2.0 \\times 7.0225 \\times 3 = 42.1 \\approx 42\\text{ psi}$. $PDP = 50 + 42 = 92\\text{ psi}$.",
+      "subtag": "dept-hydraulics"
+    },
+    {
+      "id": "do-068",
+      "pillar": "do",
+      "chapter": 5,
+      "chapterTitle": "Department Attack Packages & Applied Hydraulics",
+      "subject": "Department Attack Packages",
+      "category": "Ch. 05 — Department Attack Packages & Applied Hydraulics",
+      "jpr": "NFPA 1002",
+      "type": "scenario",
+      "stem": "You deploy all 400 feet of 3-inch hose ($C = 0.8$) from the rear bed to supply a portable master stream monitor flowing 500 gpm (smooth-bore NP = 80 psi, appliance loss = 25 psi) on level ground. What is the required $PDP$?",
+      "options": [
+        "185 psi ($FL = 0.8 \\times 5^2 \\times 4 = 80\\text{ psi}$; $PDP = 80 + 80 + 25 = 185\\text{ psi}$)",
+        "205 psi ($FL = 0.8 \\times 5^2 \\times 5 = 100\\text{ psi}$; $PDP = 80 + 100 + 25 = 205\\text{ psi}$)",
+        "155 psi ($FL = 0.8 \\times 5^2 \\times 4 = 80\\text{ psi}$; $PDP = 50 + 80 + 25 = 155\\text{ psi}$)",
+        "160 psi ($FL = 0.8 \\times 5^2 \\times 4 = 80\\text{ psi}$; $PDP = 80 + 80 = 160\\text{ psi}$, omitting appliance loss)"
+      ],
+      "answer": 0,
+      "rationale": "400' of 3\" ($C = 0.8$) @ 500 gpm: $FL = 0.8 \\times 25 \\times 4 = 80\\text{ psi}$. Add 80 psi master-stream SB NP + 25 psi appliance loss = $185\\text{ psi}$.",
+      "subtag": "dept-hydraulics"
+    },
+    {
+      "id": "do-069",
+      "pillar": "do",
+      "chapter": 5,
+      "chapterTitle": "Department Attack Packages & Applied Hydraulics",
+      "subject": "Department Attack Packages",
+      "category": "Ch. 05 — Department Attack Packages & Applied Hydraulics",
+      "jpr": "NFPA 1002",
+      "type": "scenario",
+      "stem": "During a relay operation, your supply engine lays all 1,000 feet of 5-inch LDH ($C = 0.08$) from the rear bed and pumps 1,000 gpm to the attack engine on level ground (maintaining 20 psi residual at the attack engine). What is the supply engine's $PDP$?",
+      "options": [
+        "120 psi ($FL = 0.10 \\times 10^2 \\times 10 = 100\\text{ psi}$; $PDP = 100 + 20 = 120\\text{ psi}$)",
+        "180 psi ($FL = 0.08 \\times 10^2 \\times 20 = 160\\text{ psi}$; $PDP = 160 + 20 = 180\\text{ psi}$)",
+        "80 psi ($FL = 0.08 \\times 10^2 \\times 10 = 80\\text{ psi}$, omitting the 20 psi receiving residual)",
+        "100 psi ($FL = 0.08 \\times 10^2 \\times 10 = 80\\text{ psi}$; $PDP = 80 + 20 = 100\\text{ psi}$)"
+      ],
+      "answer": 3,
+      "rationale": "1,000' of 5\" ($C = 0.08$) @ 1,000 gpm: $FL = 0.08 \\times 100 \\times 10 = 80\\text{ psi}$. Plus 20 psi intake residual = $100\\text{ psi}$.",
+      "subtag": "dept-hydraulics"
+    },
+    {
+      "id": "do-070",
+      "pillar": "do",
+      "chapter": 5,
+      "chapterTitle": "Department Attack Packages & Applied Hydraulics",
+      "subject": "Department Attack Packages",
+      "category": "Ch. 05 — Department Attack Packages & Applied Hydraulics",
+      "jpr": "NFPA 1002",
+      "type": "scenario",
+      "stem": "In a rural relay using all 1,000 feet of your 5-inch LDH ($C = 0.08$), you need to deliver 1,250 gpm to the attack engine on level ground (20 psi receiving residual). What is the supply engine's $PDP$?",
+      "options": [
+        "145 psi ($FL = 0.08 \\times 12.5^2 \\times 10 = 125\\text{ psi}$; $PDP = 125 + 20 = 145\\text{ psi}$)",
+        "170 psi ($FL = 0.08 \\times 12.5^2 \\times 12 = 150\\text{ psi}$; $PDP = 150 + 20 = 170\\text{ psi}$)",
+        "100 psi ($FL = 0.08 \\times 10^2 \\times 10 = 80\\text{ psi}$; $PDP = 80 + 20 = 100\\text{ psi}$)",
+        "125 psi ($FL = 0.08 \\times 12.5^2 \\times 10 = 125\\text{ psi}$, with 0 psi receiving residual)"
+      ],
+      "answer": 0,
+      "rationale": "$Q = 12.5$, $Q^2 = 156.25$. $FL = 0.08 \\times 156.25 \\times 10 = 125\\text{ psi}$. $PDP = 125 + 20 = 145\\text{ psi}$.",
+      "subtag": "dept-hydraulics"
+    },
+    {
+      "id": "do-071",
+      "pillar": "do",
+      "chapter": 5,
+      "chapterTitle": "Department Attack Packages & Applied Hydraulics",
+      "subject": "Department Attack Packages",
+      "category": "Ch. 05 — Department Attack Packages & Applied Hydraulics",
+      "jpr": "NFPA 1002",
+      "type": "scenario",
+      "stem": "You are pumping TWO attack lines simultaneously on level ground: the 150-foot front bumper line (1¾\" Key Hose, 150 gpm, NP = 100 psi) AND the 200-foot crosslay (1¾\" Key Hose, 150 gpm, NP = 100 psi). How should you set the pump?",
+      "options": [
+        "Set main pump pressure to 134 psi (for the 200' crosslay) and gate down the 150' bumper discharge valve until its gauge reads 125 psi",
+        "Set main pump pressure to 125 psi (for the 150' bumper) and leave the 200' crosslay valve wide open",
+        "Set main pump pressure to 159 psi (adding both friction losses together) and gate both lines equally",
+        "Set main pump pressure to 130 psi (average of both lines) with both discharge valves fully open"
+      ],
+      "answer": 0,
+      "rationale": "Pump to the higher-pressure line (200' crosslay = 134 psi) and gate back the lower-pressure line (150' bumper = 125 psi).",
+      "subtag": "dept-hydraulics"
+    },
+    {
+      "id": "do-072",
+      "pillar": "do",
+      "chapter": 5,
+      "chapterTitle": "Department Attack Packages & Applied Hydraulics",
+      "subject": "Department Attack Packages",
+      "category": "Ch. 05 — Department Attack Packages & Applied Hydraulics",
+      "jpr": "NFPA 1002",
+      "type": "scenario",
+      "stem": "You are pumping the 300-foot rear 1¾-inch Key Hose line (15/16\" SB, 185 gpm @ 50 psi NP) AND a 200-foot 1¾-inch crosslay (150 gpm combi @ 100 psi NP) simultaneously on level ground. Which line dictates main pump pressure, and how is the other line managed?",
+      "options": [
+        "The 300' rear line dictates main pump pressure at 177 psi; gate down the 200' crosslay discharge to 134 psi",
+        "The 300' rear line dictates main pump pressure at 150 psi; gate down the 200' crosslay to 125 psi",
+        "The 200' crosslay dictates main pump pressure at 134 psi; gate down the 300' rear line discharge to 127 psi",
+        "Both lines require the exact same 127 psi PDP so neither discharge valve needs gating"
+      ],
+      "answer": 2,
+      "rationale": "Even though the 300' rear line is longer and flows more GPM, its 50 psi smooth-bore NP keeps its PDP at 127 psi—lower than the 200' crosslay's 134 psi (100 psi NP)!",
+      "subtag": "dept-hydraulics"
+    },
+    {
+      "id": "do-073",
+      "pillar": "do",
+      "chapter": 5,
+      "chapterTitle": "Department Attack Packages & Applied Hydraulics",
+      "subject": "Department Attack Packages",
+      "category": "Ch. 05 — Department Attack Packages & Applied Hydraulics",
+      "jpr": "NFPA 1002",
+      "type": "scenario",
+      "stem": "For a long commercial setback, crews lay 400 feet of 3-inch hose ($C = 0.8$) from the rear bed into a gated wye supplying TWO 150-foot 1¾-inch Key Hose lines ($C = 7.5$), each flowing 185 gpm (15/16\" SB @ 50 psi NP; total flow 370 gpm, wye loss = 10 psi) on level ground. What is the required $PDP$?",
+      "options": [
+        "133 psi ($FL_{3\"} = 44\\text{ psi} + FL_{1.75\"} = 39\\text{ psi} + NP = 50\\text{ psi}$, omitting 10 psi wye loss)",
+        "182 psi ($FL_{3\"} = 44\\text{ psi} + FL_{1.75\"} = 78\\text{ psi} + \\text{Wye} = 10\\text{ psi} + NP = 50\\text{ psi} = 182\\text{ psi}$)",
+        "193 psi ($FL_{3\"} = 44\\text{ psi} + FL_{1.75\"} = 39\\text{ psi} + \\text{Wye} = 10\\text{ psi} + NP = 100\\text{ psi} = 193\\text{ psi}$)",
+        "143 psi ($FL_{3\"} = 44\\text{ psi} + FL_{1.75\"} = 39\\text{ psi} + \\text{Wye} = 10\\text{ psi} + NP = 50\\text{ psi} = 143\\text{ psi}$)"
+      ],
+      "answer": 3,
+      "rationale": "3\" @ 370 gpm: $0.8 \\times 3.7^2 \\times 4 = 43.8 \\approx 44\\text{ psi}$. Each 150' 1¾\" @ 185 gpm: $7.5 \\times 1.85^2 \\times 1.5 = 38.5 \\approx 39\\text{ psi}$. Flow ≥350 gpm so wye = 10 psi. $44 + 39 + 10 + 50 = 143\\text{ psi}$.",
+      "subtag": "dept-hydraulics"
+    },
+    {
+      "id": "do-074",
+      "pillar": "do",
+      "chapter": 5,
+      "chapterTitle": "Department Attack Packages & Applied Hydraulics",
+      "subject": "Department Attack Packages",
+      "category": "Ch. 05 — Department Attack Packages & Applied Hydraulics",
+      "jpr": "NFPA 1002",
+      "type": "scenario",
+      "stem": "You lay 300 feet of 2½-inch hose ($C = 2.0$) from the rear bed into a gated wye supplying TWO 150-foot 1¾-inch Key Hose lines ($C = 7.5$), each flowing 150 gpm (NP = 100 psi; total flow 300 gpm) on level ground. What is the required $PDP$?",
+      "options": [
+        "154 psi ($FL_{2.5\"} = 54\\text{ psi} + NP = 100\\text{ psi}$, ignoring the 1¾-inch branch lines)",
+        "160 psi ($FL_{2.5\"} = 35\\text{ psi} + FL_{1.75\"} = 25\\text{ psi} + NP = 100\\text{ psi} = 160\\text{ psi}$)",
+        "179 psi ($FL_{2.5\"} = 54\\text{ psi} + FL_{1.75\"} = 25\\text{ psi} + \\text{Wye} = 0\\text{ psi (<350 gpm)} + NP = 100\\text{ psi} = 179\\text{ psi}$)",
+        "189 psi ($FL_{2.5\"} = 54\\text{ psi} + FL_{1.75\"} = 25\\text{ psi} + \\text{Wye} = 10\\text{ psi} + NP = 100\\text{ psi} = 189\\text{ psi}$)"
+      ],
+      "answer": 2,
+      "rationale": "300' of 2½\" @ 300 gpm: $2.0 \\times 3^2 \\times 3 = 54\\text{ psi}$. 150' of 1¾\" @ 150 gpm: $25\\text{ psi}$. Under IFSTA rules, total flow 300 gpm < 350 gpm so wye loss = 0 psi. $54 + 25 + 100 = 179\\text{ psi}$.",
+      "subtag": "dept-hydraulics"
+    },
+    {
+      "id": "do-075",
+      "pillar": "do",
+      "chapter": 5,
+      "chapterTitle": "Department Attack Packages & Applied Hydraulics",
+      "subject": "Department Attack Packages",
+      "category": "Ch. 05 — Department Attack Packages & Applied Hydraulics",
+      "jpr": "NFPA 1002",
+      "type": "scenario",
+      "stem": "Why is friction loss in your department's 5-inch LDH ($C = 0.08$) often treated as 'negligible' on short residential hydrant lays (e.g., 200 feet flowing 500 gpm)?",
+      "options": [
+        "Because 5-inch LDH has a frictionless rubber lining that generates 0 psi friction loss at any flow rate up to 2,500 gpm",
+        "At 500 gpm through 200 feet of 5-inch LDH, friction loss is only 4 psi ($0.08 \\times 5^2 \\times 2 = 4\\text{ psi}$), though it becomes significant at 1,000+ gpm over long 1,000-foot lays (80 psi)",
+        "Because 5-inch LDH is only used for drafting under negative vacuum where friction loss does not occur",
+        "Because Storz couplings boost water pressure by 10 psi every 100 feet to cancel friction loss"
+      ],
+      "answer": 1,
+      "rationale": "$0.08 \\times 25 \\times 2 = 4\\text{ psi}$—truly negligible on short residential lays, but at 1,000 gpm over 1,000 ft it hits 80 psi, so knowing $C = 0.08$ still matters on long relays!",
+      "subtag": "dept-hydraulics"
+    },
+    {
+      "id": "do-076",
+      "pillar": "do",
+      "chapter": 6,
+      "chapterTitle": "Fire Pump Theory, Components & Pressure Control",
+      "subject": "Pump Types & Theory",
+      "category": "Ch. 06 — Fire Pump Theory, Components & Pressure Control",
+      "jpr": "NFPA 1002",
+      "type": "definition",
+      "stem": "Why is a centrifugal fire pump classified as a 'non-positive displacement' pump, and what operational advantage does this give fire apparatus?",
+      "options": [
+        "It eliminates incoming hydrant pressure completely so the pump always starts building discharge pressure from 0 psi",
+        "It does not pump a fixed volume per revolution and cannot pump air, allowing it to utilize incoming hydrant pressure and continue spinning safely with all discharges closed briefly",
+        "It pumps an exact fixed volume of water on every rotation and automatically primes itself from a 20-foot static draft without a separate priming pump",
+        "It uses reciprocating steel pistons that lock solid whenever a firefighter closes a nozzle bail on the fireground"
+      ],
+      "answer": 1,
+      "rationale": "Centrifugal pumps use centrifugal force via spinning impellers—they add pressure ON TOP of incoming hydrant pressure, cannot pump air (requiring a positive-displacement primer), and allow closed-discharge operation briefly."
+    },
+    {
+      "id": "do-077",
+      "pillar": "do",
+      "chapter": 6,
+      "chapterTitle": "Fire Pump Theory, Components & Pressure Control",
+      "subject": "Pump Types & Theory",
+      "category": "Ch. 06 — Fire Pump Theory, Components & Pressure Control",
+      "jpr": "NFPA 1002",
+      "type": "definition",
+      "stem": "In a multi-stage (two-stage) centrifugal fire pump, how does water flow through the impellers in VOLUME (parallel) mode versus PRESSURE (series) mode?",
+      "options": [
+        "In Volume (parallel) mode, both impellers draw water independently and discharge together for maximum GPM; in Pressure (series) mode, Impeller 1 feeds directly into Impeller 2 to double pressure",
+        "Volume mode is used exclusively when pumping above 250 psi; Pressure mode is used exclusively when flowing over 1,000 gpm",
+        "In Volume (parallel) mode, Impeller 1 feeds into Impeller 2 for high-rise pressure; in Pressure (series) mode, both impellers discharge separately for maximum GPM",
+        "In Volume mode, only one impeller spins while the second stays stationary; in Pressure mode, both impellers reverse direction"
+      ],
+      "answer": 0,
+      "rationale": "Parallel (Volume) = both impellers take water from intake and push out together (high GPM). Series (Pressure) = water passes through Impeller 1 then Impeller 2 (high PSI)."
+    },
+    {
+      "id": "do-078",
+      "pillar": "do",
+      "chapter": 6,
+      "chapterTitle": "Fire Pump Theory, Components & Pressure Control",
+      "subject": "Pump Types & Theory",
+      "category": "Ch. 06 — Fire Pump Theory, Components & Pressure Control",
+      "jpr": "NFPA 1002",
+      "type": "scenario",
+      "stem": "When operating a two-stage centrifugal fire pump, when should the Driver/Operator shift the transfer valve from VOLUME (parallel) to PRESSURE (series)?",
+      "options": [
+        "Immediately upon engaging the pump transmission on every residential structure fire before opening the tank-to-pump valve",
+        "When high discharge pressure is needed (typically >200–250 psi) at lower flow rates (less than 50% of rated pump capacity), and only after reducing pump pressure below ~50–60 psi per manufacturer specs",
+        "Whenever flowing 100% of rated pump capacity into two simultaneous master stream monitors at 150 psi",
+        "While maintaining 250 psi discharge pressure at full throttle so the transfer valve clapper snaps shut rapidly"
+      ],
+      "answer": 1,
+      "rationale": "Shifting under high pressure causes severe water hammer and clapper/transfer-valve damage; drop pressure first (~50 psi) and use Pressure mode for high-PSI / low-GPM (<50% capacity) ops."
+    },
+    {
+      "id": "do-079",
+      "pillar": "do",
+      "chapter": 6,
+      "chapterTitle": "Fire Pump Theory, Components & Pressure Control",
+      "subject": "Pump Types & Theory",
+      "category": "Ch. 06 — Fire Pump Theory, Components & Pressure Control",
+      "jpr": "NFPA 1002",
+      "type": "definition",
+      "stem": "What is the primary purpose of 'wear rings' (clearance rings) inside a centrifugal fire pump?",
+      "options": [
+        "Brass locking rings that hold the discharge pressure gauges firmly onto the apparatus pump panel",
+        "Thermal fuses that melt at 180°F to dump overheated pump water onto the pavement automatically",
+        "Heavy rubber O-rings mounted on the exterior 5-inch Storz intake coupling to prevent air leaks during drafting",
+        "Sacrificial rings that maintain a tight clearance between the spinning impeller hub and pump casing to prevent internal water slippage/recirculation and can be replaced cheaply when worn"
+      ],
+      "answer": 3,
+      "rationale": "As wear rings erode from sandy/dirty water, clearance widens, water slips back from discharge to intake, and pump efficiency/capacity drops—replacing wear rings restores factory tolerance."
+    },
+    {
+      "id": "do-080",
+      "pillar": "do",
+      "chapter": 6,
+      "chapterTitle": "Fire Pump Theory, Components & Pressure Control",
+      "subject": "Pump Components & Primers",
+      "category": "Ch. 06 — Fire Pump Theory, Components & Pressure Control",
+      "jpr": "NFPA 1002",
+      "type": "definition",
+      "stem": "What type of pump is used as the priming pump on modern fire apparatus, and why is it required?",
+      "options": [
+        "A positive-displacement pump (typically rotary vane or oil-less/air-operated venturi) because a centrifugal fire pump cannot pump air to create a drafting vacuum",
+        "A miniature single-stage centrifugal pump mounted inside the booster tank to push air out of the hard suction hose",
+        "A hand-operated diaphragm bilge pump installed exclusively on rural brush tankers",
+        "A high-pressure piston pump that remains engaged continuously during all pressurized hydrant operations"
+      ],
+      "answer": 0,
+      "rationale": "Centrifugal pumps cannot pump air; positive-displacement rotary-vane (or air-primer) devices evacuate air so atmospheric pressure pushes static water into the centrifugal volute."
+    },
+    {
+      "id": "do-081",
+      "pillar": "do",
+      "chapter": 6,
+      "chapterTitle": "Fire Pump Theory, Components & Pressure Control",
+      "subject": "Pump Components & Primers",
+      "category": "Ch. 06 — Fire Pump Theory, Components & Pressure Control",
+      "jpr": "NFPA 1002",
+      "type": "definition",
+      "stem": "What is the function of the 'thermal relief valve' (TRV) installed on NFPA 1901-compliant fire pumps?",
+      "options": [
+        "Opens automatically whenever discharge pressure exceeds 300 psi to protect interior attack crews from nozzle whip",
+        "Shuts down the apparatus diesel engine completely if the booster tank runs dry during initial attack",
+        "Automatically opens when water inside the pump casing reaches ~120°F–140°F to dump hot water (to ground or tank) and draw cool water in, preventing pump overheating damage",
+        "Diverts cold engine coolant directly into the fire pump volute whenever the diesel engine reaches 210°F"
+      ],
+      "answer": 2,
+      "rationale": "Running a pump with no discharge flow ('churning') heats trapped water rapidly; a TRV (~120°F–140°F) dumps hot water before seals and packing burn up."
+    },
+    {
+      "id": "do-082",
+      "pillar": "do",
+      "chapter": 6,
+      "chapterTitle": "Fire Pump Theory, Components & Pressure Control",
+      "subject": "Pump Components & Primers",
+      "category": "Ch. 06 — Fire Pump Theory, Components & Pressure Control",
+      "jpr": "NFPA 1002",
+      "type": "definition",
+      "stem": "How does an apparatus 'auxiliary cooler' (heat exchanger) protect the fire apparatus diesel engine during extended stationary pumping operations?",
+      "options": [
+        "It shuts off the engine's mechanical cooling fan to conserve horsepower for the fire pump",
+        "It mixes 10 gallons of fire-pump water directly into the diesel coolant expansion tank every 15 minutes",
+        "It sprays raw fire-pump water directly onto the exterior of the engine radiator fins and turbocharger",
+        "Pump discharge water circulates around tubes carrying hot engine coolant (without mixing the two fluids) to transfer excess heat out of the engine cooling system"
+      ],
+      "answer": 3,
+      "rationale": "The auxiliary cooler uses a closed tube-in-shell heat exchanger—pump water cools the engine coolant without ever contaminating the antifreeze."
+    },
+    {
+      "id": "do-083",
+      "pillar": "do",
+      "chapter": 6,
+      "chapterTitle": "Fire Pump Theory, Components & Pressure Control",
+      "subject": "Pressure Control Devices",
+      "category": "Ch. 06 — Fire Pump Theory, Components & Pressure Control",
+      "jpr": "NFPA 1002",
+      "type": "definition",
+      "stem": "Under NFPA 1901, within what time frame and pressure limit must an apparatus pressure-control device prevent a dangerous pressure surge when a discharge line is abruptly shut down?",
+      "options": [
+        "Prevent discharge pressure from rising more than 30 psi above the set operating pressure within 3 to 10 seconds",
+        "Prevent discharge pressure from rising more than 100 psi above the set operating pressure within 30 seconds",
+        "Drop pump discharge pressure immediately to 0 psi within 1 second whenever any nozzle bail is closed",
+        "Allow discharge pressure to climb up to 400 psi for 15 seconds before opening the tank-fill valve"
+      ],
+      "answer": 0,
+      "rationale": "NFPA 1901 mandates pressure control (electronic governor or discharge relief valve) limit surges to ≤30 psi above set pressure within 3–10 seconds."
+    },
+    {
+      "id": "do-084",
+      "pillar": "do",
+      "chapter": 6,
+      "chapterTitle": "Fire Pump Theory, Components & Pressure Control",
+      "subject": "Pressure Control Devices",
+      "category": "Ch. 06 — Fire Pump Theory, Components & Pressure Control",
+      "jpr": "NFPA 1002",
+      "type": "definition",
+      "stem": "How does an electronic 'pressure governor' control pump pressure differently from a mechanical 'discharge pressure relief valve'?",
+      "options": [
+        "Both devices shut off the pump transmission clutch whenever a nozzle is closed on the fireground",
+        "A relief valve automatically reduces diesel engine RPM; a pressure governor dumps excess water directly onto the street",
+        "A pressure governor works only during drafting; a relief valve works only when pumping from a hydrant",
+        "A pressure governor automatically adjusts engine RPM (throttle) to maintain constant set pressure; a relief valve bypasses excess water from the discharge side back to the intake side"
+      ],
+      "answer": 3,
+      "rationale": "Governors regulate engine speed (and also protect against runaway cavitation); discharge relief valves recirculate excess discharge water back to the intake side."
+    },
+    {
+      "id": "do-085",
+      "pillar": "do",
+      "chapter": 6,
+      "chapterTitle": "Fire Pump Theory, Components & Pressure Control",
+      "subject": "Pressure Control Devices",
+      "category": "Ch. 06 — Fire Pump Theory, Components & Pressure Control",
+      "jpr": "NFPA 1002",
+      "type": "definition",
+      "stem": "What is the critical purpose of an 'intake pressure relief valve' (dump valve) on a fire pump, and what typical pressure is it set to during hydrant or relay operations?",
+      "options": [
+        "Automatically closes the 5-inch intake butterfly valve whenever incoming pressure drops below 20 psi",
+        "Prevents vacuum from forming inside the pump during drafting operations by injecting compressed air",
+        "Maintains exactly 100 psi on the discharge manifold when all interior attack nozzles are closed simultaneously",
+        "Protects the pump and supply hose from sudden incoming pressure surges (water hammer) by dumping excess water to the ground—typically set ~10 psi above incoming static/relay pressure"
+      ],
+      "answer": 3,
+      "rationale": "An intake relief valve (often preset around 125–150 psi or set 10 psi above static/relay pressure) dumps incoming surges to the ground to save supply hose and pump seals."
+    },
+    {
+      "id": "do-086",
+      "pillar": "do",
+      "chapter": 6,
+      "chapterTitle": "Fire Pump Theory, Components & Pressure Control",
+      "subject": "Pump Components & Primers",
+      "category": "Ch. 06 — Fire Pump Theory, Components & Pressure Control",
+      "jpr": "NFPA 1002",
+      "type": "definition",
+      "stem": "Why is a 'master intake gauge' called a 'compound gauge' on a fire apparatus pump panel?",
+      "options": [
+        "It automatically converts psi readings into gallons per minute for smooth-bore nozzles",
+        "It displays the combined sum of discharge pressure and booster tank water level simultaneously",
+        "It reads BOTH positive incoming water pressure (in psi above 0) AND negative vacuum/drafting lift (in inches of mercury, 0 to 30 in. Hg below 0)",
+        "It is connected to both the front bumper discharge and the rear 2½-inch discharge manifold"
+      ],
+      "answer": 2,
+      "rationale": "Compound gauge = positive PSI (hydrant/relay) + negative inches of mercury (drafting vacuum)."
+    },
+    {
+      "id": "do-087",
+      "pillar": "do",
+      "chapter": 6,
+      "chapterTitle": "Fire Pump Theory, Components & Pressure Control",
+      "subject": "Pump Components & Primers",
+      "category": "Ch. 06 — Fire Pump Theory, Components & Pressure Control",
+      "jpr": "NFPA 1002",
+      "type": "definition",
+      "stem": "Why should a Driver/Operator crack open the 'tank-to-pump' or 'tank-fill' (recirculating) line slightly when the pump is engaged with all hoselines shut down?",
+      "options": [
+        "To circulate cool water continuously between the pump and booster tank so the water inside the pump volute does not overheat and damage seals",
+        "To double the maximum pressure rating of the centrifugal impeller before opening attack lines",
+        "To bleed diesel fuel vapor out of the midship pump transfer case",
+        "To keep the priming pump spinning continuously while waiting for interior crews"
+      ],
+      "answer": 0,
+      "rationale": "Circulating water via the tank-fill/recirculating line prevents dead-heading heat buildup (and prevents boiling water from scalding crews when they reopen nozzles)."
+    },
+    {
+      "id": "do-088",
+      "pillar": "do",
+      "chapter": 6,
+      "chapterTitle": "Fire Pump Theory, Components & Pressure Control",
+      "subject": "Pump Types & Theory",
+      "category": "Ch. 06 — Fire Pump Theory, Components & Pressure Control",
+      "jpr": "NFPA 1002",
+      "type": "definition",
+      "stem": "What is the primary mechanical difference between a 'midship' fire pump and a 'PTO' (power take-off) fire pump?",
+      "options": [
+        "A midship pump can only flow 250 gpm maximum; a PTO pump is rated exclusively for 2,000+ gpm municipal engines",
+        "A midship pump is driven directly by the main chassis driveshaft (requiring the truck to be stationary); a PTO pump runs off a transmission side-gear and can allow pump-and-roll operations",
+        "Midship pumps cannot draft from static water sources, whereas PTO pumps draft without primers",
+        "A PTO pump requires a separate gasoline engine mounted in the rear compartment"
+      ],
+      "answer": 1,
+      "rationale": "Midship split-shaft pumps use full chassis engine horsepower (stationary pumping); PTO pumps allow pump-and-roll (brush/ARFF) and smaller space footprints."
+    },
+    {
+      "id": "do-089",
+      "pillar": "do",
+      "chapter": 6,
+      "chapterTitle": "Fire Pump Theory, Components & Pressure Control",
+      "subject": "Pump Components & Primers",
+      "category": "Ch. 06 — Fire Pump Theory, Components & Pressure Control",
+      "jpr": "NFPA 1002",
+      "type": "definition",
+      "stem": "What is the proper operational function of 'packing rings' (or mechanical shaft seals) around a fire pump impeller shaft?",
+      "options": [
+        "Regulating discharge pressure on individual 1¾-inch crosslay manifolds",
+        "Filtering leaves and gravel out of pond water before it enters the pump volute",
+        "Locking the impeller shaft firmly in place so it cannot spin while driving to an incident",
+        "Preventing air from leaking into the pump during drafting and controlling pressurized water leakage along the spinning shaft (traditional packing drips slowly for cooling; mechanical seals run drip-free)"
+      ],
+      "answer": 3,
+      "rationale": "Shaft seals keep air out under vacuum and water in under pressure; traditional braided packing requires a slight controlled drip (~10–20 drops/min) for lubrication, while modern mechanical seals are drip-free."
+    },
+    {
+      "id": "do-090",
+      "pillar": "do",
+      "chapter": 6,
+      "chapterTitle": "Fire Pump Theory, Components & Pressure Control",
+      "subject": "Pressure Control Devices",
+      "category": "Ch. 06 — Fire Pump Theory, Components & Pressure Control",
+      "jpr": "NFPA 1002",
+      "type": "scenario",
+      "stem": "While pumping an interior attack line with an electronic pressure governor set in PRESSURE mode at 135 psi, the intake hydrant supply suddenly fails and drops to 0 psi. How does a modern NFPA 1901 electronic governor respond?",
+      "options": [
+        "It detects the sudden loss of pressure/water and automatically returns the engine to idle (cavitation/runaway protection) rather than redlining the diesel engine",
+        "It immediately revs the diesel engine to maximum governed RPM until the pump impeller melts",
+        "It automatically opens the auxiliary cooler and shuts off the apparatus emergency lights",
+        "It shifts the chassis transmission out of pump gear into Drive automatically"
+      ],
+      "answer": 0,
+      "rationale": "Modern electronic governors include no-water/cavitation protection—if pressure drops sharply without recovery, the governor drops engine RPM to idle to save the pump."
+    },
+    {
+      "id": "do-091",
+      "pillar": "do",
+      "chapter": 7,
+      "chapterTitle": "Operating Fire Pumps from Tank & Pressurized Sources",
+      "subject": "Pump Engagement & Tank Ops",
+      "category": "Ch. 07 — Operating Fire Pumps from Tank & Pressurized Sources",
+      "jpr": "NFPA 1002",
+      "type": "scenario",
+      "stem": "Arriving first on scene of a residential house fire with an automatic-transmission pumper, what is the standard sequence to safely engage a midship fire pump?",
+      "options": [
+        "Leave the parking brake released, put transmission in Park, engage pump switch, and rev engine to 2,000 RPM immediately",
+        "Shift transmission directly from Reverse into Pump Gear while rolling at 5 mph, then open the crosslay valve",
+        "Stop completely, set parking brake, shift transmission to Neutral, engage pump shift switch, shift transmission to Drive (verify 'OK to Pump' / speedometer), chock wheels, and open Tank-to-Pump",
+        "Open all discharge valves wide open first, then engage the pump shift switch while the transmission is in Drive"
+      ],
+      "answer": 2,
+      "rationale": "Proper engagement order prevents catastrophic transfer-case grinding: Neutral → Engage Pump → Drive → Confirm green pump-engaged lights/speedometer → Chock wheels."
+    },
+    {
+      "id": "do-092",
+      "pillar": "do",
+      "chapter": 7,
+      "chapterTitle": "Operating Fire Pumps from Tank & Pressurized Sources",
+      "subject": "Pump Engagement & Tank Ops",
+      "category": "Ch. 07 — Operating Fire Pumps from Tank & Pressurized Sources",
+      "jpr": "NFPA 1002",
+      "type": "scenario",
+      "stem": "You are supplying a single 150 gpm crosslay from your pumper's 750-gallon onboard booster tank while waiting for the hydrant line to be charged. How many minutes of continuous flow does a full 750-gallon tank provide?",
+      "options": [
+        "5 minutes ($750\\text{ gal} / 150\\text{ gpm} = 5\\text{ minutes}$)—so establishing a continuous water supply immediately is critical",
+        "3 minutes ($750\\text{ gal} / 250\\text{ gpm} = 3\\text{ minutes}$)",
+        "10 minutes ($750\\text{ gal} / 75\\text{ gpm} = 10\\text{ minutes}$)",
+        "15 minutes ($750\\text{ gal} / 50\\text{ gpm} = 15\\text{ minutes}$)"
+      ],
+      "answer": 0,
+      "rationale": "Always know your tank clock: $750 / 150 = 5\\text{ minutes}$ (and if a second 150 gpm line opens, you only have 2.5 minutes!)."
+    },
+    {
+      "id": "do-093",
+      "pillar": "do",
+      "chapter": 7,
+      "chapterTitle": "Operating Fire Pumps from Tank & Pressurized Sources",
+      "subject": "Pump Engagement & Tank Ops",
+      "category": "Ch. 07 — Operating Fire Pumps from Tank & Pressurized Sources",
+      "jpr": "NFPA 1002",
+      "type": "scenario",
+      "stem": "You are pumping an interior attack line from onboard booster tank water while a firefighter connects a 5-inch hydrant supply line to your intake. What is the exact sequence for a smooth changeover from TANK to HYDRANT water?",
+      "options": [
+        "Leave the Tank-to-Pump valve wide open permanently after opening a 90 psi hydrant intake",
+        "Bleed all air from the 5-inch supply line first, slowly open the intake valve while simultaneously throttling down/adjusting pressure to match PDP, then close the Tank-to-Pump valve (and refill tank if needed)",
+        "Open the hydrant intake valve without bleeding air so the air shoots through the interior attack nozzle to cool the ceiling",
+        "Close the Tank-to-Pump valve completely first, wait for the pump to lose prime, then snap the hydrant intake valve open rapidly"
+      ],
+      "answer": 1,
+      "rationale": "Bleeding air first prevents a lethal air-slug interruption to interior crews; closing Tank-to-Pump after opening intake stops high hydrant pressure from overflowing/pressurizing the booster tank."
+    },
+    {
+      "id": "do-094",
+      "pillar": "do",
+      "chapter": 7,
+      "chapterTitle": "Operating Fire Pumps from Tank & Pressurized Sources",
+      "subject": "Pressurized Source Operations",
+      "category": "Ch. 07 — Operating Fire Pumps from Tank & Pressurized Sources",
+      "jpr": "NFPA 1002",
+      "type": "scenario",
+      "stem": "Why must you ALWAYS bleed trapped air out of a charged 5-inch hydrant supply line via the intake bleeder valve before opening the main intake gate valve into a pumping engine?",
+      "options": [
+        "Trapped air inside a 5-inch supply line lowers hydrant static pressure permanently by 40 psi",
+        "A slug of compressed air entering the pump breaks prime, interrupts water flow to interior firefighters, and can cause violent nozzle whipping when the air pocket blasts out the nozzle",
+        "Air inside a Storz supply line causes the Storz gaskets to dissolve chemically",
+        "Bleeding air is only required when drafting from a static pond, never on a municipal hydrant"
+      ],
+      "answer": 1,
+      "rationale": "Always bleed supply lines until solid water streams from the bleeder valve before opening the main intake valve—protecting interior crews from sudden water loss and air blasts."
+    },
+    {
+      "id": "do-095",
+      "pillar": "do",
+      "chapter": 7,
+      "chapterTitle": "Operating Fire Pumps from Tank & Pressurized Sources",
+      "subject": "Pressurized Source Operations",
+      "category": "Ch. 07 — Operating Fire Pumps from Tank & Pressurized Sources",
+      "jpr": "NFPA 1002",
+      "type": "scenario",
+      "stem": "While pumping an attack line from a hydrant at 135 psi PDP, your intake residual pressure is 55 psi. You open a second identical attack line and the intake residual drops to 45 psi. What happens to your Net Pump Discharge Pressure?",
+      "options": [
+        "No adjustment is needed because centrifugal pumps ignore incoming residual pressure drops",
+        "You must throttle down by 10 psi so the attack lines do not over-pressurize",
+        "You must immediately shut down both attack lines because residual pressure fell below 50 psi",
+        "You must throttle up slightly so the pump does 10 psi more net work ($135 - 45 = 90\\text{ psi}$ net instead of $135 - 55 = 80\\text{ psi}$) to maintain 135 psi PDP"
+      ],
+      "answer": 3,
+      "rationale": "Centrifugal pumps add pressure ON TOP of intake pressure; when intake drops by 10 psi, discharge drops by 10 psi unless the governor or operator increases RPM to hold PDP."
+    },
+    {
+      "id": "do-096",
+      "pillar": "do",
+      "chapter": 7,
+      "chapterTitle": "Operating Fire Pumps from Tank & Pressurized Sources",
+      "subject": "Pressurized Source Operations",
+      "category": "Ch. 07 — Operating Fire Pumps from Tank & Pressurized Sources",
+      "jpr": "NFPA 1002",
+      "type": "scenario",
+      "stem": "During a heavy commercial fire, you are pumping 1,000 gpm from a hydrant through a single 5-inch supply line and your master intake gauge drops to 18 psi residual. What should you do?",
+      "options": [
+        "Partially close the hydrant operating nut to raise intake residual back to 40 psi",
+        "Throttle the engine to maximum RPM to pull 10 inches of mercury vacuum directly out of the municipal water main",
+        "Avoid increasing flow any further from that single supply, notify Command that water supply is at its limit, and request a second supply line or additional hydrant",
+        "Open the Tank-to-Pump valve so tank water mixes into the 18 psi intake without changing pump pressure"
+      ],
+      "answer": 2,
+      "rationale": "Below 20 psi residual risks pump cavitation, collapsed soft suction hose, and water-main contamination; notify Command and augment supply."
+    },
+    {
+      "id": "do-097",
+      "pillar": "do",
+      "chapter": 7,
+      "chapterTitle": "Operating Fire Pumps from Tank & Pressurized Sources",
+      "subject": "Pump Engagement & Tank Ops",
+      "category": "Ch. 07 — Operating Fire Pumps from Tank & Pressurized Sources",
+      "jpr": "NFPA 1002",
+      "type": "scenario",
+      "stem": "When refilling your pumper's booster tank via the Tank-Fill valve while actively pumping an interior attack line from a hydrant, what precaution must you watch?",
+      "options": [
+        "Leave the Tank-Fill valve open permanently so excess water pours out the tank overflow under the truck",
+        "Snap the Tank-Fill valve wide open at 200 psi so the tank fills in 15 seconds regardless of attack line gauges",
+        "Shut down the interior attack line completely until the booster tank reaches 100% full",
+        "Open the Tank-Fill valve slowly/partially while monitoring PDP and intake residual so refilling does not steal pressure from interior crews, and close it promptly before overfilling"
+      ],
+      "answer": 3,
+      "rationale": "Refilling slowly preserves steady PDP for interior crews; leaving tank-fill open wastes hydrant volume and turns the pump area into an icy/muddy slip hazard."
+    },
+    {
+      "id": "do-098",
+      "pillar": "do",
+      "chapter": 7,
+      "chapterTitle": "Operating Fire Pumps from Tank & Pressurized Sources",
+      "subject": "Pressurized Source Operations",
+      "category": "Ch. 07 — Operating Fire Pumps from Tank & Pressurized Sources",
+      "jpr": "NFPA 1002",
+      "type": "definition",
+      "stem": "Why should a Driver/Operator avoid pumping directly from a hydrant using a single 2½-inch supply line when large fire flows (750+ gpm) are anticipated?",
+      "options": [
+        "Friction loss in 2½-inch hose is 25 times higher than in 5-inch LDH ($C=2.0$ vs $0.08$), severely starving the pump and collapsing intake residual pressure",
+        "Single 2½-inch supply lines automatically trigger the apparatus thermal relief valve",
+        "Municipal fire hydrants prohibit connecting 2½-inch hose to side discharge ports",
+        "2½-inch hose cannot withstand incoming municipal static pressures above 60 psi"
+      ],
+      "answer": 0,
+      "rationale": "Using LDH (4\" or 5\" supply hose) slashes supply friction loss and delivers full hydrant volume to the pump."
+    },
+    {
+      "id": "do-099",
+      "pillar": "do",
+      "chapter": 7,
+      "chapterTitle": "Operating Fire Pumps from Tank & Pressurized Sources",
+      "subject": "Pump Engagement & Tank Ops",
+      "category": "Ch. 07 — Operating Fire Pumps from Tank & Pressurized Sources",
+      "jpr": "NFPA 1002",
+      "type": "scenario",
+      "stem": "While charging a 200-foot crosslay for an interior crew standing at the front door, how fast should you open the discharge valve?",
+      "options": [
+        "Charge the line to 250 psi first, then drop it to 134 psi once water hits the nozzle",
+        "Open the valve 1/10th of the way for 3 minutes until the crew radios for full pressure",
+        "Smoothly and steadily (not slammed open instantaneously) so the crew can control nozzle reaction and purge air safely without being knocked down",
+        "Snap the quarter-turn ball valve open as fast as humanly possible at 180 psi"
+      ],
+      "answer": 2,
+      "rationale": "Smooth valve operation prevents water hammer, hose kinking shock, and knocking the nozzle firefighter off balance."
+    },
+    {
+      "id": "do-100",
+      "pillar": "do",
+      "chapter": 7,
+      "chapterTitle": "Operating Fire Pumps from Tank & Pressurized Sources",
+      "subject": "Pump Engagement & Tank Ops",
+      "category": "Ch. 07 — Operating Fire Pumps from Tank & Pressurized Sources",
+      "jpr": "NFPA 1002",
+      "type": "scenario",
+      "stem": "On a freezing 18°F night at a prolonged structure fire, what pumping practice prevents your fire pump, unused discharges, and idle hoselines from freezing solid?",
+      "options": [
+        "Close all discharge valves and run the pump at 0 gpm with the thermal relief valve turned off",
+        "Keep water circulating continuously (crack tank-fill/circulator, slightly crack unused nozzles/drains to a steady trickle, and keep pump compartment heater on)",
+        "Drain the booster tank completely onto the street as soon as the hydrant is connected",
+        "Shut off the fire pump completely for 15-minute intervals so the diesel engine warms up"
+      ],
+      "answer": 1,
+      "rationale": "Moving water resists freezing; continuous circulation through the pump/tank and cracking idle nozzles slightly prevents freeze-ups."
+    },
+    {
+      "id": "do-101",
+      "pillar": "do",
+      "chapter": 7,
+      "chapterTitle": "Operating Fire Pumps from Tank & Pressurized Sources",
+      "subject": "Pressurized Source Operations",
+      "category": "Ch. 07 — Operating Fire Pumps from Tank & Pressurized Sources",
+      "jpr": "NFPA 1002",
+      "type": "definition",
+      "stem": "What is the proper way to shut down a municipal fire hydrant after fireground operations are complete?",
+      "options": [
+        "Leave the hydrant cracked open two turns so municipal crews know it was used",
+        "Disconnect the 5-inch Storz hose while the hydrant is still open to flush the street",
+        "Spin the hydrant wrench closed as rapidly as possible so the clapper valve seats tightly",
+        "Close the hydrant operating nut SLOWLY to prevent water hammer in the water main, verify the dry barrel drains properly (feel suction at an open port), and replace caps snugly"
+      ],
+      "answer": 3,
+      "rationale": "Closing a hydrant rapidly causes massive water hammer that can rupture underground cast-iron water mains."
+    },
+    {
+      "id": "do-102",
+      "pillar": "do",
+      "chapter": 7,
+      "chapterTitle": "Operating Fire Pumps from Tank & Pressurized Sources",
+      "subject": "Pump Engagement & Tank Ops",
+      "category": "Ch. 07 — Operating Fire Pumps from Tank & Pressurized Sources",
+      "jpr": "NFPA 1002",
+      "type": "scenario",
+      "stem": "After a structure fire, you prepare to disengage the midship fire pump and return to road mode. What is the correct sequence?",
+      "options": [
+        "Shut off the diesel engine completely while still in pump gear and tow the apparatus back to the station",
+        "Shift the pump switch directly to Road while the engine is still at 1,800 RPM and transmission is in Drive",
+        "Reduce engine RPM to idle, close all discharge and intake valves, shift transmission to Neutral, disengage pump shift switch (verify road-mode indicator), release chocks, and confirm normal transmission engagement",
+        "Release the parking brake and remove wheel chocks BEFORE shifting out of pump gear"
+      ],
+      "answer": 2,
+      "rationale": "Always idle down, neutralize the transmission, disengage pump cleanly, verify road indicator, and remove wheel chocks last."
+    },
+    {
+      "id": "do-103",
+      "pillar": "do",
+      "chapter": 7,
+      "chapterTitle": "Operating Fire Pumps from Tank & Pressurized Sources",
+      "subject": "Pressurized Source Operations",
+      "category": "Ch. 07 — Operating Fire Pumps from Tank & Pressurized Sources",
+      "jpr": "NFPA 1002",
+      "type": "scenario",
+      "stem": "When hooking up a soft intake hose (5-inch LDH) to a municipal hydrant, why must the Driver/Operator eliminate all sharp bends or kinks near the intake coupling before charging?",
+      "options": [
+        "Kinks in 5-inch hose increase static pressure by 20 psi at the pump intake",
+        "Sharp kinks restrict water flow severely, create localized turbulence and high friction loss, and can collapse or whip violently when hydrant pressure hits",
+        "Kinks only affect 1¾-inch attack hose and have no effect on 5-inch supply lines",
+        "Soft intake hose is reinforced with steel spirals and cannot be kinked"
+      ],
+      "answer": 1,
+      "rationale": "A single sharp kink in LDH can cut hydrant volume in half; always sweep supply hose in smooth, wide curves into the intake."
+    },
+    {
+      "id": "do-104",
+      "pillar": "do",
+      "chapter": 7,
+      "chapterTitle": "Operating Fire Pumps from Tank & Pressurized Sources",
+      "subject": "Pump Engagement & Tank Ops",
+      "category": "Ch. 07 — Operating Fire Pumps from Tank & Pressurized Sources",
+      "jpr": "NFPA 1002",
+      "type": "definition",
+      "stem": "What is the operational danger of relying solely on the electronic 'tank level indicator lights' on the pump panel during a fast-moving tank-water attack?",
+      "options": [
+        "Tank level lights only turn on when the apparatus is connected to a municipal hydrant",
+        "Tank level indicators measure foam concentrate volume rather than water volume",
+        "Electronic tank sensors can stick or lag during rapid discharge—always track elapsed flow time (tank gallons ÷ GPM) and watch the master discharge/intake gauges for early cavitation",
+        "Tank level sensors automatically close the Tank-to-Pump valve when water reaches 50%"
+      ],
+      "answer": 2,
+      "rationale": "Cross-checking your tank clock and gauges prevents unexpectedly running dry while interior crews are facing active fire."
+    },
+    {
+      "id": "do-105",
+      "pillar": "do",
+      "chapter": 7,
+      "chapterTitle": "Operating Fire Pumps from Tank & Pressurized Sources",
+      "subject": "Pressurized Source Operations",
+      "category": "Ch. 07 — Operating Fire Pumps from Tank & Pressurized Sources",
+      "jpr": "NFPA 1002",
+      "type": "scenario",
+      "stem": "During a residential fire, you are supplying two 150 gpm attack lines from a hydrant showing 50 psi static / 46 psi residual. One interior crew suddenly shuts down their nozzle completely. What should you observe on a properly functioning pump with an electronic pressure governor?",
+      "options": [
+        "Hydrant residual pressure drops from 46 psi down to 10 psi",
+        "The remaining attack line spikes permanently to 250 psi until the operator manually closes its valve",
+        "Engine RPM drops smoothly automatically while the remaining attack line holds steady at its set discharge pressure (within ±30 psi surge limit)",
+        "The diesel engine stalls completely and must be restarted from the cab"
+      ],
+      "answer": 2,
+      "rationale": "A properly set governor senses the reduced flow demand immediately and lowers engine RPM to keep the remaining active crew's nozzle pressure steady."
+    },
+    {
+      "id": "do-106",
+      "pillar": "do",
+      "chapter": 8,
+      "chapterTitle": "Operating from Static Water Sources (Drafting)",
+      "subject": "Drafting Principles",
+      "category": "Ch. 08 — Operating from Static Water Sources (Drafting)",
+      "jpr": "NFPA 1002",
+      "type": "definition",
+      "stem": "What physical force actually moves water up a hard-suction hose from a static pond or portable folding tank into a fire pump during drafting?",
+      "options": [
+        "Gravity pulling water uphill through the check valve at the bottom of the strainer",
+        "Atmospheric pressure pushing down on the open surface of the water source forces water up into the lower-pressure (partial vacuum) area created inside the pump by the primer",
+        "Magnetic suction generated by the spinning bronze impeller pulling water molecules upward",
+        "Centrifugal force inside the hard-suction hose spinning water upward from the strainer"
+      ],
+      "answer": 1,
+      "rationale": "Pumps do not 'suck' water—primers remove air to drop internal pressure below 14.7 psi so outside atmospheric pressure pushes water up into the pump."
+    },
+    {
+      "id": "do-107",
+      "pillar": "do",
+      "chapter": 8,
+      "chapterTitle": "Operating from Static Water Sources (Drafting)",
+      "subject": "Drafting Principles",
+      "category": "Ch. 08 — Operating from Static Water Sources (Drafting)",
+      "jpr": "NFPA 1002",
+      "type": "definition",
+      "stem": "What is the difference between 'lift' and 'net pump suction lift' (total suction lift) during a drafting operation?",
+      "options": [
+        "Lift is the vertical elevation from the water surface to the center of the pump intake; total/net suction lift adds friction loss in the hard-suction hose and strainer",
+        "Lift is the horizontal distance from the pond bank to the truck; net lift is the depth of the pond",
+        "Net suction lift subtracts friction loss from vertical elevation so higher flows draft more easily",
+        "Lift applies only to portable folding tanks; net lift applies only to municipal hydrants"
+      ],
+      "answer": 0,
+      "rationale": "Every foot of vertical lift PLUS friction loss in the suction hose/strainer consumes part of your available atmospheric pressure (max ~14.7 psi at sea level)."
+    },
+    {
+      "id": "do-108",
+      "pillar": "do",
+      "chapter": 8,
+      "chapterTitle": "Operating from Static Water Sources (Drafting)",
+      "subject": "Drafting Principles",
+      "category": "Ch. 08 — Operating from Static Water Sources (Drafting)",
+      "jpr": "NFPA 1002",
+      "type": "definition",
+      "stem": "How does operating at high altitude (e.g., 5,000 feet above sea level) affect a pumper's maximum drafting lift capability?",
+      "options": [
+        "Altitude has zero effect on drafting as long as water temperature stays below 60°F",
+        "High altitude increases atmospheric pressure and improves drafting lift by 1 foot per 1,000 feet",
+        "Atmospheric pressure drops roughly 0.5 psi (about 1 foot of dependable lift) for every 1,000 feet of elevation above sea level—reducing maximum lift by ~5 feet at 5,000 ft",
+        "Pumps cannot draft at all above 2,000 feet elevation regardless of vertical lift"
+      ],
+      "answer": 2,
+      "rationale": "Less atmospheric pressure pushing down on the pond surface means less maximum lift (~1 ft lost per 1,000 ft of altitude)."
+    },
+    {
+      "id": "do-109",
+      "pillar": "do",
+      "chapter": 8,
+      "chapterTitle": "Operating from Static Water Sources (Drafting)",
+      "subject": "Drafting Setup & Equipment",
+      "category": "Ch. 08 — Operating from Static Water Sources (Drafting)",
+      "jpr": "NFPA 1002",
+      "type": "definition",
+      "stem": "What minimum water depth must surround a standard barrel strainer during static pond drafting, and what strainer is used in a shallow portable folding tank?",
+      "options": [
+        "At least 6 inches of water for a barrel strainer; a floating strainer is required inside portable folding tanks",
+        "At least 24 inches (2 feet) of water above and below a traditional barrel strainer; a low-level strainer is used in portable folding tanks (works down to ~2–3 inches of water)",
+        "At least 12 inches of water for a barrel strainer; a standard hydrant diffuser is used in folding tanks",
+        "At least 6 feet of water for a barrel strainer; no strainer is needed inside portable folding tanks"
+      ],
+      "answer": 1,
+      "rationale": "24 inches of clearance prevents barrel strainers from sucking air (whirlpools/vortexes) or mud/gravel; low-level strainers draw cleanly from the bottom of portable dump tanks."
+    },
+    {
+      "id": "do-110",
+      "pillar": "do",
+      "chapter": 8,
+      "chapterTitle": "Operating from Static Water Sources (Drafting)",
+      "subject": "Drafting Setup & Equipment",
+      "category": "Ch. 08 — Operating from Static Water Sources (Drafting)",
+      "jpr": "NFPA 1002",
+      "type": "definition",
+      "stem": "Why must non-collapsible hard-suction hose (never soft LDH supply hose) be used on the intake side during a drafting operation?",
+      "options": [
+        "Hard-suction hose has lower friction loss than 5-inch Storz hose at 1,500 gpm",
+        "Soft supply hose collapses flat immediately under negative atmospheric vacuum, shutting off water flow to the pump",
+        "NFPA 1901 prohibits carrying soft supply hose on rural pumpers",
+        "Soft supply hose cannot be connected to a brass barrel strainer"
+      ],
+      "answer": 1,
+      "rationale": "During drafting, pressure inside the intake hose is BELOW atmospheric pressure—only rigid, reinforced hard-suction hose resists collapsing flat."
+    },
+    {
+      "id": "do-111",
+      "pillar": "do",
+      "chapter": 8,
+      "chapterTitle": "Operating from Static Water Sources (Drafting)",
+      "subject": "Drafting Setup & Equipment",
+      "category": "Ch. 08 — Operating from Static Water Sources (Drafting)",
+      "jpr": "NFPA 1002",
+      "type": "definition",
+      "stem": "When positioning hard-suction hose from a pumper to a static pond or portable tank, what slope/profile prevents air pockets from trapping inside the intake hose?",
+      "options": [
+        "A sharp 90-degree vertical drop directly over a metal guardrail",
+        "An upward arch 2 feet higher than the pump intake to create a natural siphon loop",
+        "Coiling an extra 10-foot section flat on the ground above the pump level",
+        "A continuous, gradual downward slope from the pump intake to the water source—never allowing a high spot (hump) in the hose above the pump intake"
+      ],
+      "answer": 3,
+      "rationale": "A high spot above the pump intake traps an air pocket that prevents full prime or causes constant cavitation."
+    },
+    {
+      "id": "do-112",
+      "pillar": "do",
+      "chapter": 8,
+      "chapterTitle": "Operating from Static Water Sources (Drafting)",
+      "subject": "Drafting Operations & Troubleshooting",
+      "category": "Ch. 08 — Operating from Static Water Sources (Drafting)",
+      "jpr": "NFPA 1002",
+      "type": "scenario",
+      "stem": "While attempting to establish a draft from a farm pond at 8 feet of lift, you engage the primer for 30 seconds: the compound gauge stays near 0 in. Hg (fails to build vacuum) and no water enters the pump. What is the MOST likely cause?",
+      "options": [
+        "The discharge relief valve is set too low at 150 psi",
+        "The pond water is too cold (55°F) to be lifted by a rotary-vane primer",
+        "An air leak on the intake side—such as an open drain/bleeder valve, an open discharge/tank-fill valve, a missing suction gasket, or a loose hard-suction coupling",
+        "The vertical lift of 8 feet exceeds the theoretical 33.8-foot atmospheric limit"
+      ],
+      "answer": 2,
+      "rationale": "Zero vacuum = air is leaking into the pump faster than the primer can evacuate it! Check all drains, bleeders, unused caps, discharge valves, and suction gaskets."
+    },
+    {
+      "id": "do-113",
+      "pillar": "do",
+      "chapter": 8,
+      "chapterTitle": "Operating from Static Water Sources (Drafting)",
+      "subject": "Drafting Operations & Troubleshooting",
+      "category": "Ch. 08 — Operating from Static Water Sources (Drafting)",
+      "jpr": "NFPA 1002",
+      "type": "scenario",
+      "stem": "While priming from a pond, the compound gauge pulls a very high vacuum (22 in. Hg), yet almost no water enters the pump. What is the MOST likely cause?",
+      "options": [
+        "A blockage on the intake side—such as a clogged strainer buried in mud/leaves, a closed intake butterfly valve, or a collapsed inner hose liner",
+        "A completely burned-out priming pump motor that cannot spin",
+        "A loose cap on the opposite 2½-inch discharge outlet",
+        "An open discharge drain valve letting outside air rush into the pump volute"
+      ],
+      "answer": 0,
+      "rationale": "High vacuum with no water = the primer IS sealing and pulling hard, but something is physically blocking water from getting through the strainer or intake valve!"
+    },
+    {
+      "id": "do-114",
+      "pillar": "do",
+      "chapter": 8,
+      "chapterTitle": "Operating from Static Water Sources (Drafting)",
+      "subject": "Drafting Operations & Troubleshooting",
+      "category": "Ch. 08 — Operating from Static Water Sources (Drafting)",
+      "jpr": "NFPA 1002",
+      "type": "definition",
+      "stem": "According to NFPA 1901, within what maximum time must a fire apparatus priming system establish a draft through 20 feet of hard-suction hose at 10 feet of lift?",
+      "options": [
+        "60 seconds for all single-stage pumps and 15 seconds for all two-stage pumps",
+        "10 seconds for all pumps regardless of rated GPM capacity",
+        "90 seconds for pumps rated <1,500 gpm, and 120 seconds for pumps rated ≥1,500 gpm",
+        "30 seconds for pumps rated <1,500 gpm, and 45 seconds for pumps rated ≥1,500 gpm"
+      ],
+      "answer": 3,
+      "rationale": "NFPA 1901/1911 priming test standards: ≤30 sec (<1,500 gpm pump) and ≤45 sec (≥1,500 gpm pump) at 10 ft lift through 20 ft of suction hose."
+    },
+    {
+      "id": "do-115",
+      "pillar": "do",
+      "chapter": 8,
+      "chapterTitle": "Operating from Static Water Sources (Drafting)",
+      "subject": "Drafting Operations & Troubleshooting",
+      "category": "Ch. 08 — Operating from Static Water Sources (Drafting)",
+      "jpr": "NFPA 1002",
+      "type": "definition",
+      "stem": "Using the IFSTA drafting rule of thumb, approximately how many inches of mercury (in. Hg) on the compound gauge correspond to 1 foot of vertical lift (excluding friction loss)?",
+      "options": [
+        "Approximately 0.25 inches of mercury (in. Hg) per 1 foot of lift",
+        "Approximately 1 inch of mercury (in. Hg) per 1 foot of lift (exact: 0.88 in. Hg/ft; 1 in. Hg = 1.13 ft of water)",
+        "Approximately 5 inches of mercury (in. Hg) per 1 foot of lift",
+        "Approximately 2.3 inches of mercury (in. Hg) per 1 foot of lift"
+      ],
+      "answer": 1,
+      "rationale": "$1\\text{ in. Hg} \\approx 1.13\\text{ ft}$ of water, so on the fireground 1 in. Hg ≈ 1 ft of lift (e.g., 10 ft lift shows ~10 in. Hg before flow friction adds more vacuum)."
+    },
+    {
+      "id": "do-116",
+      "pillar": "do",
+      "chapter": 8,
+      "chapterTitle": "Operating from Static Water Sources (Drafting)",
+      "subject": "Drafting Operations & Troubleshooting",
+      "category": "Ch. 08 — Operating from Static Water Sources (Drafting)",
+      "jpr": "NFPA 1002",
+      "type": "scenario",
+      "stem": "You are drafting 750 gpm from a rural creek when the pump suddenly begins rattling like gravel, discharge pressure drops, and you spot a funnel-shaped whirlpool spinning above the strainer. What caused this and how do you fix it?",
+      "options": [
+        "Re-engage the rotary-vane primer continuously while flowing 750 gpm",
+        "The creek water is too warm; open the auxiliary cooler fully to cool the creek",
+        "Vortexing is pulling air down into the strainer; throttle back slightly to stop cavitation, submerge the strainer deeper (≥24 in.), or float a ladder/plywood sheet over the strainer to break the vortex",
+        "Increase engine RPM to maximum immediately to pull the whirlpool flat"
+      ],
+      "answer": 2,
+      "rationale": "A vortex funnels air straight into the strainer, causing instant cavitation and loss of prime. Breaking the surface swirl or increasing submergence stops it."
+    },
+    {
+      "id": "do-117",
+      "pillar": "do",
+      "chapter": 8,
+      "chapterTitle": "Operating from Static Water Sources (Drafting)",
+      "subject": "Drafting Setup & Equipment",
+      "category": "Ch. 08 — Operating from Static Water Sources (Drafting)",
+      "jpr": "NFPA 1002",
+      "type": "definition",
+      "stem": "What is a 'dry hydrant' installed at a rural pond, lake, or river?",
+      "options": [
+        "A permanent, non-pressurized underground piping system (typically 6-inch PVC/steel) with a submerged strainer in the water source and a threaded pumper connection on dry roadside ground",
+        "An out-of-service broken municipal hydrant painted black to warn responding engines",
+        "A portable folding water tank carried on the side rack of a rural water tender",
+        "A standard pressurized municipal dry-barrel fire hydrant connected to a 12-inch city water main"
+      ],
+      "answer": 0,
+      "rationale": "Dry hydrants allow year-round all-weather drafting (even through thick ice) from rural ponds/streams using short hard-suction hose without driving off paved roads."
+    },
+    {
+      "id": "do-118",
+      "pillar": "do",
+      "chapter": 8,
+      "chapterTitle": "Operating from Static Water Sources (Drafting)",
+      "subject": "Drafting Operations & Troubleshooting",
+      "category": "Ch. 08 — Operating from Static Water Sources (Drafting)",
+      "jpr": "NFPA 1002",
+      "type": "definition",
+      "stem": "How does high water temperature (above ~85°F–90°F) affect a fire pump's drafting capability?",
+      "options": [
+        "Water temperature has no physical effect on vapor pressure or pump cavitation",
+        "Warm water is denser than cold water and allows drafting up to 40 feet of vertical lift",
+        "Warm water lubricates the rotary-vane primer so priming takes half as long",
+        "Warm water vaporizes into steam at lower vacuum pressures, increasing the risk of cavitation and reducing maximum dependable lift"
+      ],
+      "answer": 3,
+      "rationale": "Higher water temperature raises vapor pressure—water boils/flashes into vapor bubbles under vacuum much sooner, triggering early cavitation."
+    },
+    {
+      "id": "do-119",
+      "pillar": "do",
+      "chapter": 8,
+      "chapterTitle": "Operating from Static Water Sources (Drafting)",
+      "subject": "Drafting Operations & Troubleshooting",
+      "category": "Ch. 08 — Operating from Static Water Sources (Drafting)",
+      "jpr": "NFPA 1002",
+      "type": "scenario",
+      "stem": "When shutting down a drafting operation at a muddy farm pond, what post-incident maintenance action is critical before returning the pumper to front-line service?",
+      "options": [
+        "Drain the pump dry without flushing so mud dries harmlessly inside the impellers",
+        "Leave pond water inside the pump volute overnight so the mechanical seals stay wet",
+        "Run the rotary-vane primer dry for 5 minutes to blow silt out of the discharge gauges",
+        "Flush the fire pump, strainers, piping, and tank thoroughly with clean municipal water to remove silt, sand, and debris that abrade wear rings and clog valves"
+      ],
+      "answer": 3,
+      "rationale": "Silt and grit from static water sources chew up wear rings, check valves, and foam eductors—always backflush and clean thoroughly after drafting."
+    },
+    {
+      "id": "do-120",
+      "pillar": "do",
+      "chapter": 8,
+      "chapterTitle": "Operating from Static Water Sources (Drafting)",
+      "subject": "Drafting Principles",
+      "category": "Ch. 08 — Operating from Static Water Sources (Drafting)",
+      "jpr": "NFPA 1002",
+      "type": "definition",
+      "stem": "During a drafting operation, at what point should the Driver/Operator release the priming control?",
+      "options": [
+        "As soon as a solid, steady stream of water discharges from the primer discharge line AND positive discharge pressure registers on the master discharge gauge (typically 30–50 psi)",
+        "Only after all interior attack lines have been flowing at 150 psi for 3 full minutes",
+        "Never—the primer stays engaged throughout the entire drafting incident",
+        "Exactly 5 seconds after pressing the primer button regardless of gauge readings"
+      ],
+      "answer": 0,
+      "rationale": "Once water fills the pump and positive discharge pressure builds, release the primer immediately so you don't burn out the electric primer motor or waste primer oil."
+    },
+    {
+      "id": "do-121",
+      "pillar": "do",
+      "chapter": 9,
+      "chapterTitle": "Relay Pumping, Water Shuttle & Sprinkler/Standpipe Support",
+      "subject": "Relay Pumping Operations",
+      "category": "Ch. 09 — Relay Pumping, Water Shuttle & Sprinkler/Standpipe Support",
+      "jpr": "NFPA 1002",
+      "type": "definition",
+      "stem": "In a multi-engine relay pumping operation, which apparatus should be positioned at the water source (hydrant or static draft) as the 'source pumper'?",
+      "options": [
+        "Any reserve brush truck equipped with a 250 gpm PTO pump",
+        "The apparatus with the SMALLEST rated pumping capacity, saving the largest pump for the attack scene",
+        "The apparatus with the LARGEST rated pumping capacity (highest GPM), because it must overcome the initial supply lift/hydrant demand and push maximum volume down the relay",
+        "The newest aerial ladder truck on scene, regardless of its pump capacity"
+      ],
+      "answer": 2,
+      "rationale": "IFSTA 3rd Ed. rule: put the largest-capacity pumper at the water source to maximize relay volume, and ensure all pumpers in the relay match the lowest-capacity pump's flow rate."
+    },
+    {
+      "id": "do-122",
+      "pillar": "do",
+      "chapter": 9,
+      "chapterTitle": "Relay Pumping, Water Shuttle & Sprinkler/Standpipe Support",
+      "subject": "Relay Pumping Operations",
+      "category": "Ch. 09 — Relay Pumping, Water Shuttle & Sprinkler/Standpipe Support",
+      "jpr": "NFPA 1002",
+      "type": "definition",
+      "stem": "What is the maximum recommended Pump Discharge Pressure ($PDP$) for a source or relay pumper supplying a 5-inch LDH relay line under IFSTA 3rd Ed. guidelines?",
+      "options": [
+        "Maximum 185 psi for 4-inch or 5-inch LDH (compared to 200 psi max for 2½-inch or 3-inch supply hose) to stay safely below the 200 psi annual LDH service test limit",
+        "Maximum 300 psi for 5-inch LDH so water travels twice as fast between engines",
+        "Maximum 100 psi for 5-inch LDH regardless of relay distance or elevation",
+        "Maximum 250 psi for 5-inch LDH when operating in Pressure (series) mode"
+      ],
+      "answer": 0,
+      "rationale": "LDH is service-tested at 200 psi (NFPA 1962), so IFSTA caps relay pumping at 185 psi max for 4\"/5\" LDH (200 psi max for 2½\"/3\" supply hose)."
+    },
+    {
+      "id": "do-123",
+      "pillar": "do",
+      "chapter": 9,
+      "chapterTitle": "Relay Pumping, Water Shuttle & Sprinkler/Standpipe Support",
+      "subject": "Relay Pumping Operations",
+      "category": "Ch. 09 — Relay Pumping, Water Shuttle & Sprinkler/Standpipe Support",
+      "jpr": "NFPA 1002",
+      "type": "definition",
+      "stem": "In a relay pumping operation, what minimum intake residual pressure must each receiving/relay pumper maintain, and what safety device is mandatory on every receiving intake?",
+      "options": [
+        "Maintain 0 to 10 psi incoming residual pressure and disable all intake relief valves",
+        "Maintain 20 to 50 psi incoming residual pressure (never below 20 psi) and use an intake pressure relief valve (dump valve) on every receiving pumper",
+        "Maintain 125 to 150 psi incoming residual pressure and close all discharge bleeders",
+        "Maintain 5 inches of mercury vacuum at the receiving pumper to pull water faster"
+      ],
+      "answer": 1,
+      "rationale": "Keeping 20–50 psi intake residual prevents collapsing LDH and cavitation, while intake relief valves protect hose/pumps if the attack engine shuts down suddenly."
+    },
+    {
+      "id": "do-124",
+      "pillar": "do",
+      "chapter": 9,
+      "chapterTitle": "Relay Pumping, Water Shuttle & Sprinkler/Standpipe Support",
+      "subject": "Relay Pumping Operations",
+      "category": "Ch. 09 — Relay Pumping, Water Shuttle & Sprinkler/Standpipe Support",
+      "jpr": "NFPA 1002",
+      "type": "scenario",
+      "stem": "When shutting down a three-engine relay pumping operation after a fire is declared under control, in what order must the pumpers shut down?",
+      "options": [
+        "Start at the ATTACK (fire scene) pumper first, working step-by-step BACK toward the source pumper—reducing pressures slowly while keeping dump/relief valves active",
+        "All three pump operators close their main intake valves at the exact same second on a radio countdown",
+        "Shut down the SOURCE pumper first and immediately close the hydrant while the attack engine is still flowing",
+        "Shut down the MIDDLE relay pumper first so both ends drain simultaneously"
+      ],
+      "answer": 0,
+      "rationale": "Shutting down from the fire scene back to the source (after opening dump/bleeders as needed) prevents severe vacuum collapse or destructive water hammer."
+    },
+    {
+      "id": "do-125",
+      "pillar": "do",
+      "chapter": 9,
+      "chapterTitle": "Relay Pumping, Water Shuttle & Sprinkler/Standpipe Support",
+      "subject": "Relay Pumping Operations",
+      "category": "Ch. 09 — Relay Pumping, Water Shuttle & Sprinkler/Standpipe Support",
+      "jpr": "NFPA 1002",
+      "type": "definition",
+      "stem": "What is the 'constant-pressure relay' method, and why is it widely used on modern firegrounds instead of complex friction-loss math during initial setup?",
+      "options": [
+        "Every engine in the relay pumps at exactly 50 psi regardless of hose size or distance",
+        "The attack engine shuts off its pump completely and flows direct hydrant pressure from 2,000 feet away",
+        "The source and relay pumpers set a standard fixed discharge pressure (typically 175 psi) using large-diameter hose and intake relief valves, allowing rapid setup without waiting for exact GPM calculations",
+        "Only the attack engine runs its pump while all intermediate engines act strictly as open manifolds"
+      ],
+      "answer": 2,
+      "rationale": "Constant-pressure relays (typically 175 psi at source/relay engines with intake relief valves) get big water moving fast without calculation delays."
+    },
+    {
+      "id": "do-126",
+      "pillar": "do",
+      "chapter": 9,
+      "chapterTitle": "Relay Pumping, Water Shuttle & Sprinkler/Standpipe Support",
+      "subject": "Rural Water Shuttle",
+      "category": "Ch. 09 — Relay Pumping, Water Shuttle & Sprinkler/Standpipe Support",
+      "jpr": "NFPA 1002",
+      "type": "definition",
+      "stem": "What are the three key physical components/sites required to run an efficient rural Mobile Water Supply (tender shuttle) operation?",
+      "options": [
+        "A single dead-end driveway where tenders back up 1,000 feet to dump into the attack engine's booster tank",
+        "A municipal looped grid, three aerial ladders, and a pressurized standpipe riser",
+        "Two fireboats, a dry-pipe sprinkler riser, and a 10-inch underground primary feeder",
+        "A Fill Site (water source + fill pumper), a Dump Site (portable folding tanks + attack/drafting pumper), and a clear, one-way-loop Travel Route between them"
+      ],
+      "answer": 3,
+      "rationale": "Efficiency in water shuttles depends on fast fill times (≥1,000 gpm fill pumper), fast dump times (large gravity dump chutes into portable tanks), and zero backing/bottlenecks on a loop route."
+    },
+    {
+      "id": "do-127",
+      "pillar": "do",
+      "chapter": 9,
+      "chapterTitle": "Relay Pumping, Water Shuttle & Sprinkler/Standpipe Support",
+      "subject": "Rural Water Shuttle",
+      "category": "Ch. 09 — Relay Pumping, Water Shuttle & Sprinkler/Standpipe Support",
+      "jpr": "NFPA 1002",
+      "type": "definition",
+      "stem": "Under NFPA 1901, what are the minimum dump rate and minimum fill rate required for a compliant Mobile Water Supply Apparatus (tender/tanker)?",
+      "options": [
+        "Minimum 250 gpm dump rate and minimum 250 gpm direct tank fill rate",
+        "Minimum 500 gpm dump rate and minimum 150 gpm direct tank fill rate",
+        "Minimum 1,000 gpm dump rate (for at least 80%–90% of tank capacity) and minimum 1,000 gpm direct tank fill rate",
+        "Minimum 2,500 gpm dump rate and minimum 2,000 gpm direct tank fill rate"
+      ],
+      "answer": 2,
+      "rationale": "NFPA 1901 mandates ≥1,000 gpm dump and fill rates so tenders spend minimal time stationary at the fill and dump sites."
+    },
+    {
+      "id": "do-128",
+      "pillar": "do",
+      "chapter": 9,
+      "chapterTitle": "Relay Pumping, Water Shuttle & Sprinkler/Standpipe Support",
+      "subject": "Rural Water Shuttle",
+      "category": "Ch. 09 — Relay Pumping, Water Shuttle & Sprinkler/Standpipe Support",
+      "jpr": "NFPA 1002",
+      "type": "definition",
+      "stem": "In a multi-tank dump site operation, what is the purpose of a 'jet siphon' placed between two portable folding tanks?",
+      "options": [
+        "Using a small pressurized 1½-inch or 1¾-inch hoseline (typically ~100 psi) to create a venturi suction that rapidly transfers water from secondary storage tanks into the primary drafting tank",
+        "Mixing Class B foam concentrate into the portable folding tank automatically",
+        "Pumping water directly out of a portable tank into a 3rd-floor standpipe riser",
+        "Filtering mud and algae out of a farm pond before filling mobile water tenders"
+      ],
+      "answer": 0,
+      "rationale": "Jet siphons move 500+ gpm between adjacent folding tanks using a single small hoseline, keeping the primary drafting tank full without moving the hard-suction hose."
+    },
+    {
+      "id": "do-129",
+      "pillar": "do",
+      "chapter": 9,
+      "chapterTitle": "Relay Pumping, Water Shuttle & Sprinkler/Standpipe Support",
+      "subject": "Rural Water Shuttle",
+      "category": "Ch. 09 — Relay Pumping, Water Shuttle & Sprinkler/Standpipe Support",
+      "jpr": "NFPA 1002",
+      "type": "scenario",
+      "stem": "A 2,000-gallon tender completes a full shuttle cycle (fill + travel + dump + return) in 10 minutes. Using the IFSTA shuttle formula ($Q = \\text{Tank Capacity} \\times 0.90 / \\text{Cycle Time}$ or usable gallons ÷ cycle time), what is this tender's approximate sustained flow rate?",
+      "options": [
+        "Approximately 90 gpm usable ($900 / 10\\text{ min} = 90\\text{ gpm}$)",
+        "Approximately 180 gpm usable ($2,000 \\times 0.90 = 1,800\\text{ gal} / 10\\text{ min} = 180\\text{ gpm}$; 200 gpm gross)",
+        "Approximately 500 gpm usable ($2,000 / 4\\text{ min} = 500\\text{ gpm}$)",
+        "Approximately 400 gpm usable ($2,000 / 5\\text{ min} = 400\\text{ gpm}$)"
+      ],
+      "answer": 1,
+      "rationale": "IFSTA uses 90% usable capacity (or gross minus residual) divided by total round-trip cycle time: $(2,000 \\times 0.90) / 10 = 180\\text{ gpm}$ per tender."
+    },
+    {
+      "id": "do-130",
+      "pillar": "do",
+      "chapter": 9,
+      "chapterTitle": "Relay Pumping, Water Shuttle & Sprinkler/Standpipe Support",
+      "subject": "Sprinkler & Standpipe Support",
+      "category": "Ch. 09 — Relay Pumping, Water Shuttle & Sprinkler/Standpipe Support",
+      "jpr": "NFPA 1002",
+      "type": "definition",
+      "stem": "What is the standard IFSTA 3rd Ed. default Pump Discharge Pressure ($PDP$) when pumping into the Fire Department Connection (FDC) of an automatic sprinkler system (unless pre-plan/signage specifies otherwise)?",
+      "options": [
+        "150 psi at the FDC (adjusted for any hose friction loss between the pumper and the FDC)",
+        "100 psi at the FDC with the engine left at idle",
+        "50 psi at the FDC so sprinkler pipes do not burst",
+        "250 psi at the FDC regardless of building height or pipe rating"
+      ],
+      "answer": 0,
+      "rationale": "Standard IFSTA sprinkler FDC support pressure is 150 psi (ensuring adequate volume and pressure at activated heads even if municipal supply drops)."
+    },
+    {
+      "id": "do-131",
+      "pillar": "do",
+      "chapter": 9,
+      "chapterTitle": "Relay Pumping, Water Shuttle & Sprinkler/Standpipe Support",
+      "subject": "Sprinkler & Standpipe Support",
+      "category": "Ch. 09 — Relay Pumping, Water Shuttle & Sprinkler/Standpipe Support",
+      "jpr": "NFPA 1002",
+      "type": "scenario",
+      "stem": "You are pumping into a Class I standpipe FDC for an attack crew operating on the 6th floor of a high-rise using a 150-foot 1¾-inch attack line (NP = 100 psi, $FL = 25\\text{ psi}$). Using IFSTA standpipe rules (25 psi standpipe friction loss + 5 psi/floor above ground, negligible 200' 3\" FDC supply loss of 5 psi), what is the required $PDP$?",
+      "options": [
+        "180 psi ($NP = 100 + FL_{\\text{attack}} = 25 + \\text{Standpipe} = 25 + EP\\text{ (5 floors)} = 25 + FL_{\\text{FDC}} = 5 = 180\\text{ psi}$)",
+        "210 psi ($NP = 100 + FL_{\\text{attack}} = 50 + \\text{Standpipe} = 30 + EP = 30 = 210\\text{ psi}$)",
+        "130 psi ($NP = 100 + EP = 25 + FL_{\\text{FDC}} = 5$, omitting attack hose and standpipe losses)",
+        "155 psi ($NP = 100 + FL_{\\text{attack}} = 25 + EP = 25 + FL_{\\text{FDC}} = 5$, omitting 25 psi standpipe loss)"
+      ],
+      "answer": 0,
+      "rationale": "Standpipe PDP = $NP (100) + FL_{\\text{attack}} (25) + \\text{Standpipe AL} (25) + EP [(6-1)\\times 5 = 25] + FL_{\\text{FDC}} (5) = 180\\text{ psi}$."
+    },
+    {
+      "id": "do-132",
+      "pillar": "do",
+      "chapter": 9,
+      "chapterTitle": "Relay Pumping, Water Shuttle & Sprinkler/Standpipe Support",
+      "subject": "Sprinkler & Standpipe Support",
+      "category": "Ch. 09 — Relay Pumping, Water Shuttle & Sprinkler/Standpipe Support",
+      "jpr": "NFPA 1002",
+      "type": "definition",
+      "stem": "Why should a pumper supporting a commercial sprinkler or standpipe FDC connect using at least TWO 2½-inch or 3-inch supply lines (rather than a single 2½-inch line)?",
+      "options": [
+        "Provides redundancy if one line bursts, cuts friction loss to one-quarter, and matches the FDC's dual 2½-inch clapper inlets for high-volume demand",
+        "Because FDC clapper valves will not open mechanically unless both inlets are pressurized simultaneously",
+        "Because a single 2½-inch line cannot fit onto a standard 2½-inch FDC female swivel",
+        "Because NFPA 1901 forbids pumping more than 100 gpm through a single 2½-inch hose"
+      ],
+      "answer": 0,
+      "rationale": "Dual supply lines to the FDC slash friction loss by 75% and protect interior crews from total water loss if one supply hose fails."
+    },
+    {
+      "id": "do-133",
+      "pillar": "do",
+      "chapter": 9,
+      "chapterTitle": "Relay Pumping, Water Shuttle & Sprinkler/Standpipe Support",
+      "subject": "Sprinkler & Standpipe Support",
+      "category": "Ch. 09 — Relay Pumping, Water Shuttle & Sprinkler/Standpipe Support",
+      "jpr": "NFPA 1002",
+      "type": "scenario",
+      "stem": "You connect to a commercial building's FDC and charge the line to 150 psi, but notice the flowmeter reads 0 gpm even though active fire is burning inside the sprinklered warehouse. What critical valve issue must be checked immediately?",
+      "options": [
+        "Increase pump discharge pressure to 350 psi to blow open the closed main valve",
+        "Disconnect from the FDC immediately because 0 gpm proves the fire is already extinguished",
+        "Switch the pump from Volume to Pressure mode and rev to maximum RPM",
+        "Check whether the building's main sprinkler control valve (OS&Y or PIV) is accidentally CLOSED, or whether a check valve/clapper is jammed shut"
+      ],
+      "answer": 3,
+      "rationale": "An improperly closed OS&Y/PIV or obstructed FDC is a classic cause of sprinkler failure; verify control valves are open immediately."
+    },
+    {
+      "id": "do-134",
+      "pillar": "do",
+      "chapter": 9,
+      "chapterTitle": "Relay Pumping, Water Shuttle & Sprinkler/Standpipe Support",
+      "subject": "Sprinkler & Standpipe Support",
+      "category": "Ch. 09 — Relay Pumping, Water Shuttle & Sprinkler/Standpipe Support",
+      "jpr": "NFPA 1002",
+      "type": "definition",
+      "stem": "What is the function of the 'check valve' located immediately behind a building's exterior Fire Department Connection (FDC)?",
+      "options": [
+        "Measures the exact GPM being pumped into the building for municipal water billing",
+        "Automatically shuts off the sprinkler system 10 minutes after fire knockdown",
+        "Allows fire department water to flow INTO the sprinkler/standpipe system while preventing pressurized system water from flowing BACK OUT the FDC when caps are removed",
+        "Prevents fire department engines from pumping more than 100 psi into the building"
+      ],
+      "answer": 2,
+      "rationale": "The FDC check valve holds system water inside while letting firefighters pump in supplemental pressure/volume (and the ball drip valve drains water trapped between the check valve and exterior caps so it doesn't freeze)."
+    },
+    {
+      "id": "do-135",
+      "pillar": "do",
+      "chapter": 9,
+      "chapterTitle": "Relay Pumping, Water Shuttle & Sprinkler/Standpipe Support",
+      "subject": "Rural Water Shuttle",
+      "category": "Ch. 09 — Relay Pumping, Water Shuttle & Sprinkler/Standpipe Support",
+      "jpr": "NFPA 1002",
+      "type": "definition",
+      "stem": "When setting up a portable folding tank at a rural dump site, what site-selection rule is most important for maximizing tank capacity and safety?",
+      "options": [
+        "Place the tank on a 15-degree downhill slope so water flows automatically toward the low-level strainer",
+        "Place the tank on level, solid ground clear of sharp rocks/debris (using a ground tarp) within easy reach of the drafting pumper's hard-suction hose without blocking tender drive-through lanes",
+        "Place the tank directly in the middle of a narrow dead-end driveway so tenders must back into it",
+        "Set up the portable tank at least 200 feet away from the drafting pumper so soft supply hose can be used"
+      ],
+      "answer": 1,
+      "rationale": "Unlevel ground reduces usable tank capacity and collapses aluminum tank frames; level ground + tarp + drive-through tender access maximizes rural shuttle GPM."
+    },
+    {
+      "id": "do-136",
+      "pillar": "do",
+      "chapter": 10,
+      "chapterTitle": "Foam Systems & Apparatus Pump Testing",
+      "subject": "Apparatus Foam Systems",
+      "category": "Ch. 10 — Foam Systems & Apparatus Pump Testing",
+      "jpr": "NFPA 1002",
+      "type": "definition",
+      "stem": "How does an apparatus 'Compressed Air Foam System' (CAFS) differ from a standard aspirated foam nozzle system?",
+      "options": [
+        "CAFS uses liquid nitrogen instead of water to extinguish Class A structural fires",
+        "CAFS injects compressed air directly into the foam solution INSIDE the discharge piping before it enters the hoseline—creating lighter, farther-reaching, uniform finished foam",
+        "CAFS draws ambient atmospheric air only at the nozzle tip using a venturi air-aspirating tube",
+        "CAFS requires an in-line portable eductor set to 200 psi at the pump panel"
+      ],
+      "answer": 1,
+      "rationale": "Because CAFS injects compressed air at the pump, the hoseline is filled with lightweight aerated foam rather than solid water—increasing reach, clinging power, and hose maneuverability (watch for sudden slug-kick if air/water balance shifts)."
+    },
+    {
+      "id": "do-137",
+      "pillar": "do",
+      "chapter": 10,
+      "chapterTitle": "Foam Systems & Apparatus Pump Testing",
+      "subject": "Apparatus Foam Systems",
+      "category": "Ch. 10 — Foam Systems & Apparatus Pump Testing",
+      "jpr": "NFPA 1002",
+      "type": "definition",
+      "stem": "What is the primary operational advantage of an apparatus-mounted 'Direct-Injection' (electronic variable-flow) foam proportioning system over an in-line eductor?",
+      "options": [
+        "Direct-injection systems only work when the nozzle flows exactly 95 gpm at 200 psi",
+        "Direct-injection systems mix foam concentrate directly inside the apparatus's main 750-gallon water tank",
+        "Direct-injection systems require no electricity, sensors, or moving foam pumps to operate",
+        "A flow sensor measures water GPM automatically and a positive-displacement foam pump injects the exact concentrate percentage across wide flow/pressure ranges with minimal backpressure sensitivity"
+      ],
+      "answer": 3,
+      "rationale": "Electronic direct-injection systems (e.g., FoamPro, Husky) track real-time GPM and inject concentrate accurately even when elevation, hose length, or nozzle flows change."
+    },
+    {
+      "id": "do-138",
+      "pillar": "do",
+      "chapter": 10,
+      "chapterTitle": "Foam Systems & Apparatus Pump Testing",
+      "subject": "Apparatus Foam Systems",
+      "category": "Ch. 10 — Foam Systems & Apparatus Pump Testing",
+      "jpr": "NFPA 1002",
+      "type": "definition",
+      "stem": "How does an 'Around-the-Pump' foam proportioner operate, and what is its major limitation on the fireground?",
+      "options": [
+        "It routes a small bypass stream from pump discharge through an eductor back to the pump intake—meaning the entire pump fills with foam solution and incoming hydrant pressure must stay low (≤10 psi or per spec) to avoid stopping pickup",
+        "It allows simultaneous pumping of plain water to one line and 6% Class B foam to another line from the same pump",
+        "It injects foam concentrate directly into a single isolated crosslay while keeping plain water in all other discharges",
+        "It works only at incoming hydrant pressures above 100 psi"
+      ],
+      "answer": 0,
+      "rationale": "Around-the-pump systems put foam through the entire pump casing (preventing simultaneous plain-water discharges) and fail to draft concentrate if intake pressure is too high."
+    },
+    {
+      "id": "do-139",
+      "pillar": "do",
+      "chapter": 10,
+      "chapterTitle": "Foam Systems & Apparatus Pump Testing",
+      "subject": "Apparatus Foam Systems",
+      "category": "Ch. 10 — Foam Systems & Apparatus Pump Testing",
+      "jpr": "NFPA 1002",
+      "type": "definition",
+      "stem": "What is 'batch mixing' in firefighting foam operations, and when is it typically used?",
+      "options": [
+        "Mixing Class A foam and Class B AR-AFFF together in the same concentrate cell to make a universal foam",
+        "Pouring measured foam concentrate directly into the apparatus booster water tank—used only as an emergency/specialty method (mainly Class A) because it restricts the tank to foam until thoroughly flushed",
+        "Using an electronic flow-meter to inject concentrate into a 2½-inch discharge manifold",
+        "Running two in-line eductors in series to double the foam expansion ratio"
+      ],
+      "answer": 1,
+      "rationale": "Batch mixing works in a pinch (e.g., wildland Class A), but you lose plain-water capability until the tank is drained and flushed, and you must NEVER mix incompatible foam concentrates."
+    },
+    {
+      "id": "do-140",
+      "pillar": "do",
+      "chapter": 10,
+      "chapterTitle": "Foam Systems & Apparatus Pump Testing",
+      "subject": "Apparatus Foam Systems",
+      "category": "Ch. 10 — Foam Systems & Apparatus Pump Testing",
+      "jpr": "NFPA 1002",
+      "type": "scenario",
+      "stem": "During a flammable liquid spill incident, you flow 250 gpm of 3% Class B foam solution for 10 minutes. How many total gallons of Class B foam concentrate are consumed?",
+      "options": [
+        "150 gallons of concentrate ($250 \\times 0.06 \\times 10 = 150\\text{ gal}$)",
+        "7.5 gallons of concentrate total for the entire 10-minute operation",
+        "30 gallons of concentrate ($250 \\times 0.012 \\times 10 = 30\\text{ gal}$)",
+        "75 gallons of concentrate ($250\\text{ gpm} \\times 0.03 = 7.5\\text{ gpm}$; $7.5 \\times 10\\text{ min} = 75\\text{ gal}$)"
+      ],
+      "answer": 3,
+      "rationale": "$\\text{Concentrate} = \\text{GPM} \\times \\% \\times \\text{Minutes} = 250 \\times 0.03 \\times 10 = 75\\text{ gallons}$ (fifteen 5-gallon pails!)."
+    },
+    {
+      "id": "do-141",
+      "pillar": "do",
+      "chapter": 10,
+      "chapterTitle": "Foam Systems & Apparatus Pump Testing",
+      "subject": "Apparatus Foam Systems",
+      "category": "Ch. 10 — Foam Systems & Apparatus Pump Testing",
+      "jpr": "NFPA 1002",
+      "type": "definition",
+      "stem": "What critical safety precaution must a Driver/Operator follow when refilling an onboard Class A or Class B foam concentrate tank?",
+      "options": [
+        "Leave the foam tank vent cap completely removed while driving to prevent vacuum lock",
+        "Verify the exact concentrate type/compatibility before pouring—mixing incompatible concentrates (e.g., Class A with Class B, or different brands/chemistries) can gel into solid sludge and ruin the foam system",
+        "Always top off a half-empty Class B tank with Class A foam to save space",
+        "Dilute concentrate 50/50 with tap water inside the foam cell so it flows faster"
+      ],
+      "answer": 1,
+      "rationale": "Mixing incompatible foam concentrates causes chemical gelling that plugs pumps, strainers, and injectors permanently."
+    },
+    {
+      "id": "do-142",
+      "pillar": "do",
+      "chapter": 10,
+      "chapterTitle": "Foam Systems & Apparatus Pump Testing",
+      "subject": "Apparatus Pump Testing",
+      "category": "Ch. 10 — Foam Systems & Apparatus Pump Testing",
+      "jpr": "NFPA 1002",
+      "type": "definition",
+      "stem": "Under NFPA 1911, how often must in-service fire apparatus pumps undergo a formal annual service test, and what are the three primary pumping capacity/pressure test points?",
+      "options": [
+        "Monthly: 100% capacity at 250 psi (30 min) and 50% capacity at 150 psi (5 min)",
+        "Every 5 years: 100% capacity at 100 psi (10 min), 50% capacity at 150 psi (10 min), and 25% capacity at 200 psi (10 min)",
+        "Annually (and after major pump repair): 100% rated capacity at 150 psi net pump pressure (20 min), 70% capacity at 200 psi (10 min), and 50% capacity at 250 psi (10 min)",
+        "Annually: 100% capacity at 200 psi (60 min) with no overload or vacuum test required"
+      ],
+      "answer": 2,
+      "rationale": "NFPA 1911 annual pump service test: 20 min @ 100% / 150 psi; 10 min @ 70% / 200 psi; 10 min @ 50% / 250 psi (plus overload, pressure control, vacuum, priming, and tank-to-pump tests)."
+    },
+    {
+      "id": "do-143",
+      "pillar": "do",
+      "chapter": 10,
+      "chapterTitle": "Foam Systems & Apparatus Pump Testing",
+      "subject": "Apparatus Pump Testing",
+      "category": "Ch. 10 — Foam Systems & Apparatus Pump Testing",
+      "jpr": "NFPA 1002",
+      "type": "definition",
+      "stem": "During an NFPA 1911 annual pump service test, what are the requirements for the 'Pump Vacuum Test' (dry vacuum test)?",
+      "options": [
+        "Pull at least 10 inches of mercury (in. Hg) vacuum; vacuum drop must NOT exceed 5 in. Hg in 1 minute",
+        "Pull at least 15 inches of mercury (in. Hg) vacuum while flowing 500 gpm from a hydrant",
+        "Pull at least 28 inches of mercury (in. Hg) vacuum; vacuum drop must be exactly 0 in. Hg for 30 minutes",
+        "Pull at least 22 inches of mercury (in. Hg) vacuum with all intakes/discharges capped and shut off the primer; vacuum drop must NOT exceed 10 in. Hg in 5 minutes"
+      ],
+      "answer": 3,
+      "rationale": "NFPA 1911 vacuum test benchmark: pull ≥22 in. Hg, shut off primer, and hold for 5 minutes with ≤10 in. Hg loss (adjusted for altitude above 1,000 ft)."
+    },
+    {
+      "id": "do-144",
+      "pillar": "do",
+      "chapter": 10,
+      "chapterTitle": "Foam Systems & Apparatus Pump Testing",
+      "subject": "Apparatus Pump Testing",
+      "category": "Ch. 10 — Foam Systems & Apparatus Pump Testing",
+      "jpr": "NFPA 1002",
+      "type": "definition",
+      "stem": "What is the NFPA 1911 'Overload Test' requirement for pumps rated at 750 gpm or greater during annual service testing?",
+      "options": [
+        "Deliver 100% of rated capacity at 165 psi net pump discharge pressure for 5 minutes (verifying adequate engine horsepower reserve)",
+        "Deliver 70% of rated capacity at 150 psi net pump discharge pressure for 20 minutes",
+        "Deliver 100% of rated capacity at 300 psi net pump discharge pressure for 10 minutes",
+        "Deliver 150% of rated capacity at 250 psi net pump discharge pressure for 15 minutes"
+      ],
+      "answer": 0,
+      "rationale": "The overload test (100% capacity at 165 psi net for 5 minutes, pumps ≥750 gpm) proves the diesel engine has reserve horsepower beyond the 150 psi rating."
+    },
+    {
+      "id": "do-145",
+      "pillar": "do",
+      "chapter": 10,
+      "chapterTitle": "Foam Systems & Apparatus Pump Testing",
+      "subject": "Apparatus Pump Testing",
+      "category": "Ch. 10 — Foam Systems & Apparatus Pump Testing",
+      "jpr": "NFPA 1002",
+      "type": "definition",
+      "stem": "What is the NFPA 1911 'Tank-to-Pump Flow Rate Test' benchmark for a pumper with a water tank of 500 gallons or larger?",
+      "options": [
+        "Must deliver at least 1,000 gpm from the onboard water tank until the tank is 100% empty",
+        "Must deliver at least 750 gpm from the onboard water tank at 250 psi net discharge pressure",
+        "Must deliver at least 500 gpm from the onboard water tank through the pump until 80% of the rated tank capacity has been discharged (250 gpm minimum for tanks <500 gal)",
+        "Must deliver at least 150 gpm from the onboard water tank for exactly 60 seconds"
+      ],
+      "answer": 2,
+      "rationale": "NFPA 1911 Tank-to-Pump test: ≥500 gpm for tanks ≥500 gal (≥250 gpm for tanks 300–499 gal) through 80% of tank volume."
+    },
+    {
+      "id": "do-146",
+      "pillar": "do",
+      "chapter": 10,
+      "chapterTitle": "Foam Systems & Apparatus Pump Testing",
+      "subject": "Apparatus Pump Testing",
+      "category": "Ch. 10 — Foam Systems & Apparatus Pump Testing",
+      "jpr": "NFPA 1002",
+      "type": "definition",
+      "stem": "During annual NFPA 1911 pump testing, what is the maximum allowable error on the master discharge and master intake pressure gauges before they must be recalibrated or replaced?",
+      "options": [
+        "Must be accurate within ±50 psi at 150 psi test pressure",
+        "Must be accurate within ±25% of full-scale reading",
+        "Must be accurate within ±3% of full-scale (or ±10 psi per legacy field checks; NFPA 1911 specifies accuracy within ±3% of full-scale reading against a calibrated test gauge)",
+        "Gauge accuracy is not checked during annual NFPA 1911 service testing"
+      ],
+      "answer": 2,
+      "rationale": "Inaccurate pump gauges cause dangerous under- or over-pressurization of interior attack lines; NFPA 1911 requires checking gauges against a calibrated test gauge."
+    },
+    {
+      "id": "do-147",
+      "pillar": "do",
+      "chapter": 10,
+      "chapterTitle": "Foam Systems & Apparatus Pump Testing",
+      "subject": "Apparatus Pump Testing",
+      "category": "Ch. 10 — Foam Systems & Apparatus Pump Testing",
+      "jpr": "NFPA 1002",
+      "type": "definition",
+      "stem": "What is the primary difference between an NFPA 1901 'Pump Certification Test' (UL/third-party acceptance test) and an NFPA 1911 'Annual Service Test'?",
+      "options": [
+        "Certification testing is performed only from a municipal hydrant; annual testing is performed only at the factory",
+        "There is no difference in duration or test requirements between certification and annual testing",
+        "Certification testing is a rigorous 3-hour factory acceptance test on a new apparatus (2 hr @ 100%/150 psi, 30 min @ 70%/200 psi, 30 min @ 50%/250 psi); annual service testing is a shorter 40-minute in-service verification",
+        "Annual service testing lasts 6 hours at 300 psi; certification testing lasts only 15 minutes"
+      ],
+      "answer": 2,
+      "rationale": "New apparatus undergo a 3-hour UL certification test (2 hr / 30 min / 30 min); in-service apparatus undergo the 40-minute annual NFPA 1911 test (20 min / 10 min / 10 min)."
+    },
+    {
+      "id": "do-148",
+      "pillar": "do",
+      "chapter": 10,
+      "chapterTitle": "Foam Systems & Apparatus Pump Testing",
+      "subject": "Apparatus Pump Testing",
+      "category": "Ch. 10 — Foam Systems & Apparatus Pump Testing",
+      "jpr": "NFPA 1002",
+      "type": "scenario",
+      "stem": "During an annual service test on a 1,500 gpm pumper drafting from a test pit, the engine reaches maximum governed RPM at 150 psi net pressure, yet the Pitot gauges show only 1,280 gpm. What does this indicate?",
+      "options": [
+        "The Pitot gauge should be held 6 inches farther from the nozzle tip to raise the reading",
+        "The pump passed because anything above 75% of rated capacity is acceptable for older engines",
+        "The Driver/Operator should switch the two-stage pump into Pressure (series) mode to hit 1,500 gpm",
+        "The pump failed to meet 100% rated capacity (1,500 gpm) and requires mechanical diagnosis (such as worn wear rings, engine power loss, or intake restriction) before passing"
+      ],
+      "answer": 3,
+      "rationale": "A pumper must deliver 100% of its rated capacity (1,500 gpm at 150 psi) without exceeding governed RPM; falling short signals wear rings, impeller damage, intake obstruction, or diesel power loss."
+    },
+    {
+      "id": "do-149",
+      "pillar": "do",
+      "chapter": 10,
+      "chapterTitle": "Foam Systems & Apparatus Pump Testing",
+      "subject": "Apparatus Pump Testing",
+      "category": "Ch. 10 — Foam Systems & Apparatus Pump Testing",
+      "jpr": "NFPA 1002",
+      "type": "definition",
+      "stem": "What is the maximum allowable water temperature and minimum air/water conditions specified by NFPA 1911 for conducting an accurate drafting pump service test?",
+      "options": [
+        "Water temperature between 35°F and 90°F, lift not exceeding 10 feet (through 20 ft of suction hose), and strainer submerged at least 2 feet below the surface",
+        "Water temperature between 70°F and 120°F, lift at least 20 feet, and strainer 6 inches below surface",
+        "NFPA 1911 allows pump service testing only inside indoor heated concrete pits at 68°F",
+        "Water temperature below 32°F, lift of 15 feet, using 50 feet of soft 5-inch supply hose"
+      ],
+      "answer": 0,
+      "rationale": "Standard test conditions (35°F–90°F water, ≤10 ft lift, ≥2 ft submergence, barometric pressure ≥29 in. Hg) keep test results consistent and repeatable year-to-year."
+    },
+    {
+      "id": "do-150",
+      "pillar": "do",
+      "chapter": 10,
+      "chapterTitle": "Foam Systems & Apparatus Pump Testing",
+      "subject": "Apparatus Foam Systems",
+      "category": "Ch. 10 — Foam Systems & Apparatus Pump Testing",
+      "jpr": "NFPA 1002",
+      "type": "scenario",
+      "stem": "While operating a Compressed Air Foam System (CAFS) on an exterior exposure protection assignment, what happens to the foam consistency if you INCREASE the air-to-water ratio (more CFM of air per GPM of water)?",
+      "options": [
+        "The finished foam becomes WETTER and runnier, soaking rapidly into deep-seated mulch piles",
+        "The finished foam becomes DRIER and stiffer ('shaving cream' consistency), clinging better to vertical walls and roofs for longer thermal insulation",
+        "The foam concentrate proportioning percentage automatically doubles from 0.5% to 1.0%",
+        "The hoseline becomes twice as heavy and loses 50% of its stream reach"
+      ],
+      "answer": 1,
+      "rationale": "More air = drier, shaving-cream CAFS foam (great for vertical exposure protection/clinging); less air = wetter, fluid CAFS foam (great for deep Class A penetration)."
+    }
+  ]
+}
