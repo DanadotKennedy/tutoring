@@ -1,0 +1,3250 @@
+{
+  "id": "ifsta8-ff1-ch01-05-16",
+  "title": "IFSTA Essentials 8th Ed. — FF1 (Ch. 1–5 & 16)",
+  "subtitle": "IFSTA Essentials of Fire Fighting, 8th Ed. (NFPA 1010) • Chapters 1–5 & 16 • 180 Questions",
+  "passThreshold": 80,
+  "passScore": 80,
+  "timeLimitMinutes": 180,
+  "questions": [
+    {
+      "id": "ifsta8-c01-01",
+      "chapter": 1,
+      "chapterTitle": "Introduction to the Fire Service and Firefighter Safety",
+      "subject": "Fire Service Organization, Mission & Culture",
+      "category": "Ch. 01 — Introduction to the Fire Service and Firefighter Safety",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "In fire department organizational structure, what does the management principle of 'unity of command' require for every firefighter?",
+      "options": [
+        "One officer should supervise at least twelve firefighters during interior attack",
+        "All mutual-aid agencies must use identical radio frequencies and apparatus",
+        "Each firefighter reports directly to only one designated supervisor at a time",
+        "Every company in a battalion must operate from the same fire station"
+      ],
+      "answer": 2,
+      "rationale": "Unity of command ensures every firefighter answers to a single direct supervisor, eliminating conflicting orders and maintaining clear accountability."
+    },
+    {
+      "id": "ifsta8-c01-02",
+      "chapter": 1,
+      "chapterTitle": "Introduction to the Fire Service and Firefighter Safety",
+      "subject": "Fire Service Organization, Mission & Culture",
+      "category": "Ch. 01 — Introduction to the Fire Service and Firefighter Safety",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "What is the recommended 'span of control' ratio for a single supervisor in the fire service and NIMS-ICS?",
+      "options": [
+        "Eight to twelve subordinates per supervisor, with ten being the ideal ratio",
+        "Three to seven subordinates per supervisor, with five being the ideal ratio",
+        "One to two subordinates per supervisor on every residential fire response",
+        "Ten to fifteen subordinates per supervisor whenever portable radios are active"
+      ],
+      "answer": 1,
+      "rationale": "Span of control is 3 to 7 (optimum 5); exceeding 7 subordinates overloads a supervisor and requires delegating or dividing into Divisions/Groups."
+    },
+    {
+      "id": "ifsta8-c01-03",
+      "chapter": 1,
+      "chapterTitle": "Introduction to the Fire Service and Firefighter Safety",
+      "subject": "Fire Service Organization, Mission & Culture",
+      "category": "Ch. 01 — Introduction to the Fire Service and Firefighter Safety",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "How does a 'standard operating procedure (SOP)' differ from a 'standard operating guideline (SOG)' in fire service operations?",
+      "options": [
+        "SOGs are legally enforceable criminal laws; SOPs are informal crew suggestions",
+        "SOGs forbid any deviation on scene; SOPs allow firefighters to skip safety steps",
+        "SOPs establish strict step-by-step rules; SOGs allow flexible tactical judgment",
+        "SOPs apply strictly to volunteer departments; SOGs apply strictly to career crews"
+      ],
+      "answer": 2,
+      "rationale": "SOPs provide rigid, step-by-step mandatory sequences, while SOGs provide general operational frameworks allowing officers to adapt to unique scene conditions."
+    },
+    {
+      "id": "ifsta8-c01-04",
+      "chapter": 1,
+      "chapterTitle": "Introduction to the Fire Service and Firefighter Safety",
+      "subject": "Fire Service Organization, Mission & Culture",
+      "category": "Ch. 01 — Introduction to the Fire Service and Firefighter Safety",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "What is the primary operational difference between an 'engine company' and a 'truck (ladder) company' on a typical structure fire?",
+      "options": [
+        "Engine companies handle water and hoselines; truck companies handle search and ladders",
+        "Truck companies establish hydrant supply; engine companies cut roof ventilation holes",
+        "Truck companies pump booster water; engine companies perform exclusively exterior salvage",
+        "Engine companies respond strictly to EMS calls; truck companies fight all structural fires"
+      ],
+      "answer": 0,
+      "rationale": "Engine companies focus on water supply, hoselines, and fire attack; truck/ladder companies handle forcible entry, search/rescue, ladders, ventilation, and overhaul."
+    },
+    {
+      "id": "ifsta8-c01-05",
+      "chapter": 1,
+      "chapterTitle": "Introduction to the Fire Service and Firefighter Safety",
+      "subject": "Fire Service Organization, Mission & Culture",
+      "category": "Ch. 01 — Introduction to the Fire Service and Firefighter Safety",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "Under NFPA 1010 (which consolidated NFPA 1001 in IFSTA 8th Edition), what is the key distinction between a Firefighter I and a Firefighter II?",
+      "options": [
+        "FF1 responds only to brush fires; FF2 responds only to commercial high-rise fires",
+        "FF2 holds full Incident Commander authority over Battalion Chiefs on multi-alarm fires",
+        "FF1 works under direct supervision; FF2 leads small teams generally",
+        "FF1 is restricted strictly to station chores until completing FF2 written certification"
+      ],
+      "answer": 2,
+      "rationale": "FF1 performs foundational firefighting duties under direct supervision; FF2 handles advanced suppression, rescue support, fire cause support, and coordinates teams under general supervision."
+    },
+    {
+      "id": "ifsta8-c01-06",
+      "chapter": 1,
+      "chapterTitle": "Introduction to the Fire Service and Firefighter Safety",
+      "subject": "Fire Service Organization, Mission & Culture",
+      "category": "Ch. 01 — Introduction to the Fire Service and Firefighter Safety",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "What does 'division of labor' accomplish when multiple fire companies arrive on a working residential fire?",
+      "options": [
+        "Breaks incidents into distinct crew tasks, preventing duplication",
+        "Requires every firefighter to perform every single task alone without backup",
+        "Divides the municipal fire budget equally between suppression and fire prevention",
+        "Separates career firefighters from call firefighters into separate radio channels"
+      ],
+      "answer": 0,
+      "rationale": "Division of labor assigns distinct responsibilities to each company (attack, water supply, search, ventilation, RIC) so critical tasks are completed efficiently without overlap."
+    },
+    {
+      "id": "ifsta8-c01-07",
+      "chapter": 1,
+      "chapterTitle": "Introduction to the Fire Service and Firefighter Safety",
+      "subject": "Fire Service Organization, Mission & Culture",
+      "category": "Ch. 01 — Introduction to the Fire Service and Firefighter Safety",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "What is the primary purpose of the 'chain of command' (scalar structure) inside a fire and emergency services organization?",
+      "options": [
+        "Provides a clear vertical line of authority from the Fire Chief down to firefighters",
+        "Replaces written standard operating procedures during routine station maintenance",
+        "Allows any firefighter to bypass officers and change municipal budgets directly",
+        "Eliminates the need for formal incident command on single-family house fires"
+      ],
+      "answer": 0,
+      "rationale": "A scalar chain of command establishes clear authority, orderly communication, and accountability flowing downward and upward through each rank."
+    },
+    {
+      "id": "ifsta8-c01-08",
+      "chapter": 1,
+      "chapterTitle": "Introduction to the Fire Service and Firefighter Safety",
+      "subject": "Fire Service Organization, Mission & Culture",
+      "category": "Ch. 01 — Introduction to the Fire Service and Firefighter Safety",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "What are the three primary funding and staffing models for public fire departments across North America?",
+      "options": [
+        "Industrial, military, and municipal police departments",
+        "Career (paid), volunteer, and combination departments",
+        "Federal, private insurance, and commercial utility departments",
+        "Statewide, regional hospital, and private ambulance departments"
+      ],
+      "answer": 1,
+      "rationale": "Public fire departments operate primarily as career (full-time paid), volunteer, or combination (mix of career and volunteer/paid-on-call personnel)."
+    },
+    {
+      "id": "ifsta8-c01-09",
+      "chapter": 1,
+      "chapterTitle": "Introduction to the Fire Service and Firefighter Safety",
+      "subject": "Fire Service Organization, Mission & Culture",
+      "category": "Ch. 01 — Introduction to the Fire Service and Firefighter Safety",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "How does 'automatic aid' differ from 'mutual aid' when neighboring fire departments assist each other?",
+      "options": [
+        "Automatic aid dispatches on initial alarm; mutual aid is requested",
+        "Automatic aid applies only to wildland fires; mutual aid applies only to EMS calls",
+        "Mutual aid dispatches automatically on every alarm; automatic aid needs chief approval",
+        "Mutual aid is billed per hour automatically; automatic aid is prohibited across town lines"
+      ],
+      "answer": 0,
+      "rationale": "Automatic aid is a pre-programmed reciprocal dispatch based on closest unit/alarm card; mutual aid is requested by the IC when local resources are exceeded."
+    },
+    {
+      "id": "ifsta8-c01-10",
+      "chapter": 1,
+      "chapterTitle": "Introduction to the Fire Service and Firefighter Safety",
+      "subject": "Fire Service Organization, Mission & Culture",
+      "category": "Ch. 01 — Introduction to the Fire Service and Firefighter Safety",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "Which specialized fire company is equipped primarily for technical rescue, extrication, forcible entry, search, and Rapid Intervention (RIC) duties?",
+      "options": [
+        "Brush (wildland) company",
+        "Fire police traffic company",
+        "Water tender (tanker) company",
+        "Rescue (squad) company"
+      ],
+      "answer": 3,
+      "rationale": "Rescue/squad companies carry specialized hydraulic extrication, rope, collapse, and forcible entry gear to perform search, rescue, and RIC operations."
+    },
+    {
+      "id": "ifsta8-c01-11",
+      "chapter": 1,
+      "chapterTitle": "Introduction to the Fire Service and Firefighter Safety",
+      "subject": "NFPA Safety Standards, Health & Wellness",
+      "category": "Ch. 01 — Introduction to the Fire Service and Firefighter Safety",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "Which comprehensive NFPA standard establishes the baseline requirements for a fire department's Occupational Safety, Health, and Wellness Program?",
+      "options": [
+        "NFPA 1500",
+        "NFPA 1962",
+        "NFPA 1971",
+        "NFPA 1002"
+      ],
+      "answer": 0,
+      "rationale": "NFPA 1500 (now consolidating into NFPA 1550 in newer cycles, still heavily cited as NFPA 1500 in IFSTA 8th Ed.) sets the baseline for fire department occupational safety and health."
+    },
+    {
+      "id": "ifsta8-c01-12",
+      "chapter": 1,
+      "chapterTitle": "Introduction to the Fire Service and Firefighter Safety",
+      "subject": "NFPA Safety Standards, Health & Wellness",
+      "category": "Ch. 01 — Introduction to the Fire Service and Firefighter Safety",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "What is the leading cause of on-duty firefighter fatalities (LODDs) in the United States year after year?",
+      "options": [
+        "Structural roof collapses during commercial warehouse vertical ventilation",
+        "Sudden cardiac events driven by physical stress, heat, and overexertion",
+        "Direct flame burns sustained during residential interior fire attacks",
+        "Electrocution from overhead power lines during ground ladder raises"
+      ],
+      "answer": 1,
+      "rationale": "Sudden cardiac death driven by stress, overexertion, heat load, and underlying cardiovascular risk remains the #1 cause of firefighter LODDs."
+    },
+    {
+      "id": "ifsta8-c01-13",
+      "chapter": 1,
+      "chapterTitle": "Introduction to the Fire Service and Firefighter Safety",
+      "subject": "NFPA Safety Standards, Health & Wellness",
+      "category": "Ch. 01 — Introduction to the Fire Service and Firefighter Safety",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "Which NFPA standard governs the Comprehensive Occupational Medical Program for Fire Departments, including annual medical physicals for firefighters?",
+      "options": [
+        "NFPA 1403",
+        "NFPA 1584",
+        "NFPA 1582",
+        "NFPA 1851"
+      ],
+      "answer": 2,
+      "rationale": "NFPA 1582 covers annual occupational medical evaluations; NFPA 1583 covers health-related fitness programs; NFPA 1584 covers incident scene rehabilitation."
+    },
+    {
+      "id": "ifsta8-c01-14",
+      "chapter": 1,
+      "chapterTitle": "Introduction to the Fire Service and Firefighter Safety",
+      "subject": "NFPA Safety Standards, Health & Wellness",
+      "category": "Ch. 01 — Introduction to the Fire Service and Firefighter Safety",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "What is the primary purpose of the National Fallen Firefighters Foundation (NFFF) '16 Firefighter Life Safety Initiatives' (Everyone Goes Home)?",
+      "options": [
+        "Set minimum hourly wage rates and shift schedules for career firefighters",
+        "Mandate exact pump discharge pressures for 1¾-inch interior attack hoselines",
+        "Establish national hydrant thread dimensions for all municipal water utilities",
+        "Cultural and operational steps preventing firefighter deaths/injuries"
+      ],
+      "answer": 3,
+      "rationale": "The 16 Firefighter Life Safety Initiatives target cultural change, accountability, risk management, medical/fitness readiness, and apparatus safety to reduce LODDs."
+    },
+    {
+      "id": "ifsta8-c01-15",
+      "chapter": 1,
+      "chapterTitle": "Introduction to the Fire Service and Firefighter Safety",
+      "subject": "NFPA Safety Standards, Health & Wellness",
+      "category": "Ch. 01 — Introduction to the Fire Service and Firefighter Safety",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "Which core principle of risk management taught in IFSTA 8th Edition guides every tactical decision on the fireground?",
+      "options": [
+        "Protect uninsured commercial property ahead of searching occupied residential bedrooms",
+        "Never enter any burning structure unless zero smoke is visible from exterior windows",
+        "Risk everything on every alarm regardless of whether occupants can possibly survive",
+        "Risk a lot for savable lives; little for property; nothing for lost"
+      ],
+      "answer": 3,
+      "rationale": "Gordon Graham / IAFC / IFSTA risk-benefit framework: Risk a lot to save savable lives, risk a little in a calculated manner for savable property, risk nothing for what is already lost."
+    },
+    {
+      "id": "ifsta8-c01-16",
+      "chapter": 1,
+      "chapterTitle": "Introduction to the Fire Service and Firefighter Safety",
+      "subject": "NFPA Safety Standards, Health & Wellness",
+      "category": "Ch. 01 — Introduction to the Fire Service and Firefighter Safety",
+      "jpr": "NFPA 1010",
+      "type": "scenario",
+      "stem": "While riding in the jump seat of Engine 3 responding Code 3 to a working house fire, a recruit realizes their seatbelt is tangled behind their SCBA harness. What is the mandatory NFPA 1500 rule?",
+      "options": [
+        "Leave the seatbelt unbuckled on short responses under two miles in town",
+        "Stand up briefly while moving to untangle the belt and don turnout coat",
+        "Ride standing on the rear tailboard step until the engine reaches the hydrant",
+        "Remain seated and belted at all times whenever the apparatus is in motion"
+      ],
+      "answer": 3,
+      "rationale": "NFPA 1500 requires all personnel to be seated inside an enclosed cab with seatbelts fastened whenever the apparatus is moving—never stand to dress or ride the tailboard."
+    },
+    {
+      "id": "ifsta8-c01-17",
+      "chapter": 1,
+      "chapterTitle": "Introduction to the Fire Service and Firefighter Safety",
+      "subject": "NFPA Safety Standards, Health & Wellness",
+      "category": "Ch. 01 — Introduction to the Fire Service and Firefighter Safety",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "Which NFPA standard establishes the requirements for emergency scene Rehabilitation (Rehab)—including rest, hydration, cooling, and medical monitoring?",
+      "options": [
+        "NFPA 1932",
+        "NFPA 1981",
+        "NFPA 1584",
+        "NFPA 1582"
+      ],
+      "answer": 2,
+      "rationale": "NFPA 1584 governs the Rehabilitation Process for Members During Emergency Operations and Training Exercises (hydration, cooling/warming, rest, nourishment, vitals)."
+    },
+    {
+      "id": "ifsta8-c01-18",
+      "chapter": 1,
+      "chapterTitle": "Introduction to the Fire Service and Firefighter Safety",
+      "subject": "NFPA Safety Standards, Health & Wellness",
+      "category": "Ch. 01 — Introduction to the Fire Service and Firefighter Safety",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "What is the primary goal of a fire department's 'Infection Control Program' under NFPA 1581?",
+      "options": [
+        "Prevent firefighter exposure to bloodborne and airborne pathogens via PPE and vaccines",
+        "Track the expiration dates of Class B firefighting foam concentrates in storage",
+        "Eliminate structural mildew inside woven-jacket fire hose stored on apparatus",
+        "Ensure all fire stations pass annual commercial restaurant kitchen inspections"
+      ],
+      "answer": 0,
+      "rationale": "NFPA 1581 (Fire Department Infection Control Program) mandates Body Substance Isolation (BSI), vaccinations, exposure reporting, and post-exposure medical follow-up."
+    },
+    {
+      "id": "ifsta8-c01-19",
+      "chapter": 1,
+      "chapterTitle": "Introduction to the Fire Service and Firefighter Safety",
+      "subject": "NFPA Safety Standards, Health & Wellness",
+      "category": "Ch. 01 — Introduction to the Fire Service and Firefighter Safety",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "Why is maintaining a regular cardiovascular and functional strength fitness program (NFPA 1583) directly tied to fireground survival?",
+      "options": [
+        "Permits a single firefighter to conduct interior search without two-in/two-out",
+        "Lowers cardiac risk, cuts SCBA air use, and prevents strains",
+        "Allows firefighters to enter IDLH atmospheres safely without wearing full SCBA",
+        "Eliminates the need for annual NFPA 1582 medical evaluations by physicians"
+      ],
+      "answer": 1,
+      "rationale": "High physical fitness lowers heart strain under extreme heat, improves SCBA air efficiency, and reduces strains/sprains (the #1 cause of non-fatal firefighter injuries)."
+    },
+    {
+      "id": "ifsta8-c01-20",
+      "chapter": 1,
+      "chapterTitle": "Introduction to the Fire Service and Firefighter Safety",
+      "subject": "NFPA Safety Standards, Health & Wellness",
+      "category": "Ch. 01 — Introduction to the Fire Service and Firefighter Safety",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "What is the leading type of NON-FATAL on-duty injury suffered by firefighters during fireground and station operations?",
+      "options": [
+        "Hearing loss caused by station alerting tones during overnight shifts",
+        "Severe third-degree thermal burns across the torso and arms",
+        "Acute carbon monoxide poisoning requiring hyperbaric oxygen therapy",
+        "Strains, sprains, and musculoskeletal soft-tissue injuries"
+      ],
+      "answer": 3,
+      "rationale": "Strains, sprains, and overexertion musculoskeletal injuries consistently account for the largest share of non-fatal firefighter injuries."
+    },
+    {
+      "id": "ifsta8-c01-21",
+      "chapter": 1,
+      "chapterTitle": "Introduction to the Fire Service and Firefighter Safety",
+      "subject": "Behavioral Health, Cancer Prevention & Station Safety",
+      "category": "Ch. 01 — Introduction to the Fire Service and Firefighter Safety",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "Why is occupational cancer a top focus of modern firefighter health programs in IFSTA 8th Edition?",
+      "options": [
+        "Structural turnout coats contain radioactive shielding that degrades after five years",
+        "Municipal hydrant water carries toxic industrial solvents during routine hose drills",
+        "Thermal imaging cameras emit high-dose ionizing radiation during interior searches",
+        "Synthetic fire smoke and diesel exhaust expose crews to carcinogens via skin and lungs"
+      ],
+      "answer": 3,
+      "rationale": "Firefighters face significantly higher cancer rates from inhaling/absorbing PAHs, benzene, formaldehyde, and soot through skin (especially neck/jaw) and lungs, plus station diesel exhaust."
+    },
+    {
+      "id": "ifsta8-c01-22",
+      "chapter": 1,
+      "chapterTitle": "Introduction to the Fire Service and Firefighter Safety",
+      "subject": "Behavioral Health, Cancer Prevention & Station Safety",
+      "category": "Ch. 01 — Introduction to the Fire Service and Firefighter Safety",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "Which combination of post-fire station and scene practices most effectively reduces firefighter dermal absorption of carcinogenic fire soot?",
+      "options": [
+        "Rinsing only leather boots while waiting until the end of the month to wash hoods",
+        "Gross decon, bagging dirty PPE outside cab, skin wipes, fast shower",
+        "Storing used turnout pants right beside bunkroom beds for faster night response",
+        "Wearing smoky turnout coats into the station dayroom so they air out slowly"
+      ],
+      "answer": 1,
+      "rationale": "Gross decon on scene, keeping contaminated PPE out of cabs and living quarters, using cleansing wipes immediately, swapping clean hoods, and showering within an hour drastically cut carcinogen absorption."
+    },
+    {
+      "id": "ifsta8-c01-23",
+      "chapter": 1,
+      "chapterTitle": "Introduction to the Fire Service and Firefighter Safety",
+      "subject": "Behavioral Health, Cancer Prevention & Station Safety",
+      "category": "Ch. 01 — Introduction to the Fire Service and Firefighter Safety",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "How do modern fire stations prevent apparatus diesel exhaust fumes (a known carcinogen) from contaminating firefighter living and sleeping quarters?",
+      "options": [
+        "Source-capture tailpipe exhaust systems and positive-pressure bays",
+        "Opening bunkroom doors wide into the apparatus bay so air circulates evenly",
+        "Idling diesel engines for ten minutes indoors every morning to burn off soot",
+        "Spraying scented air fresheners inside the apparatus bay after every shift check"
+      ],
+      "answer": 0,
+      "rationale": "Direct source-capture exhaust removal systems, closed bay-to-living-quarter doors, and positive pressure in living quarters keep diesel particulates out of bunks and kitchens."
+    },
+    {
+      "id": "ifsta8-c01-24",
+      "chapter": 1,
+      "chapterTitle": "Introduction to the Fire Service and Firefighter Safety",
+      "subject": "Behavioral Health, Cancer Prevention & Station Safety",
+      "category": "Ch. 01 — Introduction to the Fire Service and Firefighter Safety",
+      "jpr": "NFPA 1010",
+      "type": "scenario",
+      "stem": "After a traumatic pediatric drowning call, a normally upbeat firefighter on your crew becomes withdrawn, irritable, and mentions having nightmares and drinking heavily to sleep. What is the BEST supportive action?",
+      "options": [
+        "Ignore the warning signs completely unless they fail a physical fitness drill",
+        "Show concern privately, offer peer support or EAP, notify officer",
+        "Tell them to toughen up because emotional reactions show weakness in the firehouse",
+        "Joke about the call loudly at dinner so the firefighter gets over it quickly"
+      ],
+      "answer": 1,
+      "rationale": "IFSTA 8th Ed. stresses behavioral health awareness: recognize PTSD, depression, substance abuse, and suicide warning signs early and connect peers to confidential Peer Support, EAP, or clinical help."
+    },
+    {
+      "id": "ifsta8-c01-25",
+      "chapter": 1,
+      "chapterTitle": "Introduction to the Fire Service and Firefighter Safety",
+      "subject": "Behavioral Health, Cancer Prevention & Station Safety",
+      "category": "Ch. 01 — Introduction to the Fire Service and Firefighter Safety",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "What is the primary purpose of an Employee Assistance Program (EAP) and Firefighter Peer Support Team?",
+      "options": [
+        "Publish public reports detailing individual firefighters' medical diagnoses online",
+        "Confidential help for trauma, stress, substance, and family issues",
+        "Conduct formal disciplinary hearings for firefighters who arrive late to roll call",
+        "Evaluate technical pump operation skills prior to promotional practical exams"
+      ],
+      "answer": 1,
+      "rationale": "EAPs and trained Peer Support teams give firefighters confidential, accessible mental health and crisis resources to prevent burnout, substance misuse, and suicide."
+    },
+    {
+      "id": "ifsta8-c01-26",
+      "chapter": 1,
+      "chapterTitle": "Introduction to the Fire Service and Firefighter Safety",
+      "subject": "Behavioral Health, Cancer Prevention & Station Safety",
+      "category": "Ch. 01 — Introduction to the Fire Service and Firefighter Safety",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "When backing a fire apparatus into a station bay or tight fireground street, what mandatory safety procedure prevents backing collisions and struck-by fatalities?",
+      "options": [
+        "Use a spotter visible in mirrors, stopping immediately if sight drops",
+        "Turn off warning lights and backup alarms at night so neighbors are not disturbed",
+        "Rely solely on the rear backup camera while reversing rapidly into the bay",
+        "Have the spotter stand directly behind the center of the rear bumper out of mirror view"
+      ],
+      "answer": 0,
+      "rationale": "Always use spotters (wearing high-vis gear on roadways) positioned clearly in the driver's mirrors using standard hand signals—if the driver loses sight of the spotter, STOP immediately."
+    },
+    {
+      "id": "ifsta8-c01-27",
+      "chapter": 1,
+      "chapterTitle": "Introduction to the Fire Service and Firefighter Safety",
+      "subject": "Behavioral Health, Cancer Prevention & Station Safety",
+      "category": "Ch. 01 — Introduction to the Fire Service and Firefighter Safety",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "What hearing protection requirement applies whenever firefighters operate noisy apparatus pumps, power ventilation saws, or ride in cabs exceeding 85–90 decibels?",
+      "options": [
+        "Only pump operators over age 40 are required to wear hearing protection",
+        "Hearing protection is optional because structural helmets block all siren noise",
+        "Wear approved earplugs, muffs, or headsets to prevent hearing loss",
+        "Cup gloved hands briefly over ears only when starting chainsaws indoors"
+      ],
+      "answer": 2,
+      "rationale": "Chronic exposure to sirens, diesel engines, pumps, and saws causes irreversible noise-induced hearing loss—wear approved hearing protection/headsets consistently."
+    },
+    {
+      "id": "ifsta8-c01-28",
+      "chapter": 1,
+      "chapterTitle": "Introduction to the Fire Service and Firefighter Safety",
+      "subject": "Behavioral Health, Cancer Prevention & Station Safety",
+      "category": "Ch. 01 — Introduction to the Fire Service and Firefighter Safety",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "Which basic ergonomic lifting technique prevents lower-back injuries when lifting heavy hose bundles, generators, or patients?",
+      "options": [
+        "Hold heavy equipment at full arm's length away from your chest for balance",
+        "Lock knees straight, bend sharply at the waist, and twist rapidly toward the truck",
+        "Lift heavy generators solo quickly rather than waiting ten seconds for a partner",
+        "Bend knees, straight back, hold load close, lift without twisting"
+      ],
+      "answer": 3,
+      "rationale": "Proper body mechanics—wide base, straight back, load close to core, leg power, pivoting feet instead of twisting spine, and team lifts—prevent disabling back injuries."
+    },
+    {
+      "id": "ifsta8-c01-29",
+      "chapter": 1,
+      "chapterTitle": "Introduction to the Fire Service and Firefighter Safety",
+      "subject": "Behavioral Health, Cancer Prevention & Station Safety",
+      "category": "Ch. 01 — Introduction to the Fire Service and Firefighter Safety",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "When operating portable electrical tools, cords, or generators in wet fireground or station wash-bay conditions, what electrical safety device protects firefighters from fatal shock?",
+      "options": [
+        "Breaking off the third grounding prong so cords fit older two-slot outlets",
+        "GFCI protection and intact three-prong grounded electrical plugs",
+        "Standing in shallow puddles while wearing standard leather station work boots",
+        "Wrapping frayed extension cords loosely with damp cotton rags before plugging in"
+      ],
+      "answer": 1,
+      "rationale": "GFCI devices instantly cut power if current leaks to ground—inspect cords for intact insulation/ground prongs and keep connections elevated out of standing water."
+    },
+    {
+      "id": "ifsta8-c01-30",
+      "chapter": 1,
+      "chapterTitle": "Introduction to the Fire Service and Firefighter Safety",
+      "subject": "Behavioral Health, Cancer Prevention & Station Safety",
+      "category": "Ch. 01 — Introduction to the Fire Service and Firefighter Safety",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "What is the primary purpose of a 'near-miss reporting system' (such as the National Firefighter Near-Miss Reporting System) in the fire service?",
+      "options": [
+        "Identify and suspend firefighters who make honest mistakes during chaotic fires",
+        "Track municipal fuel mileage and tire wear across all responding fire engines",
+        "Share non-punitive close-call lessons to prevent future tragedies",
+        "Replace formal OSHA fatality investigations after major structural collapses"
+      ],
+      "answer": 2,
+      "rationale": "Near-miss reporting captures close calls in a non-punitive way so the entire fire service can fix systemic hazards before someone gets killed."
+    },
+    {
+      "id": "ifsta8-c02-01",
+      "chapter": 2,
+      "chapterTitle": "Operational Scene Safety and Management",
+      "subject": "Scene Size-Up, Control Zones & Traffic Safety",
+      "category": "Ch. 02 — Operational Scene Safety and Management",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "What are the three standard emergency scene control zones established to protect responders and bystanders from fire, collapse, or hazmat hazards?",
+      "options": [
+        "Interior zone, Roof zone, and Mutual-aid dispatch zone",
+        "Attack zone, Hydrant zone, and Apparatus parking zone",
+        "Hot (exclusion), Warm (decon), and Cold (support) zones",
+        "Red zone, Black zone, and White staging zone"
+      ],
+      "answer": 2,
+      "rationale": "Control zones separate hazards cleanly: Hot Zone (active hazard, full PPE/accountability), Warm Zone (decon/support transition), and Cold Zone (Command, staging, rehab, safe area)."
+    },
+    {
+      "id": "ifsta8-c02-02",
+      "chapter": 2,
+      "chapterTitle": "Operational Scene Safety and Management",
+      "subject": "Scene Size-Up, Control Zones & Traffic Safety",
+      "category": "Ch. 02 — Operational Scene Safety and Management",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "Where should the Incident Command Post (ICP), Rehab area, and Apparatus Staging be located relative to emergency scene control zones?",
+      "options": [
+        "Inside the Cold Zone, upwind and uphill from the hazard area",
+        "Inside the structural collapse zone along Side A for a better view",
+        "Inside the Hot Zone right beside the front doorway of the fire building",
+        "Directly downwind inside the Warm Zone decontamination corridor"
+      ],
+      "answer": 0,
+      "rationale": "Command, Rehab, and Staging belong safely in the Cold Zone—upwind, uphill, and well outside collapse and smoke zones."
+    },
+    {
+      "id": "ifsta8-c02-03",
+      "chapter": 2,
+      "chapterTitle": "Operational Scene Safety and Management",
+      "subject": "Scene Size-Up, Control Zones & Traffic Safety",
+      "category": "Ch. 02 — Operational Scene Safety and Management",
+      "jpr": "NFPA 1010",
+      "type": "scenario",
+      "stem": "Engine 1 responds to a two-car collision on a busy 65 mph interstate highway at night. What mandatory high-visibility PPE and apparatus-blocking tactics protect the crew from struck-by fatalities?",
+      "options": [
+        "Wear ANSI high-vis vests, angle apparatus upstream to block lanes, and set cones",
+        "Park apparatus downstream past the wreck and wear dark turnout coats without vests",
+        "Turn off all rear flashing apparatus lights so approaching drivers focus on flares",
+        "Stand with backs turned to oncoming highway traffic while sweeping glass off lanes"
+      ],
+      "answer": 0,
+      "rationale": "Roadway struck-by deaths are a major LODD hazard: wear ANSI 107/207 high-vis vests (except when actively fighting fire), block upstream at an angle (wheels turned away from scene), and never turn your back to traffic."
+    },
+    {
+      "id": "ifsta8-c02-04",
+      "chapter": 2,
+      "chapterTitle": "Operational Scene Safety and Management",
+      "subject": "Scene Size-Up, Control Zones & Traffic Safety",
+      "category": "Ch. 02 — Operational Scene Safety and Management",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "When positioning a fire apparatus at an angle upstream of a roadway incident to create a physical blocking shield, which direction should the driver turn the front steering wheels?",
+      "options": [
+        "Chock only the front right tire while leaving the parking brake disengaged",
+        "Keep front wheels pointed straight ahead with the transmission left in neutral",
+        "Turn front wheels directly TOWARD the rescuers and patients in the work area",
+        "Turn front wheels away from the work zone to deflect rear impacts"
+      ],
+      "answer": 3,
+      "rationale": "Angling the apparatus upstream and turning the front wheels away from the work zone deflects the truck away from crews if struck from behind."
+    },
+    {
+      "id": "ifsta8-c02-05",
+      "chapter": 2,
+      "chapterTitle": "Operational Scene Safety and Management",
+      "subject": "Scene Size-Up, Control Zones & Traffic Safety",
+      "category": "Ch. 02 — Operational Scene Safety and Management",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "When operating on a highway incident at night, why should emergency responders reduce blinding white forward headlights and bright strobe lights facing oncoming traffic once blocking is set?",
+      "options": [
+        "Dimming headlights increases highway speed limits through active emergency zones",
+        "Glare blinds drivers and causes moth-effect crashes into apparatus",
+        "Shutting off all headlights completely drains the engine's diesel alternator battery",
+        "Amber rear warning lights are illegal on interstate highways after sunset"
+      ],
+      "answer": 1,
+      "rationale": "Blinding white lights/headlights at night impair oncoming drivers' night vision and worsen the 'moth effect'; use blocking apparatus, amber/red directional bars, cones, and scene lights aimed down."
+    },
+    {
+      "id": "ifsta8-c02-06",
+      "chapter": 2,
+      "chapterTitle": "Operational Scene Safety and Management",
+      "subject": "Scene Size-Up, Control Zones & Traffic Safety",
+      "category": "Ch. 02 — Operational Scene Safety and Management",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "What is the primary purpose of conducting a '360-degree walk-around' size-up of a structure upon arrival whenever terrain and access allow?",
+      "options": [
+        "Check fire location, basements, victims, hazards, and all egress",
+        "Check whether the homeowner parked a personal vehicle inside the detached garage",
+        "Count the total number of exterior decorative bushes around the homeowner's yard",
+        "Delay stretching the first attack hoseline until every neighboring house is inspected"
+      ],
+      "answer": 0,
+      "rationale": "A rapid 360° size-up reveals critical hidden hazards—like a walkout basement on Side C, sagging rear porches on a triple-decker, downed wires, or trapped victims."
+    },
+    {
+      "id": "ifsta8-c02-07",
+      "chapter": 2,
+      "chapterTitle": "Operational Scene Safety and Management",
+      "subject": "Scene Size-Up, Control Zones & Traffic Safety",
+      "category": "Ch. 02 — Operational Scene Safety and Management",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "In standard fireground building side designations (A/B/C/D), which side is ALWAYS designated as Side A (Alpha), and how do Sides B, C, and D progress?",
+      "options": [
+        "Side A is whichever side shows the heaviest smoke; B, C, and D vary",
+        "Side A is always true compass North; B, C, and D run counterclockwise around",
+        "Side A is the rear yard alley; B, C, and D run counterclockwise from rear",
+        "Side A is the street/address front side; B, C, and D run clockwise around"
+      ],
+      "answer": 3,
+      "rationale": "Standard NIMS/IFSTA labeling: Side A (Alpha) = address/street side; moving clockwise gives Side B (Bravo = left), Side C (Charlie = rear), Side D (Delta = right)."
+    },
+    {
+      "id": "ifsta8-c02-08",
+      "chapter": 2,
+      "chapterTitle": "Operational Scene Safety and Management",
+      "subject": "Scene Size-Up, Control Zones & Traffic Safety",
+      "category": "Ch. 02 — Operational Scene Safety and Management",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "What is the 'collapse zone' distance that must be cordoned off around a structurally compromised or defensive-mode building?",
+      "options": [
+        "Exactly 15 feet from the sidewalk curb regardless of how tall the building is",
+        "Only along Side C where rear wooden porches are attached to the frame",
+        "At least 1.5 times the building's height outward from exterior walls",
+        "Half the height of the building measured from the center of the roof"
+      ],
+      "answer": 2,
+      "rationale": "Establish collapse zones at ≥1½ times building height to protect personnel and apparatus from falling masonry walls, parapets, or roof assemblies."
+    },
+    {
+      "id": "ifsta8-c02-09",
+      "chapter": 2,
+      "chapterTitle": "Operational Scene Safety and Management",
+      "subject": "Scene Size-Up, Control Zones & Traffic Safety",
+      "category": "Ch. 02 — Operational Scene Safety and Management",
+      "jpr": "NFPA 1010",
+      "type": "scenario",
+      "stem": "While responding to a report of a stabbing or domestic assault, your engine arrives two minutes ahead of law enforcement and hears yelling inside the house. What is the mandatory operational scene safety action?",
+      "options": [
+        "Enter the house immediately with a halligan bar to break up the altercation",
+        "Stage safely out of sight/danger away from the house until police secure the scene",
+        "Send one firefighter unarmed to knock on the front door and ask questions",
+        "Park directly in front of the front windows with sirens wailing to scare suspects"
+      ],
+      "answer": 1,
+      "rationale": "At violent or potentially hostile scenes, stage safely away from the address until law enforcement declares the scene secure—firefighters do not enter unsecured hostile scenes."
+    },
+    {
+      "id": "ifsta8-c02-10",
+      "chapter": 2,
+      "chapterTitle": "Operational Scene Safety and Management",
+      "subject": "Scene Size-Up, Control Zones & Traffic Safety",
+      "category": "Ch. 02 — Operational Scene Safety and Management",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "What are the three overarching strategic incident priorities (LIP) that govern every fireground operation in exact order?",
+      "options": [
+        "Property conservation, Fire investigation, and Apparatus staging",
+        "Water supply, Roof ventilation, and Salvage cover deployment",
+        "Incident stabilization, Media relations, and Utility restoration",
+        "Life safety, Incident stabilization, and Property conservation"
+      ],
+      "answer": 3,
+      "rationale": "LIP (Life safety → Incident stabilization → Property conservation) is the universal tactical priority hierarchy—life safety (firefighters and civilians) ALWAYS comes first."
+    },
+    {
+      "id": "ifsta8-c02-11",
+      "chapter": 2,
+      "chapterTitle": "Operational Scene Safety and Management",
+      "subject": "Personnel Accountability, Buddy System & Two-In/Two-Out",
+      "category": "Ch. 02 — Operational Scene Safety and Management",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "What is the primary purpose of a fire department's Personnel Accountability System (PAS) on an emergency scene?",
+      "options": [
+        "Track the identity, assignment, and exact location of every firefighter in hazard zones",
+        "Assign station cleaning chores automatically when crews return from an alarm",
+        "Measure how many gallons of water each engine pumps during a working fire",
+        "Record exact overtime payroll hours for municipal finance department audits"
+      ],
+      "answer": 0,
+      "rationale": "A Personnel Accountability System (passport tags, riding lists, electronic tracking, PARs) ensures Command knows who is inside, where they are, and when they exit."
+    },
+    {
+      "id": "ifsta8-c02-12",
+      "chapter": 2,
+      "chapterTitle": "Operational Scene Safety and Management",
+      "subject": "Personnel Accountability, Buddy System & Two-In/Two-Out",
+      "category": "Ch. 02 — Operational Scene Safety and Management",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "What does 'freelancing' mean on a fireground, and why is it strictly prohibited under NFPA 1500 and IFSTA 8th Edition?",
+      "options": [
+        "Volunteering to cover an extra station shift for an injured coworker",
+        "Requesting mutual-aid apparatus from an adjacent town during a multi-alarm fire",
+        "Acting outside Command assignments, breaking safety and accountability",
+        "Using an alternate hose load when the primary preconnect is blocked by cars"
+      ],
+      "answer": 2,
+      "rationale": "Freelancing destroys unity of command, leaves Command blind to your location if collapse/Mayday hits, and can disrupt coordinated ventilation or fire attack."
+    },
+    {
+      "id": "ifsta8-c02-13",
+      "chapter": 2,
+      "chapterTitle": "Operational Scene Safety and Management",
+      "subject": "Personnel Accountability, Buddy System & Two-In/Two-Out",
+      "category": "Ch. 02 — Operational Scene Safety and Management",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "Under the 'buddy system' (crew integrity) inside an IDLH atmosphere, how must firefighters maintain contact with their partner or team?",
+      "options": [
+        "Split up across separate floors to double search speed and meet outside later",
+        "Maintain visual, vocal, or physical contact, entering and exiting together as a team",
+        "Check in over the main tactical radio channel once every fifteen minutes",
+        "Rely solely on the Incident Commander watching from Side A to track movement"
+      ],
+      "answer": 1,
+      "rationale": "Crew integrity means staying together in zero visibility via voice, touch, or hose/rope contact—in together, work together, out together."
+    },
+    {
+      "id": "ifsta8-c02-14",
+      "chapter": 2,
+      "chapterTitle": "Operational Scene Safety and Management",
+      "subject": "Personnel Accountability, Buddy System & Two-In/Two-Out",
+      "category": "Ch. 02 — Operational Scene Safety and Management",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "What is a 'PAR' (Personnel Accountability Report) on an emergency scene, and when does the Incident Commander typically order one?",
+      "options": [
+        "A mutual-aid billing invoice sent to neighboring towns after large incidents",
+        "A written pump pressure report submitted by the driver/operator after fire control",
+        "Roll call confirming crew safety on mode shifts, Maydays, or benchmarks",
+        "A monthly fitness score calculated for each firefighter at the training academy"
+      ],
+      "answer": 2,
+      "rationale": "Command orders a PAR at critical benchmarks: sudden hazard/collapse, Mayday, shift from offensive to defensive, evacuation order, fire under control, or every ~15–20 minutes."
+    },
+    {
+      "id": "ifsta8-c02-15",
+      "chapter": 2,
+      "chapterTitle": "Operational Scene Safety and Management",
+      "subject": "Personnel Accountability, Buddy System & Two-In/Two-Out",
+      "category": "Ch. 02 — Operational Scene Safety and Management",
+      "jpr": "NFPA 1010",
+      "type": "scenario",
+      "stem": "Your attack crew is inside a smoky house when the Incident Commander sounds three long apparatus air horn blasts and transmits an Emergency Evacuation Order. What is your immediate action?",
+      "options": [
+        "Stay inside two extra minutes to finish knocking down a small closet fire",
+        "Leave your hoseline and exit individually as fast as possible without waiting for partners",
+        "Halt work, exit via safest route together, and report PAR to Command",
+        "Climb onto the roof to verify why Command ordered the evacuation"
+      ],
+      "answer": 2,
+      "rationale": "An evacuation order signals imminent danger (collapse, flashover, wind shift)—withdraw immediately as an intact crew, assemble at your assigned area, and transmit a PAR."
+    },
+    {
+      "id": "ifsta8-c02-16",
+      "chapter": 2,
+      "chapterTitle": "Operational Scene Safety and Management",
+      "subject": "Personnel Accountability, Buddy System & Two-In/Two-Out",
+      "category": "Ch. 02 — Operational Scene Safety and Management",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "Under OSHA 29 CFR 1910.134 and NFPA 1500 'Two-In/Two-Out' rules, what is the ONLY narrow exception that allows a two-firefighter crew to enter an IDLH before the two-person outside standby team is ready?",
+      "options": [
+        "Known, imminent life-saving rescue where delay costs a trapped life",
+        "When smoke is light gray and no flames are visible from Side A windows",
+        "When the first-arriving engine has only three firefighters and wants fast knockdown",
+        "When the building is a commercial warehouse with high-value uninsured inventory"
+      ],
+      "answer": 0,
+      "rationale": "Two-in/two-out is mandatory for all interior structural IDLH entries—the sole exception is an immediate, known life-rescue situation (and Command must be notified immediately)."
+    },
+    {
+      "id": "ifsta8-c02-17",
+      "chapter": 2,
+      "chapterTitle": "Operational Scene Safety and Management",
+      "subject": "Personnel Accountability, Buddy System & Two-In/Two-Out",
+      "category": "Ch. 02 — Operational Scene Safety and Management",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "How does an 'Incident Safety Officer (ISO)' differ from a regular company officer regarding emergency scene authority?",
+      "options": [
+        "The ISO must ask the Fire Chief by phone before stopping an unsafe ladder raise",
+        "ISO reports directly to IC and can immediately halt unsafe acts",
+        "The ISO manages strictly station payroll and annual medical exam scheduling",
+        "The ISO serves primarily as the attack nozzle operator on the first-due engine"
+      ],
+      "answer": 1,
+      "rationale": "Under NIMS-ICS, the Safety Officer (Command Staff) monitors all scene hazards and holds direct authority to stop, suspend, or alter any immediately dangerous operation."
+    },
+    {
+      "id": "ifsta8-c02-18",
+      "chapter": 2,
+      "chapterTitle": "Operational Scene Safety and Management",
+      "subject": "Personnel Accountability, Buddy System & Two-In/Two-Out",
+      "category": "Ch. 02 — Operational Scene Safety and Management",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "In a Passport-style Personnel Accountability System, what must every firefighter do with their accountability tag (PAT) before entering a hazard zone and upon exiting?",
+      "options": [
+        "Keep both accountability tags clipped permanently inside a turnout coat pocket",
+        "Deposit tag at entry control upon entering; reclaim it upon exiting",
+        "Mail the tag to the training division at the end of each calendar quarter",
+        "Drop the tag on the front sidewalk next to the hydrant before stretching hose"
+      ],
+      "answer": 1,
+      "rationale": "Depositing your PAT at the entry control point/company passport on entry and reclaiming it upon exit gives Command real-time verification of who is still inside."
+    },
+    {
+      "id": "ifsta8-c02-19",
+      "chapter": 2,
+      "chapterTitle": "Operational Scene Safety and Management",
+      "subject": "Personnel Accountability, Buddy System & Two-In/Two-Out",
+      "category": "Ch. 02 — Operational Scene Safety and Management",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "When reporting crew status to Command during an interior assignment, what three elements make up a concise 'CAN' report?",
+      "options": [
+        "Callsign, Apparatus number, and Nearest municipal hydrant location",
+        "Cause of fire, Area burned, and Number of civilian bystanders outside",
+        "Cylinder PSI, Attack nozzle size, and Name of the building owner",
+        "Conditions observed, Actions taken, and Needs required"
+      ],
+      "answer": 3,
+      "rationale": "CAN reports (Conditions, Actions, Needs) give the IC crisp, standardized situational awareness without clogging tactical radio channels."
+    },
+    {
+      "id": "ifsta8-c02-20",
+      "chapter": 2,
+      "chapterTitle": "Operational Scene Safety and Management",
+      "subject": "Personnel Accountability, Buddy System & Two-In/Two-Out",
+      "category": "Ch. 02 — Operational Scene Safety and Management",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "What is the primary operational difference between an 'Initial Rapid Intervention Crew (IRIC)' and a full 'Rapid Intervention Crew (RIC / RIT)'?",
+      "options": [
+        "IRIC operates strictly on wildland fires; RIC operates strictly on highway crashes",
+        "RIC consists of one pump operator; IRIC consists of three ladder companies",
+        "IRIC is initial 2-person standby; RIC is a full dedicated rescue crew",
+        "IRIC enters the fire building first; RIC stays back at the fire station"
+      ],
+      "answer": 2,
+      "rationale": "IRIC satisfies initial two-in/two-out standby (2 firefighters outside); as more units arrive, Command establishes a full dedicated RIC/RIT (typically 3–4+ firefighters) staged solely for firefighter rescue."
+    },
+    {
+      "id": "ifsta8-c02-21",
+      "chapter": 2,
+      "chapterTitle": "Operational Scene Safety and Management",
+      "subject": "NIMS-ICS Basics, Scene Lighting & Utility/Power Hazards",
+      "category": "Ch. 02 — Operational Scene Safety and Management",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "In the National Incident Management System — Incident Command System (NIMS-ICS), what are the five major functional management areas?",
+      "options": [
+        "Command, Operations, Planning, Logistics, and Finance/Administration",
+        "Engine, Truck, Rescue, Battalion Chief, and Safety Officer",
+        "Hot Zone, Warm Zone, Cold Zone, Staging, and Rehab",
+        "Dispatch, Suppression, Ventilation, Salvage, and Overhaul"
+      ],
+      "answer": 0,
+      "rationale": "NIMS-ICS is built on 5 core functions: Command (overall leadership) plus the 4 General Staff sections—Operations, Planning, Logistics, and Finance/Administration."
+    },
+    {
+      "id": "ifsta8-c02-22",
+      "chapter": 2,
+      "chapterTitle": "Operational Scene Safety and Management",
+      "subject": "NIMS-ICS Basics, Scene Lighting & Utility/Power Hazards",
+      "category": "Ch. 02 — Operational Scene Safety and Management",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "Who automatically assumes the role of initial Incident Commander (IC) upon arrival at an emergency incident?",
+      "options": [
+        "First-arriving officer or senior member until formal command transfer",
+        "Nobody assumes command until a Battalion Chief physically arrives on scene",
+        "The municipal mayor or town manager via telephone from city hall",
+        "The senior police officer directing traffic two blocks away from the scene"
+      ],
+      "answer": 0,
+      "rationale": "Command is established immediately by the first-arriving company officer/member so there is zero gap in leadership, and remains with them until formally transferred face-to-face or by radio."
+    },
+    {
+      "id": "ifsta8-c02-23",
+      "chapter": 2,
+      "chapterTitle": "Operational Scene Safety and Management",
+      "subject": "NIMS-ICS Basics, Scene Lighting & Utility/Power Hazards",
+      "category": "Ch. 02 — Operational Scene Safety and Management",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "In NIMS-ICS terminology, what is the difference between a 'Division' and a 'Group' on a multi-company structure fire?",
+      "options": [
+        "Divisions exist only on wildland fires; Groups exist only on EMS mass casualties",
+        "Both terms refer strictly to a single five-firefighter engine company crew",
+        "A Division covers a geographic area; a Group covers a specific tactical function",
+        "A Group covers a geographic floor; a Division covers a specific tactical function"
+      ],
+      "answer": 2,
+      "rationale": "Division = Geography (Division 1, Division 2, Division C); Group = Function (Ventilation Group, Search Group, Water Supply Group)."
+    },
+    {
+      "id": "ifsta8-c02-24",
+      "chapter": 2,
+      "chapterTitle": "Operational Scene Safety and Management",
+      "subject": "NIMS-ICS Basics, Scene Lighting & Utility/Power Hazards",
+      "category": "Ch. 02 — Operational Scene Safety and Management",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "In NIMS-ICS resource typing, how does a 'Strike Team' differ from a 'Task Force'?",
+      "options": [
+        "A Task Force is five identical engines; a Strike Team mixes engines, trucks, and EMS",
+        "A Strike Team has no single leader; a Task Force reports directly to dispatch",
+        "A Strike Team uses identical resource types; a Task Force combines mixed types",
+        "Task Forces operate only on hazmat calls; Strike Teams operate only on wildfires"
+      ],
+      "answer": 2,
+      "rationale": "Strike Team = same kind and type with common comms and leader (e.g., 5 Type 1 Engines); Task Force = combination of mixed resources with common comms and leader (e.g., 2 Engines + 1 Truck + 1 Rescue)."
+    },
+    {
+      "id": "ifsta8-c02-25",
+      "chapter": 2,
+      "chapterTitle": "Operational Scene Safety and Management",
+      "subject": "NIMS-ICS Basics, Scene Lighting & Utility/Power Hazards",
+      "category": "Ch. 02 — Operational Scene Safety and Management",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "When is 'Unified Command' used under NIMS-ICS instead of a single Incident Commander?",
+      "options": [
+        "Whenever the Incident Commander wants to delegate all decisions to a civilian owner",
+        "Only when a fire department has no officers on duty during an overnight shift",
+        "Whenever two engine companies from the exact same city respond to a house fire",
+        "When multiple agencies share legal authority and set joint objectives"
+      ],
+      "answer": 3,
+      "rationale": "Unified Command brings agencies with shared jurisdiction/responsibility (e.g., Fire + Police + Coast Guard, or multi-town border wildfire) together to produce one unified Incident Action Plan."
+    },
+    {
+      "id": "ifsta8-c02-26",
+      "chapter": 2,
+      "chapterTitle": "Operational Scene Safety and Management",
+      "subject": "NIMS-ICS Basics, Scene Lighting & Utility/Power Hazards",
+      "category": "Ch. 02 — Operational Scene Safety and Management",
+      "jpr": "NFPA 1010",
+      "type": "scenario",
+      "stem": "Engine 4 responds to a downed energized overhead power line sparking across a wet residential street at night. What is the mandatory safe standoff perimeter before utility crews arrive?",
+      "options": [
+        "Park the fire engine directly over the wire so civilians cannot drive over it",
+        "Drag the sparking wire onto the grass shoulder using a dry fiberglass pike pole",
+        "Keep everyone at least five feet away as long as rubber boots are worn",
+        "Keep everyone at least one full utility-pole span away in all directions"
+      ],
+      "answer": 3,
+      "rationale": "Downed high-voltage lines energize wet ground (step potential) and can whip unexpectedly—establish a wide exclusion zone (at least one full pole span / 35+ ft minimum per SOP) and wait for the utility."
+    },
+    {
+      "id": "ifsta8-c02-27",
+      "chapter": 2,
+      "chapterTitle": "Operational Scene Safety and Management",
+      "subject": "NIMS-ICS Basics, Scene Lighting & Utility/Power Hazards",
+      "category": "Ch. 02 — Operational Scene Safety and Management",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "What is 'ground gradient' (step potential) around a downed high-voltage electrical power line touching the earth?",
+      "options": [
+        "A specialized grounding rod driven into lawns by fire apparatus pump operators",
+        "A gradual slope in street asphalt that causes hose water to run toward storm drains",
+        "The depth in feet that municipal gas and water mains are buried underground",
+        "Voltage radiating in ground rings, shocking anyone striding across"
+      ],
+      "answer": 3,
+      "rationale": "Voltage drops radially away from the wire contact point; taking normal strides spans different voltage rings, sending lethal current up one leg and down the other—if caught inside, shuffle/hop with feet tightly together."
+    },
+    {
+      "id": "ifsta8-c02-28",
+      "chapter": 2,
+      "chapterTitle": "Operational Scene Safety and Management",
+      "subject": "NIMS-ICS Basics, Scene Lighting & Utility/Power Hazards",
+      "category": "Ch. 02 — Operational Scene Safety and Management",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "What are the two primary power sources used to run portable fireground scene lighting during nighttime operations?",
+      "options": [
+        "Pressurized propane lanterns carried inside smoke-filled residential hallways",
+        "Apparatus inverters/generators and rechargeable battery LED lights",
+        "12-volt hand lights wired in series directly to municipal fire hydrants",
+        "Direct jumper cables clipped onto neighboring residential exterior electric meters"
+      ],
+      "answer": 1,
+      "rationale": "Modern firegrounds rely on apparatus-mounted generators/inverters (feeding fixed towers/cord reels) and portable battery LED lights (eliminating cord-trip hazards and CO exhaust)."
+    },
+    {
+      "id": "ifsta8-c02-29",
+      "chapter": 2,
+      "chapterTitle": "Operational Scene Safety and Management",
+      "subject": "NIMS-ICS Basics, Scene Lighting & Utility/Power Hazards",
+      "category": "Ch. 02 — Operational Scene Safety and Management",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "When shutting off a residential propane (LP-gas) tank supply during a structure fire, how is the valve closed, and what hazard requires caution with LP-gas leaks?",
+      "options": [
+        "Strike the brass regulator off with an axe; LP-gas is nonflammable outdoors",
+        "Turn the tank valve counterclockwise to close; LP-gas rises rapidly straight into clouds",
+        "Leave the tank valve open; closing it traps explosive oxygen inside the tank",
+        "Turn the tank valve clockwise to close; LP-gas is heavier than air and pools low"
+      ],
+      "answer": 3,
+      "rationale": "LP-gas (propane) has a vapor density ~1.5 (heavier than air), so leaks sink and pool in basements, ditches, and low spots—close the tank valve clockwise and eliminate ignition sources."
+    },
+    {
+      "id": "ifsta8-c02-30",
+      "chapter": 2,
+      "chapterTitle": "Operational Scene Safety and Management",
+      "subject": "NIMS-ICS Basics, Scene Lighting & Utility/Power Hazards",
+      "category": "Ch. 02 — Operational Scene Safety and Management",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "What is the primary role of the 'Command Staff' positions (Safety Officer, Public Information Officer, Liaison Officer) in NIMS-ICS?",
+      "options": [
+        "Replace the Operations Section Chief whenever more than three engines arrive on scene",
+        "Report directly to IC for safety, public info, and agency liaison",
+        "Operate municipal dispatch consoles and manage station payroll back at headquarters",
+        "Supervise attack hoselines, search crews, and roof ventilation teams directly inside the fire"
+      ],
+      "answer": 1,
+      "rationale": "Command Staff (ISO, PIO, Liaison) report directly to the IC, freeing the IC to focus on strategy while Operations/Planning/Logistics/Finance (General Staff) manage tactical execution and support."
+    },
+    {
+      "id": "ifsta8-c03-01",
+      "chapter": 3,
+      "chapterTitle": "Communications",
+      "subject": "Emergency Call Intake, PSAP & Dispatch",
+      "category": "Ch. 03 — Communications",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "What is the primary operational role of a Public Safety Answering Point (PSAP) in emergency communications?",
+      "options": [
+        "Inspect commercial sprinkler systems and issue municipal fire code fines",
+        "Conduct post-fire arson investigations and file criminal court indictments",
+        "Receive incoming 9-1-1 calls, determine the emergency, and dispatch units",
+        "Repair broken apparatus mobile radios and install mountain repeater towers"
+      ],
+      "answer": 2,
+      "rationale": "A PSAP is the centralized communications center staffed by telecommunicators who answer 9-1-1 calls, gather critical details, and alert emergency responders."
+    },
+    {
+      "id": "ifsta8-c03-02",
+      "chapter": 3,
+      "chapterTitle": "Communications",
+      "subject": "Emergency Call Intake, PSAP & Dispatch",
+      "category": "Ch. 03 — Communications",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "What are the two single most critical pieces of information a telecommunicator must obtain FIRST from an emergency caller?",
+      "options": [
+        "The caller's full middle name and homeowners fire insurance carrier",
+        "The number of vehicles parked in the driveway and nearest school name",
+        "The exact location of the emergency and a callback telephone number",
+        "The exact cause of the fire and the year the home was built"
+      ],
+      "answer": 2,
+      "rationale": "Getting the location and callback number first guarantees units can still be dispatched even if the caller is disconnected or forced to flee."
+    },
+    {
+      "id": "ifsta8-c03-03",
+      "chapter": 3,
+      "chapterTitle": "Communications",
+      "subject": "Emergency Call Intake, PSAP & Dispatch",
+      "category": "Ch. 03 — Communications",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "In an Enhanced 9-1-1 (E911) landline system, what specific data do Automatic Number Identification (ANI) and Automatic Location Identification (ALI) display?",
+      "options": [
+        "ANI shows caller medical allergies; ALI shows prior 9-1-1 call recordings",
+        "ANI shows the caller's phone number; ALI shows the physical street address",
+        "ANI shows nearest hydrant GPM; ALI shows the building roof construction",
+        "ANI shows responding engine status; ALI shows the assigned tactical channel"
+      ],
+      "answer": 1,
+      "rationale": "ANI displays the calling telephone number and ALI displays the registered physical address—telecommunicators still verbally confirm both because cell/VoIP data can be inaccurate."
+    },
+    {
+      "id": "ifsta8-c03-04",
+      "chapter": 3,
+      "chapterTitle": "Communications",
+      "subject": "Emergency Call Intake, PSAP & Dispatch",
+      "category": "Ch. 03 — Communications",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "Why do wireless (cellular) and Voice over Internet Protocol (VoIP) 9-1-1 calls require extra location verification compared to traditional wired landlines?",
+      "options": [
+        "Cell phones cannot connect to PSAP dispatchers outside normal business hours",
+        "Cell GPS/tower accuracy varies and VoIP keeps old addresses if moved",
+        "Wireless networks block voice audio whenever a caller is inside a home",
+        "VoIP systems route every call automatically to the federal Coast Guard"
+      ],
+      "answer": 1,
+      "rationale": "Cell calls may route to a distant tower across town lines with imprecise GPS, and VoIP adapters retain old registered addresses unless updated—always confirm location verbally."
+    },
+    {
+      "id": "ifsta8-c03-05",
+      "chapter": 3,
+      "chapterTitle": "Communications",
+      "subject": "Emergency Call Intake, PSAP & Dispatch",
+      "category": "Ch. 03 — Communications",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "Under NFPA 1221 / 1225 benchmarks referenced in IFSTA 8th Edition, how fast should a communications center answer incoming emergency 9-1-1 calls?",
+      "options": [
+        "75 percent within 45 seconds and 95 percent within 90 seconds",
+        "100 percent within 3 seconds regardless of regional storm call surges",
+        "80 percent within 30 seconds and 90 percent within 60 seconds",
+        "90 percent within 15 seconds and 95 percent within 20 seconds"
+      ],
+      "answer": 3,
+      "rationale": "NFPA 1221/1225 sets call-answering benchmarks at 90% within 15 seconds and 95% within 20 seconds (with standard call processing within 60 seconds for 90% of calls)."
+    },
+    {
+      "id": "ifsta8-c03-06",
+      "chapter": 3,
+      "chapterTitle": "Communications",
+      "subject": "Emergency Call Intake, PSAP & Dispatch",
+      "category": "Ch. 03 — Communications",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "Which specialized device allows telecommunicators to communicate via typed text with deaf, hard-of-hearing, or speech-impaired callers?",
+      "options": [
+        "Automatic Vehicle Location (AVL) satellite tracking transponder",
+        "Computer-Aided Dispatch (CAD) mobile data terminal screen",
+        "Duplex trunked radio repeater control console",
+        "Teletypewriter (TTY) or Telecommunications Device for the Deaf (TDD)"
+      ],
+      "answer": 3,
+      "rationale": "PSAPs maintain TTY/TDD equipment (alongside Text-to-911 and video relay) so deaf and speech-impaired callers have equal emergency access."
+    },
+    {
+      "id": "ifsta8-c03-07",
+      "chapter": 3,
+      "chapterTitle": "Communications",
+      "subject": "Emergency Call Intake, PSAP & Dispatch",
+      "category": "Ch. 03 — Communications",
+      "jpr": "NFPA 1010",
+      "type": "scenario",
+      "stem": "While you are on watch at the fire station, an upset resident calls the station's non-emergency business line reporting smoke filling their garage. What is your IMMEDIATE action?",
+      "options": [
+        "Tell the resident to hang up and dial 9-1-1 because business lines are restricted",
+        "Ask the resident to open the garage door and inspect the flames first",
+        "Jump straight into the engine and respond without notifying dispatch or logging it",
+        "Get address, callback number, and details, advise evacuation, and notify dispatch"
+      ],
+      "answer": 3,
+      "rationale": "Never hang up on an emergency caller on a business line—capture location, callback number, and nature of emergency, tell them to get out safely, and relay to dispatch immediately."
+    },
+    {
+      "id": "ifsta8-c03-08",
+      "chapter": 3,
+      "chapterTitle": "Communications",
+      "subject": "Emergency Call Intake, PSAP & Dispatch",
+      "category": "Ch. 03 — Communications",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "What is the primary operational function of a Computer-Aided Dispatch (CAD) system paired with Automatic Vehicle Location (AVL)?",
+      "options": [
+        "Automatically extinguishes residential fires by triggering municipal street hydrants",
+        "Tracks live GPS status and recommends closest right-typed apparatus",
+        "Records firefighter annual medical physicals and SCBA hydrostatic test dates",
+        "Replaces Incident Command on scene by issuing tactical nozzle orders via GPS"
+      ],
+      "answer": 1,
+      "rationale": "CAD + AVL tracks real-time unit status and GPS position, applying pre-built run cards to recommend the closest right-typed engines, trucks, and chiefs."
+    },
+    {
+      "id": "ifsta8-c03-09",
+      "chapter": 3,
+      "chapterTitle": "Communications",
+      "subject": "Emergency Call Intake, PSAP & Dispatch",
+      "category": "Ch. 03 — Communications",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "How does a 'central station' commercial fire alarm system differ from a 'local' (protected premises) alarm system?",
+      "options": [
+        "Local alarms are monitored by the fire station; central station is strictly residential",
+        "Central station notifies a contracted monitoring center; local sounds only on site",
+        "Central station alarms use only pull boxes; local alarms require radio repeaters",
+        "Local alarms dispatch fire engines automatically; central station sounds only inside"
+      ],
+      "answer": 1,
+      "rationale": "A local alarm alerts only building occupants on site (someone must still call 9-1-1); a central station system transmits signals to an off-site monitoring company that notifies the PSAP."
+    },
+    {
+      "id": "ifsta8-c03-10",
+      "chapter": 3,
+      "chapterTitle": "Communications",
+      "subject": "Emergency Call Intake, PSAP & Dispatch",
+      "category": "Ch. 03 — Communications",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "What is the main operational drawback of traditional street-corner municipal fire alarm pull boxes (telegraph/radio boxes without voice)?",
+      "options": [
+        "They take over fifteen minutes to send a signal to the dispatch center",
+        "They automatically shut down all nearby street hydrants until manually reset",
+        "They transmit box location only with zero incident details and high false-alarm rates",
+        "They can only be activated by uniformed firefighters carrying a brass master key"
+      ],
+      "answer": 2,
+      "rationale": "Non-voice municipal pull boxes tell dispatch only the box number/intersection—giving no clue whether it's a working triple-decker fire, trash can, or malicious pull."
+    },
+    {
+      "id": "ifsta8-c03-11",
+      "chapter": 3,
+      "chapterTitle": "Communications",
+      "subject": "Radio Systems, Frequencies & Infrastructure",
+      "category": "Ch. 03 — Communications",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "How does a 'simplex' radio system differ operationally from a 'duplex' (repeater) radio system?",
+      "options": [
+        "Simplex transmits radio-to-radio directly; duplex uses paired repeater frequencies",
+        "Simplex requires mountain repeater towers; duplex works only within fifty feet",
+        "Simplex encrypts voice into text; duplex broadcasts strictly on weather channels",
+        "Simplex lets two users talk simultaneously; duplex allows one message per minute"
+      ],
+      "answer": 0,
+      "rationale": "Simplex ('direct' or 'talk-around') uses a single frequency directly between radios—essential for fireground tactical channels because it keeps working even if a distant repeater fails."
+    },
+    {
+      "id": "ifsta8-c03-12",
+      "chapter": 3,
+      "chapterTitle": "Communications",
+      "subject": "Radio Systems, Frequencies & Infrastructure",
+      "category": "Ch. 03 — Communications",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "What is the primary operational function of a radio 'repeater' system in fire service communications?",
+      "options": [
+        "Allows ten firefighters to transmit simultaneously on one simplex tactical channel",
+        "Converts spoken voice messages into printed paper run cards at stations",
+        "Blocks neighboring mutual-aid fire departments from hearing local dispatch channels",
+        "Receives weak signals on one frequency and rebroadcasts at high power on another"
+      ],
+      "answer": 3,
+      "rationale": "Repeaters mounted on towers or high terrain extend portable radio range by receiving low-power handheld signals and re-transmitting them at high power."
+    },
+    {
+      "id": "ifsta8-c03-13",
+      "chapter": 3,
+      "chapterTitle": "Communications",
+      "subject": "Radio Systems, Frequencies & Infrastructure",
+      "category": "Ch. 03 — Communications",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "How does a 'trunked' radio system efficiently handle heavy radio traffic across multiple municipal agencies?",
+      "options": [
+        "A central computer dynamically assigns shared pool frequencies to active talkgroups",
+        "It eliminates handheld portable radios by broadcasting solely through engine sirens",
+        "It uses buried copper telephone wires rather than wireless radio waves",
+        "Every single firefighter receives a permanently dedicated private federal frequency"
+      ],
+      "answer": 0,
+      "rationale": "Trunked systems share a pool of frequencies controlled by a central computer, assigning open channels dynamically to talkgroups—though saturation can trigger a busy 'bonk' tone."
+    },
+    {
+      "id": "ifsta8-c03-14",
+      "chapter": 3,
+      "chapterTitle": "Communications",
+      "subject": "Radio Systems, Frequencies & Infrastructure",
+      "category": "Ch. 03 — Communications",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "What is the key difference in transmit power and installation between a 'base station/mobile radio' and a 'portable radio'?",
+      "options": [
+        "Portable radios mount permanently in engines; mobile radios clip onto turnout coats",
+        "Mobile radios work only on simplex; portable radios cannot access tower repeaters",
+        "Mobile radios mount in apparatus at high wattage; portables are 1–5W handhelds",
+        "Portable radios output 100 watts; mobile radios output under 2 watts"
+      ],
+      "answer": 2,
+      "rationale": "Apparatus mobile radios (typically 25–100+ W) with roof antennas reach much farther than handheld portables (typically 1–5 W) used inside structures."
+    },
+    {
+      "id": "ifsta8-c03-15",
+      "chapter": 3,
+      "chapterTitle": "Communications",
+      "subject": "Radio Systems, Frequencies & Infrastructure",
+      "category": "Ch. 03 — Communications",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "Which federal agency regulates all fire service radio frequencies, licensing, and broadcasting rules in the United States?",
+      "options": [
+        "Federal Communications Commission (FCC)",
+        "National Fire Protection Association (NFPA)",
+        "Occupational Safety and Health Administration (OSHA)",
+        "Federal Emergency Management Agency (FEMA)"
+      ],
+      "answer": 0,
+      "rationale": "The FCC regulates radio spectrum allocation, licenses fire department frequencies, and prohibits profanity, unauthorized transmissions, or intentional interference."
+    },
+    {
+      "id": "ifsta8-c03-16",
+      "chapter": 3,
+      "chapterTitle": "Communications",
+      "subject": "Radio Systems, Frequencies & Infrastructure",
+      "category": "Ch. 03 — Communications",
+      "jpr": "NFPA 1010",
+      "type": "scenario",
+      "stem": "While advancing an attack line deep inside a reinforced concrete commercial basement, your portable radio fails to reach the distant dispatch repeater. What technical issue is occurring, and what is a common tactical solution?",
+      "options": [
+        "Turn off the portable radio for two minutes to boost battery wattage automatically",
+        "Concrete blocks simplex waves only; move deeper underground for better repeater signal",
+        "Concrete blocks repeaters; switch to a direct simplex tactical channel",
+        "Remove your SCBA facepiece immediately so your voice travels farther through concrete"
+      ],
+      "answer": 2,
+      "rationale": "Dense concrete, steel framing, and below-grade rooms create repeater 'dead zones'—switching to a direct simplex tactical channel (or using a vehicular repeater/relay) keeps local fireground comms alive."
+    },
+    {
+      "id": "ifsta8-c03-17",
+      "chapter": 3,
+      "chapterTitle": "Communications",
+      "subject": "Radio Systems, Frequencies & Infrastructure",
+      "category": "Ch. 03 — Communications",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "What does a harsh, low-pitched 'bonk' (busy) tone mean immediately after pressing the Push-to-Talk button on a trunked digital radio system?",
+      "options": [
+        "Your radio transmission went through cleanly at maximum emergency override priority",
+        "All shared trunked channels are momentarily busy; release PTT and wait for permit",
+        "Another unit has switched your radio automatically onto a simplex channel",
+        "Your radio battery has dropped to zero and the unit is permanently dead"
+      ],
+      "answer": 1,
+      "rationale": "Speaking during a trunked busy 'bonk' transmits nothing—release PTT, wait for the talk-permit chirp (or clear air), and key up again."
+    },
+    {
+      "id": "ifsta8-c03-18",
+      "chapter": 3,
+      "chapterTitle": "Communications",
+      "subject": "Radio Systems, Frequencies & Infrastructure",
+      "category": "Ch. 03 — Communications",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "What is the primary tactical advantage of an apparatus Mobile Data Terminal (MDT) during emergency responses?",
+      "options": [
+        "Eliminates the need for verbal arrival size-up reports to Command on scene",
+        "Replaces handheld portable radios completely once crews enter burning residential buildings",
+        "Allows drivers to type long incident narratives while driving Code 3 through traffic",
+        "Delivers maps, pre-plans, and routine status updates silently without clogging voice channels"
+      ],
+      "answer": 3,
+      "rationale": "MDTs keep routine status clicks (En Route, On Scene) and rich pre-plan/hydrant data off voice channels so voice radio stays clear for urgent fireground traffic."
+    },
+    {
+      "id": "ifsta8-c03-19",
+      "chapter": 3,
+      "chapterTitle": "Communications",
+      "subject": "Radio Systems, Frequencies & Infrastructure",
+      "category": "Ch. 03 — Communications",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "What is a 'multiplex' radio system capable of doing on a single assigned radio frequency?",
+      "options": [
+        "Translating numeric 10-codes automatically into clear English speech for dispatchers",
+        "Transmitting two or more signals (such as voice and data) simultaneously",
+        "Sounding station bay alerting tones while automatically opening apparatus doors",
+        "Boosting handheld range to 100 miles without using any external antennas"
+      ],
+      "answer": 1,
+      "rationale": "Multiplex systems carry multiple simultaneous signals (e.g., voice plus telemetry/data) on one carrier frequency."
+    },
+    {
+      "id": "ifsta8-c03-20",
+      "chapter": 3,
+      "chapterTitle": "Communications",
+      "subject": "Radio Systems, Frequencies & Infrastructure",
+      "category": "Ch. 03 — Communications",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "Why do fire departments assign a dedicated 'tactical (fireground) channel' separate from the main 'dispatch channel' on working structure fires?",
+      "options": [
+        "Prevents channel congestion so working crews keep a clear channel for safety/Maydays",
+        "Conserves portable battery life because tactical channels operate at zero wattage",
+        "Prevents interior crews from hearing Command issue an emergency evacuation order",
+        "Satisfies FCC rules limiting dispatch channels to three total fire engines"
+      ],
+      "answer": 0,
+      "rationale": "Separating working tactical traffic from routine citywide dispatch traffic prevents stepped-on transmissions and keeps Mayday/safety traffic immediately audible."
+    },
+    {
+      "id": "ifsta8-c03-21",
+      "chapter": 3,
+      "chapterTitle": "Communications",
+      "subject": "Radio Etiquette, Protocols & Reporting",
+      "category": "Ch. 03 — Communications",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "Why does NIMS-ICS mandate using 'clear text' (plain English) instead of numeric 10-codes on all fireground and mutual-aid radio channels?",
+      "options": [
+        "Digital trunked radios are physically incapable of transmitting spoken numbers clearly",
+        "FCC rules permanently revoke licenses whenever any digit is spoken on VHF",
+        "Numeric 10-codes take twice as long to say as standard clear-text phrases",
+        "10-codes differ across agencies, causing confusion on mutual-aid calls"
+      ],
+      "answer": 3,
+      "rationale": "Because '10-20' or '10-33' can mean totally different things in neighboring towns, NIMS mandates standardized plain language so everyone understands instantly."
+    },
+    {
+      "id": "ifsta8-c03-22",
+      "chapter": 3,
+      "chapterTitle": "Communications",
+      "subject": "Radio Etiquette, Protocols & Reporting",
+      "category": "Ch. 03 — Communications",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "What is the proper microphone distance and Push-to-Talk (PTT) timing technique for transmitting a clear message on a portable fire radio?",
+      "options": [
+        "Hold mic 1–2 inches away, press PTT, pause 1–2 seconds, then speak calmly",
+        "Press mic hard against lips while speaking twice as fast as normal",
+        "Hold mic 8 inches away, press PTT, and shout immediately without pausing",
+        "Release PTT briefly between every two words to let repeaters cool down"
+      ],
+      "answer": 0,
+      "rationale": "Pausing 1–2 seconds after pressing PTT prevents repeaters/trunked systems from clipping your first word, and speaking calmly 1–2 inches from the mic (or against the SCBA voice emitter) prevents distortion."
+    },
+    {
+      "id": "ifsta8-c03-23",
+      "chapter": 3,
+      "chapterTitle": "Communications",
+      "subject": "Radio Etiquette, Protocols & Reporting",
+      "category": "Ch. 03 — Communications",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "When initiating a radio call to Incident Command, which party should be identified FIRST and which party SECOND?",
+      "options": [
+        "Use personal first names only so radio traffic sounds relaxed and friendly",
+        "Identify yourself first three times before naming who you are calling",
+        "Identify the intended receiver first, then identify yourself ('Command, Engine 1')",
+        "Skip all unit identifiers on working fires to keep transmissions under two seconds"
+      ],
+      "answer": 2,
+      "rationale": "Calling the receiver first ('Command, Engine 1' or 'Command from Engine 1') grabs their attention immediately so they don't miss the start of your message."
+    },
+    {
+      "id": "ifsta8-c03-24",
+      "chapter": 3,
+      "chapterTitle": "Communications",
+      "subject": "Radio Etiquette, Protocols & Reporting",
+      "category": "Ch. 03 — Communications",
+      "jpr": "NFPA 1010",
+      "type": "scenario",
+      "stem": "Incident Command transmits: 'Engine 3, stretch a 1¾-inch backup line to the second floor behind Engine 1.' Which reply correctly demonstrates 'closed-loop communication' (the order model)?",
+      "options": [
+        "'Command, Engine 3 copies: 1¾-inch backup line to Floor 2 behind Engine 1.'",
+        "'Roger that Command, Engine 3 is moving right now!'",
+        "Clicking the push-to-talk button twice silently to acknowledge without talking.",
+        "'Engine 3 copies your last transmission, ten-four Command.'"
+      ],
+      "answer": 0,
+      "rationale": "Closed-loop communication repeats back the core assignment verbatim so Command can confirm you heard Floor 2 (not Floor 3) and backup line (not primary)."
+    },
+    {
+      "id": "ifsta8-c03-25",
+      "chapter": 3,
+      "chapterTitle": "Communications",
+      "subject": "Radio Etiquette, Protocols & Reporting",
+      "category": "Ch. 03 — Communications",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "What is the critical operational difference between transmitting 'Emergency Traffic' versus 'Mayday, Mayday, Mayday' on a fireground radio channel?",
+      "options": [
+        "Emergency Traffic warns of hazards; Mayday signals a downed firefighter",
+        "Both phrases are completely interchangeable whenever a radio battery gets low",
+        "Emergency Traffic announces engine arrival; Mayday requests a second-alarm truck company",
+        "Emergency Traffic is strictly for dispatchers; Mayday is for low hydrant pressure"
+      ],
+      "answer": 0,
+      "rationale": "Both demand immediate radio silence from non-essential units, but 'Mayday' specifically triggers immediate RIC deployment for a lost, trapped, injured, or out-of-air firefighter."
+    },
+    {
+      "id": "ifsta8-c03-26",
+      "chapter": 3,
+      "chapterTitle": "Communications",
+      "subject": "Radio Etiquette, Protocols & Reporting",
+      "category": "Ch. 03 — Communications",
+      "jpr": "NFPA 1010",
+      "type": "scenario",
+      "stem": "While wearing an SCBA facepiece inside a smoky hallway, you need to give Command a CAN report. How should you position your lapel mic and speak for maximum intelligibility?",
+      "options": [
+        "Speak rapidly at maximum volume so background fire crackle does not interfere",
+        "Place lapel mic squarely against the SCBA voice emitter and speak slowly/clearly",
+        "Hold the lapel mic six inches from your helmet brim and yell loudly",
+        "Crack the bottom edge of your SCBA mask open so your voice isn't muffled"
+      ],
+      "answer": 1,
+      "rationale": "Never break your SCBA seal to talk! Place the lapel mic squarely over the SCBA mechanical voice emitter/amplifier and speak calmly and deliberately—shouting distorts radio audio."
+    },
+    {
+      "id": "ifsta8-c03-27",
+      "chapter": 3,
+      "chapterTitle": "Communications",
+      "subject": "Radio Etiquette, Protocols & Reporting",
+      "category": "Ch. 03 — Communications",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "What must all non-essential units on a tactical channel do IMMEDIATELY upon hearing another firefighter transmit 'Mayday, Mayday, Mayday'?",
+      "options": [
+        "Hold strict radio silence immediately so Command and RIC communicate",
+        "Switch channels immediately to the main dispatch channel without notifying Command",
+        "Continue routine salvage requests quickly before RIC enters the structure",
+        "Key up immediately to ask the downed firefighter what room they are in"
+      ],
+      "answer": 0,
+      "rationale": "Instant radio discipline clears the channel so Command can hear weak transmissions from the distressed firefighter and coordinate rescue cleanly."
+    },
+    {
+      "id": "ifsta8-c03-28",
+      "chapter": 3,
+      "chapterTitle": "Communications",
+      "subject": "Radio Etiquette, Protocols & Reporting",
+      "category": "Ch. 03 — Communications",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "Where should a firefighter carry their portable radio during interior structural firefighting to best protect the electronics from heat, water, and impact?",
+      "options": [
+        "Left inside the engine cab charging cradle so the antenna does not snag",
+        "Carried loosely in one gloved hand while crawling down smoky residential hallways",
+        "Under turnout coat in strap/pocket with lapel mic clipped high outside",
+        "Clipped unprotected on the outside waist belt where direct flame hits the battery"
+      ],
+      "answer": 2,
+      "rationale": "Carrying the radio body under the turnout coat shields it from radiant heat and water while routing the cord inside to an accessible high-chest lapel mic."
+    },
+    {
+      "id": "ifsta8-c03-29",
+      "chapter": 3,
+      "chapterTitle": "Communications",
+      "subject": "Radio Etiquette, Protocols & Reporting",
+      "category": "Ch. 03 — Communications",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "What is the legal status of a completed fire department incident report (such as an NFIRS / NERIS report) written after an emergency?",
+      "options": [
+        "An optional summary required only when property losses exceed half a million dollars",
+        "An informal station memo automatically deleted thirty days after the incident",
+        "An official legal document admissible in court and generally subject to public records",
+        "Private internal notes exempt from subpoenas in all civil and criminal trials"
+      ],
+      "answer": 2,
+      "rationale": "Incident reports are legal records—document objective, accurate facts promptly and never include opinions, slang, or unverified speculation on arson or fault."
+    },
+    {
+      "id": "ifsta8-c03-30",
+      "chapter": 3,
+      "chapterTitle": "Communications",
+      "subject": "Radio Etiquette, Protocols & Reporting",
+      "category": "Ch. 03 — Communications",
+      "jpr": "NFPA 1010",
+      "type": "scenario",
+      "stem": "While answering the fire station's non-emergency phone, a local TV reporter asks you what caused last night's fatal apartment fire. What is the proper response?",
+      "options": [
+        "Share your personal guess about an overloaded space heater so news stays accurate",
+        "Hang up immediately without speaking because firefighters never talk to civilians",
+        "Read the confidential NFIRS narrative aloud to the reporter over the telephone",
+        "Remain polite, avoid speculating on cause, and refer them to the PIO/Command"
+      ],
+      "answer": 3,
+      "rationale": "Always treat callers courteously, protect confidential/investigative details, never speculate, and route media inquiries to the Public Information Officer (PIO) or Incident Commander."
+    },
+    {
+      "id": "ifsta8-c04-01",
+      "chapter": 4,
+      "chapterTitle": "Building Construction",
+      "subject": "Five Building Construction Types",
+      "category": "Ch. 04 — Building Construction",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "Which of the five NFPA 220 building construction types offers the HIGHEST level of fire resistance, using noncombustible structural members (reinforced concrete or protected steel) rated for 2–4 hours?",
+      "options": [
+        "Type III (Ordinary)",
+        "Type I (Fire-Resistive)",
+        "Type II (Noncombustible)",
+        "Type IV (Heavy Timber)"
+      ],
+      "answer": 1,
+      "rationale": "Type I (Fire-Resistive) construction uses noncombustible structural elements protected to resist fire for 2–4 hours—common in high-rises, hospitals, and major commercial buildings (contents still burn intensely!)."
+    },
+    {
+      "id": "ifsta8-c04-02",
+      "chapter": 4,
+      "chapterTitle": "Building Construction",
+      "subject": "Five Building Construction Types",
+      "category": "Ch. 04 — Building Construction",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "What is the critical firefighting hazard of Type II (Noncombustible / Limited Combustible) construction—such as modern big-box retail stores and strip malls?",
+      "options": [
+        "Hollow wooden exterior walls spread fire vertically straight into the attic space",
+        "Reinforced concrete slabs trap heat so tightly that interior attack is impossible",
+        "Unprotected steel framing loses strength rapidly under fire, causing sudden roof collapse",
+        "Massive 8-inch timber beams burn for hours without losing load-bearing capacity"
+      ],
+      "answer": 2,
+      "rationale": "Type II buildings use noncombustible materials (steel/concrete block) WITHOUT fire-resistive coatings—unprotected steel joists/bar joists elongate and fail rapidly at ~1,000–1,100°F."
+    },
+    {
+      "id": "ifsta8-c04-03",
+      "chapter": 4,
+      "chapterTitle": "Building Construction",
+      "subject": "Five Building Construction Types",
+      "category": "Ch. 04 — Building Construction",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "How is Type III (Ordinary) construction—classic downtown 'Main Street' brick storefronts and older urban apartment blocks—built?",
+      "options": [
+        "Exterior and interior walls built completely of lightweight 2x4 dimensional wood studs",
+        "All structural walls, floors, and roof assemblies constructed entirely of reinforced concrete",
+        "Solid 8x8 heavy timber columns with zero concealed wall or ceiling voids",
+        "Masonry exterior walls with combustible wood floors, joists, and roofs"
+      ],
+      "answer": 3,
+      "rationale": "Type III (Ordinary) features brick/stone/block exterior walls paired with wooden interior framing—creating hidden fire extension hazards inside joist pockets, cocklofts, and void spaces."
+    },
+    {
+      "id": "ifsta8-c04-04",
+      "chapter": 4,
+      "chapterTitle": "Building Construction",
+      "subject": "Five Building Construction Types",
+      "category": "Ch. 04 — Building Construction",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "What distinctive structural features define Type IV (Heavy Timber / Mill) construction—common in historic New England textile mills—and give it superior fire endurance over Type V?",
+      "options": [
+        "Continuous hollow balloon-frame wooden stud bays running from basement to roof",
+        "Unprotected open-web steel bar joists supporting corrugated sheet-metal roof decks",
+        "Thin 2x4 engineered wood I-joists held together by shallow stamped metal gusset plates",
+        "Solid 8-inch+ timber columns, masonry walls, and no concealed voids"
+      ],
+      "answer": 3,
+      "rationale": "Heavy timber (Type IV) chars slowly on the outside while keeping core strength, and lacks concealed void spaces (note: IFSTA 8th Ed. also notes modern Mass Timber / CLT subtypes IV-A, IV-B, IV-C)."
+    },
+    {
+      "id": "ifsta8-c04-05",
+      "chapter": 4,
+      "chapterTitle": "Building Construction",
+      "subject": "Five Building Construction Types",
+      "category": "Ch. 04 — Building Construction",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "Which of the five NFPA 220 building construction types has exterior walls, bearing walls, floors, and roofs constructed completely or partially of wood or other combustible materials?",
+      "options": [
+        "Type II (Noncombustible)",
+        "Type I (Fire-Resistive)",
+        "Type V (Wood Frame)",
+        "Type III (Ordinary)"
+      ],
+      "answer": 2,
+      "rationale": "Type V (Wood Frame) is the most common residential construction in North America (including New England triple-deckers and single-family homes)—offering high fuel load and rapid collapse risk, especially with lightweight framing."
+    },
+    {
+      "id": "ifsta8-c04-06",
+      "chapter": 4,
+      "chapterTitle": "Building Construction",
+      "subject": "Five Building Construction Types",
+      "category": "Ch. 04 — Building Construction",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "What is the primary fire-spread difference between 'balloon-frame' Type V wood construction (common in older Massachusetts triple-deckers) and modern 'platform-frame' construction?",
+      "options": [
+        "Platform-frame is completely noncombustible; balloon-frame burns only on exterior siding",
+        "Balloon-frame has open vertical stud bays; platform-frame firestops each floor",
+        "Platform-frame has open vertical chimneys from cellar to roof; balloon-frame blocks each floor",
+        "Balloon-frame uses solid reinforced concrete exterior walls; platform-frame uses steel studs"
+      ],
+      "answer": 1,
+      "rationale": "In balloon-frame construction, exterior wall studs run continuously from sill to roof plate without floor-level firestops—allowing cellar fires to race invisibly straight into the attic."
+    },
+    {
+      "id": "ifsta8-c04-07",
+      "chapter": 4,
+      "chapterTitle": "Building Construction",
+      "subject": "Five Building Construction Types",
+      "category": "Ch. 04 — Building Construction",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "Why is a fire inside a Type I (Fire-Resistive) high-rise office compartment still extremely dangerous to firefighters despite its noncombustible structural frame?",
+      "options": [
+        "Type I buildings are prohibited from having interior standpipes or sprinkler systems",
+        "Fire-resistive steel melts completely within three minutes of an incipient trash fire",
+        "Type I concrete walls ignite spontaneously once room temperatures reach 400 degrees",
+        "Compartments trap heat like an oven, speeding synthetic flashover"
+      ],
+      "answer": 3,
+      "rationale": "Type I buildings contain fire well, which traps heat inside the compartment ('oven effect')—synthetic furnishings still reach rapid flashover and produce lethal smoke."
+    },
+    {
+      "id": "ifsta8-c04-08",
+      "chapter": 4,
+      "chapterTitle": "Building Construction",
+      "subject": "Five Building Construction Types",
+      "category": "Ch. 04 — Building Construction",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "What is the specific fire-service significance of 'fire-cut joists' found inside older Type III (Ordinary) masonry-walled buildings?",
+      "options": [
+        "Joists are cut halfway through at mid-span to make vertical ventilation faster",
+        "Joists are bolted straight through exterior brick walls with heavy iron star washers",
+        "Joists are soaked in liquid fire-retardant paint so they never burn through",
+        "Beveled joist ends drop cleanly during collapse without toppling walls"
+      ],
+      "answer": 3,
+      "rationale": "Fire-cut (angled) timber joists slide smoothly out of brick masonry pockets during interior floor collapse instead of levering the exterior masonry wall outward onto firefighters."
+    },
+    {
+      "id": "ifsta8-c04-09",
+      "chapter": 4,
+      "chapterTitle": "Building Construction",
+      "subject": "Five Building Construction Types",
+      "category": "Ch. 04 — Building Construction",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "In modern Type IV Mass Timber construction (such as Cross-Laminated Timber / CLT) introduced in recent IBC codes and IFSTA 8th Edition, what construction method is used?",
+      "options": [
+        "Thick layered wood panels bonded together structurally, often protected with gypsum board",
+        "Unprotected aluminum studs filled with loose blown-in cellulose attic insulation",
+        "Lightweight 2x3 wooden roof trusses fastened with 3/8-inch metal gusset plates",
+        "Hollow cardboard honeycomb panels covered in thin vinyl siding sheets"
+      ],
+      "answer": 0,
+      "rationale": "Mass timber (CLT/glulam) uses massive engineered wood panels that char predictably like heavy timber, enabling taller wood buildings (Types IV-A, IV-B, IV-C)."
+    },
+    {
+      "id": "ifsta8-c04-10",
+      "chapter": 4,
+      "chapterTitle": "Building Construction",
+      "subject": "Five Building Construction Types",
+      "category": "Ch. 04 — Building Construction",
+      "jpr": "NFPA 1010",
+      "type": "scenario",
+      "stem": "Engine 2 arrives at a working fire in a one-story strip mall built with concrete-block walls and an unprotected steel open-web bar-joist roof. Which construction type is this, and what is your top structural concern?",
+      "options": [
+        "Type I (Fire-Resistive); zero collapse risk for at least four full hours",
+        "Type IV (Heavy Timber); slow charring of 10-inch solid wooden roof beams",
+        "Type II Noncombustible; rapid collapse from unprotected steel heating",
+        "Type V (Wood Frame); continuous balloon-frame stud bays running up brick walls"
+      ],
+      "answer": 2,
+      "rationale": "Concrete-block walls + unprotected metal bar joists = Type II (Noncombustible); steel weakens and expands rapidly under heat, pushing masonry walls outward or dropping the roof early."
+    },
+    {
+      "id": "ifsta8-c04-11",
+      "chapter": 4,
+      "chapterTitle": "Building Construction",
+      "subject": "Building Materials & Fire Behavior",
+      "category": "Ch. 04 — Building Construction",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "At approximately what temperature does unprotected structural steel begin losing significant load-bearing strength (failing around 1,000°F–1,100°F), and what physical change happens as it heats?",
+      "options": [
+        "Steel ignites into bright white Class D flames at approximately 600°F",
+        "Steel elongates (expands) as it heats and loses ~50% strength near 1,000–1,100°F",
+        "Steel shrinks tightly as it heats and doubles its strength above 1,500°F",
+        "Steel remains 100% rigid until it reaches its 2,800°F liquid melting point"
+      ],
+      "answer": 1,
+      "rationale": "Steel does not need to melt to collapse a building—it expands linearly (pushing out bearing walls) and loses roughly half its strength around 1,000–1,100°F, well below normal room fire temperatures."
+    },
+    {
+      "id": "ifsta8-c04-12",
+      "chapter": 4,
+      "chapterTitle": "Building Construction",
+      "subject": "Building Materials & Fire Behavior",
+      "category": "Ch. 04 — Building Construction",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "What is 'spalling' in concrete and masonry construction during a structure fire?",
+      "options": [
+        "Reinforcing steel rebar melting completely out of the bottom of a concrete slab",
+        "Trapped moisture turns to steam under heat, popping concrete off",
+        "Horizontal cracks forming strictly from winter road salt sprayed onto sidewalks",
+        "Wet concrete absorbing firefighting foam and turning permanently soft like clay"
+      ],
+      "answer": 1,
+      "rationale": "Spalling happens when intense fire heats moisture trapped inside concrete into steam, popping off surface chunks and potentially exposing internal steel rebar to direct heat."
+    },
+    {
+      "id": "ifsta8-c04-13",
+      "chapter": 4,
+      "chapterTitle": "Building Construction",
+      "subject": "Building Materials & Fire Behavior",
+      "category": "Ch. 04 — Building Construction",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "Why is gypsum board (drywall / Sheetrock) an effective interior fire-resistant finish material in residential and commercial structures?",
+      "options": [
+        "Gypsum melts into a vapor-tight foam blanket that extinguishes flames automatically",
+        "Gypsum is made of solid poured concrete reinforced with braided steel mesh",
+        "Bound water absorbs heat and releases steam, slowing fire transfer",
+        "Gypsum reflects 95 percent of radiant heat back toward the center of the room"
+      ],
+      "answer": 2,
+      "rationale": "Gypsum (calcium sulfate dihydrate) contains ~21% chemically bound water; under fire it undergoes calcination, absorbing heat as water turns to steam and slowing heat transfer to wood/steel behind it."
+    },
+    {
+      "id": "ifsta8-c04-14",
+      "chapter": 4,
+      "chapterTitle": "Building Construction",
+      "subject": "Building Materials & Fire Behavior",
+      "category": "Ch. 04 — Building Construction",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "How does the surface-area-to-mass ratio of wood affect how rapidly a wooden structural member ignites and fails in a fire?",
+      "options": [
+        "Higher surface-area-to-mass ignites and burns through much faster",
+        "Surface-area-to-mass has zero impact on wood burning rate once moisture is dry",
+        "Lower surface-area-to-mass (thick 10x10 timber) ignites faster than thin wooden lath",
+        "Thin plywood sheets cannot burn unless coated with liquid hydrocarbon accelerants"
+      ],
+      "answer": 0,
+      "rationale": "Thin engineered wood (I-joist webs, 2x4 truss chords, OSB) has high surface-area-to-mass and fails in minutes, whereas massive heavy timber chars slowly."
+    },
+    {
+      "id": "ifsta8-c04-15",
+      "chapter": 4,
+      "chapterTitle": "Building Construction",
+      "subject": "Building Materials & Fire Behavior",
+      "category": "Ch. 04 — Building Construction",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "How do modern engineered wooden I-joists (TJI / OSB web joists) behave during a basement fire compared to legacy solid-sawn 2x10 dimensional floor joists?",
+      "options": [
+        "Thin OSB webs and glues burn through rapidly, causing sudden floor collapse in minutes",
+        "Engineered I-joists sag slowly for 45 minutes giving loud creaking warnings first",
+        "Engineered I-joists are noncombustible and carry a 2-hour Type I fire rating",
+        "Engineered I-joists last three times longer than solid 2x10 lumber under direct flame"
+      ],
+      "answer": 0,
+      "rationale": "UL FSRI testing proved unprotected engineered wood I-joists can collapse in as little as 5–7 minutes of basement fire exposure—far faster than legacy dimensional lumber."
+    },
+    {
+      "id": "ifsta8-c04-16",
+      "chapter": 4,
+      "chapterTitle": "Building Construction",
+      "subject": "Building Materials & Fire Behavior",
+      "category": "Ch. 04 — Building Construction",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "Why is masonry (brick, stone, concrete block) generally very fire-resistant, yet still vulnerable to catastrophic collapse during prolonged structural fires?",
+      "options": [
+        "Brick exterior walls can never support their own weight without interior wooden drywall",
+        "Masonry blocks dissolve rapidly whenever struck by 1¾-inch smooth-bore water streams",
+        "Mortar weakens and expanding beams or collapsing floors push walls out",
+        "Clay bricks ignite and burn rapidly once interior room temperatures reach 800°F"
+      ],
+      "answer": 2,
+      "rationale": "While brick/block doesn't burn, intense heat degrades mortar, steel tie-rods/beams expand and push walls out, and collapsing roof/floor systems pull or topple unbraced masonry walls."
+    },
+    {
+      "id": "ifsta8-c04-17",
+      "chapter": 4,
+      "chapterTitle": "Building Construction",
+      "subject": "Building Materials & Fire Behavior",
+      "category": "Ch. 04 — Building Construction",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "What is the primary fireground hazard of fiberglass-reinforced plastic (FRP) or rigid foam insulation panels installed inside buildings?",
+      "options": [
+        "They contribute heavy fuel load, spread flame rapidly, and release dense toxic smoke",
+        "They absorb water from attack hoselines and triple the dead weight of walls",
+        "They conduct 10,000-volt electrical arcs across interior hallways during suppression",
+        "They expand into airtight barriers that trap firefighters inside uninvolved rooms"
+      ],
+      "answer": 0,
+      "rationale": "Plastics and synthetic foam insulations have high heat release rates, produce dense black toxic smoke (CO/HCN), and drip flaming molten material."
+    },
+    {
+      "id": "ifsta8-c04-18",
+      "chapter": 4,
+      "chapterTitle": "Building Construction",
+      "subject": "Building Materials & Fire Behavior",
+      "category": "Ch. 04 — Building Construction",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "What is the primary protective purpose of spray-applied fire-resistive material (SFRM) or intumescent coatings applied to structural steel beams in Type I buildings?",
+      "options": [
+        "Provide a smooth decorative finish so drywall does not need to be installed",
+        "Prevent rainwater rusting strictly during initial outdoor steel erection",
+        "Make steel beams conductive enough to ground lightning strikes safely",
+        "Insulate structural steel from fire heat so it maintains load-bearing strength longer"
+      ],
+      "answer": 3,
+      "rationale": "Spray-on fireproofing insulates steel from reaching critical failure temperatures—if knocked off during renovations or hose streams, the exposed steel loses protection rapidly."
+    },
+    {
+      "id": "ifsta8-c04-19",
+      "chapter": 4,
+      "chapterTitle": "Building Construction",
+      "subject": "Building Materials & Fire Behavior",
+      "category": "Ch. 04 — Building Construction",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "What is the structural function of a 'fire wall' versus a standard interior partition wall in a multi-unit commercial or residential building?",
+      "options": [
+        "A fire wall is a thin decorative drywall divider stopping only sound between offices",
+        "A partition wall carries the entire roof load while a fire wall carries none",
+        "A fire wall stops smoke only on the first floor while leaving the attic open",
+        "Freestanding rated barrier from foundation through roof stopping fire"
+      ],
+      "answer": 3,
+      "rationale": "True fire walls are continuous, fire-rated, structurally independent barriers (often extending as a parapet above the roof) designed to remain standing even if one side collapses."
+    },
+    {
+      "id": "ifsta8-c04-20",
+      "chapter": 4,
+      "chapterTitle": "Building Construction",
+      "subject": "Building Materials & Fire Behavior",
+      "category": "Ch. 04 — Building Construction",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "Why do 'manufactured (mobile) homes' and buildings under active construction present unusually high flashover and rapid collapse hazards?",
+      "options": [
+        "Solid poured-concrete walls and heavy steel roofs that cannot be ventilated",
+        "Lightweight materials, exposed framing/absent drywall, and missing fire protection systems",
+        "Mandatory residential deluge sprinkler systems that flood hallways immediately",
+        "Thick 10-inch heavy timber beams that conceal smoldering fires for days"
+      ],
+      "answer": 1,
+      "rationale": "Under-construction structures lack finished gypsum protection, firestops, and active sprinklers/standpipes; manufactured homes have lightweight framing, high synthetic content, and tight spaces."
+    },
+    {
+      "id": "ifsta8-c04-21",
+      "chapter": 4,
+      "chapterTitle": "Building Construction",
+      "subject": "Roofs, Trusses, Void Spaces & Collapse Indicators",
+      "category": "Ch. 04 — Building Construction",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "What are the three primary roof styles encountered by firefighters during size-up and vertical ventilation?",
+      "options": [
+        "Flat roofs, pitched roofs, and arched bowstring roofs",
+        "Shingle roofs, tar roofs, and aluminum-only roofs",
+        "Residential roofs, industrial roofs, and subterranean basement roofs",
+        "Hollow roofs, solid roofs, and concrete-only roofs"
+      ],
+      "answer": 0,
+      "rationale": "Roofs fall into three primary structural profiles: Flat (slight drainage slope), Pitched (gable, hip, gambrel, mansard, shed, butterfly), and Arched (including hazardous bowstring truss roofs)."
+    },
+    {
+      "id": "ifsta8-c04-22",
+      "chapter": 4,
+      "chapterTitle": "Building Construction",
+      "subject": "Roofs, Trusses, Void Spaces & Collapse Indicators",
+      "category": "Ch. 04 — Building Construction",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "How does a 'truss' roof or floor assembly differ structurally from conventional 'rafter-and-joist' framing, and why is truss failure so catastrophic?",
+      "options": [
+        "Conventional rafters fail completely if a single nail loosens; trusses stay standing",
+        "Trusses use massive 12-inch solid timber beams; conventional framing uses thin gusset plates",
+        "Trusses link members interdependently; failing one chord or plate collapses all",
+        "Trusses fail slowly over two hours while conventional rafters drop without warning"
+      ],
+      "answer": 2,
+      "rationale": "In a truss (parallel-chord, pitched, or bowstring), top chords are in compression and bottom chords in tension—if fire fails ONE member or shallow 3/8-inch metal gusset plate, the entire truss fails suddenly."
+    },
+    {
+      "id": "ifsta8-c04-23",
+      "chapter": 4,
+      "chapterTitle": "Building Construction",
+      "subject": "Roofs, Trusses, Void Spaces & Collapse Indicators",
+      "category": "Ch. 04 — Building Construction",
+      "jpr": "NFPA 1010",
+      "type": "scenario",
+      "stem": "Engine 1 arrives at a working fire in an older brick bowling alley with a curved, rounded 'bowstring truss' roof. Heavy black smoke is pushing from the roof vents. What tactical decision is critical?",
+      "options": [
+        "Send a truck company straight onto the center of the arched roof to cut a 4x4 hole",
+        "Extreme collapse risk; keep crews off and out from under bowstrings",
+        "Assume the curved arch makes the roof collapse-proof for at least sixty minutes",
+        "Advance two 1¾-inch lines to the center of the bowling lanes without monitoring the ceiling"
+      ],
+      "answer": 1,
+      "rationale": "Bowstring trusses (common in older garages, supermarkets, bowling alleys) are notorious firefighter killers—their bottom tension chords fail abruptly with zero warning under fire."
+    },
+    {
+      "id": "ifsta8-c04-24",
+      "chapter": 4,
+      "chapterTitle": "Building Construction",
+      "subject": "Roofs, Trusses, Void Spaces & Collapse Indicators",
+      "category": "Ch. 04 — Building Construction",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "What is a 'cockloft' in older Type III rowhouses, taxpayers, and multi-family apartment buildings, and why is it a major fire-extension hazard?",
+      "options": [
+        "Concealed void between top ceiling and roof spanning multiple units",
+        "A small concrete storage closet located beneath the main basement oil furnace",
+        "An exterior wooden rear staircase running up the back of a three-family home",
+        "A metal rooftop hatch specifically built for firefighter vertical ventilation"
+      ],
+      "answer": 0,
+      "rationale": "Cocklofts often run uninterrupted across several attached storefronts or apartments, letting fire spread unseen above firefighters' heads into adjacent units."
+    },
+    {
+      "id": "ifsta8-c04-25",
+      "chapter": 4,
+      "chapterTitle": "Building Construction",
+      "subject": "Roofs, Trusses, Void Spaces & Collapse Indicators",
+      "category": "Ch. 04 — Building Construction",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "What is a 'rain roof' (false roof / secondary roof built over an original flat roof), and what hazard does it create during vertical ventilation?",
+      "options": [
+        "Creates a hidden void trapping fire and forces crews to cut through two roof decks",
+        "Eliminates the need for firefighters to sound the roof before stepping off ladders",
+        "Automatically drains all firefighting hose water directly into street storm sewers",
+        "Provides a guaranteed 4-hour fire-resistive barrier protecting the attic below"
+      ],
+      "answer": 0,
+      "rationale": "Rain roofs hide fire traveling between the old roof and new roof, add dead weight, and can fool roof crews who cut the top layer thinking they vented the building."
+    },
+    {
+      "id": "ifsta8-c04-26",
+      "chapter": 4,
+      "chapterTitle": "Building Construction",
+      "subject": "Roofs, Trusses, Void Spaces & Collapse Indicators",
+      "category": "Ch. 04 — Building Construction",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "Which set of visual and audible clues strongly indicates IMMINENT structural collapse during a working fire?",
+      "options": [
+        "Light gray smoke curling slowly out of an open kitchen chimney flue",
+        "Cracking/bulging walls, sagging roofs, creaking, or smoke through joints",
+        "Clear white steam rising gently from an exterior window during final overhaul",
+        "Steady water flow exiting a first-floor doorway during interior fire suppression"
+      ],
+      "answer": 1,
+      "rationale": "Classic collapse warnings: bulging/cracking walls, sagging roofs/floors, loosening bricks/mortar, snapping/creaking noises, and sudden smoke/water pushing through wall joints—evacuate immediately!"
+    },
+    {
+      "id": "ifsta8-c04-27",
+      "chapter": 4,
+      "chapterTitle": "Building Construction",
+      "subject": "Roofs, Trusses, Void Spaces & Collapse Indicators",
+      "category": "Ch. 04 — Building Construction",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "What is a 'parapet wall' on a commercial flat-roofed building, and why is it a specific collapse hazard for exterior firefighters?",
+      "options": [
+        "An interior load-bearing concrete column located strictly in the basement center",
+        "Unbraced wall extending above the roof that can topple outward",
+        "A reinforced steel fire door separating the stairwell from the lobby",
+        "A lightweight aluminum railing bolted loosely around residential backyard decks"
+      ],
+      "answer": 1,
+      "rationale": "Parapet walls rise above the roof deck with no lateral bracing at the top—when a flat roof shifts or collapses, heavy brick parapets often peel outward into the street/collapse zone."
+    },
+    {
+      "id": "ifsta8-c04-28",
+      "chapter": 4,
+      "chapterTitle": "Building Construction",
+      "subject": "Roofs, Trusses, Void Spaces & Collapse Indicators",
+      "category": "Ch. 04 — Building Construction",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "What is the difference between a 'dead load' and a 'live load' on a building's structural frame during a fire?",
+      "options": [
+        "Live load never changes during firefighting; dead load drops to zero during fire",
+        "Dead load applies only to vacant buildings; live load applies only to occupied homes",
+        "Dead load is permanent structure; live load is movable weight and water",
+        "Live load is permanent concrete weight; dead load is strictly firefighters standing on roofs"
+      ],
+      "answer": 2,
+      "rationale": "Firefighters add significant live load (crews, tools, and tons of pooled hose water at 8.33 lbs/gal) onto fire-weakened structural members already carrying permanent dead loads (HVAC units, multiple roof layers)."
+    },
+    {
+      "id": "ifsta8-c04-29",
+      "chapter": 4,
+      "chapterTitle": "Building Construction",
+      "subject": "Roofs, Trusses, Void Spaces & Collapse Indicators",
+      "category": "Ch. 04 — Building Construction",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "What is a 'cantilevered' architectural feature (such as an overhanging storefront marquee or projecting second-story bay) and its fireground risk?",
+      "options": [
+        "A freestanding brick chimney built twenty feet away from the main house",
+        "A reinforced concrete basement foundation slab resting directly on bedrock",
+        "A fire-rated enclosed interior stairwell running from basement to roof",
+        "Overhang supported at one end; hidden fire drops it onto crews"
+      ],
+      "answer": 3,
+      "rationale": "Cantilevered marquees, awnings, and overhangs lack outer vertical columns—if fire weakens the interior anchor points, they shear off and drop straight onto Side A doorways/crews."
+    },
+    {
+      "id": "ifsta8-c04-30",
+      "chapter": 4,
+      "chapterTitle": "Building Construction",
+      "subject": "Roofs, Trusses, Void Spaces & Collapse Indicators",
+      "category": "Ch. 04 — Building Construction",
+      "jpr": "NFPA 1010",
+      "type": "scenario",
+      "stem": "While fighting a fire in a two-story commercial taxpayer building, you notice horizontal cracks widening in the Side A brick facade and heavy smoke pushing through mortar joints above the second-floor windows. What is your IMMEDIATE action?",
+      "options": [
+        "Prop two 24-foot extension ladders tightly against the brick facade to brace it",
+        "Move the attack engine closer to Side A to spray a solid stream into the cracks",
+        "Continue interior overhaul for five minutes because brick walls rarely fail outward",
+        "Report collapse signs to Command and clear the collapse zone"
+      ],
+      "answer": 3,
+      "rationale": "Widening cracks and smoke pushing through mortar joints are textbook indicators of imminent masonry wall collapse—transmit Emergency Traffic/notify Command and evacuate the collapse zone (≥1.5× height)."
+    },
+    {
+      "id": "ifsta8-c05-01",
+      "chapter": 5,
+      "chapterTitle": "Fire Dynamics",
+      "subject": "Combustion Science, Chemistry & Heat Transfer",
+      "category": "Ch. 05 — Fire Dynamics",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "What four elements make up the 'Fire Tetrahedron' required for sustained flaming combustion?",
+      "options": [
+        "Oxygen, convection currents, electrical sparks, and combustible metals",
+        "Fuel, water vapor, nitrogen gas, and radiant thermal layering",
+        "Heat, carbon monoxide, solid wood, and mechanical air pressure",
+        "Fuel, oxidizing agent (oxygen), heat, and an uninhibited chemical chain reaction"
+      ],
+      "answer": 3,
+      "rationale": "The Fire Triangle (Fuel, Oxygen, Heat) explains smoldering combustion; adding the 4th element—uninhibited chemical chain reaction—forms the Fire Tetrahedron for flaming combustion."
+    },
+    {
+      "id": "ifsta8-c05-02",
+      "chapter": 5,
+      "chapterTitle": "Fire Dynamics",
+      "subject": "Combustion Science, Chemistry & Heat Transfer",
+      "category": "Ch. 05 — Fire Dynamics",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "What is the fundamental difference between 'pyrolysis' and 'vaporization' in fire science?",
+      "options": [
+        "Pyrolysis chemically decomposes solids into fuel gases; vaporization turns liquids into vapors",
+        "Pyrolysis occurs strictly in Class B liquids; vaporization occurs strictly in Class D metals",
+        "Both terms describe water turning into expanding steam inside a burning room",
+        "Vaporization chemically decomposes solid wood; pyrolysis boils liquid gasoline into steam"
+      ],
+      "answer": 0,
+      "rationale": "Solids do not burn directly—heat chemically decomposes them into ignitable gases (pyrolysis); liquids turn into ignitable vapors via physical phase change (vaporization)."
+    },
+    {
+      "id": "ifsta8-c05-03",
+      "chapter": 5,
+      "chapterTitle": "Fire Dynamics",
+      "subject": "Combustion Science, Chemistry & Heat Transfer",
+      "category": "Ch. 05 — Fire Dynamics",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "How do the three primary mechanisms of heat transfer—conduction, convection, and radiation—move thermal energy during a structure fire?",
+      "options": [
+        "Convection strictly through steel beams; radiation strictly through water; conduction strictly through air",
+        "All three mechanisms require solid wooden walls touching each other to transfer heat",
+        "Radiation through direct solid contact; conduction via rising smoke plumes; convection via infrared waves",
+        "Conduction via solid contact; convection via hot gases; radiation via waves"
+      ],
+      "answer": 3,
+      "rationale": "Conduction = point-to-point through solids (e.g., steel beam through firewall); Convection = rising hot gases/smoke; Radiation = electromagnetic infrared waves traveling through air/space (igniting exposures)."
+    },
+    {
+      "id": "ifsta8-c05-04",
+      "chapter": 5,
+      "chapterTitle": "Fire Dynamics",
+      "subject": "Combustion Science, Chemistry & Heat Transfer",
+      "category": "Ch. 05 — Fire Dynamics",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "What is the key difference between a liquid's 'flash point' and its 'fire point'?",
+      "options": [
+        "Flash point gives a momentary flash with ignition; fire point sustains continuous burning",
+        "Fire point applies only to solid wood fuels; flash point applies only to gases",
+        "Flash point causes spontaneous self-ignition without any external spark or flame",
+        "Fire point is always 50 degrees lower than flash point for all hydrocarbons"
+      ],
+      "answer": 0,
+      "rationale": "At the flash point, enough vapor exists to flash momentarily when an ignition source is introduced; slightly higher at the fire point, vapor production sustains continuous flaming combustion."
+    },
+    {
+      "id": "ifsta8-c05-05",
+      "chapter": 5,
+      "chapterTitle": "Fire Dynamics",
+      "subject": "Combustion Science, Chemistry & Heat Transfer",
+      "category": "Ch. 05 — Fire Dynamics",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "How does 'autoignition temperature' differ from 'piloted ignition'?",
+      "options": [
+        "Autoignition ignites fuel by heat alone without an external spark or open flame",
+        "Autoignition always occurs at room temperature whenever oxygen exceeds 21 percent",
+        "Piloted ignition requires no heat source at all—only high ambient humidity",
+        "Autoignition applies solely to Class K cooking oils inside commercial fryers"
+      ],
+      "answer": 0,
+      "rationale": "Piloted ignition uses an external spark/flame; autoignition occurs when fuel reaches a high enough temperature to ignite spontaneously without any pilot spark."
+    },
+    {
+      "id": "ifsta8-c05-06",
+      "chapter": 5,
+      "chapterTitle": "Fire Dynamics",
+      "subject": "Combustion Science, Chemistry & Heat Transfer",
+      "category": "Ch. 05 — Fire Dynamics",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "In flammable gas and vapor mixtures, what do the Lower Explosive Limit (LEL) and Upper Explosive Limit (UEL) define?",
+      "options": [
+        "The minimum and maximum water pressures required to extinguish a gas leak",
+        "The exact height in feet above the floor where natural gas collects",
+        "The lowest and highest ambient outdoor temperatures where propane can freeze",
+        "Flammable vapor range; below LEL is too lean, above UEL is too rich"
+      ],
+      "answer": 3,
+      "rationale": "Fuel vapor burns only between the LEL and UEL (its flammable/explosive range). Warning: a mixture ABOVE the UEL is 'too rich' to burn right now, but ventilating it adds air and drops it straight into the explosive range!"
+    },
+    {
+      "id": "ifsta8-c05-07",
+      "chapter": 5,
+      "chapterTitle": "Fire Dynamics",
+      "subject": "Combustion Science, Chemistry & Heat Transfer",
+      "category": "Ch. 05 — Fire Dynamics",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "What is the difference between an 'exothermic' chemical reaction and an 'endothermic' reaction in firefighting?",
+      "options": [
+        "Endothermic releases massive heat and flame; exothermic cools burning rooms rapidly",
+        "Exothermic releases heat; endothermic absorbs heat like steam cooling",
+        "Exothermic occurs only when Class D metals melt; endothermic never happens in fires",
+        "Both reactions release identical amounts of carbon monoxide and radiant heat"
+      ],
+      "answer": 1,
+      "rationale": "Fire is an exothermic oxidation reaction releasing heat/light; water absorbing heat to vaporize into steam is an endothermic process that cools fuels."
+    },
+    {
+      "id": "ifsta8-c05-08",
+      "chapter": 5,
+      "chapterTitle": "Fire Dynamics",
+      "subject": "Combustion Science, Chemistry & Heat Transfer",
+      "category": "Ch. 05 — Fire Dynamics",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "What is 'vapor density' (relative to air = 1.0), and where will a leaking flammable gas with a vapor density of 1.5 (such as propane) accumulate?",
+      "options": [
+        "Weight of gas compared to air; vapor density >1.0 rises rapidly toward ceilings",
+        "Weight of liquid compared to water; vapor density >1.0 floats on top of ponds",
+        "Weight of gas compared to air; vapor density >1.0 sinks and pools in low areas",
+        "Speed of gas diffusion; vapor density >1.0 dissipates harmlessly into upper clouds"
+      ],
+      "answer": 2,
+      "rationale": "Air = 1.0. Gases with VD < 1.0 (methane/natural gas ~0.55) rise; gases with VD > 1.0 (propane ~1.5, gasoline vapor ~3–4) are heavier than air and hug floors, basements, and ditches."
+    },
+    {
+      "id": "ifsta8-c05-09",
+      "chapter": 5,
+      "chapterTitle": "Fire Dynamics",
+      "subject": "Combustion Science, Chemistry & Heat Transfer",
+      "category": "Ch. 05 — Fire Dynamics",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "What does 'specific gravity' (relative to water = 1.0) tell firefighters about a burning flammable liquid spill?",
+      "options": [
+        "Weight of vapor compared to air; liquids with SG <1.0 rise to ceilings",
+        "Boiling temperature of the liquid; liquids with SG <1.0 cannot be extinguished",
+        "Viscosity of the liquid; liquids with SG <1.0 freeze immediately on concrete",
+        "Weight of liquid compared to water; liquids with SG <1.0 float on water"
+      ],
+      "answer": 3,
+      "rationale": "Most hydrocarbon fuels (gasoline, diesel, oil) have SG < 1.0, so they float on water—flowing plain water can spread burning fuel across the ground or into storm drains."
+    },
+    {
+      "id": "ifsta8-c05-10",
+      "chapter": 5,
+      "chapterTitle": "Fire Dynamics",
+      "subject": "Combustion Science, Chemistry & Heat Transfer",
+      "category": "Ch. 05 — Fire Dynamics",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "How does 'solubility (miscibility)' affect firefighting foam selection on a Class B liquid fire involving ethanol or acetone (polar solvents)?",
+      "options": [
+        "Polar solvents repel water completely and float cleanly under ordinary plain water",
+        "Polar solvents require Class D dry powder rather than any liquid foam agent",
+        "Polar solvents break standard AFFF, needing alcohol-resistant foam",
+        "Polar solvents extinguish themselves automatically whenever plain hydrant water touches them"
+      ],
+      "answer": 2,
+      "rationale": "Polar solvents (alcohols, ketones, esters) are water-miscible—they strip water right out of conventional AFFF foam blankets, requiring Alcohol-Resistant (AR-AFFF / AR-F3) concentrates."
+    },
+    {
+      "id": "ifsta8-c05-11",
+      "chapter": 5,
+      "chapterTitle": "Fire Dynamics",
+      "subject": "Fuel Characteristics, Smoke & Fire Stages",
+      "category": "Ch. 05 — Fire Dynamics",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "What are the four sequential stages of compartment fire development taught in IFSTA 8th Edition?",
+      "options": [
+        "Incipient, Growth, Fully Developed, and Decay",
+        "Smoldering, Rollover, Ventilation, and Salvage",
+        "Ignition, Flashover, Backdraft, and Overhaul",
+        "Pyrolysis, Convection, Radiation, and Extinguishment"
+      ],
+      "answer": 0,
+      "rationale": "Compartment fires progress through Incipient → Growth → Fully Developed → Decay (note: modern ventilation-limited fires can decay early due to lack of oxygen, then surge violently if vented!)."
+    },
+    {
+      "id": "ifsta8-c05-12",
+      "chapter": 5,
+      "chapterTitle": "Fire Dynamics",
+      "subject": "Fuel Characteristics, Smoke & Fire Stages",
+      "category": "Ch. 05 — Fire Dynamics",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "What is 'smoke' chemically in fire dynamics, and why must firefighters treat thick dark smoke itself as an immediate explosive/ignition hazard?",
+      "options": [
+        "Smoke consists strictly of completely burned ash particles incapable of burning further",
+        "Smoke cools superheated ceilings down below ignition temperature during active growth",
+        "Smoke is unburned pyrolyzed fuel gases, aerosols, and soot that can ignite violently",
+        "Smoke is harmless condensed water vapor mixed with inert atmospheric nitrogen gas"
+      ],
+      "answer": 2,
+      "rationale": "Smoke IS fuel—incomplete combustion fills smoke with flammable pyrolysis gases (CO, HCN, hydrocarbons) that ignite into rollover, flashover, or smoke explosions."
+    },
+    {
+      "id": "ifsta8-c05-13",
+      "chapter": 5,
+      "chapterTitle": "Fire Dynamics",
+      "subject": "Fuel Characteristics, Smoke & Fire Stages",
+      "category": "Ch. 05 — Fire Dynamics",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "What is 'thermal layering' (heat stratification) inside a burning compartment, and what happens if firefighters improperly agitate it with a wide fog stream?",
+      "options": [
+        "Thermal layering prevents smoke from exiting open windows during horizontal ventilation",
+        "Thermal layering occurs only in outdoor wildland fires during nighttime temperature inversions",
+        "Coolest air rises to the ceiling while heaviest flames hug the floor; fog restores balance",
+        "Hot gases rise to the ceiling; wide fog disrupts balance and pushes heat down"
+      ],
+      "answer": 3,
+      "rationale": "Natural buoyancy stacks hottest gases at the ceiling and cooler air near the floor—flowing a wide fog pattern or over-applying water breaks this thermal balance, driving scalding steam downward."
+    },
+    {
+      "id": "ifsta8-c05-14",
+      "chapter": 5,
+      "chapterTitle": "Fire Dynamics",
+      "subject": "Fuel Characteristics, Smoke & Fire Stages",
+      "category": "Ch. 05 — Fire Dynamics",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "What does a lowering 'neutral plane' (the horizontal boundary between outgoing hot smoke and incoming cooler air at a doorway) indicate to an interior firefighter?",
+      "options": [
+        "Positive-pressure ventilation fans have successfully cleared all interior smoke",
+        "Oxygen levels inside the room have risen above 25 percent by volume",
+        "The fire has completely extinguished itself and the room is cooling down",
+        "Fire intensity and hot gas volume are increasing rapidly inside the compartment"
+      ],
+      "answer": 3,
+      "rationale": "As heat and smoke build, the neutral plane drops closer to the floor—a rapidly lowering neutral plane with high heat and dark turbulent smoke is a major warning sign of impending flashover."
+    },
+    {
+      "id": "ifsta8-c05-15",
+      "chapter": 5,
+      "chapterTitle": "Fire Dynamics",
+      "subject": "Fuel Characteristics, Smoke & Fire Stages",
+      "category": "Ch. 05 — Fire Dynamics",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "How do modern synthetic home furnishings (polyurethane foam sofas, plastics, engineered wood) change compartment fire development compared to legacy natural furnishings (cotton, wool, solid wood)?",
+      "options": [
+        "Synthetics burn much slower and cooler, giving occupants over 30 minutes to escape",
+        "Synthetics release higher heat and reach flashover in 3–5 minutes",
+        "Synthetics self-extinguish automatically once room temperatures climb above 500 degrees",
+        "Synthetics produce clear white smoke with zero hydrogen cyanide or carbon monoxide"
+      ],
+      "answer": 1,
+      "rationale": "UL FSRI legacy-vs-modern room tests proved modern synthetic rooms reach flashover in ~3–5 minutes (vs. ~25–30 minutes for legacy rooms) and produce far more toxic, oxygen-hungry smoke."
+    },
+    {
+      "id": "ifsta8-c05-16",
+      "chapter": 5,
+      "chapterTitle": "Fire Dynamics",
+      "subject": "Fuel Characteristics, Smoke & Fire Stages",
+      "category": "Ch. 05 — Fire Dynamics",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "What is the difference between a 'fuel-limited' (fuel-controlled) fire and a 'ventilation-limited' (ventilation-controlled) fire?",
+      "options": [
+        "Ventilation-limited fires can never flash over even when doors or windows are opened",
+        "Fuel-limited has ample oxygen; ventilation-limited is starved for oxygen",
+        "Ventilation-limited has unlimited oxygen; fuel-limited lacks air inside a sealed room",
+        "Fuel-limited fires occur only outdoors; ventilation-limited fires occur only in high-rises"
+      ],
+      "answer": 1,
+      "rationale": "Most modern tightly sealed residential fires become ventilation-limited quickly—meaning heat release is choked by oxygen scarcity, and opening a door/window without water causes rapid fire growth."
+    },
+    {
+      "id": "ifsta8-c05-17",
+      "chapter": 5,
+      "chapterTitle": "Fire Dynamics",
+      "subject": "Fuel Characteristics, Smoke & Fire Stages",
+      "category": "Ch. 05 — Fire Dynamics",
+      "jpr": "NFPA 1010",
+      "type": "scenario",
+      "stem": "During size-up of a two-story home, you observe high-velocity, turbulent, thick black smoke pushing under pressure from second-floor eaves and around window frames. What does 'reading smoke' (Volume, Velocity, Density, Color) tell you?",
+      "options": [
+        "Steam generated from an already extinguished fire cooling down during overhaul",
+        "A small incipient trash-can fire burning cleanly in an open, well-ventilated kitchen",
+        "High-heat, ventilation-limited fire with rich fuel nearing flashover",
+        "An outdoor barbecue grill smoking harmlessly behind the rear wooden porch"
+      ],
+      "answer": 2,
+      "rationale": "Laminar, slow white/thin smoke suggests early/distant fire or steam; turbulent, high-velocity, thick black smoke pushing under pressure signals extreme heat, heavy synthetic fuel load, and impending rapid fire progress."
+    },
+    {
+      "id": "ifsta8-c05-18",
+      "chapter": 5,
+      "chapterTitle": "Fire Dynamics",
+      "subject": "Fuel Characteristics, Smoke & Fire Stages",
+      "category": "Ch. 05 — Fire Dynamics",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "What is 'rollover' (flameover), and what immediate hazard does it warn interior firefighters about?",
+      "options": [
+        "Water from a smooth-bore nozzle banking off the ceiling onto a burning couch",
+        "Cool fresh air rolling along the floor toward the doorway during ventilation",
+        "A fire engine tipping over on a sharp rural road curve during response",
+        "Unburned gases igniting across the ceiling, warning of flashover"
+      ],
+      "answer": 3,
+      "rationale": "Rollover (intermittent tongues of flame licking across the upper smoke layer) shows the ceiling gas layer has reached ignition temperature—cool the overhead gases immediately or withdraw before flashover hits!"
+    },
+    {
+      "id": "ifsta8-c05-19",
+      "chapter": 5,
+      "chapterTitle": "Fire Dynamics",
+      "subject": "Fuel Characteristics, Smoke & Fire Stages",
+      "category": "Ch. 05 — Fire Dynamics",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "Which two primary toxic gases in modern structural fire smoke are known as the 'toxic twins' because they synergistically starve cells of oxygen?",
+      "options": [
+        "Sulfur dioxide (SO2) and water vapor (H2O)",
+        "Carbon dioxide (CO2) and compressed nitrogen (N2)",
+        "Carbon monoxide (CO) and hydrogen cyanide (HCN)",
+        "Methane gas (CH4) and pure atmospheric argon (Ar)"
+      ],
+      "answer": 2,
+      "rationale": "CO blocks oxygen binding on hemoglobin while HCN (from burning polyurethane foams, plastics, nylon) blocks cellular oxygen use—making full SCBA mandatory from attack through overhaul."
+    },
+    {
+      "id": "ifsta8-c05-20",
+      "chapter": 5,
+      "chapterTitle": "Fire Dynamics",
+      "subject": "Fuel Characteristics, Smoke & Fire Stages",
+      "category": "Ch. 05 — Fire Dynamics",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "How does the 'heat release rate (HRR)' (measured in kilowatts or megawatts) govern fire behavior and required water flow?",
+      "options": [
+        "Total heat released per second, driving flashover and needed GPM",
+        "HRR measures the exact temperature of a single match flame regardless of fuel size",
+        "HRR measures how fast municipal hydrants refill underground storage tanks",
+        "HRR decreases automatically whenever synthetic plastics ignite inside a closed bedroom"
+      ],
+      "answer": 0,
+      "rationale": "Heat Release Rate (HRR) is the single most critical measure of fire size/intensity—modern synthetic rooms generate massive HRR peaks requiring adequate GPM and coordinated tactics."
+    },
+    {
+      "id": "ifsta8-c05-21",
+      "chapter": 5,
+      "chapterTitle": "Fire Dynamics",
+      "subject": "Flashover, Backdraft, Flow Path & Modern Fire Behavior",
+      "category": "Ch. 05 — Fire Dynamics",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "How does IFSTA 8th Edition define 'flashover' inside a burning compartment?",
+      "options": [
+        "Radiant heat rapidly igniting all exposed room surfaces at once",
+        "An explosive pressure wave caused strictly by opening a sealed smoldering basement door",
+        "A localized kitchen grease flare-up caused by pouring one cup of water into a pan",
+        "A slow, harmless cooling phase after the attack crew shuts down its hoseline"
+      ],
+      "answer": 0,
+      "rationale": "Flashover (~1,100°F ceiling temp, ~20 kW/m² floor radiant flux) transitions a fire from Growth into Fully Developed—it is non-survivable even in full structural PPE/SCBA."
+    },
+    {
+      "id": "ifsta8-c05-22",
+      "chapter": 5,
+      "chapterTitle": "Fire Dynamics",
+      "subject": "Flashover, Backdraft, Flow Path & Modern Fire Behavior",
+      "category": "Ch. 05 — Fire Dynamics",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "What is the critical physical difference between a 'flashover' and a 'backdraft'?",
+      "options": [
+        "There is no difference—both terms describe identical routine flame spread across carpets",
+        "Flashover is thermally driven; backdraft is a ventilation-induced ignition",
+        "Backdraft happens only in open outdoor brush fires; flashover happens only in basements",
+        "Flashover produces zero heat increase; backdraft drops room temperatures below boiling"
+      ],
+      "answer": 1,
+      "rationale": "Flashover = rapid thermal transition during growth (heat-driven); Backdraft = explosive deflagration when fresh oxygen is suddenly introduced into an oxygen-starved, superheated, fuel-rich compartment."
+    },
+    {
+      "id": "ifsta8-c05-23",
+      "chapter": 5,
+      "chapterTitle": "Fire Dynamics",
+      "subject": "Flashover, Backdraft, Flow Path & Modern Fire Behavior",
+      "category": "Ch. 05 — Fire Dynamics",
+      "jpr": "NFPA 1010",
+      "type": "scenario",
+      "stem": "You arrive at a closed single-story brick storefront with soot-stained, hot windows, no visible flame, and dark yellow-gray smoke puffing rhythmically in and out around the door seams. What extreme event is primed to occur if the door is forced without cooling/venting?",
+      "options": [
+        "Natural self-extinguishment as fresh exterior air cools the interior walls down",
+        "Harmless steam condensation caused by an automatic wet-pipe sprinkler activation",
+        "Routine incipient growth requiring only a 2½-gallon pressurized water extinguisher",
+        "Backdraft—explosive ignition as oxygen hits superheated fuel gases"
+      ],
+      "answer": 3,
+      "rationale": "Classic backdraft indicators: closed/sealed space, little or no visible flame, heavy soot-blackened hot glass, pulsing/'breathing' smoke, and whistling air drawn inward—vent high if possible and cool before entry!"
+    },
+    {
+      "id": "ifsta8-c05-24",
+      "chapter": 5,
+      "chapterTitle": "Fire Dynamics",
+      "subject": "Flashover, Backdraft, Flow Path & Modern Fire Behavior",
+      "category": "Ch. 05 — Fire Dynamics",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "How does a 'smoke explosion' differ from a classic 'backdraft' in fire dynamics?",
+      "options": [
+        "Smoke explosions require zero oxygen and happen only after all flames are extinguished",
+        "Pre-mixed flammable smoke cloud hitting an ignition source away from fire",
+        "Smoke explosions release no pressure wave and never damage interior drywall partitions",
+        "Smoke explosions occur strictly inside outdoor steel trash dumpsters without lids"
+      ],
+      "answer": 1,
+      "rationale": "While backdraft adds O2 to a hot, over-rich fire room, a smoke explosion occurs when unburned smoke migrates into a cooler void/adjacent room, mixes into its flammable range, and hits a spark/flame."
+    },
+    {
+      "id": "ifsta8-c05-25",
+      "chapter": 5,
+      "chapterTitle": "Fire Dynamics",
+      "subject": "Flashover, Backdraft, Flow Path & Modern Fire Behavior",
+      "category": "Ch. 05 — Fire Dynamics",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "In UL FSRI fire dynamics taught in IFSTA 8th Edition, what happens to interior temperatures and occupant survivability when a residential bedroom door is CLOSED during a hallway fire?",
+      "options": [
+        "A closed door traps carbon monoxide inside the bedroom faster than an open door",
+        "Closing interior doors has zero measurable impact on heat or smoke spread",
+        "Blocks the flow path, keeping temperatures lower and air survivable",
+        "A closed hollow-core door burns through completely in under fifteen seconds"
+      ],
+      "answer": 2,
+      "rationale": "'Close Before You Doze' / UL FSRI research proved even an ordinary hollow-core closed door can keep a room ~100°F vs. 1,000°F+ right outside in the hallway, dramatically extending survivability."
+    },
+    {
+      "id": "ifsta8-c05-26",
+      "chapter": 5,
+      "chapterTitle": "Fire Dynamics",
+      "subject": "Flashover, Backdraft, Flow Path & Modern Fire Behavior",
+      "category": "Ch. 05 — Fire Dynamics",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "Why does water act as such an extraordinarily effective firefighting extinguishing agent from a physics standpoint?",
+      "options": [
+        "Water lowers atmospheric oxygen across the entire city block to under 5 percent",
+        "High heat capacity and massive latent heat absorption converting into steam",
+        "Water chemically reacts with wood cellulose to form nonflammable liquid carbon dioxide",
+        "Water weighs less than gasoline so it floats cleanly atop all Class B fuel spills"
+      ],
+      "answer": 1,
+      "rationale": "Water absorbs huge heat energy as it heats to 212°F and especially during its phase change from boiling water to steam (latent heat of vaporization ~970 BTU/lb), expanding ~1,700:1 at 212°F."
+    },
+    {
+      "id": "ifsta8-c05-27",
+      "chapter": 5,
+      "chapterTitle": "Fire Dynamics",
+      "subject": "Flashover, Backdraft, Flow Path & Modern Fire Behavior",
+      "category": "Ch. 05 — Fire Dynamics",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "At standard atmospheric pressure (212°F / 100°C), approximately how much does liquid water expand in volume when converted completely into steam?",
+      "options": [
+        "Approximately 1,700 times its original liquid volume",
+        "Approximately 170 times its original liquid volume",
+        "Approximately 17 times its original liquid volume",
+        "Approximately 17,000 times its original liquid volume"
+      ],
+      "answer": 0,
+      "rationale": "Water expands roughly 1,700:1 at 212°F (and even more at higher fire temperatures)—displacing oxygen and cooling gases, which is why over-applying wide fog inside occupied rooms creates dangerous steam burns."
+    },
+    {
+      "id": "ifsta8-c05-28",
+      "chapter": 5,
+      "chapterTitle": "Fire Dynamics",
+      "subject": "Flashover, Backdraft, Flow Path & Modern Fire Behavior",
+      "category": "Ch. 05 — Fire Dynamics",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "What are the four fundamental methods of fire extinguishment mapped directly to removing elements of the Fire Tetrahedron?",
+      "options": [
+        "Cooling, oxygen exclusion, fuel removal, and flame inhibition",
+        "Conduction, convection, radiation, and pyrolysis",
+        "Pressurizing, drafting, relay pumping, and foaming",
+        "Ventilating, overhauling, salvaging, and conducting a secondary search"
+      ],
+      "answer": 0,
+      "rationale": "Removing ANY side of the Fire Tetrahedron extinguishes fire: Cooling (water), Oxygen exclusion (foam/CO2), Fuel removal (shutting gas valve/fireline), Chemical chain inhibition (dry chem/clean agent)."
+    },
+    {
+      "id": "ifsta8-c05-29",
+      "chapter": 5,
+      "chapterTitle": "Fire Dynamics",
+      "subject": "Flashover, Backdraft, Flow Path & Modern Fire Behavior",
+      "category": "Ch. 05 — Fire Dynamics",
+      "jpr": "NFPA 1010",
+      "type": "scenario",
+      "stem": "A residential fire is burning in a basement with the top interior basement door closed, and fire has entered a ventilation-limited decay phase. A firefighter opens the front door and then swings the basement door wide open before the hoseline is charged. What occurs?",
+      "options": [
+        "Smoke moves strictly downward into the cellar floor drains without rising upstairs",
+        "Fresh air rushes down to fire, driving rapid heat up the stairs",
+        "The basement fire goes out instantly as cool air dilutes the heated smoke layer",
+        "Opening the basement door lowers interior temperatures by 400 degrees within ten seconds"
+      ],
+      "answer": 1,
+      "rationale": "Opening a flow path into a ventilation-limited basement fire without water feeds fresh oxygen straight to the fuel-rich fire, turning the staircase into an intensely superheated chimney."
+    },
+    {
+      "id": "ifsta8-c05-30",
+      "chapter": 5,
+      "chapterTitle": "Fire Dynamics",
+      "subject": "Flashover, Backdraft, Flow Path & Modern Fire Behavior",
+      "category": "Ch. 05 — Fire Dynamics",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "What is 'unidirectional flow' versus 'bidirectional flow' at an exterior building opening during a structure fire?",
+      "options": [
+        "Both terms describe identical harmless air currents during post-fire overhaul",
+        "Bidirectional means zero air is moving; unidirectional means flames have gone out",
+        "Unidirectional is strictly in or out; bidirectional is smoke out/air in",
+        "Unidirectional occurs only on flat roofs; bidirectional occurs only in basements"
+      ],
+      "answer": 2,
+      "rationale": "A single opening typically shows bidirectional flow (hot smoke out top, fresh air in bottom); when a second opening creates a pressure/wind differential, openings can turn unidirectional—pure intake on one side, pure high-velocity exhaust on the other."
+    },
+    {
+      "id": "ifsta8-c16-01",
+      "chapter": 16,
+      "chapterTitle": "First Aid Provider",
+      "subject": "Scene Safety, BSI, Assessment & Airway/CPR",
+      "category": "Ch. 16 — First Aid Provider",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "Before making physical contact with any sick or injured patient at an emergency scene, what are the Firefighter I's FIRST two mandatory priorities?",
+      "options": [
+        "Move the patient immediately onto the sidewalk regardless of spinal injury risk",
+        "Apply an automated external defibrillator (AED) before checking responsiveness",
+        "Ensure scene safety and don appropriate Body Substance Isolation (BSI) / PPE",
+        "Take a complete blood pressure reading and ask for the patient's insurance card"
+      ],
+      "answer": 2,
+      "rationale": "Scene safety (don't become a second victim) and Standard Precautions / BSI (nitrile gloves, eye protection, mask as needed) always precede patient contact."
+    },
+    {
+      "id": "ifsta8-c16-02",
+      "chapter": 16,
+      "chapterTitle": "First Aid Provider",
+      "subject": "Scene Safety, BSI, Assessment & Airway/CPR",
+      "category": "Ch. 16 — First Aid Provider",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "In patient assessment, what does the 'AVPU' scale rapidly evaluate?",
+      "options": [
+        "Airway patency: Airway, Ventilation, Pulse rate, and Upper-extremity strength",
+        "Alert, Verbal, Painful stimulus, and Unresponsive levels",
+        "Bleeding severity: Arterial, Venous, Petechial, and Uncontrolled hemorrhage",
+        "Burn depth: Abrasion, Vesicle, Partial-thickness, and Underlying muscle"
+      ],
+      "answer": 1,
+      "rationale": "AVPU gives a quick, standardized snapshot of mental status/responsiveness during the primary assessment."
+    },
+    {
+      "id": "ifsta8-c16-03",
+      "chapter": 16,
+      "chapterTitle": "First Aid Provider",
+      "subject": "Scene Safety, BSI, Assessment & Airway/CPR",
+      "category": "Ch. 16 — First Aid Provider",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "When opening the airway of an unresponsive patient with NO suspected head, neck, or spinal trauma, which manual maneuver is preferred versus when spinal trauma IS suspected?",
+      "options": [
+        "Jaw-thrust for medical patients only; head-tilt/chin-lift for severe neck fractures",
+        "Pulling the lower jaw straight down while flexing the chin tightly to the chest",
+        "Head-tilt/chin-lift normally; modified jaw-thrust when spinal trauma is suspected",
+        "Rolling the patient face-down so gravity opens the upper trachea automatically"
+      ],
+      "answer": 2,
+      "rationale": "Use head-tilt/chin-lift when trauma is not suspected; use the modified jaw-thrust maneuver (keeping the cervical spine neutral) whenever head/neck/spinal trauma is suspected."
+    },
+    {
+      "id": "ifsta8-c16-04",
+      "chapter": 16,
+      "chapterTitle": "First Aid Provider",
+      "subject": "Scene Safety, BSI, Assessment & Airway/CPR",
+      "category": "Ch. 16 — First Aid Provider",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "Under current AHA / IFSTA 8th Edition adult CPR guidelines, what are the required chest compression rate, depth, and compression-to-ventilation ratio for single-rescuer adult CPR?",
+      "options": [
+        "140–160 compressions/min, 4 inches deep, 5:1 compression-to-ventilation ratio",
+        "60–80 compressions/min, 1 inch deep, 15:2 compression-to-ventilation ratio",
+        "100–120 compressions/min, at least 2 inches deep (max 2.4 in.), 30:2 ratio",
+        "80–100 compressions/min, 1.5 inches deep, 10:2 compression-to-ventilation ratio"
+      ],
+      "answer": 2,
+      "rationale": "High-quality adult CPR: 100–120/min, depth 2–2.4 inches (5–6 cm), full chest recoil, minimal interruptions (<10 sec), 30:2 ratio (or continuous compressions if hands-only)."
+    },
+    {
+      "id": "ifsta8-c16-05",
+      "chapter": 16,
+      "chapterTitle": "First Aid Provider",
+      "subject": "Scene Safety, BSI, Assessment & Airway/CPR",
+      "category": "Ch. 16 — First Aid Provider",
+      "jpr": "NFPA 1010",
+      "type": "scenario",
+      "stem": "You find an unresponsive adult lying on a grocery store floor. You confirm scene safety, tap and shout with no response, call for EMS/AED, and check breathing/pulse simultaneously for no more than 10 seconds—finding no normal breathing (only occasional gasps) and no pulse. What is your IMMEDIATE action?",
+      "options": [
+        "Begin high-quality chest compressions immediately (agonal gasps are NOT normal breathing)",
+        "Place the patient in the recovery position because occasional gasps mean normal breathing",
+        "Wait for the ambulance paramedics to arrive before starting any chest compressions",
+        "Spend two full minutes checking blood pressure and radial pulse before touching the chest"
+      ],
+      "answer": 0,
+      "rationale": "Agonal gasps are a classic sign of cardiac arrest—NOT normal breathing. Start high-quality CPR immediately and apply an AED the moment it arrives."
+    },
+    {
+      "id": "ifsta8-c16-06",
+      "chapter": 16,
+      "chapterTitle": "First Aid Provider",
+      "subject": "Scene Safety, BSI, Assessment & Airway/CPR",
+      "category": "Ch. 16 — First Aid Provider",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "When applying an Automated External Defibrillator (AED) to a cardiac arrest patient whose chest is soaking wet from rain or a swimming pool, what essential safety step must occur BEFORE attaching the pads?",
+      "options": [
+        "Never use an AED on any patient who was pulled from a swimming pool",
+        "Move from puddles, dry chest, apply pads, clear all before shock",
+        "Apply pads directly onto the soaking wet chest because water boosts pad adhesion",
+        "Keep one firefighter holding the patient's shoulders steady while pressing the shock button"
+      ],
+      "answer": 1,
+      "rationale": "Pull the patient out of standing water, dry the chest briskly so pads stick and current doesn't arc across wet skin, ensure nobody touches the patient during analysis/shock, and resume CPR immediately after shock."
+    },
+    {
+      "id": "ifsta8-c16-07",
+      "chapter": 16,
+      "chapterTitle": "First Aid Provider",
+      "subject": "Scene Safety, BSI, Assessment & Airway/CPR",
+      "category": "Ch. 16 — First Aid Provider",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "How should a first aid provider treat a CONSCIOUS adult who is clutching their throat, unable to speak, cough forcefully, or breathe (severe airway obstruction)?",
+      "options": [
+        "Slap the patient gently on the back while encouraging them to drink a glass of water",
+        "Perform a blind finger sweep deep inside the throat while the patient is standing",
+        "Lay the patient flat immediately and apply AED pads to the bare chest",
+        "Deliver abdominal thrusts until object clears or patient collapses"
+      ],
+      "answer": 3,
+      "rationale": "Ask 'Are you choking?' and deliver quick inward-and-upward abdominal thrusts (chest thrusts for pregnant or obese patients). If the patient becomes unresponsive, lower gently and start CPR (checking mouth before breaths)."
+    },
+    {
+      "id": "ifsta8-c16-08",
+      "chapter": 16,
+      "chapterTitle": "First Aid Provider",
+      "subject": "Scene Safety, BSI, Assessment & Airway/CPR",
+      "category": "Ch. 16 — First Aid Provider",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "What is the proper emergency treatment for a CONSCIOUS infant (under 1 year old) with a severe foreign-body airway obstruction (unable to cry or breathe)?",
+      "options": [
+        "Alternate 5 firm back slaps (face-down supported) and 5 chest thrusts (face-up)",
+        "Sweep blindly into the back of the infant's throat with your index finger",
+        "Perform vigorous inward-and-upward abdominal thrusts above the infant's navel",
+        "Hold the infant upside-down by both ankles and shake gently for ten seconds"
+      ],
+      "answer": 0,
+      "rationale": "NEVER use abdominal thrusts on an infant (risk of liver/organ injury)—alternate 5 back slaps and 5 two-finger chest thrusts while supporting the head and neck."
+    },
+    {
+      "id": "ifsta8-c16-09",
+      "chapter": 16,
+      "chapterTitle": "First Aid Provider",
+      "subject": "Scene Safety, BSI, Assessment & Airway/CPR",
+      "category": "Ch. 16 — First Aid Provider",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "When gathering a focused patient history from a conscious medical patient, what does the standard mnemonic 'SAMPLE' stand for?",
+      "options": [
+        "Shock, Amputation, Mental status, Pain level, Lacerations, Eyes",
+        "Spinal check, Assessment, Mobility, Pressure, Lighting, Evacuation",
+        "Signs, Allergies, Meds, Past history, Last intake, Events",
+        "Scene safety, Airway, Movement, Pulse, Lungs, Extremities"
+      ],
+      "answer": 2,
+      "rationale": "SAMPLE provides a structured, complete baseline history to hand off cleanly to arriving ALS/EMS units."
+    },
+    {
+      "id": "ifsta8-c16-10",
+      "chapter": 16,
+      "chapterTitle": "First Aid Provider",
+      "subject": "Scene Safety, BSI, Assessment & Airway/CPR",
+      "category": "Ch. 16 — First Aid Provider",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "Under patient consent principles, when does 'implied consent' allow a Firefighter I to provide emergency first aid without explicit verbal permission?",
+      "options": [
+        "Whenever a fully alert, competent adult firmly refuses medical care and asks you to leave",
+        "When a patient is unresponsive, incapacitated, or an unaccompanied minor",
+        "Only after a municipal judge signs a written court order authorizing emergency CPR",
+        "Whenever a bystander on the sidewalk tells you to treat a conscious refusing adult"
+      ],
+      "answer": 1,
+      "rationale": "Implied consent assumes a reasonable person would want life-saving care if unable to consent (unresponsive, altered, unaccompanied minor). Alert, competent adults have the legal right to refuse care."
+    },
+    {
+      "id": "ifsta8-c16-11",
+      "chapter": 16,
+      "chapterTitle": "First Aid Provider",
+      "subject": "Bleeding Control, Shock & Trauma Care",
+      "category": "Ch. 16 — First Aid Provider",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "Under modern Stop the Bleed / IFSTA 8th Edition bleeding control guidelines, what are the primary steps for controlling life-threatening arterial hemorrhage from an arm or leg?",
+      "options": [
+        "Firm direct pressure; apply tourniquet 2–3 inches above if severe",
+        "Apply a loose gauze bandage and wait for paramedics before tightening any pressure",
+        "Elevate the limb gently and rinse the open arterial wound with cold hydrant water",
+        "Place a tourniquet directly over the elbow or knee joint and loosen every five minutes"
+      ],
+      "answer": 0,
+      "rationale": "Apply firm direct pressure with sterile dressing/hemostatic gauze; for life-threatening extremity hemorrhage, apply a commercial windlass tourniquet 2–3 inches proximal to the wound (never over a joint) until bleeding stops, note the time, and NEVER loosen it."
+    },
+    {
+      "id": "ifsta8-c16-12",
+      "chapter": 16,
+      "chapterTitle": "First Aid Provider",
+      "subject": "Bleeding Control, Shock & Trauma Care",
+      "category": "Ch. 16 — First Aid Provider",
+      "jpr": "NFPA 1010",
+      "type": "scenario",
+      "stem": "A construction worker slices their upper thigh with a circular saw and bright red blood is spurting forcefully. You apply a commercial tourniquet 3 inches above the wound and tighten it until bleeding stops. What two follow-up actions are mandatory?",
+      "options": [
+        "Remove the tourniquet as soon as bleeding stops and replace it with an adhesive bandage",
+        "Loosen the tourniquet for 30 seconds every 10 minutes to restore blood flow to the foot",
+        "Cover the tourniquet completely under heavy blankets so EMS does not see it",
+        "Record the exact time applied on the tourniquet/patient and leave it visible/tight for EMS"
+      ],
+      "answer": 3,
+      "rationale": "Never loosen a properly applied tourniquet in the field—mark the exact application time, keep it clearly visible, treat for shock, and if one tourniquet doesn't stop bleeding, apply a second tourniquet directly above the first."
+    },
+    {
+      "id": "ifsta8-c16-13",
+      "chapter": 16,
+      "chapterTitle": "First Aid Provider",
+      "subject": "Bleeding Control, Shock & Trauma Care",
+      "category": "Ch. 16 — First Aid Provider",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "How should a first aid provider manage a life-threatening hemorrhage located in a 'junctional' area (such as the groin, armpit, or neck) where a standard tourniquet CANNOT be applied?",
+      "options": [
+        "Wrap a commercial windlass tourniquet tightly around the patient's neck or waist",
+        "Pack wound tightly with hemostatic or sterile gauze and hold pressure",
+        "Pour rubbing alcohol directly into the deep wound cavity to constrict arteries",
+        "Leave the wound open to air so blood clots naturally without touching the tissue"
+      ],
+      "answer": 1,
+      "rationale": "For deep junctional wounds (groin, axilla, neck—careful not to block airway on neck), pack tightly with hemostatic dressing (or plain gauze) and maintain continuous direct pressure until EMS takes over."
+    },
+    {
+      "id": "ifsta8-c16-14",
+      "chapter": 16,
+      "chapterTitle": "First Aid Provider",
+      "subject": "Bleeding Control, Shock & Trauma Care",
+      "category": "Ch. 16 — First Aid Provider",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "What is 'shock' (hypoperfusion) in medical terms, and what are its classic early warning signs?",
+      "options": [
+        "Inadequate organ perfusion with pale, cool, clammy skin, rapid pulse, and anxiety",
+        "High blood pressure triggered by drinking cold water too quickly after exercise",
+        "An emotional fright reaction causing flushed hot skin and a slow, strong resting pulse",
+        "Temporary muscle cramping in the calves during hot summer fireground rehab"
+      ],
+      "answer": 0,
+      "rationale": "Shock (hypoperfusion) is life-threatening—watch for restlessness/anxiety, pale/cool/clammy skin, rapid weak pulse, rapid shallow breathing, and thirst. Treat by controlling bleeding, keeping patient supine/warm, and giving nothing by mouth."
+    },
+    {
+      "id": "ifsta8-c16-15",
+      "chapter": 16,
+      "chapterTitle": "First Aid Provider",
+      "subject": "Bleeding Control, Shock & Trauma Care",
+      "category": "Ch. 16 — First Aid Provider",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "How should a first aid provider manage an 'impaled object' (such as a piece of steel rebar or knife) embedded deeply in a patient's thigh or abdomen?",
+      "options": [
+        "Saw the metal shaft flush with the skin using a gas-powered rotary rescue saw",
+        "Wiggle the object gently side-to-side to verify whether it hit a major bone",
+        "Pull the impaled object straight out quickly so you can lay the patient flat",
+        "Leave the object in place, stabilize with bulky dressings, and control bleeding"
+      ],
+      "answer": 3,
+      "rationale": "Removing an impaled object can trigger catastrophic uncontrollable internal hemorrhage—stabilize it in place with bulky dressings (sole exceptions: an object blocking the airway or preventing CPR chest compressions)."
+    },
+    {
+      "id": "ifsta8-c16-16",
+      "chapter": 16,
+      "chapterTitle": "First Aid Provider",
+      "subject": "Bleeding Control, Shock & Trauma Care",
+      "category": "Ch. 16 — First Aid Provider",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "What is the proper emergency field treatment for an open abdominal wound with protruding internal organs (evisceration)?",
+      "options": [
+        "Cover gently with moist sterile dressings; never push organs back",
+        "Pack dry absorbent cotton gauze tightly inside the open abdominal cavity",
+        "Give the patient warm water to drink to keep abdominal tissues hydrated",
+        "Carefully push the protruding organs back inside the abdomen before taping it shut"
+      ],
+      "answer": 0,
+      "rationale": "Never push eviscerated organs back into the abdomen and never apply dry dressings that stick to bowel tissue—cover gently with moistened sterile dressings (and occlusive wrap if per protocol) and keep the patient warm."
+    },
+    {
+      "id": "ifsta8-c16-17",
+      "chapter": 16,
+      "chapterTitle": "First Aid Provider",
+      "subject": "Bleeding Control, Shock & Trauma Care",
+      "category": "Ch. 16 — First Aid Provider",
+      "jpr": "NFPA 1010",
+      "type": "scenario",
+      "stem": "A worker suffers a penetrating open chest wound ('sucking chest wound') that bubbles air with each breath. What type of dressing is applied under modern first aid / IFSTA 8th Edition guidelines?",
+      "options": [
+        "A vented commercial chest seal (or occlusive dressing taped on three sides)",
+        "No dressing at all so air flows freely straight through the chest wall hole",
+        "A commercial windlass tourniquet tightened around the patient's upper chest",
+        "A dry roller bandage wrapped tightly around the ribs without any occlusive seal"
+      ],
+      "answer": 0,
+      "rationale": "An open pneumothorax (sucking chest wound) needs a vented chest seal (or 3-sided occlusive dressing) to block outside air from being sucked into the chest cavity while letting trapped pressure escape."
+    },
+    {
+      "id": "ifsta8-c16-18",
+      "chapter": 16,
+      "chapterTitle": "First Aid Provider",
+      "subject": "Bleeding Control, Shock & Trauma Care",
+      "category": "Ch. 16 — First Aid Provider",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "When caring for an amputated finger or hand at a workplace accident, how should the severed part be preserved for transport with the patient?",
+      "options": [
+        "Place the amputated finger directly against dry ice so it freezes completely solid",
+        "Leave the severed part at the accident scene so paramedics transport only the patient",
+        "Wrap in moist sterile gauze, seal in a dry waterproof bag, and place ON ice",
+        "Submerge the bare amputated finger directly inside a bucket of ice water"
+      ],
+      "answer": 2,
+      "rationale": "Never place tissue directly on ice or submerged in water (causes frostbite/cellular damage)—wrap in slightly damp sterile gauze, seal in a plastic bag, and set that bag on top of ice/cold pack."
+    },
+    {
+      "id": "ifsta8-c16-19",
+      "chapter": 16,
+      "chapterTitle": "First Aid Provider",
+      "subject": "Bleeding Control, Shock & Trauma Care",
+      "category": "Ch. 16 — First Aid Provider",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "When is an 'emergency move' (such as a clothes drag or blanket drag without full spinal immobilization) justified for an injured trauma patient?",
+      "options": [
+        "Whenever you want to move a patient indoors out of light summer rain",
+        "On every minor motor vehicle collision so traffic lanes reopen five minutes faster",
+        "Whenever a patient with neck pain asks to sit up in a lawn chair",
+        "Only when immediate scene danger (fire, collapse, explosion) threatens life if you stay"
+      ],
+      "answer": 3,
+      "rationale": "If the scene is safe, stabilize in place and wait for EMS; perform an immediate emergency move (pulling along the long axis of the body) ONLY when imminent scene danger threatens the patient or rescuer."
+    },
+    {
+      "id": "ifsta8-c16-20",
+      "chapter": 16,
+      "chapterTitle": "First Aid Provider",
+      "subject": "Bleeding Control, Shock & Trauma Care",
+      "category": "Ch. 16 — First Aid Provider",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "What is the primary goal of manual cervical-spine stabilization (holding the head/neck in a neutral inline position) for a patient who fell 15 feet from a ladder?",
+      "options": [
+        "Replace the need for checking the patient's airway and breathing status",
+        "Allow the patient to stand up and walk slowly to the ambulance stretcher",
+        "Increase blood flow to the brain by tilting the chin sharply upward",
+        "Prevent secondary spinal cord injury caused by movement of fractured neck vertebrae"
+      ],
+      "answer": 3,
+      "rationale": "Inline manual stabilization prevents unstable cervical fractures from shifting and severing or bruising the spinal cord—never force alignment if resistance, severe pain, or deformity occurs."
+    },
+    {
+      "id": "ifsta8-c16-21",
+      "chapter": 16,
+      "chapterTitle": "First Aid Provider",
+      "subject": "Medical Emergencies, Burns & Environmental Care",
+      "category": "Ch. 16 — First Aid Provider",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "How are thermal burns classified by depth into superficial (1st-degree), partial-thickness (2nd-degree), and full-thickness (3rd-degree) burns?",
+      "options": [
+        "Superficial requires skin grafts; full-thickness heals completely overnight with cool water",
+        "Superficial forms deep blisters; partial-thickness chars bone; full-thickness is mild sunburn redness",
+        "All three burn depths look identical and are classified strictly by patient age",
+        "Superficial is red/painful; partial blisters; full is charred and leathery"
+      ],
+      "answer": 3,
+      "rationale": "1st-degree (epidermis) = red/dry/painful; 2nd-degree (epidermis + dermis) = blisters/wet/very painful; 3rd-degree (full thickness through dermis) = white/brown/charred/leathery and painless in the center due to destroyed nerves."
+    },
+    {
+      "id": "ifsta8-c16-22",
+      "chapter": 16,
+      "chapterTitle": "First Aid Provider",
+      "subject": "Medical Emergencies, Burns & Environmental Care",
+      "category": "Ch. 16 — First Aid Provider",
+      "jpr": "NFPA 1010",
+      "type": "scenario",
+      "stem": "A homeowner spills boiling water across their forearm, leaving red skin and intact fluid-filled blisters covering roughly 5 percent of their body. What is the correct initial first aid treatment?",
+      "options": [
+        "Pop all blisters immediately with a sterile needle and smear butter over the skin",
+        "Pack crushed ice directly onto the burned forearm for twenty minutes to stop pain",
+        "Cool briefly with cool water, remove jewelry, dry sterile dressing",
+        "Wrap the burned arm tightly in wet cotton towels soaked in rubbing alcohol"
+      ],
+      "answer": 2,
+      "rationale": "Cool small thermal burns briefly with cool clean water (never ice, which deepens tissue injury), remove rings/watches before swelling starts, NEVER pop blisters or apply ointments/butter, and cover with a clean dry sterile dressing."
+    },
+    {
+      "id": "ifsta8-c16-23",
+      "chapter": 16,
+      "chapterTitle": "First Aid Provider",
+      "subject": "Medical Emergencies, Burns & Environmental Care",
+      "category": "Ch. 16 — First Aid Provider",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "When a patient has dry chemical powder (such as dry lime or caustic soda) spilled on their skin, what critical step MUST be performed BEFORE flushing the skin with copious water?",
+      "options": [
+        "Apply neutralizer acid directly onto the dry powder to create a chemical reaction",
+        "Cover the dry powder tightly with petroleum jelly and wrap in plastic film",
+        "Brush off dry powder first in PPE, then flush heavily with water",
+        "Pour a small trickle of warm water onto the dry powder immediately without brushing"
+      ],
+      "answer": 2,
+      "rationale": "Many dry chemicals react violently/exothermically when mixed with small amounts of water—brush off excess dry powder first (protecting eyes/airway), then flush copiously with water for 15–20+ minutes."
+    },
+    {
+      "id": "ifsta8-c16-24",
+      "chapter": 16,
+      "chapterTitle": "First Aid Provider",
+      "subject": "Medical Emergencies, Burns & Environmental Care",
+      "category": "Ch. 16 — First Aid Provider",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "What warning signs on a fire victim's face indicate a life-threatening 'inhalation burn' (thermal airway injury) requiring immediate ALS/advanced airway intervention?",
+      "options": [
+        "Shivering slightly outdoors on a cool autumn evening with clear lung sounds",
+        "Singed nasal hairs, soot around mouth/nose, hoarse voice, stridor, and dark sputum",
+        "Mild redness on the back of one hand with completely clear breathing and voice",
+        "A minor scraped knee sustained while running out the front doorway"
+      ],
+      "answer": 1,
+      "rationale": "Facial burns, singed nasal hairs, soot in the mouth/sputum, hoarseness, and stridor signal impending airway edema/closure—request ALS immediately and monitor airway continuously."
+    },
+    {
+      "id": "ifsta8-c16-25",
+      "chapter": 16,
+      "chapterTitle": "First Aid Provider",
+      "subject": "Medical Emergencies, Burns & Environmental Care",
+      "category": "Ch. 16 — First Aid Provider",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "What is the critical difference in symptoms and urgency between 'heat exhaustion' and 'heat stroke' during hot summer fireground operations?",
+      "options": [
+        "Both conditions are harmless and require only five minutes of shade before returning inside",
+        "Heat exhaustion has cool moist skin; heat stroke causes altered mental status",
+        "Heat exhaustion always causes dry hot skin; heat stroke causes shivering and low body temp",
+        "Heat stroke is mild cramping fixed by sitting down; heat exhaustion causes immediate coma"
+      ],
+      "answer": 1,
+      "rationale": "Heat stroke is an immediate life-threatening emergency marked by altered mental status/confusion, high core temp, and hot skin (dry OR still sweaty during exertion)—cool aggressively and transport via ALS immediately!"
+    },
+    {
+      "id": "ifsta8-c16-26",
+      "chapter": 16,
+      "chapterTitle": "First Aid Provider",
+      "subject": "Medical Emergencies, Burns & Environmental Care",
+      "category": "Ch. 16 — First Aid Provider",
+      "jpr": "NFPA 1010",
+      "type": "scenario",
+      "stem": "During a bitter January Massachusetts house fire, a firefighter slips into freezing runoff water and develops uncontrolled shivering, slurred speech, and confusion. What condition is developing, and how should you care for them?",
+      "options": [
+        "Hypothermia—shelter, strip wet gear, dry blankets, gentle handling",
+        "Normal winter fatigue—leave wet turnout pants on so they can finish overhaul",
+        "Minor frostnip—rub their frozen fingers vigorously with snow until skin turns red",
+        "Heat exhaustion—pour cold water over their head and have them jog in place"
+      ],
+      "answer": 0,
+      "rationale": "Move hypothermic patients out of the cold, gently remove wet clothing, insulate with warm dry blankets/packs (core areas), handle gently (rough handling can trigger cardiac arrest in severe hypothermia), and get ALS evaluation."
+    },
+    {
+      "id": "ifsta8-c16-27",
+      "chapter": 16,
+      "chapterTitle": "First Aid Provider",
+      "subject": "Medical Emergencies, Burns & Environmental Care",
+      "category": "Ch. 16 — First Aid Provider",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "What does the stroke recognition acronym 'BE FAST' (or 'FAST') check when evaluating a patient with sudden neurological symptoms?",
+      "options": [
+        "Breathing, Energy, Fever, Allergies, Skin color, and Temperature",
+        "Blood pressure, Electrocardiogram, Fingerstick glucose, Airway, Spine, and Transport",
+        "Balance, Eyes, Face droop, Arm weakness, Speech, and Time",
+        "Bleeding, Extremities, Fractures, Airway, Shock, and Tourniquet time"
+      ],
+      "answer": 2,
+      "rationale": "FAST/BE FAST rapidly spots stroke signs (Face droop, Arm drift, Speech difficulty, Time—documenting exact 'last known well' time for clot-busting hospital care)."
+    },
+    {
+      "id": "ifsta8-c16-28",
+      "chapter": 16,
+      "chapterTitle": "First Aid Provider",
+      "subject": "Medical Emergencies, Burns & Environmental Care",
+      "category": "Ch. 16 — First Aid Provider",
+      "jpr": "NFPA 1010",
+      "type": "scenario",
+      "stem": "A bystander at a community event begins having a generalized tonic-clonic seizure on the ground. What is the correct first aid action while the seizure is actively occurring?",
+      "options": [
+        "Hold their arms and legs down tightly against the floor until shaking stops",
+        "Protect their head from injury, clear nearby hazards, time the seizure, and never restrain",
+        "Pour cold water over their face to snap them out of the seizure early",
+        "Force a wooden bite stick or wallet between their teeth to stop tongue biting"
+      ],
+      "answer": 1,
+      "rationale": "NEVER put anything into a seizing patient's mouth and NEVER forcibly restrain them—protect their head, clear hard objects, note duration, and roll into the recovery position once shaking stops if breathing normally."
+    },
+    {
+      "id": "ifsta8-c16-29",
+      "chapter": 16,
+      "chapterTitle": "First Aid Provider",
+      "subject": "Medical Emergencies, Burns & Environmental Care",
+      "category": "Ch. 16 — First Aid Provider",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "What are the hallmark signs of a severe allergic reaction ('anaphylaxis') requiring immediate epinephrine auto-injector (EpiPen) use and ALS response?",
+      "options": [
+        "A low-grade fever and sore throat developing slowly over three consecutive days",
+        "Mild sneezing outdoors during spring pollen season with normal skin and pulse",
+        "A single localized itchy mosquito bite on the forearm with completely normal breathing",
+        "Hives/swelling of lips or throat, wheezing/trouble breathing, and dizziness/signs of shock"
+      ],
+      "answer": 3,
+      "rationale": "Anaphylaxis involves rapid airway swelling, bronchospasm/wheezing, widespread hives, and hypotension/shock—assist with prescribed epinephrine auto-injector (into outer mid-thigh) per protocol and summon ALS."
+    },
+    {
+      "id": "ifsta8-c16-30",
+      "chapter": 16,
+      "chapterTitle": "First Aid Provider",
+      "subject": "Medical Emergencies, Burns & Environmental Care",
+      "category": "Ch. 16 — First Aid Provider",
+      "jpr": "NFPA 1010",
+      "type": "scenario",
+      "stem": "You are called to a residence for a known diabetic patient who is awake, sweating profusely, trembling, confused, and able to swallow safely. What emergency condition is most likely, and what is the proper first aid step?",
+      "options": [
+        "Stroke—force three glasses of plain ice water down their throat while lying flat",
+        "Hypoglycemia—give oral glucose or sugary drink if awake and swallowing safely",
+        "Anaphylaxis—apply a commercial tourniquet above the patient's elbow to slow pulse",
+        "Hyperglycemia—inject a double dose of the patient's insulin pen into their abdomen immediately"
+      ],
+      "answer": 1,
+      "rationale": "Rapid onset sweating, confusion, and shakiness in a diabetic strongly indicates hypoglycemia (low blood sugar)—if the patient is awake and able to swallow safely, give oral glucose/sugar (never give anything by mouth if unresponsive!)."
+    }
+  ]
+}

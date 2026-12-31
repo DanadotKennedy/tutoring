@@ -1,0 +1,2710 @@
+{
+  "id": "ifsta8-ff1-ch06-10",
+  "title": "IFSTA Essentials 8th Ed. — FF1 (Ch. 6–10)",
+  "subtitle": "IFSTA Essentials of Fire Fighting, 8th Ed. (NFPA 1010) • Chapters 6–10 • 150 Questions",
+  "passThreshold": 80,
+  "passScore": 80,
+  "timeLimitMinutes": 150,
+  "questions": [
+    {
+      "id": "ifsta8-c06-01",
+      "chapter": 6,
+      "chapterTitle": "Firefighter Personal Protective Equipment",
+      "subject": "Turnout Ensemble, Care & Cancer Decon",
+      "category": "Ch. 06 — Firefighter Personal Protective Equipment",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "In a three-layer structural firefighting turnout coat, what is the primary protective function of the middle moisture barrier?",
+      "options": [
+        "Resist direct flame impingement, abrasion, and sharp mechanical punctures",
+        "Trap insulating air pockets directly against the firefighter's station shirt",
+        "Block water, steam, and liquid chemicals while letting body vapor escape",
+        "Reflect radiant infrared heat away from the firefighter's shoulders and neck"
+      ],
+      "answer": 2,
+      "rationale": "Structural turnout gear has three layers: outer shell (flame/abrasion/thermal), moisture barrier (blocks liquid/steam/bloodborne pathogens while remaining breathable), and thermal barrier (insulates against heat)."
+    },
+    {
+      "id": "ifsta8-c06-02",
+      "chapter": 6,
+      "chapterTitle": "Firefighter Personal Protective Equipment",
+      "subject": "Turnout Ensemble, Care & Cancer Decon",
+      "category": "Ch. 06 — Firefighter Personal Protective Equipment",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "Which NFPA standard governs the selection, care, and maintenance (including cleaning, inspection, and retirement) of structural firefighting protective ensembles?",
+      "options": [
+        "NFPA 1851",
+        "NFPA 1982",
+        "NFPA 1971",
+        "NFPA 1981"
+      ],
+      "answer": 0,
+      "rationale": "NFPA 1851 covers Selection, Care, and Maintenance of Protective Ensembles (including the 10-year mandatory retirement rule). NFPA 1971 covers manufacturing design; 1981 covers SCBA; 1982 covers PASS."
+    },
+    {
+      "id": "ifsta8-c06-03",
+      "chapter": 6,
+      "chapterTitle": "Firefighter Personal Protective Equipment",
+      "subject": "Turnout Ensemble, Care & Cancer Decon",
+      "category": "Ch. 06 — Firefighter Personal Protective Equipment",
+      "jpr": "NFPA 1010",
+      "type": "scenario",
+      "stem": "After a working triple-decker fire, your turnout coat has heavy black soot across the shoulders and sleeves. Why must you NEVER wash turnout gear in a home washing machine or standard station laundromat?",
+      "options": [
+        "Household washing machines agitate too slowly to remove water-soluble smoke odors",
+        "Ordinary laundry machines strip the fluorescent color out of reflective trim strips",
+        "Standard home water heaters cannot reach the 180 degrees needed for turnout fabric",
+        "Carcinogenic fire toxins contaminate the washer and transfer to family clothing"
+      ],
+      "answer": 3,
+      "rationale": "Washing fire gear in residential machines leaves persistent carcinogenic soot/PFAS/PAHs in the drum that cross-contaminate household laundry; use dedicated commercial extractors per NFPA 1851."
+    },
+    {
+      "id": "ifsta8-c06-04",
+      "chapter": 6,
+      "chapterTitle": "Firefighter Personal Protective Equipment",
+      "subject": "Turnout Ensemble, Care & Cancer Decon",
+      "category": "Ch. 06 — Firefighter Personal Protective Equipment",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "Why is a particulate-blocking protective hood required under modern IFSTA 8th Edition cancer-prevention standards during interior structural firefighting?",
+      "options": [
+        "It filters fine carcinogenic soot particles from reaching thin neck skin",
+        "It keeps cold winter wind off the ears during exterior hydrant hookups",
+        "It prevents helmet chinstraps from rubbing against the firefighter's throat",
+        "It seals tightly enough around the jaw to replace an SCBA facepiece"
+      ],
+      "answer": 0,
+      "rationale": "Neck and jaw skin has high dermal absorption rates; particulate-blocking hoods trap tiny carcinogenic combustion particles that pass straight through older standard knit hoods."
+    },
+    {
+      "id": "ifsta8-c06-05",
+      "chapter": 6,
+      "chapterTitle": "Firefighter Personal Protective Equipment",
+      "subject": "Turnout Ensemble, Care & Cancer Decon",
+      "category": "Ch. 06 — Firefighter Personal Protective Equipment",
+      "jpr": "NFPA 1010",
+      "type": "scenario",
+      "stem": "You are operating on a hot interior attack line when your turnout gear becomes soaked with sweat and hose spray, and you suddenly feel intense burning pain on your shoulders without direct flame contact. What caused this?",
+      "options": [
+        "Carbon monoxide penetrated your turnout coat and caused chemical skin burns",
+        "Your outer shell caught fire internally from static electricity buildup",
+        "The moisture barrier dissolved chemically after contacting municipal hydrant water",
+        "Stored thermal energy and moisture flashed to steam through compressed layers"
+      ],
+      "answer": 3,
+      "rationale": "Compressed or wet turnout gear loses its insulating air gap and conducts heat rapidly, causing steam burns and stored thermal energy burns even without direct flame contact."
+    },
+    {
+      "id": "ifsta8-c06-06",
+      "chapter": 6,
+      "chapterTitle": "Firefighter Personal Protective Equipment",
+      "subject": "Turnout Ensemble, Care & Cancer Decon",
+      "category": "Ch. 06 — Firefighter Personal Protective Equipment",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "What is the maximum service life (mandatory retirement age) for structural firefighting turnout coats and pants under NFPA 1851, even if the gear appears undamaged?",
+      "options": [
+        "15 years from the date of first fire",
+        "20 years if annual inspections pass cleanly",
+        "10 years from the date of manufacture",
+        "5 years from the date of initial issue"
+      ],
+      "answer": 2,
+      "rationale": "Under NFPA 1851, structural turnout ensembles must be retired no later than 10 years from their date of manufacture because UV light, heat, and moisture degrade protective fibers invisibly."
+    },
+    {
+      "id": "ifsta8-c06-07",
+      "chapter": 6,
+      "chapterTitle": "Firefighter Personal Protective Equipment",
+      "subject": "Turnout Ensemble, Care & Cancer Decon",
+      "category": "Ch. 06 — Firefighter Personal Protective Equipment",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "When performing gross on-scene decontamination after a structure fire, in what order should a firefighter clean and doff contaminated PPE?",
+      "options": [
+        "Spray dry gear with compressed air at the tailboard before removing gloves",
+        "Remove SCBA facepiece first, brush dry soot off gear, then ride inside cab",
+        "Hang dirty turnout coats inside the engine cab to dry during the drive back",
+        "Keep SCBA on air, wet-brush/rinse gear, bag PPE outside cab, wipe skin"
+      ],
+      "answer": 3,
+      "rationale": "Stay on SCBA air during wet gross decon so you don't inhale aerosolized soot, rinse with mild soap/water, bag contaminated PPE outside the cab, wipe exposed skin, and shower within an hour."
+    },
+    {
+      "id": "ifsta8-c06-08",
+      "chapter": 6,
+      "chapterTitle": "Firefighter Personal Protective Equipment",
+      "subject": "Turnout Ensemble, Care & Cancer Decon",
+      "category": "Ch. 06 — Firefighter Personal Protective Equipment",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "Why must firefighters NEVER use chlorine bleach or chlorinated solvents when cleaning structural turnout gear or protective hoods?",
+      "options": [
+        "Chlorine reacts with wet soot to release explosive methane gas in extractors",
+        "Chlorine permanently stiffens metal snap hooks and jams heavy brass zippers",
+        "Chlorine causes the outer shell to shrink two full sizes during air drying",
+        "Chlorine degrades aramid fibers and ruins flame-resistant protection"
+      ],
+      "answer": 3,
+      "rationale": "Chlorine bleach weakens fire-resistant fibers (like Nomex and Kevlar/PBI), drastically reducing tear strength and thermal protection."
+    },
+    {
+      "id": "ifsta8-c06-09",
+      "chapter": 6,
+      "chapterTitle": "Firefighter Personal Protective Equipment",
+      "subject": "Turnout Ensemble, Care & Cancer Decon",
+      "category": "Ch. 06 — Firefighter Personal Protective Equipment",
+      "jpr": "NFPA 1010",
+      "type": "scenario",
+      "stem": "During a routine morning turnout gear inspection, you notice a small 1-inch tear in the outer shell of your turnout pants exposing the moisture barrier. What is the correct action?",
+      "options": [
+        "Sew the outer shell closed with standard cotton thread from a station kit",
+        "Continue wearing the pants because the inner thermal liner is still intact",
+        "Remove the pants from service and send for certified NFPA 1851 repair",
+        "Patch the tear temporarily with heavy silver duct tape until next shift"
+      ],
+      "answer": 2,
+      "rationale": "Damaged turnout gear must be tagged out of service and repaired only by the manufacturer or a verified ISP (Independent Service Provider) using approved materials."
+    },
+    {
+      "id": "ifsta8-c06-10",
+      "chapter": 6,
+      "chapterTitle": "Firefighter Personal Protective Equipment",
+      "subject": "Turnout Ensemble, Care & Cancer Decon",
+      "category": "Ch. 06 — Firefighter Personal Protective Equipment",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "What is the primary limitation of structural firefighting helmet face shields and goggles compared to an SCBA facepiece during fire operations?",
+      "options": [
+        "Helmet shields melt instantly whenever ambient temperatures exceed 150 degrees",
+        "Helmet shields block peripheral vision completely during exterior ladder climbs",
+        "Helmet shields do not provide respiratory protection or seal against smoke",
+        "Helmet shields are rated solely for wildland brush fires and traffic control"
+      ],
+      "answer": 2,
+      "rationale": "Helmet face shields protect only against flying debris and splashes—they offer zero respiratory or thermal-gas seal protection and must never substitute for SCBA in smoke or IDLH."
+    },
+    {
+      "id": "ifsta8-c06-11",
+      "chapter": 6,
+      "chapterTitle": "Firefighter Personal Protective Equipment",
+      "subject": "SCBA Components, Ratings & Operation",
+      "category": "Ch. 06 — Firefighter Personal Protective Equipment",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "How does an open-circuit, positive-pressure SCBA protect a firefighter if a small leak develops around the facepiece seal?",
+      "options": [
+        "A charcoal filter cartridge scrubs leaking smoke before it reaches the lungs",
+        "Slight positive pressure inside the mask forces clean air out, blocking toxins",
+        "An electronic sensor immediately shuts off air flow to conserve cylinder supply",
+        "Vacuum pressure inside the mask pulls the silicone seal tighter onto skin"
+      ],
+      "answer": 1,
+      "rationale": "Positive-pressure (pressure-demand) SCBA maintains pressure slightly above atmospheric inside the facepiece so any minor seal leak blows clean air outward rather than drawing toxic smoke inward."
+    },
+    {
+      "id": "ifsta8-c06-12",
+      "chapter": 6,
+      "chapterTitle": "Firefighter Personal Protective Equipment",
+      "subject": "SCBA Components, Ratings & Operation",
+      "category": "Ch. 06 — Firefighter Personal Protective Equipment",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "Under current NFPA 1981 standards taught in IFSTA 8th Edition, at what remaining cylinder pressure percentage does the SCBA End-of-Service-Time Indicator (EOSTI) low-air alarm activate?",
+      "options": [
+        "Approximately 33 to 35 percent of full rated cylinder pressure",
+        "Approximately 10 to 15 percent of full rated cylinder pressure",
+        "Approximately 20 to 22 percent of full rated cylinder pressure",
+        "Approximately 50 to 55 percent of full rated cylinder pressure"
+      ],
+      "answer": 0,
+      "rationale": "NFPA 1981 (2013+ editions, covered in IFSTA 8th Ed.) raised the EOSTI activation threshold from 25% up to 33%–35% to give firefighters a wider safety margin to exit IDLH atmospheres."
+    },
+    {
+      "id": "ifsta8-c06-13",
+      "chapter": 6,
+      "chapterTitle": "Firefighter Personal Protective Equipment",
+      "subject": "SCBA Components, Ratings & Operation",
+      "category": "Ch. 06 — Firefighter Personal Protective Equipment",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "What is the primary operational difference between an open-circuit SCBA and a closed-circuit SCBA (rebreather)?",
+      "options": [
+        "Closed-circuit vents exhaled air outside; open-circuit recycles exhaled nitrogen gas",
+        "Open-circuit provides 4 hours of air; closed-circuit provides only 15 minutes",
+        "Open-circuit vents air out; closed-circuit scrubs CO2 and recycles O2",
+        "Closed-circuit uses compressed ambient air; open-circuit uses pure liquid oxygen"
+      ],
+      "answer": 2,
+      "rationale": "Open-circuit SCBA (standard in structural firefighting) exhausts exhaled air to the atmosphere; closed-circuit rebreathers remove CO2 and add O2 for long-duration mine/tunnel/shipboard operations."
+    },
+    {
+      "id": "ifsta8-c06-14",
+      "chapter": 6,
+      "chapterTitle": "Firefighter Personal Protective Equipment",
+      "subject": "SCBA Components, Ratings & Operation",
+      "category": "Ch. 06 — Firefighter Personal Protective Equipment",
+      "jpr": "NFPA 1010",
+      "type": "scenario",
+      "stem": "During your morning truck check, you open the cylinder valve on a 4,500 psi SCBA and compare the remote shoulder pressure gauge to the cylinder gauge. Under NFPA 1852/IFSTA standards, what maximum variance is acceptable before tagging the unit out?",
+      "options": [
+        "Any variance is acceptable if the Heads-Up Display shows green LEDs",
+        "Within 25 percent of full rated pressure (or roughly 1,100 psi)",
+        "Within 15 percent of full rated pressure (or roughly 700 psi)",
+        "Within 5 percent of full rated pressure (or roughly 100 psi)"
+      ],
+      "answer": 3,
+      "rationale": "The remote gauge and cylinder gauge should match within 5% of rated service pressure (commonly ~100 psi depending on SOP); larger discrepancies indicate a faulty gauge or regulator needing service."
+    },
+    {
+      "id": "ifsta8-c06-15",
+      "chapter": 6,
+      "chapterTitle": "Firefighter Personal Protective Equipment",
+      "subject": "SCBA Components, Ratings & Operation",
+      "category": "Ch. 06 — Firefighter Personal Protective Equipment",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "What is the specific purpose of the red bypass (purge) valve located on an SCBA facepiece-mounted regulator?",
+      "options": [
+        "Vent excess cylinder pressure rapidly before changing an empty air bottle",
+        "Provide steady emergency airflow if the main demand regulator fails or freezes",
+        "Silence the audible PASS device alarm during routine interior crew briefings",
+        "Switch the SCBA from positive-pressure mode into negative-pressure conservation mode"
+      ],
+      "answer": 1,
+      "rationale": "The red bypass valve routes low-pressure breathing air directly around a malfunctioning or frozen regulator straight into the facepiece—crack it just enough to breathe and exit immediately."
+    },
+    {
+      "id": "ifsta8-c06-16",
+      "chapter": 6,
+      "chapterTitle": "Firefighter Personal Protective Equipment",
+      "subject": "SCBA Components, Ratings & Operation",
+      "category": "Ch. 06 — Firefighter Personal Protective Equipment",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "How does the SCBA Heads-Up Display (HUD) communicate remaining cylinder air supply inside the firefighter's facepiece?",
+      "options": [
+        "Two vibrating motors mounted inside the nose cup that pulse at half tank",
+        "Four colored LED lights showing full, three-quarter, half, and flashing low air",
+        "An audible voice synthesizer announcing exact PSI every thirty seconds automatically",
+        "A digital bar chart projecting exterior room temperature onto the lens center"
+      ],
+      "answer": 1,
+      "rationale": "NFPA 1981 requires a HUD visible in the facepiece showing four increments (100%, 75%, 50%, and flashing red at ≤33%–35% EOSTI) plus a low-battery indicator."
+    },
+    {
+      "id": "ifsta8-c06-17",
+      "chapter": 6,
+      "chapterTitle": "Firefighter Personal Protective Equipment",
+      "subject": "SCBA Components, Ratings & Operation",
+      "category": "Ch. 06 — Firefighter Personal Protective Equipment",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "What is the required hydrostatic testing interval for a carbon-fiber composite SCBA cylinder, and what is its maximum DOT service life?",
+      "options": [
+        "Hydrostatically tested every 5 years, with a 15-year maximum service life",
+        "Hydrostatically tested every 3 years, with a 10-year maximum service life",
+        "Hydrostatically tested annually, with a 20-year maximum service life",
+        "Hydrostatically tested every 10 years, with an unlimited maximum service life"
+      ],
+      "answer": 0,
+      "rationale": "Carbon-fiber composite SCBA cylinders require hydrostatic testing every 5 years and have a 15-year service life (some newer DOT-SP cylinders allow life extension up to 30 years with modal acoustic emission testing, but 5-yr/15-yr is the baseline IFSTA rule)."
+    },
+    {
+      "id": "ifsta8-c06-18",
+      "chapter": 6,
+      "chapterTitle": "Firefighter Personal Protective Equipment",
+      "subject": "SCBA Components, Ratings & Operation",
+      "category": "Ch. 06 — Firefighter Personal Protective Equipment",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "When a firefighter wearing an integrated PASS device remains completely motionless inside a structure, after how many seconds does the pre-alarm sound, and when does the full alarm activate?",
+      "options": [
+        "Pre-alarm sounds after about 20 seconds; full alarm sounds after 30 seconds",
+        "Pre-alarm sounds after about 45 seconds; full alarm sounds after 120 seconds",
+        "Pre-alarm sounds after about 5 seconds; full alarm sounds after 10 seconds",
+        "Pre-alarm sounds after about 60 seconds; full alarm sounds after 90 seconds"
+      ],
+      "answer": 0,
+      "rationale": "NFPA 1982 PASS devices trigger a pre-alarm after ~20 seconds of immobility (reset by moving) and escalate to a piercing full alarm (~95+ dB) after 30 seconds."
+    },
+    {
+      "id": "ifsta8-c06-19",
+      "chapter": 6,
+      "chapterTitle": "Firefighter Personal Protective Equipment",
+      "subject": "SCBA Components, Ratings & Operation",
+      "category": "Ch. 06 — Firefighter Personal Protective Equipment",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "What is the primary purpose of the Universal Air Connection (UAC / RIC UAC) fitting mounted on all NFPA 1981-compliant SCBA units?",
+      "options": [
+        "Allow a RIC team to transfill air into a downed firefighter's tank",
+        "Allow two firefighters to share one regulator simultaneously while advancing a hoseline",
+        "Attach an air-purifying canister when the main cylinder drops below 500 psi",
+        "Connect an SCBA directly to a municipal hydrant to cool hot breathing air"
+      ],
+      "answer": 0,
+      "rationale": "The RIC/UAC coupling is a standardized male fitting within 4 inches of the cylinder valve that lets a RIC pack rapidly transfill air into a trapped firefighter's SCBA without removing their mask."
+    },
+    {
+      "id": "ifsta8-c06-20",
+      "chapter": 6,
+      "chapterTitle": "Firefighter Personal Protective Equipment",
+      "subject": "SCBA Components, Ratings & Operation",
+      "category": "Ch. 06 — Firefighter Personal Protective Equipment",
+      "jpr": "NFPA 1010",
+      "type": "scenario",
+      "stem": "You are checking an SCBA before your shift and notice the cylinder gauge reads 3,800 psi on a 4,500 psi rated cylinder. What does IFSTA 8th Edition require?",
+      "options": [
+        "Replace or refill the cylinder because it is below 90 percent capacity",
+        "Bleed the cylinder down to 2,216 psi so it matches older aluminum packs",
+        "Only refill the cylinder if it drops below the 33 percent EOSTI threshold",
+        "Leave the cylinder in service because anything above 3,000 psi is full"
+      ],
+      "answer": 0,
+      "rationale": "SCBA cylinders must be kept at least 90% full (4,050+ psi on a 4,500 psi cylinder) to remain in ready service; 3,800 psi is ~84% and must be refilled or swapped."
+    },
+    {
+      "id": "ifsta8-c06-21",
+      "chapter": 6,
+      "chapterTitle": "Firefighter Personal Protective Equipment",
+      "subject": "Respiratory Hazards, Air Management & Emergencies",
+      "category": "Ch. 06 — Firefighter Personal Protective Equipment",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "At what atmospheric oxygen concentration does OSHA/NFPA classify an environment as oxygen-deficient, requiring supplied-air respiratory protection (SCBA)?",
+      "options": [
+        "Below 16.0 percent oxygen by volume",
+        "Below 12.5 percent oxygen by volume",
+        "Below 19.5 percent oxygen by volume",
+        "Below 21.0 percent oxygen by volume"
+      ],
+      "answer": 2,
+      "rationale": "Normal ambient air is ~20.9% O2. Anything below 19.5% is legally oxygen-deficient and IDLH (above 23.5% is oxygen-enriched, increasing fire/explosion risk)."
+    },
+    {
+      "id": "ifsta8-c06-22",
+      "chapter": 6,
+      "chapterTitle": "Firefighter Personal Protective Equipment",
+      "subject": "Respiratory Hazards, Air Management & Emergencies",
+      "category": "Ch. 06 — Firefighter Personal Protective Equipment",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "Why is an Air-Purifying Respirator (APR) strictly prohibited for interior structural firefighting or unknown hazmat atmospheres?",
+      "options": [
+        "APRs work only when ambient temperatures exceed 400 degrees inside a fire",
+        "APRs weigh twice as much as composite SCBA units and restrict climbing ladders",
+        "APRs supply no oxygen and fail in oxygen-deficient or IDLH gases",
+        "APRs supply too much positive pressure and rupture firefighter eardrums in heat"
+      ],
+      "answer": 2,
+      "rationale": "APRs merely filter existing air—they provide zero oxygen and are forbidden whenever oxygen is below 19.5%, the hazard is IDLH, or the contaminant/concentration is unknown."
+    },
+    {
+      "id": "ifsta8-c06-23",
+      "chapter": 6,
+      "chapterTitle": "Firefighter Personal Protective Equipment",
+      "subject": "Respiratory Hazards, Air Management & Emergencies",
+      "category": "Ch. 06 — Firefighter Personal Protective Equipment",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "Why does a firefighter wearing a '30-minute rated' SCBA cylinder rarely achieve 30 full minutes of actual interior firefighting work time?",
+      "options": [
+        "Manufacturers intentionally fill 30-minute cylinders to only 60 percent of rated pressure",
+        "High heat causes compressed air inside carbon cylinders to shrink by half",
+        "The PASS device consumes roughly 10 minutes of cylinder air every hour",
+        "NIOSH ratings use moderate lab breathing; heavy fireground exertion burns air faster"
+      ],
+      "answer": 3,
+      "rationale": "NIOSH 30-minute ratings are measured at a steady 40 L/min lab rate; heavy physical exertion, stress, poor fitness, and the 33% EOSTI exit reserve typically yield 15–20 minutes of working time."
+    },
+    {
+      "id": "ifsta8-c06-24",
+      "chapter": 6,
+      "chapterTitle": "Firefighter Personal Protective Equipment",
+      "subject": "Respiratory Hazards, Air Management & Emergencies",
+      "category": "Ch. 06 — Firefighter Personal Protective Equipment",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "What is the core principle of the 'Rule of Air Management' (ROAM) emphasized in IFSTA 8th Edition?",
+      "options": [
+        "Know your air, know consumption rate, and exit before EOSTI sounds",
+        "Wait until your low-air alarm activates before even looking for an exit",
+        "Continue working inside until your cylinder gauge drops below 500 psi",
+        "Turn off your cylinder valve halfway during search to double working time"
+      ],
+      "answer": 0,
+      "rationale": "ROAM teaches crews to manage air proactively so they are already exiting the IDLH BEFORE the 33%–35% EOSTI alarm sounds—the alarm is a warning that you are already behind schedule."
+    },
+    {
+      "id": "ifsta8-c06-25",
+      "chapter": 6,
+      "chapterTitle": "Firefighter Personal Protective Equipment",
+      "subject": "Respiratory Hazards, Air Management & Emergencies",
+      "category": "Ch. 06 — Firefighter Personal Protective Equipment",
+      "jpr": "NFPA 1010",
+      "type": "scenario",
+      "stem": "While advancing an attack line in heavy smoke, your partner's low-air EOSTI alarm begins ringing while you still have 65 percent air left. What is the mandatory crew action?",
+      "options": [
+        "You swap air cylinders inside the smoky hallway so both have half air",
+        "The entire crew exits together immediately to fresh air and reports to Command",
+        "Your partner exits alone along the hoseline while you stay on the nozzle",
+        "Both firefighters stay inside five more minutes because you have plenty of air"
+      ],
+      "answer": 1,
+      "rationale": "Crew integrity (in together, out together) is mandatory—when ANY member's EOSTI activates, the entire crew withdraws together to clean air."
+    },
+    {
+      "id": "ifsta8-c06-26",
+      "chapter": 6,
+      "chapterTitle": "Firefighter Personal Protective Equipment",
+      "subject": "Respiratory Hazards, Air Management & Emergencies",
+      "category": "Ch. 06 — Firefighter Personal Protective Equipment",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "What is the 'Point of No Return' in firefighter air management?",
+      "options": [
+        "The doorway threshold separating the exterior porch from the smoky living room",
+        "The exact point when remaining air equals the air needed to exit safely",
+        "The moment a firefighter's cylinder hits 0 psi and the facepiece collapses",
+        "The exact moment the Incident Commander declares the structure fire under control"
+      ],
+      "answer": 1,
+      "rationale": "The Point of No Return is when your remaining air supply is only sufficient to exit the hazard zone safely—you must turn around and exit before crossing it."
+    },
+    {
+      "id": "ifsta8-c06-27",
+      "chapter": 6,
+      "chapterTitle": "Firefighter Personal Protective Equipment",
+      "subject": "Respiratory Hazards, Air Management & Emergencies",
+      "category": "Ch. 06 — Firefighter Personal Protective Equipment",
+      "jpr": "NFPA 1010",
+      "type": "scenario",
+      "stem": "Inside a smoky commercial basement, your SCBA regulator suddenly stops delivering air when you inhale, even though your shoulder gauge still reads 2,800 psi. What is your IMMEDIATE action?",
+      "options": [
+        "Shut your main cylinder valve off completely and wait ten seconds to reset",
+        "Disconnect your low-pressure hose from the regulator to clear a blockage",
+        "Rip off your SCBA facepiece immediately and hold your breath toward the stairs",
+        "Crack the red bypass valve for steady air, notify crew/Mayday, and exit"
+      ],
+      "answer": 3,
+      "rationale": "If the demand regulator fails with air still in the tank, immediately open the red bypass/purge valve just enough to breathe, alert your crew (and call Mayday if needed), and exit immediately."
+    },
+    {
+      "id": "ifsta8-c06-28",
+      "chapter": 6,
+      "chapterTitle": "Firefighter Personal Protective Equipment",
+      "subject": "Respiratory Hazards, Air Management & Emergencies",
+      "category": "Ch. 06 — Firefighter Personal Protective Equipment",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "How does facial hair (such as a beard or heavy stubble along the jawline) affect the safety of an SCBA facepiece?",
+      "options": [
+        "Facial hair only affects negative-pressure APRs and never impacts positive-pressure SCBA",
+        "Hair breaks the face-to-facepiece seal, leaking air and letting toxic gases inside",
+        "Facial hair is permitted under OSHA/NFPA if the straps are tightened completely",
+        "Facial hair increases facepiece suction and makes breathing far more comfortable"
+      ],
+      "answer": 1,
+      "rationale": "OSHA 1910.134 and NFPA 1500 prohibit any facial hair that comes between the facepiece sealing surface and the skin, because it causes rapid air loss and potential toxic inward leakage."
+    },
+    {
+      "id": "ifsta8-c06-29",
+      "chapter": 6,
+      "chapterTitle": "Firefighter Personal Protective Equipment",
+      "subject": "Respiratory Hazards, Air Management & Emergencies",
+      "category": "Ch. 06 — Firefighter Personal Protective Equipment",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "Why is inhaling superheated air and combustion gases inside a burning building immediately life-threatening even for a single breath?",
+      "options": [
+        "Superheated gases contain pure oxygen that triggers sudden cardiac arrest",
+        "Superheated gases cause rapid thermal airway swelling that blocks air",
+        "Superheated air only harms the skin and never reaches the lower airway",
+        "Superheated air instantly freezes moisture inside the upper nasal passages"
+      ],
+      "answer": 1,
+      "rationale": "Inhaling superheated gases can sear the upper respiratory tract, causing rapid laryngeal/airway swelling (edema) that can completely close the airway."
+    },
+    {
+      "id": "ifsta8-c06-30",
+      "chapter": 6,
+      "chapterTitle": "Firefighter Personal Protective Equipment",
+      "subject": "Respiratory Hazards, Air Management & Emergencies",
+      "category": "Ch. 06 — Firefighter Personal Protective Equipment",
+      "jpr": "NFPA 1010",
+      "type": "scenario",
+      "stem": "When refilling a composite SCBA cylinder at the station cascade or compressor fill station, why must the cylinder ALWAYS be placed inside a certified fragmentation containment station?",
+      "options": [
+        "Containment doors block loud compressor noise from reaching the station dayroom",
+        "A rupturing high-pressure bottle releases explosive force and shrapnel",
+        "The containment box cools the compressed air to prevent moisture condensation",
+        "The fill station automatically weighs the bottle to calculate NIOSH minutes"
+      ],
+      "answer": 1,
+      "rationale": "Filling a 4,500 psi cylinder slowly inside an NFPA 1901/1989 fragmentation containment station protects operators from catastrophic rupture if a compromised bottle fails under pressure."
+    },
+    {
+      "id": "ifsta8-c07-01",
+      "chapter": 7,
+      "chapterTitle": "Portable Fire Extinguishers",
+      "subject": "Fire Classifications & Ratings",
+      "category": "Ch. 07 — Portable Fire Extinguishers",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "Which five fire classes are recognized in North America under NFPA 10 and IFSTA 8th Edition?",
+      "options": [
+        "Class A (plastics), B (wood), C (flammable gases), D (grease), F (electrical)",
+        "Class A (liquids), B (wood), C (metals), D (electrical), K (explosive gases)",
+        "Class A (ordinary), B (cooking oils), C (metals), D (liquids), E (electrical)",
+        "Class A wood/paper, B liquids/gases, C electrical, D metals, K oils"
+      ],
+      "answer": 3,
+      "rationale": "NFPA 10 classes: A = ordinary combustibles, B = flammable/combustible liquids & gases, C = energized electrical equipment, D = combustible metals, K = commercial cooking oils/fats."
+    },
+    {
+      "id": "ifsta8-c07-02",
+      "chapter": 7,
+      "chapterTitle": "Portable Fire Extinguishers",
+      "subject": "Fire Classifications & Ratings",
+      "category": "Ch. 07 — Portable Fire Extinguishers",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "What geometric symbol and color code identify a Class A, Class B, Class C, and Class D fire extinguisher rating respectively?",
+      "options": [
+        "Yellow triangle (A), orange square (B), red circle (C), black hexagon (D)",
+        "Red triangle (A), blue square (B), green circle (C), orange hexagon (D)",
+        "Green triangle (A), red square (B), blue circle (C), yellow star (D)",
+        "Blue triangle (A), green square (B), yellow circle (C), red star (D)"
+      ],
+      "answer": 2,
+      "rationale": "Standard NFPA 10 letter/shape/color markings: A = Green Triangle, B = Red Square, C = Blue Circle, D = Yellow 5-Point Star, K = Black Hexagon."
+    },
+    {
+      "id": "ifsta8-c07-03",
+      "chapter": 7,
+      "chapterTitle": "Portable Fire Extinguishers",
+      "subject": "Fire Classifications & Ratings",
+      "category": "Ch. 07 — Portable Fire Extinguishers",
+      "jpr": "NFPA 1010",
+      "type": "scenario",
+      "stem": "A commercial kitchen deep-fat fryer filled with vegetable oil ignites on the line. Which fire class applies, and what symbol appears on the proper extinguisher?",
+      "options": [
+        "Class B fire, identified solely by a yellow five-point star symbol",
+        "Class D fire, identified by a green triangle with burning wood",
+        "Class C fire, identified by a blue circle with an electrical plug",
+        "Class K fire, identified by a black hexagon symbol with a frying pan"
+      ],
+      "answer": 3,
+      "rationale": "Commercial cooking oils/fats (vegetable/animal oils) burn hotter and re-ignite easily; they are Class K (black hexagon) and require wet chemical saponification agents."
+    },
+    {
+      "id": "ifsta8-c07-04",
+      "chapter": 7,
+      "chapterTitle": "Portable Fire Extinguishers",
+      "subject": "Fire Classifications & Ratings",
+      "category": "Ch. 07 — Portable Fire Extinguishers",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "What does the numerical rating on a Class A fire extinguisher (such as a 2-A water extinguisher) represent?",
+      "options": [
+        "Total discharge time in minutes before the pressurized cylinder empties completely",
+        "Square footage of burning wood cribs a novice operator can extinguish",
+        "Water equivalency: each 1-A equals 1.25 gallons of water (2-A = 2.5 gallons)",
+        "Maximum reach distance in feet when discharged indoors with no wind"
+      ],
+      "answer": 2,
+      "rationale": "Each Class A number equals 1.25 gallons of water extinguishing equivalent (so 2-A = 2.5 gal, 4-A = 5 gal)."
+    },
+    {
+      "id": "ifsta8-c07-05",
+      "chapter": 7,
+      "chapterTitle": "Portable Fire Extinguishers",
+      "subject": "Fire Classifications & Ratings",
+      "category": "Ch. 07 — Portable Fire Extinguishers",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "What does the numerical rating on a Class B fire extinguisher (such as a 20-B:C extinguisher) specifically measure?",
+      "options": [
+        "Number of consecutive seconds the extinguisher discharges at full pressure",
+        "Exact weight in pounds of dry chemical agent loaded inside the shell",
+        "Minimum safe standoff distance in feet from a burning gasoline pool",
+        "Square-foot area of flammable liquid a non-expert can extinguish"
+      ],
+      "answer": 3,
+      "rationale": "Class B numerical ratings indicate the approximate square footage (e.g., 20 sq ft) of a deep-layer flammable liquid fire that a non-expert operator can extinguish."
+    },
+    {
+      "id": "ifsta8-c07-06",
+      "chapter": 7,
+      "chapterTitle": "Portable Fire Extinguishers",
+      "subject": "Fire Classifications & Ratings",
+      "category": "Ch. 07 — Portable Fire Extinguishers",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "Why do Class C fire extinguisher ratings NEVER include a numerical prefix (such as '10-C')?",
+      "options": [
+        "Electrical fires automatically turn into Class D metal fires after ignition",
+        "Class C extinguishers discharge pure water mist that cannot be rated numerically",
+        "Class C only confirms the agent is electrically nonconductive; size uses A/B",
+        "Class C fires are always too small to require any numerical capacity rating"
+      ],
+      "answer": 2,
+      "rationale": "A Class C fire is simply a Class A or B fire involving energized electrical equipment; the 'C' rating only certifies the agent will not conduct electricity back to the operator."
+    },
+    {
+      "id": "ifsta8-c07-07",
+      "chapter": 7,
+      "chapterTitle": "Portable Fire Extinguishers",
+      "subject": "Fire Classifications & Ratings",
+      "category": "Ch. 07 — Portable Fire Extinguishers",
+      "jpr": "NFPA 1010",
+      "type": "scenario",
+      "stem": "An energized industrial electric motor catches fire in a maintenance shop, and a technician immediately shuts off the main disconnect switch, de-energizing the circuit. How does the fire classification change?",
+      "options": [
+        "It becomes a Class A or Class B fire based on the burning fuel",
+        "It automatically converts into a Class D combustible metal fire",
+        "It permanently remains a Class C fire until the motor cools completely",
+        "It converts into a Class K fire due to heated lubricating grease"
+      ],
+      "answer": 0,
+      "rationale": "Once electrical power is shut off and verified de-energized, the shock hazard is gone and the fire can be treated as a Class A or Class B fire depending on what is burning."
+    },
+    {
+      "id": "ifsta8-c07-08",
+      "chapter": 7,
+      "chapterTitle": "Portable Fire Extinguishers",
+      "subject": "Fire Classifications & Ratings",
+      "category": "Ch. 07 — Portable Fire Extinguishers",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "Why do Class D (combustible metal) extinguishers also lack a numerical rating and cannot be used interchangeably on every metal fire?",
+      "options": [
+        "NFPA 10 prohibits portable extinguishers inside metal-machining industrial shops",
+        "Class D fires can only be extinguished using 2½-gallon pressurized water cans",
+        "Each dry powder agent is formulated for specific metals like magnesium or sodium",
+        "Combustible metals burn too slowly to measure extinguishing area in tests"
+      ],
+      "answer": 2,
+      "rationale": "Different combustible metals (magnesium, titanium, sodium, potassium, lithium) react differently—no single dry powder works on all Class D metals, so check the label carefully."
+    },
+    {
+      "id": "ifsta8-c07-09",
+      "chapter": 7,
+      "chapterTitle": "Portable Fire Extinguishers",
+      "subject": "Fire Classifications & Ratings",
+      "category": "Ch. 07 — Portable Fire Extinguishers",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "Under NFPA 10 occupancy hazard classifications, how does an 'Extra (High) Hazard' occupancy differ from a 'Light (Low) Hazard' occupancy?",
+      "options": [
+        "Extra Hazard holds large Class A/B fuel loads like woodworking or auto paint shops",
+        "Light Hazard requires 40-B extinguishers spaced every 15 feet along hallways",
+        "Light Hazard holds bulk flammable liquid storage tanks and commercial paint booths",
+        "Extra Hazard applies strictly to offices, classrooms, and places of worship"
+      ],
+      "answer": 0,
+      "rationale": "Light = offices/classrooms/churches; Ordinary = retail/parking garages/light manufacturing; Extra (High) = woodworking, auto repair, aircraft hangars, flammable liquid operations."
+    },
+    {
+      "id": "ifsta8-c07-10",
+      "chapter": 7,
+      "chapterTitle": "Portable Fire Extinguishers",
+      "subject": "Fire Classifications & Ratings",
+      "category": "Ch. 07 — Portable Fire Extinguishers",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "What does a red diagonal slash drawn through a fire-class pictogram on a portable fire extinguisher label signify?",
+      "options": [
+        "The extinguisher is expired and must be sent for hydrostatic testing immediately",
+        "The extinguisher is unsafe or prohibited for use on that specific fire class",
+        "The extinguisher requires two firefighters to operate on that fire class",
+        "The extinguisher works twice as fast on that specific class of fire"
+      ],
+      "answer": 1,
+      "rationale": "Pictograms show blue/black icons for approved classes and a red slash through any class where using that agent is dangerous or ineffective (e.g., water on Class C electrical)."
+    },
+    {
+      "id": "ifsta8-c07-11",
+      "chapter": 7,
+      "chapterTitle": "Portable Fire Extinguishers",
+      "subject": "Extinguishing Agents & Mechanisms",
+      "category": "Ch. 07 — Portable Fire Extinguishers",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "By what primary chemical mechanism do standard ABC (monoammonium phosphate) and BC (sodium/potassium bicarbonate) dry chemical extinguishers knock down flames?",
+      "options": [
+        "Removing all ambient atmospheric oxygen across the entire building floor",
+        "Converting solid wood fuels into a noncombustible soapy foam crust",
+        "Interrupting the chemical chain reaction of combustion in the flame zone",
+        "Cooling burning fuels below their freezing point via cryogenic expansion"
+      ],
+      "answer": 2,
+      "rationale": "Dry chemicals extinguish primarily by interrupting the combustion chemical chain reaction (plus ABC monoammonium phosphate melts into a crust that smothers Class A embers)."
+    },
+    {
+      "id": "ifsta8-c07-12",
+      "chapter": 7,
+      "chapterTitle": "Portable Fire Extinguishers",
+      "subject": "Extinguishing Agents & Mechanisms",
+      "category": "Ch. 07 — Portable Fire Extinguishers",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "What is the critical operational difference between a 'dry chemical' extinguisher and a 'dry powder' extinguisher?",
+      "options": [
+        "Dry chemical uses pressurized water mist; dry powder uses liquid carbon dioxide",
+        "Dry powder fights Class A/B/C fires; dry chemical is strictly for Class D metals",
+        "Dry chemical fights Class A/B/C fires; dry powder is strictly for Class D metals",
+        "They are identical terms referring to standard multipurpose ABC fire extinguishers"
+      ],
+      "answer": 2,
+      "rationale": "Never confuse these two on an exam: Dry CHEMICAL = Class A/B/C (chain inhibition); Dry POWDER = Class D combustible metals ONLY (smothering/heat absorption)."
+    },
+    {
+      "id": "ifsta8-c07-13",
+      "chapter": 7,
+      "chapterTitle": "Portable Fire Extinguishers",
+      "subject": "Extinguishing Agents & Mechanisms",
+      "category": "Ch. 07 — Portable Fire Extinguishers",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "By what chemical process does a Class K wet chemical extinguisher (potassium acetate/carbonate) extinguish burning commercial cooking oils and prevent re-ignition?",
+      "options": [
+        "Emulsification—sinking water droplets beneath the oil to boil the fryer empty",
+        "Sublimation—turning liquid grease instantly into harmless carbon dioxide vapor",
+        "Halogenation—stripping free oxygen radicals from the stainless steel hood",
+        "Saponification, reacting with hot oil to form a cooling soapy foam"
+      ],
+      "answer": 3,
+      "rationale": "Wet chemical Class K agents react with fatty acids in hot cooking oils (saponification) to create a thick soapy foam layer that seals vapors and cools the oil below autoignition."
+    },
+    {
+      "id": "ifsta8-c07-14",
+      "chapter": 7,
+      "chapterTitle": "Portable Fire Extinguishers",
+      "subject": "Extinguishing Agents & Mechanisms",
+      "category": "Ch. 07 — Portable Fire Extinguishers",
+      "jpr": "NFPA 1010",
+      "type": "scenario",
+      "stem": "An office server room full of sensitive electronics has a small electrical fire inside a rack. Why is a Carbon Dioxide (CO2) or Clean Agent extinguisher preferred over an ABC dry chemical unit?",
+      "options": [
+        "ABC dry chemical conducts high voltage back into the operator's bare hands",
+        "CO2 and clean agents leave no corrosive residue on electronics",
+        "CO2 extinguishes Class A deep-seated wood fires better than water or ABC",
+        "Clean agents cost one-tenth as much as standard ABC dry chemical extinguishers"
+      ],
+      "answer": 1,
+      "rationale": "Dry chemical (especially acidic monoammonium phosphate) is highly corrosive to circuit boards and electronics; CO2 and clean agents (halocarbons) leave no damaging residue."
+    },
+    {
+      "id": "ifsta8-c07-15",
+      "chapter": 7,
+      "chapterTitle": "Portable Fire Extinguishers",
+      "subject": "Extinguishing Agents & Mechanisms",
+      "category": "Ch. 07 — Portable Fire Extinguishers",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "What safety precaution must a firefighter observe when discharging a Carbon Dioxide (CO2) extinguisher in a small, confined space or holding the discharge horn?",
+      "options": [
+        "CO2 displaces oxygen in confined spaces, and the horn gets freezing cold",
+        "CO2 leaves a slippery, soapy film on tile floors that causes severe falls",
+        "CO2 generates toxic chlorine gas whenever it contacts heated plastic insulation",
+        "CO2 conducts electricity through the rubber hose when used near live panels"
+      ],
+      "answer": 0,
+      "rationale": "CO2 extinguishes by displacing oxygen (asphyxiation hazard in tight spaces) and expands rapidly at extreme cold (dry-ice snow can cause frostbite—hold the insulated handle, not the horn)."
+    },
+    {
+      "id": "ifsta8-c07-16",
+      "chapter": 7,
+      "chapterTitle": "Portable Fire Extinguishers",
+      "subject": "Extinguishing Agents & Mechanisms",
+      "category": "Ch. 07 — Portable Fire Extinguishers",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "How does a 2½-gallon stored-pressure water extinguisher (water can) primarily extinguish Class A fires, and what happens if it is used outdoors in freezing winter temperatures without antifreeze?",
+      "options": [
+        "Extinguishes by chemical chain inhibition; evaporates instantly before hitting wood",
+        "Extinguishes by oxygen displacement; doubles its reach in sub-freezing winter air",
+        "Extinguishes by saponification; works down to minus 40 degrees with plain water",
+        "Cools fuel below ignition; freezes solid without antifreeze additive"
+      ],
+      "answer": 3,
+      "rationale": "Pressurized water cans cool Class A fuels below ignition temperature; in freezing climates like Massachusetts, they must be stored indoors or charged with an approved antifreeze additive."
+    },
+    {
+      "id": "ifsta8-c07-17",
+      "chapter": 7,
+      "chapterTitle": "Portable Fire Extinguishers",
+      "subject": "Extinguishing Agents & Mechanisms",
+      "category": "Ch. 07 — Portable Fire Extinguishers",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "Why is a Water Mist stored-pressure extinguisher safe to carry a Class C electrical rating whereas a standard 2½-gallon pressurized water extinguisher is strictly prohibited on Class C fires?",
+      "options": [
+        "Water mist contains liquid carbon dioxide rather than actual water droplets",
+        "Standard water cans operate at 500 psi, which blasts live wires apart",
+        "Water mist uses deionized water in a fine spray that will not conduct electricity",
+        "Water mist mixes dry chemical powder into the tank before spraying electrical panels"
+      ],
+      "answer": 2,
+      "rationale": "Water mist extinguishers use deionized (mineral-free) water discharged through a special nozzle that breaks the stream into fine, non-continuous droplets that cannot conduct current back to the user."
+    },
+    {
+      "id": "ifsta8-c07-18",
+      "chapter": 7,
+      "chapterTitle": "Portable Fire Extinguishers",
+      "subject": "Extinguishing Agents & Mechanisms",
+      "category": "Ch. 07 — Portable Fire Extinguishers",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "How does an Aqueous Film-Forming Foam (AFFF) portable extinguisher work on a Class B flammable liquid fire?",
+      "options": [
+        "Interrupts the chemical chain reaction without leaving any visible film on fuel",
+        "Forms a vapor-sealing foam blanket and water film separating fuel from oxygen",
+        "Turns burning gasoline into a solid nonflammable wax within three seconds",
+        "Freezes the surface of the flammable liquid below its flash point instantly"
+      ],
+      "answer": 1,
+      "rationale": "AFFF extinguishers discharge a foam blanket that floats on hydrocarbon liquids, excluding oxygen and laying down an aqueous film that seals flammable vapors."
+    },
+    {
+      "id": "ifsta8-c07-19",
+      "chapter": 7,
+      "chapterTitle": "Portable Fire Extinguishers",
+      "subject": "Extinguishing Agents & Mechanisms",
+      "category": "Ch. 07 — Portable Fire Extinguishers",
+      "jpr": "NFPA 1010",
+      "type": "scenario",
+      "stem": "You are called to a machine shop where magnesium shavings on a workbench have caught fire and are burning intensely white. What happens if a worker sprays a standard pressurized water extinguisher onto the burning magnesium?",
+      "options": [
+        "Water reacts violently with hot metal, causing explosions and scatter",
+        "Water forms a protective soapy crust over the shavings via saponification",
+        "Water turns into harmless carbon dioxide gas upon touching hot metal",
+        "Water immediately cools the magnesium and extinguishes the fire without any reaction"
+      ],
+      "answer": 0,
+      "rationale": "Burning Class D metals (magnesium, sodium, titanium) decompose water violently, releasing explosive hydrogen gas and scattering white-hot burning metal—use approved Class D dry powder gently."
+    },
+    {
+      "id": "ifsta8-c07-20",
+      "chapter": 7,
+      "chapterTitle": "Portable Fire Extinguishers",
+      "subject": "Extinguishing Agents & Mechanisms",
+      "category": "Ch. 07 — Portable Fire Extinguishers",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "Why must a Class D dry powder extinguishing agent be applied gently (using a scoop or low-velocity applicator) rather than blasted at high pressure onto burning metal shavings?",
+      "options": [
+        "High-velocity streams scatter burning metal dust and can trigger a dust explosion",
+        "High-velocity dry powder cools the metal too fast and shatters steel workbenches",
+        "Dry powder nozzles only function when held completely upside-down over flames",
+        "Low-velocity application is required so the powder can dissolve into liquid foam"
+      ],
+      "answer": 0,
+      "rationale": "Blasting burning metal powder disperses incandescent particles into the air, spreading fire and risking a violent metal-dust explosion—gently crust over the burning metal at least 1–2 inches deep."
+    },
+    {
+      "id": "ifsta8-c07-21",
+      "chapter": 7,
+      "chapterTitle": "Portable Fire Extinguishers",
+      "subject": "Selection, Operation & Inspection",
+      "category": "Ch. 07 — Portable Fire Extinguishers",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "What does the universal portable fire extinguisher operating acronym 'PASS' stand for?",
+      "options": [
+        "Press the lever, Aim at ceiling, Shake the shell, Sweep top to bottom",
+        "Point the horn, Activate the gauge, Spray the flames, Step back fast",
+        "Pull the hose, Assess the wind, Shut the valve, Stand directly downwind",
+        "Pull the pin, Aim at the base, Squeeze the handle, Sweep side to side"
+      ],
+      "answer": 3,
+      "rationale": "PASS: Pull the safety pin (breaking tamper seal), Aim nozzle at the BASE of the fire, Squeeze operating handle, Sweep side to side across the base of the fuel."
+    },
+    {
+      "id": "ifsta8-c07-22",
+      "chapter": 7,
+      "chapterTitle": "Portable Fire Extinguishers",
+      "subject": "Selection, Operation & Inspection",
+      "category": "Ch. 07 — Portable Fire Extinguishers",
+      "jpr": "NFPA 1010",
+      "type": "scenario",
+      "stem": "You grab a dry chemical extinguisher to put out an incipient trash fire outdoors on a breezy day. Before pulling the pin and advancing, what positioning and safety check must you establish?",
+      "options": [
+        "Approach upwind with a clear exit behind and check the gauge",
+        "Stand with your back to the wall so wind cannot knock you backward",
+        "Approach from downwind so smoke pushes the dry chemical deeper into flames",
+        "Discharge a five-second burst straight into the air to warm the powder"
+      ],
+      "answer": 0,
+      "rationale": "Always check the gauge/tamper seal, keep the wind at your back (upwind), maintain an unobstructed escape route behind you, and back away—never turn your back on an extinguished fire."
+    },
+    {
+      "id": "ifsta8-c07-23",
+      "chapter": 7,
+      "chapterTitle": "Portable Fire Extinguishers",
+      "subject": "Selection, Operation & Inspection",
+      "category": "Ch. 07 — Portable Fire Extinguishers",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "How should a firefighter safely retreat from an incipient fire immediately after extinguishing it with a portable fire extinguisher?",
+      "options": [
+        "Open all interior doors and windows to check if embers glow brighter",
+        "Back away slowly facing the fire area, watching for re-ignition",
+        "Set the empty extinguisher right next to the charred debris as a marker",
+        "Turn around immediately and walk briskly out of the room to refill"
+      ],
+      "answer": 1,
+      "rationale": "Never turn your back on a fire area after using an extinguisher—hot fuels or dry-chemical flashback can cause sudden re-ignition."
+    },
+    {
+      "id": "ifsta8-c07-24",
+      "chapter": 7,
+      "chapterTitle": "Portable Fire Extinguishers",
+      "subject": "Selection, Operation & Inspection",
+      "category": "Ch. 07 — Portable Fire Extinguishers",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "How does a 'cartridge-operated' dry chemical extinguisher differ from a 'stored-pressure' dry chemical extinguisher?",
+      "options": [
+        "Stored-pressure keeps expellant gas in an external cartridge screwed onto the side",
+        "Cartridge-operated models always display a green pressure gauge on the valve neck",
+        "Cartridge-operated stores expellant gas in a separate external cylinder",
+        "Stored-pressure models cannot be recharged and must be discarded after one use"
+      ],
+      "answer": 2,
+      "rationale": "Stored-pressure extinguishers hold both agent and pressurized gas inside the main shell (with a gauge); cartridge-operated models store expellant gas (CO2/N2) in a separate attached cartridge punctured right before use."
+    },
+    {
+      "id": "ifsta8-c07-25",
+      "chapter": 7,
+      "chapterTitle": "Portable Fire Extinguishers",
+      "subject": "Selection, Operation & Inspection",
+      "category": "Ch. 07 — Portable Fire Extinguishers",
+      "jpr": "NFPA 1010",
+      "type": "scenario",
+      "stem": "When operating a cartridge-operated dry chemical extinguisher, why must you point the discharge nozzle AWAY from your body and hold the unit upright before striking the plunger to pressurize the tank?",
+      "options": [
+        "Tilting the cylinder upright prevents the internal battery from short-circuiting",
+        "A loose or cracked fill cap can blow off forcefully when pressurized",
+        "Pressurizing the tank causes the external metal cartridge to detach and fall off",
+        "Striking the plunger immediately fires a ten-foot jet of foam from the side"
+      ],
+      "answer": 1,
+      "rationale": "Stand to the side and keep your head/body clear of the fill cap when puncturing the expellant cartridge in case a cross-threaded or damaged cap blows off under pressure."
+    },
+    {
+      "id": "ifsta8-c07-26",
+      "chapter": 7,
+      "chapterTitle": "Portable Fire Extinguishers",
+      "subject": "Selection, Operation & Inspection",
+      "category": "Ch. 07 — Portable Fire Extinguishers",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "During a routine monthly visual inspection of a stored-pressure portable fire extinguisher, which key indicators verify the unit is ready for service?",
+      "options": [
+        "Proper spot, clear access, intact seal, green gauge, and no damage",
+        "Completely empty cylinder weight, broken pin seal, and gauge resting on zero",
+        "Freshly painted red hose, removed instruction label, and loosened discharge horn",
+        "Monthly full-discharge flow test into a parking lot followed by field recharge"
+      ],
+      "answer": 0,
+      "rationale": "NFPA 10 monthly visual inspections verify proper placement, clear access, readable nameplate, intact locking pin/tamper seal, pressure gauge in operable green range, no corrosion/dents, and clear nozzle/hose."
+    },
+    {
+      "id": "ifsta8-c07-27",
+      "chapter": 7,
+      "chapterTitle": "Portable Fire Extinguishers",
+      "subject": "Selection, Operation & Inspection",
+      "category": "Ch. 07 — Portable Fire Extinguishers",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "Why is a Carbon Dioxide (CO2) portable extinguisher checked for full charge by WEIGHING the cylinder rather than reading a pressure gauge?",
+      "options": [
+        "CO2 corrodes brass pressure gauges within thirty days of factory charging",
+        "NFPA 10 prohibits pressure gauges on any extinguisher weighing over ten pounds",
+        "CO2 cylinders operate at zero internal pressure until the trigger is squeezed",
+        "CO2 is stored as a liquefied gas whose pressure stays high until nearly empty"
+      ],
+      "answer": 3,
+      "rationale": "Because CO2 is stored as a liquid under its own vapor pressure (~850 psi at room temp), pressure stays constant as long as liquid remains—so weight (compared to stamped empty/full weight) is the only accurate check."
+    },
+    {
+      "id": "ifsta8-c07-28",
+      "chapter": 7,
+      "chapterTitle": "Portable Fire Extinguishers",
+      "subject": "Selection, Operation & Inspection",
+      "category": "Ch. 07 — Portable Fire Extinguishers",
+      "jpr": "NFPA 1010",
+      "type": "scenario",
+      "stem": "You are inspecting extinguishers on an apparatus and find a stored-pressure ABC dry chemical extinguisher whose pressure needle sits in the red 'recharge' zone and whose tamper seal is missing. What should you do?",
+      "options": [
+        "Leave it mounted on the engine because half pressure still fights small fires",
+        "Remove it from service immediately, tag it for recharge, and install a spare",
+        "Shake the cylinder vigorously for sixty seconds to bring the needle back up",
+        "Connect an air-compressor chuck to the nozzle to top off the tank pressure"
+      ],
+      "answer": 1,
+      "rationale": "Any extinguisher with low pressure, missing tamper seal, or damage must be taken out of service immediately for certified maintenance/recharging and replaced with a fully charged spare."
+    },
+    {
+      "id": "ifsta8-c07-29",
+      "chapter": 7,
+      "chapterTitle": "Portable Fire Extinguishers",
+      "subject": "Selection, Operation & Inspection",
+      "category": "Ch. 07 — Portable Fire Extinguishers",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "Under NFPA 10, why is it critical NOT to mix different types of dry chemical agents (such as ABC monoammonium phosphate and BC sodium bicarbonate) inside the same extinguisher?",
+      "options": [
+        "Mixing them lowers the extinguisher's weight rating below the legal minimum",
+        "Mixing causes a chemical reaction producing pressure and caked agent",
+        "Mixing them dissolves the rubber O-rings inside the brass valve within minutes",
+        "Mixing them turns the dry chemical powder into a conductive liquid slurry"
+      ],
+      "answer": 1,
+      "rationale": "Monoammonium phosphate (acidic) and sodium/potassium bicarbonate (alkaline) react chemically if mixed, generating CO2 gas pressure and clumping/caking the powder so the unit fails."
+    },
+    {
+      "id": "ifsta8-c07-30",
+      "chapter": 7,
+      "chapterTitle": "Portable Fire Extinguishers",
+      "subject": "Selection, Operation & Inspection",
+      "category": "Ch. 07 — Portable Fire Extinguishers",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "When should a firefighter abandon a portable fire extinguisher attempt and immediately call for or deploy a charged attack hoseline?",
+      "options": [
+        "Only after emptying at least three separate 20-pound extinguishers on the flames",
+        "Whenever the extinguisher takes more than two seconds to knock down flames",
+        "Only after the Incident Commander arrives on scene and declares a defensive mode",
+        "If fire grows past incipient size, smoke drops visibility, or exit blocks"
+      ],
+      "answer": 3,
+      "rationale": "Portable extinguishers are strictly for small, incipient-stage fires; if the fire spreads, heat/smoke intensifies, or egress is compromised, withdraw and transition to a hoseline."
+    },
+    {
+      "id": "ifsta8-c08-01",
+      "chapter": 8,
+      "chapterTitle": "Ropes and Knots",
+      "subject": "Rope Construction, Materials & Care",
+      "category": "Ch. 08 — Ropes and Knots",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "What is the fundamental operational distinction between 'life safety rope' and 'utility rope' under NFPA 1983/2500 and IFSTA 8th Edition?",
+      "options": [
+        "Life safety supports rescuers/victims; utility handles only tools and non-life loads",
+        "Life safety rope is made strictly of natural manila; utility rope uses synthetic nylon",
+        "Utility rope supports two rescuers at once; life safety supports only one person",
+        "Utility rope requires a written log after every use; life safety requires none"
+      ],
+      "answer": 0,
+      "rationale": "Life safety rope (certified to NFPA 1983/2500) is dedicated exclusively to supporting human loads in rescue; utility rope is for hoisting tools, securing ladders, and cordoning scenes—never swap them."
+    },
+    {
+      "id": "ifsta8-c08-02",
+      "chapter": 8,
+      "chapterTitle": "Ropes and Knots",
+      "subject": "Rope Construction, Materials & Care",
+      "category": "Ch. 08 — Ropes and Knots",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "In kernmantle rope construction, what are the distinct structural roles of the 'kern' and the 'mantle'?",
+      "options": [
+        "The mantle bears 90% of load; the kern provides color-coding and grip",
+        "Both layers share equal load strictly in natural-fiber laid three-strand ropes",
+        "The kern absorbs rainwater for cooling; the mantle adds stretch during falls",
+        "The kern (inner core) bears ~75% of load; the mantle (outer sheath) protects"
+      ],
+      "answer": 3,
+      "rationale": "Kernmantle rope features a braided outer sheath (mantle) protecting the load-bearing inner core (kern), which carries ~75% of total tensile strength."
+    },
+    {
+      "id": "ifsta8-c08-03",
+      "chapter": 8,
+      "chapterTitle": "Ropes and Knots",
+      "subject": "Rope Construction, Materials & Care",
+      "category": "Ch. 08 — Ropes and Knots",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "How does 'low-stretch (static) kernmantle rope' differ from 'dynamic kernmantle rope' in fire service rescue operations?",
+      "options": [
+        "Dynamic rope has zero stretch for hauling loads; static rope stretches 40 percent",
+        "Static rope is made only of cotton fibers; dynamic rope is woven from steel cable",
+        "Dynamic rope is required for all utility hoisting; static rope is strictly for climbing",
+        "Low-stretch limits bounce in hauling; dynamic absorbs lead-fall shock"
+      ],
+      "answer": 3,
+      "rationale": "Static/low-stretch rope stretches minimally under load (ideal for fire rescue raising, lowering, rappelling); dynamic rope stretches significantly to absorb high-impact shock loads."
+    },
+    {
+      "id": "ifsta8-c08-04",
+      "chapter": 8,
+      "chapterTitle": "Ropes and Knots",
+      "subject": "Rope Construction, Materials & Care",
+      "category": "Ch. 08 — Ropes and Knots",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "Why are synthetic fibers (such as nylon and polyester) required for modern NFPA life safety ropes instead of natural fibers like manila or sisal?",
+      "options": [
+        "Natural fibers melt at room temperature whenever exposed to direct station sunlight",
+        "Natural fibers cannot be tied into figure-eight knots without fraying instantly",
+        "Synthetics weigh four times more than manila, making knots tighten automatically",
+        "Synthetics give higher strength, rot resistance, and continuous fibers"
+      ],
+      "answer": 3,
+      "rationale": "Natural fibers have short overlapping strands, lose strength rapidly when wet, and rot/mildew easily; synthetic nylon/polyester fibers run continuously and resist rot and mildew."
+    },
+    {
+      "id": "ifsta8-c08-05",
+      "chapter": 8,
+      "chapterTitle": "Ropes and Knots",
+      "subject": "Rope Construction, Materials & Care",
+      "category": "Ch. 08 — Ropes and Knots",
+      "jpr": "NFPA 1010",
+      "type": "scenario",
+      "stem": "While inspecting a kernmantle life safety rope after a training drill, you slide your gloved hand along the rope and feel a flat, mushy spot and a sudden change in diameter with no visible cuts on the sheath. What does this indicate?",
+      "options": [
+        "Harmless trapped moisture inside the sheath that will dry out on its own",
+        "Hidden internal core damage requiring removal from life safety service",
+        "A manufacturer's built-in midpoint tactile marker sewn inside every rescue rope",
+        "Normal factory break-in softening that makes the rope easier to tie"
+      ],
+      "answer": 1,
+      "rationale": "Lumps, depressions, soft/mushy spots, or diameter changes indicate damaged kern fibers—immediately remove the rope from life safety service (downgrade or destroy per SOP)."
+    },
+    {
+      "id": "ifsta8-c08-06",
+      "chapter": 8,
+      "chapterTitle": "Ropes and Knots",
+      "subject": "Rope Construction, Materials & Care",
+      "category": "Ch. 08 — Ropes and Knots",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "What must be done with a life safety rope after it has been subjected to a severe impact (shock) load, chemical contamination, or visible heat glazing?",
+      "options": [
+        "Remove it from life safety service permanently and destroy or downgrade per SOP",
+        "Record the shock load in the rope log and reuse it for two more years",
+        "Cut off the damaged five-foot section and continue using the remainder for rescue",
+        "Wash it in hot bleach water, dry it in a dryer, and return to service"
+      ],
+      "answer": 0,
+      "rationale": "Any life safety rope exposed to shock loads, chemicals, heat glazing, or core damage must be permanently removed from life safety service—never gamble on compromised rescue rope."
+    },
+    {
+      "id": "ifsta8-c08-07",
+      "chapter": 8,
+      "chapterTitle": "Ropes and Knots",
+      "subject": "Rope Construction, Materials & Care",
+      "category": "Ch. 08 — Ropes and Knots",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "What is the proper method for washing and drying dirty synthetic life safety rope per IFSTA 8th Edition?",
+      "options": [
+        "Scrub dry with a stiff wire brush and hang directly over a station heater",
+        "Pressure-wash on concrete at 3,000 psi and coil tightly while still soaking wet",
+        "Soak in hot water with chlorine bleach, then tumble-dry on high heat setting",
+        "Wash in cool water with mild soap, rinse thoroughly, and air-dry out of sun"
+      ],
+      "answer": 3,
+      "rationale": "Use cool water and mild detergent (or rope washer), rinse clean, and air-dry flat or loosely hung away from direct sunlight (UV degrades nylon) and direct heat."
+    },
+    {
+      "id": "ifsta8-c08-08",
+      "chapter": 8,
+      "chapterTitle": "Ropes and Knots",
+      "subject": "Rope Construction, Materials & Care",
+      "category": "Ch. 08 — Ropes and Knots",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "Why is storing life safety rope inside a dedicated rope bag preferred over tightly coiling it on a hook?",
+      "options": [
+        "Coiling rope on a hook violates OSHA fire-station hallway clearance regulations",
+        "Bags shield rope from dirt, UV, and chemicals for tangle-free deployment",
+        "Bags permanently stretch the rope fibers to increase rated tensile breaking strength",
+        "Rope bags automatically dry wet synthetic fibers overnight without any ventilation"
+      ],
+      "answer": 1,
+      "rationale": "Stuffing rope into a clean, breathable rope bag shields it from abrasion, sunlight, and exhaust fumes and lets the rope pay out smoothly without kinking or tangling."
+    },
+    {
+      "id": "ifsta8-c08-09",
+      "chapter": 8,
+      "chapterTitle": "Ropes and Knots",
+      "subject": "Rope Construction, Materials & Care",
+      "category": "Ch. 08 — Ropes and Knots",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "What information must be recorded in a life safety rope's permanent 'rope log' throughout its service life?",
+      "options": [
+        "The names of every station visitor who looked at the rope bag during tours",
+        "Only the exact date the rope was first purchased and the fire chief's signature",
+        "Only major high-angle rescues involving more than three mutual-aid fire departments",
+        "Purchase date, manufacturer specs, every use, inspections, cleaning, and any damage"
+      ],
+      "answer": 3,
+      "rationale": "A rope log tracks the complete history of each life safety rope—manufacture/purchase date, every incident or training use, loads, inspections, maintenance, and retirement."
+    },
+    {
+      "id": "ifsta8-c08-10",
+      "chapter": 8,
+      "chapterTitle": "Ropes and Knots",
+      "subject": "Rope Construction, Materials & Care",
+      "category": "Ch. 08 — Ropes and Knots",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "Which synthetic rope material floats on water, resists rot, and is commonly used for water-rescue throw bags rather than high-angle structural rescue?",
+      "options": [
+        "Nylon kernmantle rope",
+        "Polyester low-stretch rope",
+        "Polypropylene fiber rope",
+        "Aramid heat-resistant rope"
+      ],
+      "answer": 2,
+      "rationale": "Polypropylene has a specific gravity less than 1.0 so it floats on water (making it ideal for water rescue throw bags), though its lower melting point/strength limits high-angle use."
+    },
+    {
+      "id": "ifsta8-c08-11",
+      "chapter": 8,
+      "chapterTitle": "Ropes and Knots",
+      "subject": "Knots, Hitches & Bends",
+      "category": "Ch. 08 — Ropes and Knots",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "In standard rope terminology, what are the three parts of a rope used when tying any knot?",
+      "options": [
+        "Dead end, pulley end, and tensioned carabiner eye section",
+        "Working end, running part, and standing part of the rope",
+        "Kern end, mantle middle section, and braided tail loop",
+        "Bight end, round turn end, and clove hitch anchor section"
+      ],
+      "answer": 1,
+      "rationale": "Working end = end used to tie the knot; Running part = free end used for hoisting/pulling; Standing part = section between the working end and running part."
+    },
+    {
+      "id": "ifsta8-c08-12",
+      "chapter": 8,
+      "chapterTitle": "Ropes and Knots",
+      "subject": "Knots, Hitches & Bends",
+      "category": "Ch. 08 — Ropes and Knots",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "What is the geometric difference between a 'bight', a 'loop', and a 'round turn' when forming knots?",
+      "options": [
+        "Bight bends parallel; loop crosses itself; round turn wraps completely",
+        "A loop never crosses itself; a bight wraps 360 degrees; a turn stays flat",
+        "A round turn bends 90 degrees; a bight ties two ropes; a loop secures poles",
+        "All three terms describe the exact same simple overhand stopper knot geometry"
+      ],
+      "answer": 0,
+      "rationale": "Bight = U-bend with parallel sides (no crossing); Loop = rope crosses over itself forming a circle; Round turn = rope encircles an object completely with parallel ends."
+    },
+    {
+      "id": "ifsta8-c08-13",
+      "chapter": 8,
+      "chapterTitle": "Ropes and Knots",
+      "subject": "Knots, Hitches & Bends",
+      "category": "Ch. 08 — Ropes and Knots",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "Why is a 'figure-eight family knot' (figure-eight on a bight or follow-through) preferred over a bowline for modern synthetic life safety rope rescue operations?",
+      "options": [
+        "Figure-eight knots retain strength, resist slipping, and inspect easily",
+        "Bowlines cannot be tied around solid anchor objects like trees or steel beams",
+        "Figure-eight knots automatically untie themselves as soon as tension is released",
+        "Bowlines permanently melt synthetic nylon sheaths whenever placed under any load"
+      ],
+      "answer": 0,
+      "rationale": "Figure-eight knots have gentle bends (retaining ~75–80% rope strength), resist shaking loose in slick synthetic kernmantle rope, and are easy to visually verify even in low light."
+    },
+    {
+      "id": "ifsta8-c08-14",
+      "chapter": 8,
+      "chapterTitle": "Ropes and Knots",
+      "subject": "Knots, Hitches & Bends",
+      "category": "Ch. 08 — Ropes and Knots",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "Which knot is specifically used to form a secure loop around an enclosed object (such as a roof anchor post or D-ring) when you cannot slip a pre-tied loop over the end?",
+      "options": [
+        "Figure-eight follow-through",
+        "Figure-eight on a bight loop",
+        "Square reef joining knot",
+        "Overhand safety stopper knot"
+      ],
+      "answer": 0,
+      "rationale": "A figure-eight follow-through starts with a loose figure-eight, passes the working end around the closed object/anchor, and retraces the figure-eight back through."
+    },
+    {
+      "id": "ifsta8-c08-15",
+      "chapter": 8,
+      "chapterTitle": "Ropes and Knots",
+      "subject": "Knots, Hitches & Bends",
+      "category": "Ch. 08 — Ropes and Knots",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "What is the primary fireground use of a 'clove hitch', and what mandatory step must ALWAYS follow tying it?",
+      "options": [
+        "Stopping a rope end from slipping through a pulley; never add any safety knot",
+        "Creating a rescue harness around a victim's chest; always leave the tail unsecured",
+        "Securing rope to poles, tools, or hose; back up with a half hitch",
+        "Joining two unequal-diameter life safety ropes; always secure with a square knot"
+      ],
+      "answer": 2,
+      "rationale": "A clove hitch grips cylindrical objects (axes, pike poles, hose, ladder beams) quickly, but can slip if tension relaxes—always back it up with at least one overhand safety or half hitch."
+    },
+    {
+      "id": "ifsta8-c08-16",
+      "chapter": 8,
+      "chapterTitle": "Ropes and Knots",
+      "subject": "Knots, Hitches & Bends",
+      "category": "Ch. 08 — Ropes and Knots",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "Which knot is designed specifically to join two ropes of UNEQUAL diameters (or slick/wet utility ropes) securely together?",
+      "options": [
+        "Single overhand stopper",
+        "Clove hitch with safety",
+        "Becket bend or sheet bend",
+        "Square knot joining bend"
+      ],
+      "answer": 2,
+      "rationale": "The becket bend (sheet bend) excels at joining two ropes of unequal diameters (or tying a rope to a loop); a double becket bend adds extra security on slick synthetic ropes."
+    },
+    {
+      "id": "ifsta8-c08-17",
+      "chapter": 8,
+      "chapterTitle": "Ropes and Knots",
+      "subject": "Knots, Hitches & Bends",
+      "category": "Ch. 08 — Ropes and Knots",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "Which knot is used specifically to join two ends of flat or tubular webbing together to form a rescue sling or harness loop?",
+      "options": [
+        "Half hitch tied around a steel carabiner",
+        "Water knot or overhand follow-through",
+        "Bowline on a bight with safety tail",
+        "Clove hitch with a single half hitch"
+      ],
+      "answer": 1,
+      "rationale": "The water knot (overhand follow-through) is the standard knot for joining two ends of flat or tubular webbing—dress it flat and leave at least 2–3 inch tails."
+    },
+    {
+      "id": "ifsta8-c08-18",
+      "chapter": 8,
+      "chapterTitle": "Ropes and Knots",
+      "subject": "Knots, Hitches & Bends",
+      "category": "Ch. 08 — Ropes and Knots",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "What does it mean to 'dress' a knot after tying it, and why is an overhand safety knot added to the working end?",
+      "options": [
+        "Dressing aligns strands neatly; the safety knot prevents tail slip",
+        "Dressing loosens the knot halfway; the safety knot cuts the working end off",
+        "Dressing wraps tape over the knot; the safety knot marks the rope midpoint",
+        "Dressing coats the knot in silicone spray; the safety knot doubles rope length"
+      ],
+      "answer": 0,
+      "rationale": "Properly dressing a knot removes slack, aligns parallel strands, and maximizes strength; an overhand safety knot (leaving a ~4–6 inch tail) stops the working end from backing out."
+    },
+    {
+      "id": "ifsta8-c08-19",
+      "chapter": 8,
+      "chapterTitle": "Ropes and Knots",
+      "subject": "Knots, Hitches & Bends",
+      "category": "Ch. 08 — Ropes and Knots",
+      "jpr": "NFPA 1010",
+      "type": "scenario",
+      "stem": "During a skills drill, a recruit ties a bowline knot without a safety knot and asks why the instructor rejected it. What is the key vulnerability of an unsecured bowline in slick synthetic rope?",
+      "options": [
+        "An unsecured bowline can shake loose and untie when tension cycles on and off",
+        "A bowline cuts a rope's rated breaking strength down to less than 15 percent",
+        "A bowline permanently welds synthetic fibers together so it can never be untied",
+        "A bowline can only be tied using natural hemp rope in dry weather"
+      ],
+      "answer": 0,
+      "rationale": "While easy to untie after heavy loading, a bowline can spill/untie when unloaded and jostled—it MUST always be backed up with an overhand safety knot on the working end."
+    },
+    {
+      "id": "ifsta8-c08-20",
+      "chapter": 8,
+      "chapterTitle": "Ropes and Knots",
+      "subject": "Knots, Hitches & Bends",
+      "category": "Ch. 08 — Ropes and Knots",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "How does tying ANY knot in a rope affect the rope's overall tensile strength?",
+      "options": [
+        "Every knot reduces rope strength (typically 20–40%) due to sharp fiber bends",
+        "Only hitches reduce rope strength; figure-eight loops retain 100 percent strength",
+        "Properly dressed knots increase rope breaking strength by roughly 25 percent",
+        "Knots have zero effect on strength if tied in synthetic kernmantle rope"
+      ],
+      "answer": 0,
+      "rationale": "Bending rope fibers sharply around tight radii inside any knot creates uneven loading and reduces breaking strength—this is why rescue systems use high safety factors and gentle figure-eight bends."
+    },
+    {
+      "id": "ifsta8-c08-21",
+      "chapter": 8,
+      "chapterTitle": "Ropes and Knots",
+      "subject": "Hoisting Tools, Utility Rope & Safety",
+      "category": "Ch. 08 — Ropes and Knots",
+      "jpr": "NFPA 1010",
+      "type": "scenario",
+      "stem": "You are on the ground preparing to hoist a flathead axe up to a firefighter working on a third-floor roof. How should the axe be tied and oriented for hoisting?",
+      "options": [
+        "Single overhand knot tied loosely around the handle grip, sharp blade pointing upward",
+        "Clove hitch tied solely around the center balance point so the axe spins horizontally",
+        "Figure-eight on a bight hooked directly over the cutting edge with handle down",
+        "Clove hitch at head with half hitch near handle end, head down"
+      ],
+      "answer": 3,
+      "rationale": "Hoist an axe head-down (clove hitch near the head + half hitch near the butt end of the handle) so the heavy head stays low/stable and the firefighter receives the safe handle first."
+    },
+    {
+      "id": "ifsta8-c08-22",
+      "chapter": 8,
+      "chapterTitle": "Ropes and Knots",
+      "subject": "Hoisting Tools, Utility Rope & Safety",
+      "category": "Ch. 08 — Ropes and Knots",
+      "jpr": "NFPA 1010",
+      "type": "scenario",
+      "stem": "You must hoist a fiberglass pike pole up to a second-story window for overhaul. Which direction should the sharp pike/hook end face during the hoist, and how is it secured?",
+      "options": [
+        "Pike/hook pointing UP tied strictly by a single bowline loop around the hook",
+        "Pike/hook pointing DOWN with a single overhand knot tied around the metal hook",
+        "Pike/hook pointing UP with a clove hitch near the bottom and half hitches upward",
+        "Balanced horizontally at the midpoint using a single water knot in webbing"
+      ],
+      "answer": 2,
+      "rationale": "Hoist a pike pole head-UP (clove hitch near the butt end + half hitches along the shaft and near the head) so the hook doesn't catch window sills on the way up and the firefighter can grab the shaft safely."
+    },
+    {
+      "id": "ifsta8-c08-23",
+      "chapter": 8,
+      "chapterTitle": "Ropes and Knots",
+      "subject": "Hoisting Tools, Utility Rope & Safety",
+      "category": "Ch. 08 — Ropes and Knots",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "How should a dry (uncharged) attack hoseline with a nozzle attached be secured for hoisting up the exterior of a building?",
+      "options": [
+        "Tie a single figure-eight loop directly through the nozzle bail trigger handle",
+        "Fold nozzle back 4–5 feet along hose, tie clove hitch and half hitch around both",
+        "Wrap a bowline tightly around the female swivel coupling with nozzle hanging down",
+        "Hoist the hoseline fully charged at 100 psi using a single half hitch"
+      ],
+      "answer": 1,
+      "rationale": "Fold the nozzle/end back ~4–5 feet along the hose, tie a clove hitch around both sections about 12 inches below the fold, and add a half hitch around the fold (keeps nozzle protected and prevents accidental bail opening)."
+    },
+    {
+      "id": "ifsta8-c08-24",
+      "chapter": 8,
+      "chapterTitle": "Ropes and Knots",
+      "subject": "Hoisting Tools, Utility Rope & Safety",
+      "category": "Ch. 08 — Ropes and Knots",
+      "jpr": "NFPA 1010",
+      "type": "scenario",
+      "stem": "A firefighter on a flat roof asks you to hoist a gas-powered rotary ventilation saw up to them. What critical safety step must be taken BEFORE tying off and hoisting the saw?",
+      "options": [
+        "Tie the utility rope directly to the saw's starter pull-cord handle for balance",
+        "Start the saw on the ground and let it idle so it is ready immediately",
+        "Hoist the saw directly up the rung side of the ground ladder while crews climb",
+        "Confirm engine is off, tie to solid frame/handle, and use tag line"
+      ],
+      "answer": 3,
+      "rationale": "NEVER hoist a running power saw—shut it off completely, secure the rope to a structural handle/frame (never the pull cord or trigger), and use a tag line to keep it clear of the wall."
+    },
+    {
+      "id": "ifsta8-c08-25",
+      "chapter": 8,
+      "chapterTitle": "Ropes and Knots",
+      "subject": "Hoisting Tools, Utility Rope & Safety",
+      "category": "Ch. 08 — Ropes and Knots",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "What is the primary purpose of attaching a separate 'tag line' (guide line) when hoisting a bulky tool, ladder, or power saw up the side of a building?",
+      "options": [
+        "Doubles the lifting speed by letting two roof firefighters pull simultaneously",
+        "Replaces the main hoisting rope if the primary knot slips mid-hoist",
+        "Lets a ground firefighter guide loads clear of walls and ledges",
+        "Measures the exact vertical height of the building parapet in feet"
+      ],
+      "answer": 2,
+      "rationale": "A tag line held by a ground firefighter (standing well clear of the drop zone) keeps hoisted tools or ladders from banging into windows, siding, or overhead obstructions."
+    },
+    {
+      "id": "ifsta8-c08-26",
+      "chapter": 8,
+      "chapterTitle": "Ropes and Knots",
+      "subject": "Hoisting Tools, Utility Rope & Safety",
+      "category": "Ch. 08 — Ropes and Knots",
+      "jpr": "NFPA 1010",
+      "type": "scenario",
+      "stem": "While hoisting a 24-foot extension ladder to a third-floor roof using a utility rope, where must the bowline or figure-eight loop be tied on the ladder?",
+      "options": [
+        "Hook a carabiner onto the halyard rope and hoist the entire ladder by its halyard",
+        "Tie through beams one-third down from tip so it stays vertical",
+        "Tie directly around the very bottom butt spur so the ladder travels upside-down",
+        "Tie strictly around a single middle rung at the exact halfway mark of the ladder"
+      ],
+      "answer": 1,
+      "rationale": "Tying the hoisting rope through the beams about one-third down from the tip (passing over the top rung) keeps the ladder vertical and makes pulling it over the parapet controllable."
+    },
+    {
+      "id": "ifsta8-c08-27",
+      "chapter": 8,
+      "chapterTitle": "Ropes and Knots",
+      "subject": "Hoisting Tools, Utility Rope & Safety",
+      "category": "Ch. 08 — Ropes and Knots",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "Why must firefighters NEVER stand directly beneath a hoisted load or allow a utility rope to drag unprotected over a sharp masonry parapet edge?",
+      "options": [
+        "Dragging rope over brick walls creates static sparks that ignite Class A roofs",
+        "Masonry dust turns synthetic rope bright red and voids the NFPA 1983 label",
+        "Dropped tools can kill below, and sharp edges quickly sever rope",
+        "Standing under a hoist blocks radio signals between the roof and ground crews"
+      ],
+      "answer": 2,
+      "rationale": "Maintain a strict clear drop zone below every hoist and use an edge roller, canvas pad, or hose jacket over sharp edges to prevent catastrophic rope abrasion/cutting."
+    },
+    {
+      "id": "ifsta8-c08-28",
+      "chapter": 8,
+      "chapterTitle": "Ropes and Knots",
+      "subject": "Hoisting Tools, Utility Rope & Safety",
+      "category": "Ch. 08 — Ropes and Knots",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "Why must firefighters NEVER wrap a hoisting rope around their gloved hands or wrist while raising or lowering heavy equipment?",
+      "options": [
+        "Wrapping rope reduces pulling friction and makes the load twice as heavy",
+        "OSHA prohibits wearing structural leather gloves whenever handling utility rope",
+        "A sudden slip or heavy drop can crush fingers or pull the firefighter off the roof",
+        "Wrapping rope around leather gloves transfers skin oils onto the synthetic sheath"
+      ],
+      "answer": 2,
+      "rationale": "Use hand-over-hand pulling with gloves on—never wrap rope around your hand, wrist, or body, as a sudden load drop can amputate fingers or yank you over the edge."
+    },
+    {
+      "id": "ifsta8-c08-29",
+      "chapter": 8,
+      "chapterTitle": "Ropes and Knots",
+      "subject": "Hoisting Tools, Utility Rope & Safety",
+      "category": "Ch. 08 — Ropes and Knots",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "When hoisting a portable fire extinguisher or pressurized water can up to an upper floor, why is a rope hoist preferred over carrying it in one hand up a ground ladder?",
+      "options": [
+        "Extinguishers lose half their internal nitrogen pressure if carried vertically by hand",
+        "Keeps hands free for three-point climbing and prevents heavy drops",
+        "Hoisting automatically shakes and fluffs dry chemical powder before roof arrival",
+        "Carrying an extinguisher up a ladder violates NFPA 10 annual service test rules"
+      ],
+      "answer": 1,
+      "rationale": "Climbing ladders requires three points of contact and clear hands—hoisting heavy tools/extinguishers separately prevents ladder falls and dropped-object injuries."
+    },
+    {
+      "id": "ifsta8-c08-30",
+      "chapter": 8,
+      "chapterTitle": "Ropes and Knots",
+      "subject": "Hoisting Tools, Utility Rope & Safety",
+      "category": "Ch. 08 — Ropes and Knots",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "Why should a firefighter avoid stepping on ANY fire service rope lying on the ground during training or fireground operations?",
+      "options": [
+        "Rubber turnout boot soles transfer flammable diesel oil onto every dry rope",
+        "Boots grind abrasive grit and glass deep into fibers, cutting the internal core",
+        "Stepping on a slack rope permanently stretches it beyond its dynamic rating",
+        "Stepping on rope triggers an automatic NFPA 1983 10-year retirement countdown"
+      ],
+      "answer": 1,
+      "rationale": "Stepping on rope forces tiny abrasive dirt, sand, and glass particles through the mantle into the load-bearing kern, where they silently saw through internal fibers under tension."
+    },
+    {
+      "id": "ifsta8-c09-01",
+      "chapter": 9,
+      "chapterTitle": "Ground Ladders",
+      "subject": "Ladder Components, Types & Maintenance",
+      "category": "Ch. 09 — Ground Ladders",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "On a standard fire service extension ladder, what is the exact mechanical function of the 'pawls' (dogs/locks)?",
+      "options": [
+        "Steel spikes on the bottom butt end that dig into soft grass or soil",
+        "Wooden pulley wheels mounted at the top beam that guide the hoisting halyard",
+        "Spring-loaded locks on the fly that rest on bed rungs to hold height",
+        "Fold-out curved hooks at the tip that anchor over a pitched roof ridge"
+      ],
+      "answer": 2,
+      "rationale": "Pawls (ladder locks/dogs) are mounted on the fly section and lock onto the bed section's rungs to hold the extended fly securely in place."
+    },
+    {
+      "id": "ifsta8-c09-02",
+      "chapter": 9,
+      "chapterTitle": "Ground Ladders",
+      "subject": "Ladder Components, Types & Maintenance",
+      "category": "Ch. 09 — Ground Ladders",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "What is the purpose of the 'heat sensor label' affixed to the inside beam of every NFPA 1931 metal or fiberglass ground ladder?",
+      "options": [
+        "Displays the exact climbing angle in degrees whenever the ladder is raised",
+        "Glows brightly in zero-visibility smoke to mark the tip during VEIS rescues",
+        "Changes color permanently if exposed to heat high enough to weaken ladder metal",
+        "Tracks the number of years remaining before mandatory 10-year ladder retirement"
+      ],
+      "answer": 2,
+      "rationale": "Heat sensor labels change color (typically at ~300°F) when a ladder has been exposed to high heat that can anneal/weaken aluminum or damage fiberglass—remove from service for NFPA 1932 testing immediately."
+    },
+    {
+      "id": "ifsta8-c09-03",
+      "chapter": 9,
+      "chapterTitle": "Ground Ladders",
+      "subject": "Ladder Components, Types & Maintenance",
+      "category": "Ch. 09 — Ground Ladders",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "How do the 'bed section' and 'fly section' of an extension ladder differ?",
+      "options": [
+        "The bed section contains the curved roof hooks; the fly section holds butt spurs",
+        "The bed section is the lowest base section; the fly section extends upward from it",
+        "Both sections remain bolted permanently together and never slide independently",
+        "The fly section is the widest bottom section; the bed section slides upward"
+      ],
+      "answer": 1,
+      "rationale": "The bed (base) section is the widest, lowest section resting on the ground; one or more fly sections slide upward along guides inside/along the bed."
+    },
+    {
+      "id": "ifsta8-c09-04",
+      "chapter": 9,
+      "chapterTitle": "Ground Ladders",
+      "subject": "Ladder Components, Types & Maintenance",
+      "category": "Ch. 09 — Ground Ladders",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "What distinguishes a 'roof ladder' from a standard single (wall) ground ladder?",
+      "options": [
+        "Two hinged staypoles mounted on the sides for freestanding vertical support",
+        "A hinged center joint allowing it to convert into a self-supporting A-frame",
+        "An extendable fly section operated by a braided synthetic halyard rope",
+        "Folding metal hooks at the tip designed to anchor securely over a pitched ridge"
+      ],
+      "answer": 3,
+      "rationale": "A roof ladder is a single ladder fitted with heavy folding hooks at the tip that open outward to anchor over a roof ridge, distributing the firefighter's weight across rafters."
+    },
+    {
+      "id": "ifsta8-c09-05",
+      "chapter": 9,
+      "chapterTitle": "Ground Ladders",
+      "subject": "Ladder Components, Types & Maintenance",
+      "category": "Ch. 09 — Ground Ladders",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "Which ground ladder type is designed to fold flat into a narrow beam for carrying through tight interior hallways to access residential attic scuttles?",
+      "options": [
+        "Folding (attic) ladder",
+        "Fresno extension ladder",
+        "Bangor pole ladder",
+        "Pompie scaling ladder"
+      ],
+      "answer": 0,
+      "rationale": "A folding (attic) ladder has hinged rungs allowing the two beams to fold together flat for easy carry through narrow interior corridors and into small attic hatches."
+    },
+    {
+      "id": "ifsta8-c09-06",
+      "chapter": 9,
+      "chapterTitle": "Ground Ladders",
+      "subject": "Ladder Components, Types & Maintenance",
+      "category": "Ch. 09 — Ground Ladders",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "What is the primary purpose of 'staypoles' (tormentors) attached to long extension ladders (typically 40 feet and longer, such as Bangor ladders)?",
+      "options": [
+        "Hook over commercial parapet walls to hold the tip away from brick faces",
+        "Replace the need for butt spurs when positioning a ladder on icy concrete",
+        "Allow firefighters to climb both sides of the ladder simultaneously during rescues",
+        "Provide lateral stability and leverage while raising, extending, and lowering heavy ladders"
+      ],
+      "answer": 3,
+      "rationale": "Staypoles (tormentors) are permanently attached poles on long extension ladders (≥40 ft) that give crews extra leverage and stability during raising, positioning, and lowering."
+    },
+    {
+      "id": "ifsta8-c09-07",
+      "chapter": 9,
+      "chapterTitle": "Ground Ladders",
+      "subject": "Ladder Components, Types & Maintenance",
+      "category": "Ch. 09 — Ground Ladders",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "Under NFPA 1932, when must fire department ground ladders undergo formal service testing?",
+      "options": [
+        "Once every five years unless the ladder is constructed of solid wood",
+        "Every month whenever the ladder is used at a working residential fire",
+        "Only when first delivered from the manufacturer before mounting on the truck",
+        "Annually, and after any high-heat exposure, overloading, impact, or suspected damage"
+      ],
+      "answer": 3,
+      "rationale": "NFPA 1932 mandates annual service testing (plus testing after any exposure to high heat, rough handling, impact, or repairs) alongside routine visual checks after every use."
+    },
+    {
+      "id": "ifsta8-c09-08",
+      "chapter": 9,
+      "chapterTitle": "Ground Ladders",
+      "subject": "Ladder Components, Types & Maintenance",
+      "category": "Ch. 09 — Ground Ladders",
+      "jpr": "NFPA 1010",
+      "type": "scenario",
+      "stem": "During a post-fire ladder inspection, you notice the halyard rope on a 24-foot extension ladder is badly frayed and the heat sensor label has turned black. What is your required action?",
+      "options": [
+        "Use the ladder strictly as a single ladder without extending the fly section",
+        "Replace the frayed halyard yourself and place the ladder right back on the engine",
+        "Tag the ladder out of service and report for NFPA 1932 testing",
+        "Tape over the black heat sensor label and continue using the ladder until fall"
+      ],
+      "answer": 2,
+      "rationale": "A tripped heat sensor label means potential structural annealing/weakening, and a frayed halyard risks sudden fly drop—tag out of service immediately for formal NFPA 1932 inspection/testing."
+    },
+    {
+      "id": "ifsta8-c09-09",
+      "chapter": 9,
+      "chapterTitle": "Ground Ladders",
+      "subject": "Ladder Components, Types & Maintenance",
+      "category": "Ch. 09 — Ground Ladders",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "What is the maximum rated live load capacity for standard NFPA 1931 fire service ground ladders (single, roof, and extension ladders, excluding folding ladders)?",
+      "options": [
+        "300 pounds (equivalent to one fully equipped firefighter and one tool)",
+        "500 pounds (equivalent to two firefighters without SCBA cylinders)",
+        "750 pounds (equivalent to roughly three fully equipped firefighters)",
+        "1,500 pounds (equivalent to six firefighters standing on one rung)"
+      ],
+      "answer": 2,
+      "rationale": "NFPA 1931 standard fire service ground ladders (single/roof/extension) are rated to 750 lbs; folding (attic) ladders are rated to 300 lbs."
+    },
+    {
+      "id": "ifsta8-c09-10",
+      "chapter": 9,
+      "chapterTitle": "Ground Ladders",
+      "subject": "Ladder Components, Types & Maintenance",
+      "category": "Ch. 09 — Ground Ladders",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "How should aluminum or fiberglass ground ladders be cleaned after exposure to fireground soot, road salt, and oily grime?",
+      "options": [
+        "Paint fiberglass beams annually with thick enamel to block sunlight damage",
+        "Scrub vigorously with steel wool and gasoline to restore bright aluminum shine",
+        "Wash with mild soap, water, and a soft brush, rinse clean, and dry",
+        "Spray rungs heavily with motor oil so the fly section slides faster"
+      ],
+      "answer": 2,
+      "rationale": "Clean ladders with mild detergent and water using a soft brush, rinse thoroughly, dry, and wipe down; never grease rungs or paint over structural defects."
+    },
+    {
+      "id": "ifsta8-c09-11",
+      "chapter": 9,
+      "chapterTitle": "Ground Ladders",
+      "subject": "Carrying, Raising & Positioning",
+      "category": "Ch. 09 — Ground Ladders",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "What is the ideal climbing angle for a positioned fire service ground ladder, and what simple rule of thumb sets the butt distance from the building wall?",
+      "options": [
+        "Approximately 60 degrees; set the butt roughly one-third of working length from wall",
+        "Approximately 85 degrees; set the butt roughly one-tenth of working length from wall",
+        "Approximately 45 degrees; set the butt roughly one-half of working length from wall",
+        "Approximately 75 degrees; set the butt roughly one-quarter of working length from wall"
+      ],
+      "answer": 3,
+      "rationale": "75° is the optimal climbing angle (maximum strength and ergonomic balance). Formula: Butt distance = Working Length ÷ 4 (e.g., 24 ft extended ÷ 4 = 6 ft out from the wall)."
+    },
+    {
+      "id": "ifsta8-c09-12",
+      "chapter": 9,
+      "chapterTitle": "Ground Ladders",
+      "subject": "Carrying, Raising & Positioning",
+      "category": "Ch. 09 — Ground Ladders",
+      "jpr": "NFPA 1010",
+      "type": "scenario",
+      "stem": "You have raised a 24-foot extension ladder fully extended to a flat commercial roof parapet (working length = 24 feet). Using the IFSTA quick-check method standing with your toes against the butt spurs, how do you verify the ~75-degree angle?",
+      "options": [
+        "Reach straight overhead; your fingertips should grab the eighth rung cleanly",
+        "Stand straight with arms out horizontal; fingertips touch a rung",
+        "Step three feet back from the butt; your outstretched boots should touch the wall",
+        "Lean forward 45 degrees until your helmet visor touches the fifth rung up"
+      ],
+      "answer": 1,
+      "rationale": "Toes against the butt, standing upright, arms stretched straight out horizontally: grasping the rung at shoulder height confirms an accurate ~75° angle (and butt is ~6 ft from the wall)."
+    },
+    {
+      "id": "ifsta8-c09-13",
+      "chapter": 9,
+      "chapterTitle": "Ground Ladders",
+      "subject": "Carrying, Raising & Positioning",
+      "category": "Ch. 09 — Ground Ladders",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "How should an extension ladder's tip be positioned relative to a roof edge when placed for roof access or vertical ventilation?",
+      "options": [
+        "Rest the tip two feet BELOW the gutter so firefighters step upward onto shingles",
+        "Place the tip flush and even with the gutter so it stays hidden",
+        "Extend at least 10 rungs above the roof so it acts as a flagpole",
+        "Extend 3 to 5 rungs above the roof edge for secure handhold and visibility"
+      ],
+      "answer": 3,
+      "rationale": "Extending 3 to 5 rungs past the roof line gives firefighters a solid handhold stepping on/off the roof and makes the exit ladder easy to spot in heavy smoke."
+    },
+    {
+      "id": "ifsta8-c09-14",
+      "chapter": 9,
+      "chapterTitle": "Ground Ladders",
+      "subject": "Carrying, Raising & Positioning",
+      "category": "Ch. 09 — Ground Ladders",
+      "jpr": "NFPA 1010",
+      "type": "scenario",
+      "stem": "You are positioning a ground ladder to a second-story bedroom window of a Massachusetts triple-decker for a VEIS rescue. Where should the ladder tip be placed?",
+      "options": [
+        "Resting directly against the middle pane of glass before breaking it",
+        "On the leeward side of the window frame blocking half the opening",
+        "Five rungs above the top of the window directly across the center of the glass",
+        "Directly below or even with the window sill so occupants and crews pass easily"
+      ],
+      "answer": 3,
+      "rationale": "For rescue/entry (VEIS), place the ladder tip flush with or just below the window sill (inside the opening if sill is wide) so victims and firefighters can exit cleanly without climbing over rungs."
+    },
+    {
+      "id": "ifsta8-c09-15",
+      "chapter": 9,
+      "chapterTitle": "Ground Ladders",
+      "subject": "Carrying, Raising & Positioning",
+      "category": "Ch. 09 — Ground Ladders",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "Where should the tip of a ground ladder be placed when positioning it solely to break a second-story window for horizontal ventilation (NOT for immediate entry)?",
+      "options": [
+        "Directly centered over the bottom sill beneath the exhaust smoke plume",
+        "Directly against the center glass pane so the weight breaks the window",
+        "On the downwind side of the window, resting three feet below the sill",
+        "On the upwind side of the window, with the tip level with the top"
+      ],
+      "answer": 3,
+      "rationale": "For window ventilation, place the ladder on the UPWIND side of the window with the tip even with the top of the window—this keeps the firefighter clear of rising smoke, heat, and falling glass."
+    },
+    {
+      "id": "ifsta8-c09-16",
+      "chapter": 9,
+      "chapterTitle": "Ground Ladders",
+      "subject": "Carrying, Raising & Positioning",
+      "category": "Ch. 09 — Ground Ladders",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "What is the mandatory minimum horizontal clearance distance firefighters must maintain between any ground ladder and energized overhead electrical power lines?",
+      "options": [
+        "At least 2 feet (0.6 meters) if wearing dry structural rubber boots",
+        "Contact is safe if the firefighter uses one hand on the wooden rungs",
+        "At least 10 feet (3 meters) from all energized overhead power lines",
+        "At least 5 feet (1.5 meters) whenever using a fiberglass ground ladder"
+      ],
+      "answer": 2,
+      "rationale": "Maintain a strict minimum 10-foot clearance from all overhead power lines—even fiberglass ladders conduct lethal current when wet or coated with soot/dirt!"
+    },
+    {
+      "id": "ifsta8-c09-17",
+      "chapter": 9,
+      "chapterTitle": "Ground Ladders",
+      "subject": "Carrying, Raising & Positioning",
+      "category": "Ch. 09 — Ground Ladders",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "When performing a 'flat raise' versus a 'beam raise' with two firefighters, how is the ladder oriented on the ground before lifting?",
+      "options": [
+        "Beam raise requires four firefighters standing on opposite sides of the ladder",
+        "Flat raise lifts parallel to the building; beam raise lifts on one beam",
+        "Flat raise is used exclusively on 45-foot Bangor ladders with staypoles",
+        "Beam raise lifts flat on both rails; flat raise lifts sideways on one rail"
+      ],
+      "answer": 1,
+      "rationale": "In a flat raise, the ladder lies flat with both beams touching the ground (perpendicular or parallel, then pivoted); in a beam raise, the ladder rests on one beam edge (great for narrow alleys/side yards between triple-deckers)."
+    },
+    {
+      "id": "ifsta8-c09-18",
+      "chapter": 9,
+      "chapterTitle": "Ground Ladders",
+      "subject": "Carrying, Raising & Positioning",
+      "category": "Ch. 09 — Ground Ladders",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "Which side of an aluminum or fiberglass extension ladder should face OUTWARD (away from the building) when properly raised for climbing, unless the manufacturer specifies otherwise?",
+      "options": [
+        "Fly section facing IN (against the building wall) for all modern metal ladders",
+        "Fly section facing sideways parallel to the exterior brick wall",
+        "Fly section facing OUT (away from the building) for metal/fiberglass ladders",
+        "Either orientation is identical because pawls lock in both directions equally"
+      ],
+      "answer": 2,
+      "rationale": "Most metal and fiberglass extension ladders are designed with the FLY OUT (check manufacturer specs; traditional wooden trussed ladders are typically fly IN)."
+    },
+    {
+      "id": "ifsta8-c09-19",
+      "chapter": 9,
+      "chapterTitle": "Ground Ladders",
+      "subject": "Carrying, Raising & Positioning",
+      "category": "Ch. 09 — Ground Ladders",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "When carrying a single or extension ladder horizontally with two firefighters on the fireground, which end of the ladder should normally point FORWARD toward the target building?",
+      "options": [
+        "Butt end forward (tip trailing) for most flat/beam raises at the building",
+        "Butt end pointing straight up vertically to avoid hitting parked vehicles",
+        "Tip end forward strictly so the roof hooks clear bushes along the path",
+        "Sideways across both chests so both firefighters walk crab-style together"
+      ],
+      "answer": 0,
+      "rationale": "Carrying butt-first brings the butt directly to the base of the wall ready to heel and raise immediately (carrying tip-first is used only when specific raises require it)."
+    },
+    {
+      "id": "ifsta8-c09-20",
+      "chapter": 9,
+      "chapterTitle": "Ground Ladders",
+      "subject": "Carrying, Raising & Positioning",
+      "category": "Ch. 09 — Ground Ladders",
+      "jpr": "NFPA 1010",
+      "type": "scenario",
+      "stem": "While raising a 28-foot extension ladder between two closely spaced wood-frame houses, you must pivot the ladder 90 degrees after raising it perpendicular to the building. On which beam do you pivot?",
+      "options": [
+        "Pivot on the beam closest to the building so the ladder swings cleanly inward",
+        "Pivot on the outer beam away from the wall so the tip swings toward traffic",
+        "Lift the entire extended ladder two feet off the ground and spin in midair",
+        "Lay the ladder back flat on the lawn and drag it sideways to the wall"
+      ],
+      "answer": 0,
+      "rationale": "Always pivot on the beam closest to the building (one smooth quarter-turn while keeping the ladder vertical) before lowering the tip gently onto the wall."
+    },
+    {
+      "id": "ifsta8-c09-21",
+      "chapter": 9,
+      "chapterTitle": "Ground Ladders",
+      "subject": "Climbing, Working, Rescue & Safety",
+      "category": "Ch. 09 — Ground Ladders",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "What is the proper climbing technique for a firefighter ascending a ground ladder smoothly without causing the ladder to bounce or sway?",
+      "options": [
+        "Climb as fast as possible with knees locked straight and arms fully extended",
+        "Keep torso upright, eyes up, climb on balls of feet, grasp rungs",
+        "Lean chest tightly against rungs, look straight down at boots, and stomp hard",
+        "Skip every other rung while gripping the outside beams with both palms open"
+      ],
+      "answer": 1,
+      "rationale": "Climb smoothly and rhythmically with eyes looking slightly upward, arms extended comfortably, weight on the balls of your feet, gripping rungs (or beams with tools) to prevent ladder bounce."
+    },
+    {
+      "id": "ifsta8-c09-22",
+      "chapter": 9,
+      "chapterTitle": "Ground Ladders",
+      "subject": "Climbing, Working, Rescue & Safety",
+      "category": "Ch. 09 — Ground Ladders",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "How should a firefighter secure themselves to a ground ladder when both hands are needed to work (such as operating a hoseline or breaking a window)?",
+      "options": [
+        "Use a ladder belt or perform a proper leg lock on the opposite side",
+        "Stand on the very top rung while bracing one boot against the window glass",
+        "Wrap a utility rope three times around the waist and tie a square knot",
+        "Hook both elbows tightly behind a rung and lean backward off the feet"
+      ],
+      "answer": 0,
+      "rationale": "Use an NFPA-rated ladder belt clipped to a rung, or execute a leg lock (slide the leg on the opposite side of your work over the rung above your standing rung and hook your foot around the beam/rung below)."
+    },
+    {
+      "id": "ifsta8-c09-23",
+      "chapter": 9,
+      "chapterTitle": "Ground Ladders",
+      "subject": "Climbing, Working, Rescue & Safety",
+      "category": "Ch. 09 — Ground Ladders",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "What does 'heeling' (footing) a ground ladder accomplish while another firefighter is climbing or working on it?",
+      "options": [
+        "Eliminates the need to tie off the halyard rope after extending the fly",
+        "Prevents the ladder butt from slipping outward or tipping sideways under load",
+        "Allows six firefighters to climb the ladder simultaneously without overloading it",
+        "Increases the climbing angle from 75 degrees up to 88 degrees automatically"
+      ],
+      "answer": 1,
+      "rationale": "Heeling anchors the base of the ladder (standing beneath or behind the ladder, feet on/against butt spurs, hands on beams, eyes up) to stop kick-out and lateral movement."
+    },
+    {
+      "id": "ifsta8-c09-24",
+      "chapter": 9,
+      "chapterTitle": "Ground Ladders",
+      "subject": "Climbing, Working, Rescue & Safety",
+      "category": "Ch. 09 — Ground Ladders",
+      "jpr": "NFPA 1010",
+      "type": "scenario",
+      "stem": "You are heeling a 24-foot extension ladder from underneath while a firefighter climbs to a second-story window with a halligan tool. What essential safety rule must you follow while heeling?",
+      "options": [
+        "Look down at your boots continuously so your feet stay aligned on the spurs",
+        "Stand three feet away from the beams holding only the loose halyard rope",
+        "Wear full PPE including helmet/eye protection, look up, and brace beams firmly",
+        "Remove your helmet so you can look straight up without tilting your neck"
+      ],
+      "answer": 2,
+      "rationale": "Keep helmet and eye protection on (falling glass/debris/tools!), maintain firm grip on the beams, brace the butt securely, and watch the climber."
+    },
+    {
+      "id": "ifsta8-c09-25",
+      "chapter": 9,
+      "chapterTitle": "Ground Ladders",
+      "subject": "Climbing, Working, Rescue & Safety",
+      "category": "Ch. 09 — Ground Ladders",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "After extending an extension ladder to the desired height and locking the pawls onto the bed rungs, what must be done with the excess halyard rope?",
+      "options": [
+        "Tie off the excess halyard cleanly around lower rungs with a clove hitch",
+        "Leave the excess halyard coiled loosely on the ground beside the butt spurs",
+        "Cut off the extra halyard length with a utility knife to prevent tripping",
+        "Wrap the halyard tightly around the top three rungs near the roof parapet"
+      ],
+      "answer": 0,
+      "rationale": "Tying off the halyard neatly around the lower rungs (using a clove hitch + overhand safety) keeps the rope taut as a secondary hold and eliminates a major tripping hazard."
+    },
+    {
+      "id": "ifsta8-c09-26",
+      "chapter": 9,
+      "chapterTitle": "Ground Ladders",
+      "subject": "Climbing, Working, Rescue & Safety",
+      "category": "Ch. 09 — Ground Ladders",
+      "jpr": "NFPA 1010",
+      "type": "scenario",
+      "stem": "During a ladder rescue of a conscious, frightened adult from a second-story bedroom window, how should the rescuer position themselves on the ladder relative to the victim?",
+      "options": [
+        "Directly below the victim on the ladder, guiding feet and protecting against falls",
+        "Two rungs above the victim pulling them downward by their coat collar",
+        "Standing on the ground coaching the victim to climb down alone quickly",
+        "Facing outward away from the ladder with the victim climbing on their back"
+      ],
+      "answer": 0,
+      "rationale": "For a conscious victim, climb immediately beneath them—one hand on each beam—talking calmly, guiding their feet rung-by-rung, and catching/supporting them if they slip or freeze."
+    },
+    {
+      "id": "ifsta8-c09-27",
+      "chapter": 9,
+      "chapterTitle": "Ground Ladders",
+      "subject": "Climbing, Working, Rescue & Safety",
+      "category": "Ch. 09 — Ground Ladders",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "When a firefighter must deploy a roof ladder onto a steep pitched roof after climbing a ground ladder to the eaves, how is the roof ladder moved up the slope?",
+      "options": [
+        "Slide it up with the hooks closed, then stand on the ridge to open",
+        "Push it flat up the roof with hooks open until hooks drop over ridge",
+        "Drop it from an aerial bucket directly onto the center of the roof deck",
+        "Carry it balanced on one shoulder while jogging straight up the bare shingles"
+      ],
+      "answer": 1,
+      "rationale": "Open the roof hooks at the eaves (hooks facing the roof), slide the ladder straight up the pitch until the hooks engage solidly over the ridge peak, and test the anchor before stepping onto it."
+    },
+    {
+      "id": "ifsta8-c09-28",
+      "chapter": 9,
+      "chapterTitle": "Ground Ladders",
+      "subject": "Climbing, Working, Rescue & Safety",
+      "category": "Ch. 09 — Ground Ladders",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "How many firefighters should normally occupy a single ground ladder section (or climb simultaneously) under standard IFSTA safety guidelines?",
+      "options": [
+        "Up to four firefighters bunched tightly together on the top five rungs",
+        "One firefighter per 10-foot section spaced evenly to avoid bounce",
+        "As many firefighters as can physically fit on every second rung together",
+        "No more than one firefighter allowed on the entire ladder during any rescue"
+      ],
+      "answer": 1,
+      "rationale": "Space climbers at roughly one firefighter per 10-foot section (never exceeding the 750 lb total rating, and never bunching multiple firefighters on the same rungs) to prevent bounce and overload."
+    },
+    {
+      "id": "ifsta8-c09-29",
+      "chapter": 9,
+      "chapterTitle": "Ground Ladders",
+      "subject": "Climbing, Working, Rescue & Safety",
+      "category": "Ch. 09 — Ground Ladders",
+      "jpr": "NFPA 1010",
+      "type": "scenario",
+      "stem": "You are carrying a single hand tool (such as a flathead axe) up a ground ladder to a roof because no utility hoist rope is immediately available. How should you climb safely?",
+      "options": [
+        "Climb with one hand while swinging the axe freely in your other hand",
+        "Toss the axe upward onto the roof deck before stepping onto the ladder",
+        "Tuck the sharp axe blade loosely inside your turnout coat waist belt",
+        "Slide your gloved hands along the outside beams while holding the tool safely"
+      ],
+      "answer": 3,
+      "rationale": "When carrying a tool while climbing (if hoisting isn't feasible), slide your hands along the back/sides of the beams (keeping the tool pressed cleanly against the beam) to maintain continuous contact."
+    },
+    {
+      "id": "ifsta8-c09-30",
+      "chapter": 9,
+      "chapterTitle": "Ground Ladders",
+      "subject": "Climbing, Working, Rescue & Safety",
+      "category": "Ch. 09 — Ground Ladders",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "Why must a ground ladder NEVER be positioned in front of an outward-swinging doorway or directly over an active venting fire window?",
+      "options": [
+        "Opening doors can knock the ladder down, and venting flames weaken or trap crews",
+        "Venting smoke causes rubber butt spurs to slip instantly off dry concrete",
+        "Building codes prohibit resting aluminum tips against painted wooden door trim",
+        "Doorways are always too narrow for standard 18-inch-wide ladder beams to fit"
+      ],
+      "answer": 0,
+      "rationale": "Avoid placing ladders where outward-swinging doors can strike them, over unguarded sidewalk grates/manholes, or in front of venting fire windows that can burn crews or anneal the ladder."
+    },
+    {
+      "id": "ifsta8-c10-01",
+      "chapter": 10,
+      "chapterTitle": "Forcible Entry",
+      "subject": "Forcible Entry Tools, Care & Safety",
+      "category": "Ch. 10 — Forcible Entry",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "What four primary functional categories classify fire service forcible entry hand tools in IFSTA 8th Edition?",
+      "options": [
+        "Breaching tools, salvage tools, overhaul tools, and ladder tools",
+        "Cutting tools, prying tools, pushing/pulling tools, and striking tools",
+        "Hydraulic tools, pneumatic tools, electric tools, and hand saws",
+        "Drilling tools, welding tools, hoisting tools, and measuring tools"
+      ],
+      "answer": 1,
+      "rationale": "IFSTA 8th Ed. Ch. 10 classifies forcible entry tools into four functional groups: cutting (axes, saws, bolt cutters), prying (halligan, pry bars), pushing/pulling (pike poles), and striking (flathead axe, sledge)."
+    },
+    {
+      "id": "ifsta8-c10-02",
+      "chapter": 10,
+      "chapterTitle": "Forcible Entry",
+      "subject": "Forcible Entry Tools, Care & Safety",
+      "category": "Ch. 10 — Forcible Entry",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "What specific two-tool pairing makes up the classic fire service 'set of irons' carried for residential and commercial forcible entry?",
+      "options": [
+        "A flathead axe mated together with a Halligan prying tool",
+        "A rotary rescue saw carried alongside a hydraulic rabbit tool",
+        "A pair of bolt cutters paired with a spring-loaded center punch",
+        "A pick-head axe strapped together with a six-foot pike pole"
+      ],
+      "answer": 0,
+      "rationale": "The 'irons' combine a flathead axe (striking/cutting) and a Halligan bar (prying/wedging/fork/adz/pike), married together cleanly for one-hand carry."
+    },
+    {
+      "id": "ifsta8-c10-03",
+      "chapter": 10,
+      "chapterTitle": "Forcible Entry",
+      "subject": "Forcible Entry Tools, Care & Safety",
+      "category": "Ch. 10 — Forcible Entry",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "Why must a firefighter NEVER use a pick-head axe as a striking tool to drive the fork or adz of a Halligan bar into a door jamb?",
+      "options": [
+        "The narrow pick can glance off or strike the operator, causing severe injury",
+        "The pick-head axe weighs twice as much as a standard 8-pound flathead axe",
+        "Pick-head axe handles are made of hollow plastic that shatters on contact",
+        "Striking metal with a pick-head axe violates NFPA 1932 ground ladder rules"
+      ],
+      "answer": 0,
+      "rationale": "Use a flathead axe or sledgehammer to strike a Halligan—the pick on a pick-head axe creates a dangerous recoil/impalement hazard and lacks a flat striking face."
+    },
+    {
+      "id": "ifsta8-c10-04",
+      "chapter": 10,
+      "chapterTitle": "Forcible Entry",
+      "subject": "Forcible Entry Tools, Care & Safety",
+      "category": "Ch. 10 — Forcible Entry",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "How should a firefighter safely carry a flathead axe or pick-head axe while walking through a dark, smoke-filled hallway or up stairs?",
+      "options": [
+        "Held high above helmet level in one hand to clear hanging ceiling wires",
+        "Balanced loosely across the bare shoulder with the sharp blade facing forward",
+        "Blade/pick covered by gloved hand or held low at side, sharp edge down",
+        "Tucked handle-down inside a turnout coat pocket with the head sticking out"
+      ],
+      "answer": 2,
+      "rationale": "Carry an axe low at your side with your gloved hand gripping near the head (covering the pick/edge) and the blade angled safely away from your body and teammates."
+    },
+    {
+      "id": "ifsta8-c10-05",
+      "chapter": 10,
+      "chapterTitle": "Forcible Entry",
+      "subject": "Forcible Entry Tools, Care & Safety",
+      "category": "Ch. 10 — Forcible Entry",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "What is the proper maintenance procedure for wooden tool handles (axes, sledgehammers, pike poles) after fireground use per IFSTA 8th Edition?",
+      "options": [
+        "Coat wooden handles thickly with glossy red enamel paint to seal cracks",
+        "Wash with mild soap, sand splinters lightly, and apply boiled linseed oil",
+        "Soak dry wooden handles in hot water overnight to swell the wood tight",
+        "Wrap split wooden handles tightly with black electrical tape and return to service"
+      ],
+      "answer": 1,
+      "rationale": "Never paint or varnish wooden handles (it hides structural cracks and causes blisters); clean, dry, sand lightly, and treat with boiled linseed oil—replace any cracked handle."
+    },
+    {
+      "id": "ifsta8-c10-06",
+      "chapter": 10,
+      "chapterTitle": "Forcible Entry",
+      "subject": "Forcible Entry Tools, Care & Safety",
+      "category": "Ch. 10 — Forcible Entry",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "Why must metal forcible entry tool heads (Halligan bars, axe blades, pry bars) NEVER be painted over their working surfaces?",
+      "options": [
+        "Paint hides stress cracks, chips off during impact, and dulls cutting edges",
+        "Paint makes heavy steel tools conduct electricity through dry fiberglass handles",
+        "Paint adds too much weight to the tool head for single-firefighter carries",
+        "Paint reacts chemically with door hinges to weld steel frames shut permanently"
+      ],
+      "answer": 0,
+      "rationale": "Keep working metal surfaces clean, lightly oiled, and unpainted so cracks, burrs, and mushroomed metal are immediately visible during inspection."
+    },
+    {
+      "id": "ifsta8-c10-07",
+      "chapter": 10,
+      "chapterTitle": "Forcible Entry",
+      "subject": "Forcible Entry Tools, Care & Safety",
+      "category": "Ch. 10 — Forcible Entry",
+      "jpr": "NFPA 1010",
+      "type": "scenario",
+      "stem": "Your crew must cut through hardened steel security bars on a commercial storefront window using a gas-powered rotary rescue saw. Which blade type is required?",
+      "options": [
+        "A fine-tooth hacksaw blade mounted loosely onto the rotary saw arbor",
+        "A masonry-only concrete blade rated strictly for wet asphalt road cuts",
+        "A standard carbide-tipped wood ventilation chain designed for roof sheathing",
+        "Aluminum-oxide or silicon-carbide metal wheel, or diamond rescue blade"
+      ],
+      "answer": 3,
+      "rationale": "Cutting steel bars/padlocks requires a metal-cutting abrasive wheel (aluminum oxide) or multi-purpose diamond rescue blade—always match the blade to the material and check RPM ratings."
+    },
+    {
+      "id": "ifsta8-c10-08",
+      "chapter": 10,
+      "chapterTitle": "Forcible Entry",
+      "subject": "Forcible Entry Tools, Care & Safety",
+      "category": "Ch. 10 — Forcible Entry",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "Why should a firefighter NEVER use standard manual bolt cutters on hardened-steel padlock shackles, case-hardened chains, or energized electrical cables?",
+      "options": [
+        "Standard bolt cutters are rated only for cutting wooden residential door trim",
+        "Bolt cutters require two-cycle gas fuel mix before closing on thick metal",
+        "Hardened steel chips/ruins cutter jaws, and live cables cause instant electrocution",
+        "Hardened steel causes bolt cutter handles to weld shut permanently around fingers"
+      ],
+      "answer": 2,
+      "rationale": "Bolt cutters work on soft/mild steel bolts and fencing—hardened shackles chip/crack the jaws, and live wires carry lethal voltage straight through the handles."
+    },
+    {
+      "id": "ifsta8-c10-09",
+      "chapter": 10,
+      "chapterTitle": "Forcible Entry",
+      "subject": "Forcible Entry Tools, Care & Safety",
+      "category": "Ch. 10 — Forcible Entry",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "Before forcing ANY locked door or window on a fireground, what fundamental principle of forcible entry should a firefighter always execute first?",
+      "options": [
+        "Notify the building owner by phone before touching any residential doorknob",
+        "Cut both exterior door hinges off with a rotary saw before checking locks",
+        "Break the nearest large glass window immediately to save thirty seconds",
+        "Try before you pry—check if the door is unlocked or easily accessible"
+      ],
+      "answer": 3,
+      "rationale": "'Try before you pry' prevents needless property damage, saves time and energy, and avoids compromising door control on an active fire."
+    },
+    {
+      "id": "ifsta8-c10-10",
+      "chapter": 10,
+      "chapterTitle": "Forcible Entry",
+      "subject": "Forcible Entry Tools, Care & Safety",
+      "category": "Ch. 10 — Forcible Entry",
+      "jpr": "NFPA 1010",
+      "type": "scenario",
+      "stem": "While forcing a stubborn commercial steel door with a Halligan and flathead axe, why must all crew members wear full structural PPE, eye protection, and gloves—and maintain clear verbal commands?",
+      "options": [
+        "Verbal commands are needed solely to wake sleeping occupants inside the building",
+        "Flying metal/wood shards and missed axe swings cause severe eye and impact injuries",
+        "Full PPE increases body weight enough to bend heavy steel door jambs faster",
+        "Eye protection is required only when cutting glass, not when prying steel doors"
+      ],
+      "answer": 1,
+      "rationale": "Forcible entry throws splinters, metal chips, and glass shards at high speed; clear commands ('Hit!', 'Stop!', 'Drive!') between the Halligan and axe operators prevent struck-by injuries."
+    },
+    {
+      "id": "ifsta8-c10-11",
+      "chapter": 10,
+      "chapterTitle": "Forcible Entry",
+      "subject": "Doors, Locks & Through-the-Lock",
+      "category": "Ch. 10 — Forcible Entry",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "When sizing up a locked residential or commercial door before forcing it, how can a firefighter immediately tell whether the door swings INWARD or OUTWARD?",
+      "options": [
+        "Look at the lock keyhole; deadbolts are installed exclusively on inward-swinging doors",
+        "Check the doorknob color; brass knobs always indicate outward-swinging commercial doors",
+        "Check if hinge barrels are visible outside (outward) and inspect the door stop",
+        "Knock loudly on the center panel; inward doors always sound completely hollow"
+      ],
+      "answer": 2,
+      "rationale": "Exposed exterior hinges mean an outward-swinging door; hidden hinges and a visible door stop facing you mean an inward-swinging door (always confirm both hinges and jamb stop)."
+    },
+    {
+      "id": "ifsta8-c10-12",
+      "chapter": 10,
+      "chapterTitle": "Forcible Entry",
+      "subject": "Doors, Locks & Through-the-Lock",
+      "category": "Ch. 10 — Forcible Entry",
+      "jpr": "NFPA 1010",
+      "type": "scenario",
+      "stem": "You need to force a locked, inward-swinging residential wooden entry door using a set of irons (Halligan and flathead axe). Where should the Halligan fork or adz be inserted to gain maximum mechanical advantage?",
+      "options": [
+        "Underneath the bottom weatherstrip threshold lifting straight upward toward the ceiling",
+        "Between the top header trim and the exterior porch light fixture",
+        "Directly into the center of the wooden door panel three feet from locks",
+        "Between the door and jamb just above or below the lockset/deadbolt"
+      ],
+      "answer": 3,
+      "rationale": "Gap and set the Halligan fork or adz between the door and jamb roughly 6 inches above or below the lock (never directly on the bolt itself) so prying forces the latch/deadbolt past the strike plate."
+    },
+    {
+      "id": "ifsta8-c10-13",
+      "chapter": 10,
+      "chapterTitle": "Forcible Entry",
+      "subject": "Doors, Locks & Through-the-Lock",
+      "category": "Ch. 10 — Forcible Entry",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "When forcing an inward-swinging door into a suspected burning apartment, what critical safety step must the firefighter maintain as the door pops open?",
+      "options": [
+        "Control the door with a strap/hand, stay low/aside, and keep charged line ready",
+        "Prop the door permanently wide open with a wooden wedge before water arrives",
+        "Kick the door wide open until it slams flat against the interior hallway wall",
+        "Stand directly centered in the open doorway to inspect smoke color upright"
+      ],
+      "answer": 0,
+      "rationale": "Always control the door (using a hose/door strap or gloved hand from the protected side) so sudden fire/smoke blast or an active flow path does not overwhelm the crew before water is ready."
+    },
+    {
+      "id": "ifsta8-c10-14",
+      "chapter": 10,
+      "chapterTitle": "Forcible Entry",
+      "subject": "Doors, Locks & Through-the-Lock",
+      "category": "Ch. 10 — Forcible Entry",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "How does the 'conventional forcible entry' technique differ for an OUTWARD-swinging commercial steel door in a metal frame compared to an inward-swinging door?",
+      "options": [
+        "Gap the frame past the door stop, set the adz/fork, and pry out",
+        "Pull the doorknob straight outward with a pike pole until the hinges snap",
+        "Outward-swinging metal doors cannot be forced with irons and require explosives",
+        "Strike the center of the outward-swinging door directly with a battering ram"
+      ],
+      "answer": 0,
+      "rationale": "On outward-swinging doors, you must gap the door/frame to get the adz or fork past the metal door stop/rabbet behind the door edge, then drive and pry outward (or use a hydraulic rabbet tool/through-the-lock)."
+    },
+    {
+      "id": "ifsta8-c10-15",
+      "chapter": 10,
+      "chapterTitle": "Forcible Entry",
+      "subject": "Doors, Locks & Through-the-Lock",
+      "category": "Ch. 10 — Forcible Entry",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "What is the primary operational advantage of using a 'through-the-lock' forcible entry method (such as a K-tool or A-tool) on a commercial glass-and-aluminum storefront door?",
+      "options": [
+        "Works exclusively on wooden residential doors fitted with simple chain latches",
+        "Pulls the lock cylinder to operate the mechanism directly with minimal door damage",
+        "Eliminates the need for any hand tools by picking pins with a magnet",
+        "Shatters the entire tempered glass door frame in under three seconds cleanly"
+      ],
+      "answer": 1,
+      "rationale": "Through-the-lock (K-tool, A-tool, shove knife) pulls the mortise/rim lock cylinder and uses a key tool to throw the bolt directly—fast, quiet, and minimal damage (especially on glass storefront doors)."
+    },
+    {
+      "id": "ifsta8-c10-16",
+      "chapter": 10,
+      "chapterTitle": "Forcible Entry",
+      "subject": "Doors, Locks & Through-the-Lock",
+      "category": "Ch. 10 — Forcible Entry",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "How do a 'mortise lock' and a 'rim lock' differ structurally when performing through-the-lock forcible entry?",
+      "options": [
+        "Mortise locks use strictly plastic latches; rim locks are used only on garage doors",
+        "Mortise locks fit inside a pocket cut into the door; rim locks mount on surface",
+        "Rim locks are recessed inside the door edge; mortise locks bolt onto outside trim",
+        "Rim locks cannot be opened with a K-tool; mortise locks require cutting hinges"
+      ],
+      "answer": 1,
+      "rationale": "Mortise locks sit inside a recessed pocket in the door edge; rim locks (like night latches/Jimmy-proof locks) are surface-mounted on the interior face of the door."
+    },
+    {
+      "id": "ifsta8-c10-17",
+      "chapter": 10,
+      "chapterTitle": "Forcible Entry",
+      "subject": "Doors, Locks & Through-the-Lock",
+      "category": "Ch. 10 — Forcible Entry",
+      "jpr": "NFPA 1010",
+      "type": "scenario",
+      "stem": "You encounter an outward-swinging commercial aluminum-and-glass exit door with a push-bar panic hardware latch and a visible gap along the door stop. Which lightweight tool can slip between the stop and latch to open it cleanly without breaking glass?",
+      "options": [
+        "A 12-pound sledgehammer swung directly at the horizontal aluminum panic bar",
+        "A hydraulic spreader placed vertically between the floor and door bottom",
+        "A gas-powered chainsaw plunged straight through the glass door center",
+        "A shove knife or slim latch-slipping tool slid behind the stop"
+      ],
+      "answer": 3,
+      "rationale": "A shove knife slips neatly around the door stop to depress the beveled spring latch on panic hardware or simple latch locks with zero damage."
+    },
+    {
+      "id": "ifsta8-c10-18",
+      "chapter": 10,
+      "chapterTitle": "Forcible Entry",
+      "subject": "Doors, Locks & Through-the-Lock",
+      "category": "Ch. 10 — Forcible Entry",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "Why is breaking the glass panel of a commercial storefront door and reaching inside to turn the thumb-latch often INEFFECTIVE or DANGEROUS?",
+      "options": [
+        "All commercial storefront doors use non-breakable laminated steel-core glass panels",
+        "Double-cylinder deadbolts require keys inside, and broken glass risks severe cuts",
+        "Commercial glass doors automatically lock tighter whenever the glass pane breaks",
+        "Reaching inside triggers the building's wet sprinkler system directly over the door"
+      ],
+      "answer": 1,
+      "rationale": "Many commercial doors use double-cylinder deadbolts (keyed on both sides—no thumb turn!), security film/Lexan, or interior bars, and jagged glass edges can slice through turnout gloves/sleeves."
+    },
+    {
+      "id": "ifsta8-c10-19",
+      "chapter": 10,
+      "chapterTitle": "Forcible Entry",
+      "subject": "Doors, Locks & Through-the-Lock",
+      "category": "Ch. 10 — Forcible Entry",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "When forcing a commercial overhead sectional garage door that is locked and cannot be raised manually, what is a fast, controlled forcible entry technique taught in IFSTA 8th Edition?",
+      "options": [
+        "Cut an inverted-V or triangular opening in the door panels with a rotary saw",
+        "Climb onto the garage roof and cut straight through the main torsion spring",
+        "Pry the top header beam off the masonry wall using two six-foot pike poles",
+        "Attach a tow chain to the fire engine bumper and yank the door off"
+      ],
+      "answer": 0,
+      "rationale": "Cutting a large inverted-V or triangular entry opening through lightweight metal/wood overhead door panels (avoiding high-tension torsion springs!) provides quick, controlled access."
+    },
+    {
+      "id": "ifsta8-c10-20",
+      "chapter": 10,
+      "chapterTitle": "Forcible Entry",
+      "subject": "Doors, Locks & Through-the-Lock",
+      "category": "Ch. 10 — Forcible Entry",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "What extreme mechanical hazard must firefighters avoid cutting or striking when forcing an overhead commercial rolling steel or sectional garage door?",
+      "options": [
+        "The low-voltage plastic photo-eye safety sensor mounted near the floor",
+        "The painted aluminum track brackets bolted cleanly to the side wall",
+        "High-tension torsion springs and tensioned lift cables mounted above the door",
+        "The rubber weatherstrip seal glued along the very bottom door edge"
+      ],
+      "answer": 2,
+      "rationale": "Overhead door torsion springs store enormous mechanical energy—severing a wound spring or cable can cause violent whipping and lethal impact injuries."
+    },
+    {
+      "id": "ifsta8-c10-21",
+      "chapter": 10,
+      "chapterTitle": "Forcible Entry",
+      "subject": "Windows, Walls, Padlocks & Breaching",
+      "category": "Ch. 10 — Forcible Entry",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "How do 'double-hung', 'casement', and 'awning/jalousie' windows differ when forcing entry through them?",
+      "options": [
+        "Double-hung slides vertically; casement cranks out; awning tilts top",
+        "Awning windows never have glass panes; double-hung windows are strictly commercial",
+        "Casement slides horizontally on tracks; double-hung cranks open outward on side hinges",
+        "Jalousie windows use a single solid tempered pane that cannot be removed individually"
+      ],
+      "answer": 0,
+      "rationale": "Double-hung = two vertical sliding sashes (check-rail lock at center); Casement = side-hinged crank-out; Awning = top-hinged crank-out; Jalousie = overlapping horizontal glass louvers."
+    },
+    {
+      "id": "ifsta8-c10-22",
+      "chapter": 10,
+      "chapterTitle": "Forcible Entry",
+      "subject": "Windows, Walls, Padlocks & Breaching",
+      "category": "Ch. 10 — Forcible Entry",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "Why is forcing entry through a window generally considered a SECONDARY choice compared to forcing an entry door, unless life-safety rescue (VEIS) dictates otherwise?",
+      "options": [
+        "Firefighters are prohibited by NFPA 1010 from ever entering through ground windows",
+        "Windows always take at least twenty minutes longer to open than steel doors",
+        "Breaking a window automatically shuts off the municipal water supply to hydrants",
+        "Windows are harder to advance hoselines through, risk glass cuts, and hinder egress"
+      ],
+      "answer": 3,
+      "rationale": "Doors offer full-height access, better door control over the flow path, easier hoseline advancement, and safer egress/victim removal compared to climbing over window sills."
+    },
+    {
+      "id": "ifsta8-c10-23",
+      "chapter": 10,
+      "chapterTitle": "Forcible Entry",
+      "subject": "Windows, Walls, Padlocks & Breaching",
+      "category": "Ch. 10 — Forcible Entry",
+      "jpr": "NFPA 1010",
+      "type": "scenario",
+      "stem": "You must break a standard plate-glass first-floor window to enter a room for rescue. After checking that no one stands below, what is the safest technique to clear the opening?",
+      "options": [
+        "Punch through the center glass with your gloved fist and crawl through fast",
+        "Leave the jagged bottom glass teeth intact so they mark the sill edge",
+        "Strike the very bottom center of the pane while standing directly in front",
+        "Stand upwind/aside, strike upper corner, clear all glass shards and sash completely"
+      ],
+      "answer": 3,
+      "rationale": "Stand upwind and to the side, strike the upper corner first so glass falls away from your hands, then rake out ALL remaining glass shards and window frames/screens before entering."
+    },
+    {
+      "id": "ifsta8-c10-24",
+      "chapter": 10,
+      "chapterTitle": "Forcible Entry",
+      "subject": "Windows, Walls, Padlocks & Breaching",
+      "category": "Ch. 10 — Forcible Entry",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "How does 'tempered glass' (commonly used in commercial sliding doors and vehicle side windows) behave differently from standard annealed plate glass when struck?",
+      "options": [
+        "Both glass types melt instantly without breaking whenever struck with a halligan",
+        "Tempered glass stays glued to an inner plastic sheet and requires a rotary saw",
+        "Tempered crumbles into dull cubes; plate breaks into sharp daggers",
+        "Plate glass crumbles into harmless dust; tempered glass shatters into long sharp shards"
+      ],
+      "answer": 2,
+      "rationale": "Tempered glass is heat-treated to shatter into small dull cubes (strike low corner with a punch/pick); standard annealed plate glass breaks into large, razor-sharp shards."
+    },
+    {
+      "id": "ifsta8-c10-25",
+      "chapter": 10,
+      "chapterTitle": "Forcible Entry",
+      "subject": "Windows, Walls, Padlocks & Breaching",
+      "category": "Ch. 10 — Forcible Entry",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "What visual clue identifies 'wired glass' (often found in older commercial fire doors and stairwell windows), and why is it difficult to clear quickly?",
+      "options": [
+        "Wired glass automatically drops out of its frame as soon as hinges loosen",
+        "Embedded wire mesh holds broken glass, requiring cutting or pulling",
+        "Wired glass is made of clear polycarbonate plastic that melts under heat",
+        "A bright blue tint indicates wired glass that shatters instantly with one tap"
+      ],
+      "answer": 1,
+      "rationale": "Wired glass has an embedded steel wire mesh that keeps fractured glass hanging in the frame—you must work the frame/glass out cleanly with a pick/hook or cut the wire to clear the opening."
+    },
+    {
+      "id": "ifsta8-c10-26",
+      "chapter": 10,
+      "chapterTitle": "Forcible Entry",
+      "subject": "Windows, Walls, Padlocks & Breaching",
+      "category": "Ch. 10 — Forcible Entry",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "How can a firefighter quickly force a heavy-duty padlock secured to a weak wooden door hasp using a Halligan bar without cutting the hardened shackle?",
+      "options": [
+        "Hammer straight downward on the brass keyhole until the internal tumblers fall out",
+        "Spray the padlock with a CO2 extinguisher to freeze and shatter solid brass",
+        "Insert Halligan pike or fork into hasp/shackle and twist staple off",
+        "Use a shove knife to slide behind the steel padlock body on the outside"
+      ],
+      "answer": 2,
+      "rationale": "Always attack the weakest link—twisting the Halligan pike/fork in the shackle or prying the hasp/staple right off the mounting surface is often faster than cutting a hardened shackle."
+    },
+    {
+      "id": "ifsta8-c10-27",
+      "chapter": 10,
+      "chapterTitle": "Forcible Entry",
+      "subject": "Windows, Walls, Padlocks & Breaching",
+      "category": "Ch. 10 — Forcible Entry",
+      "jpr": "NFPA 1010",
+      "type": "scenario",
+      "stem": "Your crew needs to cut through a heavy chain-link security fence gate locked with a hardened padlock to access a rear yard fire. If the padlock shackle is too hardened for bolt cutters, what is the fastest alternative?",
+      "options": [
+        "Cut the unhardened chain links or the softer fence wire/hinge bolts instead",
+        "Ram the locked steel gate repeatedly with the front bumper of the engine",
+        "Climb over the barbed wire with a charged 1¾-inch attack hoseline",
+        "Wait for the property owner to arrive with the original padlock key"
+      ],
+      "answer": 0,
+      "rationale": "Attack the weakest link: ordinary chain links, fence mesh, or unhardened gate hinge bolts cut rapidly with bolt cutters or a rotary saw when the padlock itself is case-hardened."
+    },
+    {
+      "id": "ifsta8-c10-28",
+      "chapter": 10,
+      "chapterTitle": "Forcible Entry",
+      "subject": "Windows, Walls, Padlocks & Breaching",
+      "category": "Ch. 10 — Forcible Entry",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "When breaching an interior wood-stud drywall or plaster partition wall to access a trapped victim or escape an emergency, what shape opening is cut and why?",
+      "options": [
+        "A wide horizontal trench cutting straight through four consecutive load-bearing vertical studs",
+        "Rectangular or inverted-V cut between studs, keeping load studs intact",
+        "A small 12-inch round porthole cut near the top ceiling molding only",
+        "A diagonal slash cut straight across the electrical breaker box and plumbing stack"
+      ],
+      "answer": 1,
+      "rationale": "Cut cleanly between vertical studs (typically ~16 in. on center, widening only if non-load-bearing) while sounding/checking for live electrical wiring and plumbing pipes first."
+    },
+    {
+      "id": "ifsta8-c10-29",
+      "chapter": 10,
+      "chapterTitle": "Forcible Entry",
+      "subject": "Windows, Walls, Padlocks & Breaching",
+      "category": "Ch. 10 — Forcible Entry",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "When breaching a solid masonry (brick or concrete block) wall with a battering ram, sledgehammer, or rotary saw, what shape opening best preserves the structural strength of the wall above?",
+      "options": [
+        "A flat-topped horizontal rectangle spanning six feet wide across the bottom course",
+        "An upside-down triangle widest at the top lintel and pointed at the floor",
+        "Two parallel vertical slits cut straight up to the second-floor window sill",
+        "Triangular arched-top breach transferring overhead weight to intact wall"
+      ],
+      "answer": 3,
+      "rationale": "A triangular (pointed-top) breach acts like a natural arch, channeling overhead masonry load around the opening so the wall above does not collapse straight down."
+    },
+    {
+      "id": "ifsta8-c10-30",
+      "chapter": 10,
+      "chapterTitle": "Forcible Entry",
+      "subject": "Windows, Walls, Padlocks & Breaching",
+      "category": "Ch. 10 — Forcible Entry",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "Which specialized forcible entry tool uses a compact hydraulic pump and wedge-shaped jaws inserted between a door and jamb to spread heavy commercial steel frames silently and forcefully?",
+      "options": [
+        "Spring-loaded automatic glass center punch",
+        "Six-foot fiberglass New York roof hook",
+        "Hydraulic door opener (Rabbit tool)",
+        "K-tool through-the-lock cylinder puller"
+      ],
+      "answer": 2,
+      "rationale": "A hydraulic door opener (commonly called a Rabbit tool) slips its thin wedge jaws into the door-jamb seam and uses hydraulic force to spread heavy commercial inward-swinging doors."
+    }
+  ]
+}

@@ -1,0 +1,2710 @@
+{
+  "id": "ifsta8-ff1-ch11-15",
+  "title": "IFSTA Essentials 8th Ed. — FF1 (Ch. 11–15)",
+  "subtitle": "IFSTA Essentials of Fire Fighting, 8th Ed. (NFPA 1010) • Chapters 11–15 • 150 Questions",
+  "passThreshold": 80,
+  "passScore": 80,
+  "timeLimitMinutes": 150,
+  "questions": [
+    {
+      "id": "ifsta8-c11-01",
+      "chapter": 11,
+      "chapterTitle": "Structural Search and Rescue",
+      "subject": "Search Size-Up, Priorities & Safety",
+      "category": "Ch. 11 — Structural Search and Rescue",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "During a structural fire size-up, which factor provides the most reliable indicator of whether interior rescue operations are survivable for trapped occupants?",
+      "options": [
+        "Street width, overhead power line clearance, and wind direction alone",
+        "Fire stage, smoke volume, compartment isolation, and building layout",
+        "Property tax value, roof pitch angle, and exterior siding color",
+        "Apparatus arrival order, hydrant distance, and number of mutual-aid crews"
+      ],
+      "answer": 1,
+      "rationale": "IFSTA 8th Ed. Ch. 11 emphasizes assessing fire stage, compartmentation (closed doors), smoke conditions, and layout to determine occupant survivability and risk-benefit."
+    },
+    {
+      "id": "ifsta8-c11-02",
+      "chapter": 11,
+      "chapterTitle": "Structural Search and Rescue",
+      "subject": "Search Size-Up, Priorities & Safety",
+      "category": "Ch. 11 — Structural Search and Rescue",
+      "jpr": "NFPA 1010",
+      "type": "scenario",
+      "stem": "Engine 1 arrives at a working fire on the second floor of a wood-frame Massachusetts triple-decker with heavy smoke pushing from the rear porch. Which search priority sequence aligns with IFSTA 8th Edition?",
+      "options": [
+        "Area most threatened first, then remaining fire floor, then floor above",
+        "Uninvolved adjacent apartment first, then roof bulkhead, then fire room last",
+        "Top floor attic first, then basement utility room, then uninvolved exterior exposures",
+        "Ground-floor lobby first, then exterior yard perimeter, then fire floor last"
+      ],
+      "answer": 0,
+      "rationale": "Search priorities move from areas of greatest immediate threat (fire room/adjacent spaces) to the rest of the fire floor, then the floor directly above the fire."
+    },
+    {
+      "id": "ifsta8-c11-03",
+      "chapter": 11,
+      "chapterTitle": "Structural Search and Rescue",
+      "subject": "Search Size-Up, Priorities & Safety",
+      "category": "Ch. 11 — Structural Search and Rescue",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "What is the primary operational difference between a primary search and a secondary search during a structure fire?",
+      "options": [
+        "Primary covers only exterior windows; secondary covers only interior hallways and stairwells",
+        "Primary is a rapid, systematic sweep under active fire conditions; secondary is thorough after control",
+        "Primary uses thermal imagers exclusively; secondary prohibits electronic tools to prevent interference",
+        "Primary is performed only by law enforcement; secondary is performed only by engine companies"
+      ],
+      "answer": 1,
+      "rationale": "A primary search is a fast, systematic check of high-probability areas during active fire; a secondary search is a slow, methodical verification by a fresh crew after fire control."
+    },
+    {
+      "id": "ifsta8-c11-04",
+      "chapter": 11,
+      "chapterTitle": "Structural Search and Rescue",
+      "subject": "Search Size-Up, Priorities & Safety",
+      "category": "Ch. 11 — Structural Search and Rescue",
+      "jpr": "NFPA 1010",
+      "type": "scenario",
+      "stem": "You are assigned to conduct a secondary search of a two-story dwelling after the fire is knocked down and ventilation is complete. Which crew assignment best meets IFSTA 8th Edition standards?",
+      "options": [
+        "A different crew than the primary search team using fresh eyes and full PPE",
+        "A single firefighter working alone to conserve remaining apparatus air cylinders",
+        "The incident commander and pump operator leaving their posts to double-check rooms",
+        "The exact same primary search crew working without SCBA once smoke clears"
+      ],
+      "answer": 0,
+      "rationale": "Whenever staffing permits, a different crew should perform the secondary search to avoid repeating missed areas, while maintaining full PPE/SCBA until air monitoring confirms safety."
+    },
+    {
+      "id": "ifsta8-c11-05",
+      "chapter": 11,
+      "chapterTitle": "Structural Search and Rescue",
+      "subject": "Search Size-Up, Priorities & Safety",
+      "category": "Ch. 11 — Structural Search and Rescue",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "Before an interior search crew enters an immediately dangerous to life or health (IDLH) atmosphere, what mandatory safety requirement must be in place under NFPA 1500/1010 and OSHA?",
+      "options": [
+        "A signed entry permission form from the building owner or property manager",
+        "Two-in/two-out with a fully equipped standby team outside, unless rescue",
+        "Complete utility shutoff of gas, water, and electricity by municipal utility technicians",
+        "At least three aerial ladders positioned on Sides A, B, and C before entry"
+      ],
+      "answer": 1,
+      "rationale": "Two-in/two-out requires a minimum of two firefighters inside and two outside as a standby team, with a narrow exception only for known imminent life-saving rescue."
+    },
+    {
+      "id": "ifsta8-c11-06",
+      "chapter": 11,
+      "chapterTitle": "Structural Search and Rescue",
+      "subject": "Search Size-Up, Priorities & Safety",
+      "category": "Ch. 11 — Structural Search and Rescue",
+      "jpr": "NFPA 1010",
+      "type": "scenario",
+      "stem": "While conducting a primary search in zero-visibility smoke on the second floor, your team enters a hallway where the floor feels spongy and heat intensifies rapidly. What is the immediate priority?",
+      "options": [
+        "Sound the floor ahead with a tool, keep crew contact, and check egress",
+        "Split into two solo searchers so you can finish the floor in half the time",
+        "Open every closed bedroom door along the hallway to vent heat into the rooms",
+        "Stand upright and jog quickly to the far end of the hallway to beat the heat"
+      ],
+      "answer": 0,
+      "rationale": "In deteriorating conditions, stay low, sound the floor with a hand tool, keep crew integrity, control doors, and confirm a safe exit path."
+    },
+    {
+      "id": "ifsta8-c11-07",
+      "chapter": 11,
+      "chapterTitle": "Structural Search and Rescue",
+      "subject": "Search Size-Up, Priorities & Safety",
+      "category": "Ch. 11 — Structural Search and Rescue",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "Why must search crews close doors behind them or keep uninvolved bedroom doors shut after clearing a room during active fire operations?",
+      "options": [
+        "Closed doors prevent thermal imaging cameras from detecting false heat reflections",
+        "Closed doors lock out ventilation crews so they cannot enter the search area",
+        "Closed doors increase interior air pressure enough to extinguish incipient flames",
+        "Closed doors isolate rooms from the flow path and slow down fire spread"
+      ],
+      "answer": 3,
+      "rationale": "Door control is a critical UL FSRI / IFSTA 8th Ed. tactic: keeping doors closed blocks the flow path, preserves tenability, and prevents rapid fire extension."
+    },
+    {
+      "id": "ifsta8-c11-08",
+      "chapter": 11,
+      "chapterTitle": "Structural Search and Rescue",
+      "subject": "Search Size-Up, Priorities & Safety",
+      "category": "Ch. 11 — Structural Search and Rescue",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "Which essential tool complement should every firefighter on an interior structural search crew carry as a baseline?",
+      "options": [
+        "Full PPE/SCBA, radio, hand light, forcible entry tool, and webbing",
+        "Turnout coat, chimney brush, traffic vest, ladder belt, and Class K extinguisher",
+        "Structural helmet, wildland shelter, pike pole, hydrant wrench, and foam eductor",
+        "Rescue gloves, spanner wrench, salvage cover, water vacuum, and bolt cutters"
+      ],
+      "answer": 0,
+      "rationale": "Search teams require full PPE/SCBA, a radio for CAN/Mayday, a light, a forcible entry/sounding tool (halligan/axe), and webbing/search line."
+    },
+    {
+      "id": "ifsta8-c11-09",
+      "chapter": 11,
+      "chapterTitle": "Structural Search and Rescue",
+      "subject": "Search Size-Up, Priorities & Safety",
+      "category": "Ch. 11 — Structural Search and Rescue",
+      "jpr": "NFPA 1010",
+      "type": "scenario",
+      "stem": "A neighbor frantically tells your officer that an elderly resident is trapped in a back bedroom, but heavy fire is already venting from all three windows of that room. How should risk management guide your action?",
+      "options": [
+        "Wait for the fire marshal to arrive before initiating any exterior water application",
+        "Commit an unprotected search crew immediately through the venting window regardless of flashover",
+        "Weigh survivability against firefighter risk; do not risk lives where survival is impossible",
+        "Ignore the neighbor's report completely and focus solely on protecting the garage exposure"
+      ],
+      "answer": 2,
+      "rationale": "IFSTA risk management dictates: risk a lot to save savable lives, risk a little for savable property, and risk nothing for what is already lost."
+    },
+    {
+      "id": "ifsta8-c11-10",
+      "chapter": 11,
+      "chapterTitle": "Structural Search and Rescue",
+      "subject": "Search Size-Up, Priorities & Safety",
+      "category": "Ch. 11 — Structural Search and Rescue",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "When communicating search progress to Command, what specific information makes a 'Primary Search All Clear' report accurate and actionable?",
+      "options": [
+        "The total number of minutes spent inside and the remaining PSI on one gauge",
+        "The exact geographic division, floor, or rooms searched with no victims",
+        "The estimated dollar value of furniture and personal belongings seen in each room",
+        "A brief statement that the building looks mostly empty from the front doorway"
+      ],
+      "answer": 1,
+      "rationale": "An 'All Clear' must specify the exact area searched (e.g., 'Primary search Floor 2, Division 2 complete, all clear') so Command tracks coverage accurately."
+    },
+    {
+      "id": "ifsta8-c11-11",
+      "chapter": 11,
+      "chapterTitle": "Structural Search and Rescue",
+      "subject": "Search Techniques, VEIS & TIC Use",
+      "category": "Ch. 11 — Structural Search and Rescue",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "In an oriented-search technique inside a residential structure, what is the specific role of the company officer or anchor firefighter?",
+      "options": [
+        "Remain anchored at the doorway while directing the crew sweeping inside",
+        "Operate the exterior pump panel while coaching the crew solely over portable radio",
+        "Advance ahead of the hoseline without a tool to locate the main electrical panel",
+        "Crawl to the farthest corner of the room first while firefighters wait outside"
+      ],
+      "answer": 0,
+      "rationale": "In an oriented search, the officer/anchor maintains orientation at the room doorway/hallway while crew members search the room and remain oriented to the officer's voice/light."
+    },
+    {
+      "id": "ifsta8-c11-12",
+      "chapter": 11,
+      "chapterTitle": "Structural Search and Rescue",
+      "subject": "Search Techniques, VEIS & TIC Use",
+      "category": "Ch. 11 — Structural Search and Rescue",
+      "jpr": "NFPA 1010",
+      "type": "scenario",
+      "stem": "Your crew begins a right-hand wall search upon entering a smoke-filled apartment. To exit back to your original entry point without turning around in confusion, which hand stays on the wall when reversing?",
+      "options": [
+        "Keep your right hand on the exact same wall to return to the door",
+        "Release wall contact completely and crawl straight toward the brightest glow",
+        "Switch to keeping your left hand on the wall to retrace your path out",
+        "Alternate left and right hands every ten feet until you feel cooler air"
+      ],
+      "answer": 2,
+      "rationale": "If you enter keeping your right hand on the wall, reversing direction puts that same wall on your left hand to lead you straight back to the entry point."
+    },
+    {
+      "id": "ifsta8-c11-13",
+      "chapter": 11,
+      "chapterTitle": "Structural Search and Rescue",
+      "subject": "Search Techniques, VEIS & TIC Use",
+      "category": "Ch. 11 — Structural Search and Rescue",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "What is the exact sequence of actions required when executing a VEIS (Vent-Enter-Isolate-Search) operation through a second-story bedroom window?",
+      "options": [
+        "Enter the room, search the closet, vent the window, then leave the door open",
+        "Vent the window, enter the room, isolate by closing the interior door, then search",
+        "Vent the roof first, enter through the front door, search the kitchen, then isolate",
+        "Isolate the hallway from outside, search with a pike pole, vent, then climb down"
+      ],
+      "answer": 1,
+      "rationale": "VEIS stands for Vent (clear window/sash), Enter (sound floor first), Isolate (immediately close the room's interior door to block the flow path), and Search."
+    },
+    {
+      "id": "ifsta8-c11-14",
+      "chapter": 11,
+      "chapterTitle": "Structural Search and Rescue",
+      "subject": "Search Techniques, VEIS & TIC Use",
+      "category": "Ch. 11 — Structural Search and Rescue",
+      "jpr": "NFPA 1010",
+      "type": "scenario",
+      "stem": "During a VEIS operation on a second-floor bedroom of a triple-decker, you enter the window and immediately locate the interior hallway door with heavy smoke rolling through it. What must you do BEFORE searching under the bed or closet?",
+      "options": [
+        "Step into the hallway without a hoseline to see where the main fire is",
+        "Call for the ground ladder to be removed so the window stays unobstructed",
+        "Prop the interior door wide open so smoke can exhaust faster through the window",
+        "Close the interior bedroom door immediately to block the active flow path"
+      ],
+      "answer": 3,
+      "rationale": "Isolating the room by closing the interior door is the most critical safety step in VEIS—it cuts off the flow path and protects both the firefighter and any victim inside."
+    },
+    {
+      "id": "ifsta8-c11-15",
+      "chapter": 11,
+      "chapterTitle": "Structural Search and Rescue",
+      "subject": "Search Techniques, VEIS & TIC Use",
+      "category": "Ch. 11 — Structural Search and Rescue",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "When conducting a large-area search inside a smoky commercial warehouse or gymnasium, which equipment setup keeps the team oriented and prevents getting lost?",
+      "options": [
+        "Two firefighters holding hands while walking upright down the center aisle",
+        "Following the sound of an apparatus air horn blasted intermittently from the street",
+        "Dropping glowing chemical light sticks every 100 feet without any physical tether",
+        "A secured main search rope with distance markers and tethered personal search lines"
+      ],
+      "answer": 3,
+      "rationale": "Large-area searches use a main search line anchored outside the hazard zone (with knots/rings showing exit direction) plus individual tethers for sweeping outward."
+    },
+    {
+      "id": "ifsta8-c11-16",
+      "chapter": 11,
+      "chapterTitle": "Structural Search and Rescue",
+      "subject": "Search Techniques, VEIS & TIC Use",
+      "category": "Ch. 11 — Structural Search and Rescue",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "Which physical limitation of a Thermal Imaging Camera (TIC) must search firefighters actively account for so they do not miss a hidden victim?",
+      "options": [
+        "TICs display false images whenever a firefighter wears standard structural leather gloves",
+        "TICs automatically shut down whenever ambient room temperatures drop below 100 degrees",
+        "TICs cannot see through glass, water, or dense solid barriers like closed closet doors",
+        "TICs cannot detect human body heat unless the victim is actively moving around"
+      ],
+      "answer": 2,
+      "rationale": "Infrared radiation reflects off glass, mirrors, and water and cannot penetrate solid walls or furniture—firefighters must still physically check behind doors, under beds, and in closets."
+    },
+    {
+      "id": "ifsta8-c11-17",
+      "chapter": 11,
+      "chapterTitle": "Structural Search and Rescue",
+      "subject": "Search Techniques, VEIS & TIC Use",
+      "category": "Ch. 11 — Structural Search and Rescue",
+      "jpr": "NFPA 1010",
+      "type": "scenario",
+      "stem": "While sweeping a dark bedroom with a TIC, you scan across a closed glass shower door and see a bright heat signature that looks like a standing person. What is the most likely cause?",
+      "options": [
+        "A trapped occupant standing inside the shower stall directly behind the glass pane",
+        "A hidden electrical short circuit burning inside the ceramic tile grout",
+        "Internal battery overheating inside the camera's lithium-ion power pack",
+        "Infrared reflection of your own body heat or nearby fire off the glass surface"
+      ],
+      "answer": 3,
+      "rationale": "Glass acts like a mirror to thermal infrared wavelengths; a TIC shows reflections off glass rather than seeing through it."
+    },
+    {
+      "id": "ifsta8-c11-18",
+      "chapter": 11,
+      "chapterTitle": "Structural Search and Rescue",
+      "subject": "Search Techniques, VEIS & TIC Use",
+      "category": "Ch. 11 — Structural Search and Rescue",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "Where are frightened young children most likely to be found during a residential structural search?",
+      "options": [
+        "Climbing onto the exterior roof porch to wave down approaching fire engines",
+        "Standing calmly next to the front doorway waiting for firefighters to open it",
+        "Sitting upright in the center of the living room sofa away from walls",
+        "Hiding in closets, under beds, behind furniture, or in bathtubs"
+      ],
+      "answer": 3,
+      "rationale": "Young children frequently hide from smoke, noise, and intimidating SCBA-clad firefighters—always physically sweep under beds, inside closets, and behind furniture."
+    },
+    {
+      "id": "ifsta8-c11-19",
+      "chapter": 11,
+      "chapterTitle": "Structural Search and Rescue",
+      "subject": "Search Techniques, VEIS & TIC Use",
+      "category": "Ch. 11 — Structural Search and Rescue",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "When sounding a smoke-obscured floor ahead of you with a halligan or axe during a crawl, what are you primarily checking for?",
+      "options": [
+        "Structural weakening, burn-through holes, open stairwells, or sudden drop-offs ahead",
+        "Static electrical charges built up on synthetic wall-to-wall living room carpeting",
+        "Whether the floor joists are constructed of Douglas fir or southern yellow pine",
+        "The exact gauge thickness of subfloor nails used during original building construction"
+      ],
+      "answer": 0,
+      "rationale": "Sounding the floor checks for structural integrity, fire-weakened decking, holes, and unguarded stair openings before shifting your body weight forward."
+    },
+    {
+      "id": "ifsta8-c11-20",
+      "chapter": 11,
+      "chapterTitle": "Structural Search and Rescue",
+      "subject": "Search Techniques, VEIS & TIC Use",
+      "category": "Ch. 11 — Structural Search and Rescue",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "What is the proper way to mark a searched room or structure using standard search markings (such as chalk, grease pencil, or latch straps) per department SOP?",
+      "options": [
+        "Place a single dot on the hallway carpet ten feet away from the room",
+        "Wait until all overhaul is finished before placing any marks on interior doors",
+        "Mark the lower third of the doorway upon entry and complete the mark upon exit",
+        "Mark the top of the doorframe above head height so smoke cannot smudge it"
+      ],
+      "answer": 2,
+      "rationale": "Standard markings are placed low (where visibility is better in smoke) on the entry side of the door—half-mark upon entry, completed upon exit with crew ID and findings."
+    },
+    {
+      "id": "ifsta8-c11-21",
+      "chapter": 11,
+      "chapterTitle": "Structural Search and Rescue",
+      "subject": "Victim Removal, Sheltering & Mayday/RIC",
+      "category": "Ch. 11 — Structural Search and Rescue",
+      "jpr": "NFPA 1010",
+      "type": "scenario",
+      "stem": "You find an unconscious, heavy adult victim in a smoke-filled bedroom with high heat overhead. You are alone with the victim for the next 30 seconds before your partner arrives. Which removal method keeps both of you lowest under the thermal layer?",
+      "options": [
+        "Cradle-in-arms lift carried at chest height down the center of the hallway",
+        "Two-rescuer extremity carry waiting upright until additional engine companies arrive",
+        "Standing fireman's carry lifted over your shoulders to sprint toward the stairwell",
+        "Incline drag or webbing drag while staying low beneath the heated smoke layer"
+      ],
+      "answer": 3,
+      "rationale": "Drags (blanket, clothing, webbing, or incline drag) keep both the victim and firefighter low in the cooler, cleaner air near the floor and require less physical leverage."
+    },
+    {
+      "id": "ifsta8-c11-22",
+      "chapter": 11,
+      "chapterTitle": "Structural Search and Rescue",
+      "subject": "Victim Removal, Sheltering & Mayday/RIC",
+      "category": "Ch. 11 — Structural Search and Rescue",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "When is 'shelter-in-place' (protect-in-place) the preferred tactical option over immediate evacuation of occupants during a fire?",
+      "options": [
+        "In every single-family wood-frame dwelling whenever smoke is visible in the basement",
+        "During active flashover inside the exact compartment where the occupants are currently located",
+        "Fire-resistive buildings where moving impaired occupants into smoke adds risk",
+        "Whenever the fire department lacks enough ground ladders to reach first-floor windows"
+      ],
+      "answer": 2,
+      "rationale": "In Type I/II fire-resistive high-rises, hospitals, or nursing homes, occupants in protected compartments away from fire are often safer sheltering in place than entering compromised hallways."
+    },
+    {
+      "id": "ifsta8-c11-23",
+      "chapter": 11,
+      "chapterTitle": "Structural Search and Rescue",
+      "subject": "Victim Removal, Sheltering & Mayday/RIC",
+      "category": "Ch. 11 — Structural Search and Rescue",
+      "jpr": "NFPA 1010",
+      "type": "scenario",
+      "stem": "Two firefighters must quickly remove an unconscious adult from a first-floor hallway without a backboard, and there is no suspected spinal trauma. Which carry offers the best control through narrow doorways?",
+      "options": [
+        "One-person blanket drag with the second firefighter walking behind carrying only tools",
+        "Extremity carry with one firefighter behind the torso and one at the knees",
+        "Seat carry with the unconscious victim's arms draped loosely around both necks",
+        "Cradle-in-arms carry performed simultaneously by two firefighters facing opposite directions"
+      ],
+      "answer": 1,
+      "rationale": "The extremity carry (one rescuer supporting under the arms/chest from behind, the other under the knees) navigates narrow residential hallways and turns efficiently."
+    },
+    {
+      "id": "ifsta8-c11-24",
+      "chapter": 11,
+      "chapterTitle": "Structural Search and Rescue",
+      "subject": "Victim Removal, Sheltering & Mayday/RIC",
+      "category": "Ch. 11 — Structural Search and Rescue",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "How should an unconscious adult victim be positioned when being lowered down a ground ladder by a single firefighter?",
+      "options": [
+        "Facing away from the firefighter slung upside-down over one shoulder with legs trailing",
+        "Tied vertically to the outside rail of the ladder and lowered hand-over-hand from above",
+        "Facing the firefighter across the rescuer's arms/knees with the victim's weight supported on the ladder",
+        "Placed face-down directly on the rungs and slid rapidly to the bottom tip"
+      ],
+      "answer": 2,
+      "rationale": "For an unconscious victim on a ground ladder, the rescuer supports the victim facing the rescuer (or draped across the arms/shoulders) while maintaining three-point contact and smooth descent."
+    },
+    {
+      "id": "ifsta8-c11-25",
+      "chapter": 11,
+      "chapterTitle": "Structural Search and Rescue",
+      "subject": "Victim Removal, Sheltering & Mayday/RIC",
+      "category": "Ch. 11 — Structural Search and Rescue",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "When a firefighter becomes disoriented, trapped, or experiences a critical SCBA failure inside a structure, what standard mnemonic organizes the essential details of a Mayday transmission?",
+      "options": [
+        "PASS (Pull the pin, Aim at base, Squeeze lever, Sweep side to side)",
+        "RECEO-VS (Rescue, Exposures, Confinement, Extinguishment, Overhaul, Ventilation, Salvage)",
+        "LUNAR (Location, Unit, Name, Assignment/Air supply, Resources needed)",
+        "SLICE-RS (Size-up, Locate, Isolate, Cool, Extinguish, Rescue, Salvage)"
+      ],
+      "answer": 2,
+      "rationale": "LUNAR (or CAN/LIP variants; IFSTA 8th Ed. highlights LUNAR/Who-What-Where) gives Command and the RIC the exact data needed: Location, Unit, Name, Assignment/Air, Resources."
+    },
+    {
+      "id": "ifsta8-c11-26",
+      "chapter": 11,
+      "chapterTitle": "Structural Search and Rescue",
+      "subject": "Victim Removal, Sheltering & Mayday/RIC",
+      "category": "Ch. 11 — Structural Search and Rescue",
+      "jpr": "NFPA 1010",
+      "type": "scenario",
+      "stem": "You become separated from your crew in zero visibility and realize your low-air alarm just activated while you are lost near an interior wall. What is your FIRST critical action?",
+      "options": [
+        "Transmit a Mayday immediately on the radio before your air drops further",
+        "Remove your SCBA facepiece to listen more clearly for your partner's voice",
+        "Break out any interior drywall panel randomly without checking for an exit",
+        "Conserve battery by turning off your radio and searching silently for five minutes"
+      ],
+      "answer": 0,
+      "rationale": "Calling a Mayday EARLY—as soon as you realize you are lost, trapped, or in trouble—maximizes the time RIC has to locate and reach you while you still have air."
+    },
+    {
+      "id": "ifsta8-c11-27",
+      "chapter": 11,
+      "chapterTitle": "Structural Search and Rescue",
+      "subject": "Victim Removal, Sheltering & Mayday/RIC",
+      "category": "Ch. 11 — Structural Search and Rescue",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "If a lost firefighter encounters a charged hoseline on the floor in zero visibility, how can they determine which direction leads OUTSIDE to safety by feeling the couplings?",
+      "options": [
+        "Count the number of pin lugs on the swivel; odd numbers always point to the exit",
+        "Feel the hose jacket: dry sections always point toward the fire; wet sections point outside",
+        "Follow the direction of water vibration, which always flows backward toward the pumper",
+        "Smooth/male end points to the nozzle; female swivel points to exit"
+      ],
+      "answer": 3,
+      "rationale": "Remember 'Bump-Bump-Smooth' or 'Male to the Fire, Female to the Pump/Exit' (with the male threads/nozzle end pointing inward and the female swivel leading back to the engine/exit)."
+    },
+    {
+      "id": "ifsta8-c11-28",
+      "chapter": 11,
+      "chapterTitle": "Structural Search and Rescue",
+      "subject": "Victim Removal, Sheltering & Mayday/RIC",
+      "category": "Ch. 11 — Structural Search and Rescue",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "What is the primary tactical responsibility of a Rapid Intervention Crew (RIC / RIT) staged outside a working structure fire?",
+      "options": [
+        "Remain dedicated exclusively to locating, packaging, and rescuing downed or trapped firefighters",
+        "Rotate continuously with interior attack crews every ten minutes for routine rehab",
+        "Perform exterior salvage, utility shutoff, and traffic control around the apparatus",
+        "Assist the attack engine with advancing backup hoselines and pulling ceiling during overhaul"
+      ],
+      "answer": 0,
+      "rationale": "RIC/RIT must remain dedicated, equipped (RIC air pack, TIC, forcible entry tools, rope/stokes), and immediately ready for firefighter rescue—never diverted to routine firefighting tasks."
+    },
+    {
+      "id": "ifsta8-c11-29",
+      "chapter": 11,
+      "chapterTitle": "Structural Search and Rescue",
+      "subject": "Victim Removal, Sheltering & Mayday/RIC",
+      "category": "Ch. 11 — Structural Search and Rescue",
+      "jpr": "NFPA 1010",
+      "type": "scenario",
+      "stem": "While trapped in a room waiting for RIC after transmitting a Mayday, your air supply is running low. Which breathing technique helps extend your remaining SCBA cylinder time?",
+      "options": [
+        "Holding your breath until dizzy, then exhaling sharply through your nose",
+        "Slow, controlled skip-breathing or cyclic breathing while staying calm and low",
+        "Rapid, deep hyperventilation to saturate your bloodstream with extra oxygen",
+        "Cracking open the SCBA bypass valve halfway to maintain constant airflow"
+      ],
+      "answer": 1,
+      "rationale": "Controlled breathing techniques (such as skip breathing or controlled rhythmic breathing) slow heart rate and air consumption, buying crucial minutes for RIC."
+    },
+    {
+      "id": "ifsta8-c11-30",
+      "chapter": 11,
+      "chapterTitle": "Structural Search and Rescue",
+      "subject": "Victim Removal, Sheltering & Mayday/RIC",
+      "category": "Ch. 11 — Structural Search and Rescue",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "What is the purpose of an emergency wall-breach escape technique, and what hazard must a firefighter check for before breaking through drywall between studs?",
+      "options": [
+        "To locate hidden fire behind baseboards; check if the room has hardwood floors",
+        "Escape a lethal room; check for wiring, plumbing, or masonry first",
+        "To create a routine shortcut between apartments; check only for decorative wallpaper",
+        "To ventilate heavy attic smoke; check whether the exterior siding is brick"
+      ],
+      "answer": 1,
+      "rationale": "Wall breaching is a last-resort self-survival maneuver to escape into an adjacent safer room; firefighters must sweep the stud bay for live wiring, pipes, or solid obstructions and use a reduced-profile maneuver."
+    },
+    {
+      "id": "ifsta8-c12-01",
+      "chapter": 12,
+      "chapterTitle": "Tactical Ventilation",
+      "subject": "Fire Dynamics, Flow Path & Coordination",
+      "category": "Ch. 12 — Tactical Ventilation",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "Under modern UL FSRI fire dynamics integrated into IFSTA 8th Edition, what is the primary danger of performing uncoordinated ventilation on a ventilation-limited structure fire?",
+      "options": [
+        "Removing superheated gases cools the ceiling layer and blinds thermal imaging cameras",
+        "Introducing fresh oxygen rapidly accelerates heat release rate and can trigger flashover",
+        "Exhausting hot smoke too quickly causes the fire to self-extinguish before attack arrives",
+        "Opening windows lowers interior air pressure enough to collapse exterior brick walls"
+      ],
+      "answer": 1,
+      "rationale": "Most modern compartment fires become ventilation-limited quickly; adding oxygen without coordinated water application causes rapid fire growth and potential flashover."
+    },
+    {
+      "id": "ifsta8-c12-02",
+      "chapter": 12,
+      "chapterTitle": "Tactical Ventilation",
+      "subject": "Fire Dynamics, Flow Path & Coordination",
+      "category": "Ch. 12 — Tactical Ventilation",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "How does IFSTA 8th Edition define a 'flow path' inside a burning structure?",
+      "options": [
+        "The hydraulic path of water traveling from the street hydrant through the pump to the nozzle",
+        "Movement of smoke and heat toward outlets while cooler air moves inward",
+        "The pre-designated hallway route an engine company uses to stretch its first attack line",
+        "The directional pattern of falling embers carried downwind from a burning wood-shingle roof"
+      ],
+      "answer": 1,
+      "rationale": "A flow path is the volume between an inlet and an outlet through which heated fire gases flow outward and fresh ambient air flows inward toward the seat of the fire."
+    },
+    {
+      "id": "ifsta8-c12-03",
+      "chapter": 12,
+      "chapterTitle": "Tactical Ventilation",
+      "subject": "Fire Dynamics, Flow Path & Coordination",
+      "category": "Ch. 12 — Tactical Ventilation",
+      "jpr": "NFPA 1010",
+      "type": "scenario",
+      "stem": "An engine company is still 90 seconds away from having a charged hoseline at the front door of a smoky single-family house. A truck firefighter asks if they should take out the living room picture window right now. What is the correct tactical decision?",
+      "options": [
+        "Open all front and rear doors simultaneously to create a cross-breeze before water arrives",
+        "Cut a 4x4 roof hole immediately without notifying the engine officer or Incident Commander",
+        "Break the picture window immediately so the engine crew can see the fire clearly",
+        "Hold ventilation until the attack line is charged, positioned, and coordinated"
+      ],
+      "answer": 3,
+      "rationale": "Ventilation MUST be coordinated with fire suppression (or active rescue/VEIS with isolation) so fresh air does not drive fire growth before water is ready."
+    },
+    {
+      "id": "ifsta8-c12-04",
+      "chapter": 12,
+      "chapterTitle": "Tactical Ventilation",
+      "subject": "Fire Dynamics, Flow Path & Coordination",
+      "category": "Ch. 12 — Tactical Ventilation",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "Why is operating inside the exhaust portion of an active flow path extremely hazardous for interior firefighters?",
+      "options": [
+        "Outward airflow pulls hoselines backward out of the nozzle operator's gloved hands",
+        "Heat and toxic gas velocity spike rapidly, exposing crews to flashover",
+        "Low-pressure exhaust currents extinguish portable hand lights and disrupt VHF radio waves",
+        "Exhaust gases contain pure nitrogen that causes SCBA regulators to freeze shut instantly"
+      ],
+      "answer": 1,
+      "rationale": "The exhaust side of a flow path carries superheated combustion gases and flame directly toward openings—crews caught in the exhaust path face rapid thermal injury."
+    },
+    {
+      "id": "ifsta8-c12-05",
+      "chapter": 12,
+      "chapterTitle": "Tactical Ventilation",
+      "subject": "Fire Dynamics, Flow Path & Coordination",
+      "category": "Ch. 12 — Tactical Ventilation",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "What does a 'bidirectional flow' at an open doorway or window indicate about fire conditions inside the compartment?",
+      "options": [
+        "The fire has completely burned itself out and only residual steam remains inside",
+        "Positive-pressure ventilation fans are currently over-pressurizing the entire structure",
+        "Water from an interior hoseline is pushing smoke downward toward the basement",
+        "Hot smoke is exhausting out the top while cooler fresh air is being drawn in at the bottom"
+      ],
+      "answer": 3,
+      "rationale": "Bidirectional flow (smoke out top, fresh air in bottom) shows an active ventilation opening feeding oxygen into the fire compartment while exhausting heated products."
+    },
+    {
+      "id": "ifsta8-c12-06",
+      "chapter": 12,
+      "chapterTitle": "Tactical Ventilation",
+      "subject": "Fire Dynamics, Flow Path & Coordination",
+      "category": "Ch. 12 — Tactical Ventilation",
+      "jpr": "NFPA 1010",
+      "type": "scenario",
+      "stem": "While sizing up a closed commercial storefront, you observe dark, turbulent smoke pulsing in and out around the door frame, heavy soot staining the glass, and no visible flames. What extreme hazard does this suggest?",
+      "options": [
+        "A fully extinguished fire undergoing normal post-suppression thermal contraction",
+        "A natural gas leak with zero ignition source present inside the occupancy",
+        "Ventilation-limited conditions with high potential for a backdraft if opened improperly",
+        "An incipient Class A paper fire that can be handled with a pressurized water extinguisher"
+      ],
+      "answer": 2,
+      "rationale": "Pulsing smoke ('breathing' building), soot-blackened windows, and little visible flame are classic warning signs of an oxygen-starved, fuel-rich atmosphere primed for backdraft."
+    },
+    {
+      "id": "ifsta8-c12-07",
+      "chapter": 12,
+      "chapterTitle": "Tactical Ventilation",
+      "subject": "Fire Dynamics, Flow Path & Coordination",
+      "category": "Ch. 12 — Tactical Ventilation",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "Which ventilation tactic is specifically designed to limit fire spread by creating a controlled opening directly above the fire while avoiding drawing fire horizontally through uninvolved rooms?",
+      "options": [
+        "Breaking basement glass-block windows before water is applied upstairs",
+        "Negative-pressure exhaust fans placed at the front street-level entrance door",
+        "Vertical ventilation coordinated directly over the seat of the fire",
+        "Horizontal cross-ventilation through windows on the opposite side of the building"
+      ],
+      "answer": 2,
+      "rationale": "Vertical ventilation directly over the fire allows superheated gases to rise naturally straight out, reducing horizontal mushrooming through occupied areas."
+    },
+    {
+      "id": "ifsta8-c12-08",
+      "chapter": 12,
+      "chapterTitle": "Tactical Ventilation",
+      "subject": "Fire Dynamics, Flow Path & Coordination",
+      "category": "Ch. 12 — Tactical Ventilation",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "What is the primary tactical goal of coordinated ventilation during an active interior attack?",
+      "options": [
+        "Eliminate the need for interior firefighters to wear SCBA during overhaul",
+        "Dry out wet drywall and carpeting to reduce insurance salvage claims",
+        "Release heat and smoke to improve visibility and aid suppression",
+        "Draw flames out of exterior windows to make exterior size-up easier"
+      ],
+      "answer": 2,
+      "rationale": "Coordinated tactical ventilation channels heat, smoke, and toxic gases away from occupants and crews, improving visibility and tenability once water is ready."
+    },
+    {
+      "id": "ifsta8-c12-09",
+      "chapter": 12,
+      "chapterTitle": "Tactical Ventilation",
+      "subject": "Fire Dynamics, Flow Path & Coordination",
+      "category": "Ch. 12 — Tactical Ventilation",
+      "jpr": "NFPA 1010",
+      "type": "scenario",
+      "stem": "You are operating on a windy day with 25 mph winds blowing directly against Side A (the front) of a house with fire in a rear Side C bedroom. What happens if a crew breaks the Side C window before Side A is controlled?",
+      "options": [
+        "The 25 mph wind automatically extinguishes the bedroom fire by blowing away fuel vapors",
+        "Opening the downwind window reverses the exterior wind and cools the front hallway",
+        "Wind-driven flow can force extreme heat rapidly toward interior openings",
+        "Smoke will move solely upward through the attic regardless of exterior wind direction"
+      ],
+      "answer": 2,
+      "rationale": "Wind-driven fires dramatically amplify flow paths; venting the windward side or creating an uncontrolled path between windward and leeward openings can turn hallways into blowtorches."
+    },
+    {
+      "id": "ifsta8-c12-10",
+      "chapter": 12,
+      "chapterTitle": "Tactical Ventilation",
+      "subject": "Fire Dynamics, Flow Path & Coordination",
+      "category": "Ch. 12 — Tactical Ventilation",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "When a firefighter uses a fog stream directed out a window to draw smoke out of a room (hydraulic ventilation), how much of the window opening should the fog pattern cover for maximum efficiency?",
+      "options": [
+        "Approximately 85 to 90 percent of the window opening from 2 feet back",
+        "Exactly 100 percent of the opening with the nozzle tip pressed against the glass",
+        "Roughly 50 percent of the opening aimed straight downward at the floor sill",
+        "Less than 25 percent of the opening using a tight straight stream from 10 feet away"
+      ],
+      "answer": 0,
+      "rationale": "For effective hydraulic ventilation, position the nozzle about 2 feet back from the opening and set a wide fog pattern filling ~85–90% of the window area."
+    },
+    {
+      "id": "ifsta8-c12-11",
+      "chapter": 12,
+      "chapterTitle": "Tactical Ventilation",
+      "subject": "Horizontal & Mechanical Ventilation",
+      "category": "Ch. 12 — Tactical Ventilation",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "When performing natural horizontal ventilation on a burning room, which side of the structure should ideally be opened FIRST to take advantage of exterior wind?",
+      "options": [
+        "Only interior bathroom exhaust vents regardless of exterior wind direction",
+        "The windward (upwind) side first while keeping all leeward windows tightly locked",
+        "Both windward and leeward basement doors before checking the fire floor",
+        "The leeward (downwind) side first, followed by the windward (upwind) side if needed"
+      ],
+      "answer": 3,
+      "rationale": "Opening the leeward (downwind) side first creates an exhaust outlet without wind pushing fire back onto interior crews; opening windward first can drive fire through the building."
+    },
+    {
+      "id": "ifsta8-c12-12",
+      "chapter": 12,
+      "chapterTitle": "Tactical Ventilation",
+      "subject": "Horizontal & Mechanical Ventilation",
+      "category": "Ch. 12 — Tactical Ventilation",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "Why is a double-hung window opened two-thirds from the top and one-third from the bottom (when unbroken) during natural horizontal ventilation?",
+      "options": [
+        "Hot smoke exits through the upper opening while cooler air enters near the bottom",
+        "It locks the window in place so positive-pressure fans cannot blow it shut",
+        "It prevents the glass sash weights from snapping the interior wooden window frame",
+        "It keeps rain and exterior wind from entering the room during overhaul"
+      ],
+      "answer": 0,
+      "rationale": "Opening the top two-thirds lets buoyant heated gases exhaust near the ceiling while the lower one-third allows fresh air intake near the floor."
+    },
+    {
+      "id": "ifsta8-c12-13",
+      "chapter": 12,
+      "chapterTitle": "Tactical Ventilation",
+      "subject": "Horizontal & Mechanical Ventilation",
+      "category": "Ch. 12 — Tactical Ventilation",
+      "jpr": "NFPA 1010",
+      "type": "scenario",
+      "stem": "You are ordered to break a ground-floor window from the exterior for coordinated horizontal ventilation. Where should you stand relative to the window before striking the glass?",
+      "options": [
+        "Downwind beneath the window sill so falling glass lands away from the wall",
+        "Straddling the window ledge with your facepiece close to check interior visibility",
+        "Directly in front of the center pane, striking low near the bottom sill",
+        "Upwind and to the side of the window, striking the upper corner with a tool"
+      ],
+      "answer": 3,
+      "rationale": "Stand upwind and to the side (out of the exhaust plume), strike the upper corner first, then clear remaining glass shards and sash obstructions safely."
+    },
+    {
+      "id": "ifsta8-c12-14",
+      "chapter": 12,
+      "chapterTitle": "Tactical Ventilation",
+      "subject": "Horizontal & Mechanical Ventilation",
+      "category": "Ch. 12 — Tactical Ventilation",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "What is the fundamental operating principle of Positive-Pressure Ventilation (PPV)?",
+      "options": [
+        "Using a straight water stream aimed at the ceiling to pull smoke down to the floor",
+        "Placing an exhaust fan inside a doorway facing outward to suck smoke from the building",
+        "Opening every exterior window simultaneously so natural convection replaces all smoke",
+        "Placing a blower outside an intake raises pressure to push smoke outside"
+      ],
+      "answer": 3,
+      "rationale": "PPV uses a fan set outside an inlet doorway to create a cone of air sealing the opening, pressurizing the structure slightly above atmospheric pressure to push smoke out a controlled exhaust."
+    },
+    {
+      "id": "ifsta8-c12-15",
+      "chapter": 12,
+      "chapterTitle": "Tactical Ventilation",
+      "subject": "Horizontal & Mechanical Ventilation",
+      "category": "Ch. 12 — Tactical Ventilation",
+      "jpr": "NFPA 1010",
+      "type": "scenario",
+      "stem": "Your crew sets up a PPV fan at the front doorway to clear smoke from a single-story home after fire knockdown. How far back should the fan be positioned, and what should the exhaust opening size be?",
+      "options": [
+        "Directly inside the threshold touching the doorjamb, with every window in the house opened wide",
+        "Placed in the rear yard blowing inward, with the front door cracked open two inches",
+        "Typically 4 to 10 feet back sealing the door; exhaust 0.75 to 1.5x intake",
+        "At least 25 feet back on the sidewalk, with all exterior windows kept tightly closed"
+      ],
+      "answer": 2,
+      "rationale": "Position the PPV blower back (~4–10 ft depending on fan size) so the cone of air covers the entire doorway, and control the exhaust opening (roughly 75%–150% of intake size) to maintain positive pressure."
+    },
+    {
+      "id": "ifsta8-c12-16",
+      "chapter": 12,
+      "chapterTitle": "Tactical Ventilation",
+      "subject": "Horizontal & Mechanical Ventilation",
+      "category": "Ch. 12 — Tactical Ventilation",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "What is a major risk of initiating Positive-Pressure Attack (PPA) or PPV before confirming the exact location of the fire and establishing a clear exhaust opening?",
+      "options": [
+        "Pressurizing the building can force hidden fire into void spaces, attics, or onto crews",
+        "Positive pressure immediately cools the fire room below its ignition temperature",
+        "Excessive air pressure will shatter tempered glass windows on neighboring buildings",
+        "The PPV fan will draw carbon monoxide backward out of the exhaust into the engine cab"
+      ],
+      "answer": 0,
+      "rationale": "Uncontrolled PPV can drive fire into concealed voids (like balloon-frame walls in triple-deckers), intensify unseen fires, or push heat onto uncoordinated interior crews."
+    },
+    {
+      "id": "ifsta8-c12-17",
+      "chapter": 12,
+      "chapterTitle": "Tactical Ventilation",
+      "subject": "Horizontal & Mechanical Ventilation",
+      "category": "Ch. 12 — Tactical Ventilation",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "What is the primary operational limitation of Negative-Pressure Ventilation (using smoke ejectors placed in doorways or windows to pull smoke out)?",
+      "options": [
+        "Negative pressure forces superheated smoke downward into basement utility spaces",
+        "Firefighters enter smoky areas to position fans, and air churns around gaps",
+        "Smoke ejectors cannot operate unless a municipal fire hydrant is connected to the housing",
+        "Negative-pressure fans generate ten times more carbon monoxide than gas-powered PPV blowers"
+      ],
+      "answer": 1,
+      "rationale": "Negative-pressure ejectors must be placed in the exhaust path (requiring entry into smoke), get coated in soot/heat, and lose efficiency unless gaps around the fan are sealed."
+    },
+    {
+      "id": "ifsta8-c12-18",
+      "chapter": 12,
+      "chapterTitle": "Tactical Ventilation",
+      "subject": "Horizontal & Mechanical Ventilation",
+      "category": "Ch. 12 — Tactical Ventilation",
+      "jpr": "NFPA 1010",
+      "type": "scenario",
+      "stem": "During overhaul of an apartment fire, your crew uses a gasoline-powered PPV fan at the front entrance. What additional safety hazard must you monitor inside the building?",
+      "options": [
+        "Spontaneous re-ignition of wet gypsum drywall from high-velocity airflow",
+        "Rapid freezing of interior wet sprinkler piping caused by forced air movement",
+        "Elevated carbon monoxide levels pushed inside by the gasoline engine exhaust",
+        "High-voltage static electricity arcing from the fan shroud to metal door hinges"
+      ],
+      "answer": 2,
+      "rationale": "Gas-powered PPV blowers inject carbon monoxide directly into the airstream; crews must wear SCBA and monitor CO levels (battery/electric fans avoid this hazard)."
+    },
+    {
+      "id": "ifsta8-c12-19",
+      "chapter": 12,
+      "chapterTitle": "Tactical Ventilation",
+      "subject": "Horizontal & Mechanical Ventilation",
+      "category": "Ch. 12 — Tactical Ventilation",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "When ventilating a structure with a basement fire where exterior basement windows are absent or blocked, what is a key tactical precaution before opening an interior stairwell door?",
+      "options": [
+        "Send an unprotected search crew down the stairs first to check for stored paint cans",
+        "Cut a hole through the first-floor hallway directly over the stairs without a hoseline",
+        "Place a PPV fan at the top of the basement stairs blowing downward into the fire",
+        "Ensure a charged attack line is ready because the stairwell acts as a flue"
+      ],
+      "answer": 3,
+      "rationale": "Interior basement stairs channel superheated gases straight upward like a chimney; control the door and coordinate suppression before committing crews above or into the flow path."
+    },
+    {
+      "id": "ifsta8-c12-20",
+      "chapter": 12,
+      "chapterTitle": "Tactical Ventilation",
+      "subject": "Horizontal & Mechanical Ventilation",
+      "category": "Ch. 12 — Tactical Ventilation",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "How does hydraulic ventilation impact the interior environment of a fire room, and what is its main operational drawback?",
+      "options": [
+        "It removes toxic gases without using any water, but takes over thirty minutes to clear one room",
+        "It cools exterior siding exposures effectively, but cannot be performed through standard windows",
+        "It rapidly moves large smoke volumes out a window, but increases water damage and depletes water",
+        "It pressurizes the entire building cleanly, but requires two dedicated engine companies outside"
+      ],
+      "answer": 2,
+      "rationale": "Hydraulic ventilation moves smoke very quickly using a fog stream's entrained air, but uses significant water, adds water damage, and requires careful drainage/water supply management."
+    },
+    {
+      "id": "ifsta8-c12-21",
+      "chapter": 12,
+      "chapterTitle": "Tactical Ventilation",
+      "subject": "Vertical Ventilation & Roof Safety",
+      "category": "Ch. 12 — Tactical Ventilation",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "Before committing firefighters to a roof for vertical ventilation, what must the crew evaluate during roof size-up?",
+      "options": [
+        "Roof construction type, fire involvement below, stability, and two exits",
+        "The distance to the nearest fire station and the shift commander's badge number",
+        "Whether the homeowner has an active roof warranty and solar-panel financing",
+        "The age of the exterior paint, gutter material, and exact property square footage"
+      ],
+      "answer": 0,
+      "rationale": "Roof operations require assessing construction (conventional vs. lightweight truss), fire duration/location, signs of weakening, overhead hazards, and at least two escape routes (ladders)."
+    },
+    {
+      "id": "ifsta8-c12-22",
+      "chapter": 12,
+      "chapterTitle": "Tactical Ventilation",
+      "subject": "Vertical Ventilation & Roof Safety",
+      "category": "Ch. 12 — Tactical Ventilation",
+      "jpr": "NFPA 1010",
+      "type": "scenario",
+      "stem": "Your truck crew ladders a residential pitched roof for vertical ventilation. As you step onto the decking near the ridge, you feel the roof bounce and notice smoke pushing through the shingle seams. What is your immediate action?",
+      "options": [
+        "Abort roof operations immediately, notify Command, and exit via the ladder without cutting",
+        "Have a second firefighter step onto the same area to distribute the weight evenly",
+        "Lay a flat roof ladder horizontally over the soft spot and continue sawing normally",
+        "Move quickly to the center of the spongy section and cut an extra-large 8x8 trench"
+      ],
+      "answer": 0,
+      "rationale": "Spongy decking and smoke pushing through roof seams indicate imminent structural collapse—immediately withdraw from the roof and report the hazard to Command."
+    },
+    {
+      "id": "ifsta8-c12-23",
+      "chapter": 12,
+      "chapterTitle": "Tactical Ventilation",
+      "subject": "Vertical Ventilation & Roof Safety",
+      "category": "Ch. 12 — Tactical Ventilation",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "Why do lightweight wood trusses and wooden I-joists pose an extreme collapse hazard during vertical ventilation?",
+      "options": [
+        "They absorb thousands of gallons of hose water and swell until exterior walls push outward",
+        "Thin lumber and shallow metal gusset plates fail rapidly under fire",
+        "They are too thick for standard rotary rescue saws to penetrate within five minutes",
+        "They conduct high-voltage electricity across the entire roof deck when wet"
+      ],
+      "answer": 1,
+      "rationale": "Lightweight trusses rely on thin members and surface-pressed metal gusset plates that lose holding strength quickly in fire, leading to sudden, catastrophic collapse."
+    },
+    {
+      "id": "ifsta8-c12-24",
+      "chapter": 12,
+      "chapterTitle": "Tactical Ventilation",
+      "subject": "Vertical Ventilation & Roof Safety",
+      "category": "Ch. 12 — Tactical Ventilation",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "What is the minimum recommended initial size for a vertical ventilation opening on a residential structure fire?",
+      "options": [
+        "At least 4 feet by 4 feet (16 square feet), expanded as needed",
+        "Several tiny 6-inch inspection holes spaced evenly across the entire roof",
+        "No larger than 18 inches by 18 inches to prevent heat from escaping too fast",
+        "Exactly 12 feet by 12 feet before pulling any roof decking boards"
+      ],
+      "answer": 0,
+      "rationale": "A single large opening (minimum 4×4 ft) is far more efficient than multiple small holes because it minimizes edge turbulence and maximizes buoyant gas exhaust."
+    },
+    {
+      "id": "ifsta8-c12-25",
+      "chapter": 12,
+      "chapterTitle": "Tactical Ventilation",
+      "subject": "Vertical Ventilation & Roof Safety",
+      "category": "Ch. 12 — Tactical Ventilation",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "What is the purpose of 'sounding the roof' continuously with an axe or rubbish hook while advancing across a flat or pitched roof?",
+      "options": [
+        "To signal interior attack crews beneath the ceiling that ventilation is completely finished",
+        "To locate metal nails so the saw operator does not dull the carbide chain",
+        "To measure the exact thickness of tar-and-gravel buildup before starting the saw",
+        "Detect soft decking, structural weakness, skylights, or damaged rafters"
+      ],
+      "answer": 3,
+      "rationale": "Sounding the roof with a striking tool before stepping detects soft spots, weakened decking, and concealed hazards; note that heavy built-up tar roofs can mask hollow sounds."
+    },
+    {
+      "id": "ifsta8-c12-26",
+      "chapter": 12,
+      "chapterTitle": "Tactical Ventilation",
+      "subject": "Vertical Ventilation & Roof Safety",
+      "category": "Ch. 12 — Tactical Ventilation",
+      "jpr": "NFPA 1010",
+      "type": "scenario",
+      "stem": "When cutting a vertical ventilation hole on a peaked residential roof using a roof ladder, where should the firefighter stand relative to the cut and the wind?",
+      "options": [
+        "Downwind of the opening so rising smoke warms your turnout gear during winter operations",
+        "On the upwind side with the exit ladder behind you, clear of fire",
+        "Directly below the cut standing on the bare shingles so cut decking slides past your boots",
+        "Straddling the open hole with one boot on each exposed wooden rafter"
+      ],
+      "answer": 1,
+      "rationale": "Always work from the upwind/uphill side with your escape route (roof ladder/ground ladder) unobstructed behind you, never allowing fire or the opening between you and exit."
+    },
+    {
+      "id": "ifsta8-c12-27",
+      "chapter": 12,
+      "chapterTitle": "Tactical Ventilation",
+      "subject": "Vertical Ventilation & Roof Safety",
+      "category": "Ch. 12 — Tactical Ventilation",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "After cutting and removing the roof decking during vertical ventilation, what final step is required to complete the ventilation channel into the fire room below?",
+      "options": [
+        "Cover the opening temporarily with a salvage tarp until the engine crew finishes",
+        "Cut completely through the main ridge beam to widen the attic cavity",
+        "Punch through the ceiling drywall or plaster below with a pike pole",
+        "Drop a charged 1¾-inch attack nozzle straight down into the attic space"
+      ],
+      "answer": 2,
+      "rationale": "Removing roof sheathing only vents the attic; punching through the ceiling below ('louvering/poking the ceiling') opens the actual path for fire gases from the room below."
+    },
+    {
+      "id": "ifsta8-c12-28",
+      "chapter": 12,
+      "chapterTitle": "Tactical Ventilation",
+      "subject": "Vertical Ventilation & Roof Safety",
+      "category": "Ch. 12 — Tactical Ventilation",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "What is a 'trench cut' (strip ventilation), and under what specific condition is it used?",
+      "options": [
+        "An offensive 2x2 inspection hole cut directly over an incipient kitchen stove fire",
+        "A diagonal cut made across a pitched residential roof during a routine VEIS rescue",
+        "A vertical notch cut through an exterior brick wall to drain standing hose water",
+        "Wide defensive roof cut made ahead of fire spread to create a stop"
+      ],
+      "answer": 3,
+      "rationale": "A trench cut is a defensive tactic (typically 4 ft wide extending from exterior wall to exterior wall) cut well ahead of fire travel in long, narrow flat-roofed commercial buildings to create a firebreak."
+    },
+    {
+      "id": "ifsta8-c12-29",
+      "chapter": 12,
+      "chapterTitle": "Tactical Ventilation",
+      "subject": "Vertical Ventilation & Roof Safety",
+      "category": "Ch. 12 — Tactical Ventilation",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "Why must firefighters avoid cutting through primary structural supports such as rafters, joists, or truss chords during vertical ventilation?",
+      "options": [
+        "Cutting structural supports reduces load capacity and risks collapse",
+        "Cutting through wooden rafters voids the chainsaw manufacturer's blade warranty",
+        "Exposed wooden rafters act as baffles that help slow down upward smoke flow",
+        "Cutting rafters causes interior sprinkler heads to activate prematurely in the attic"
+      ],
+      "answer": 0,
+      "rationale": "Cut only the roof decking/sheathing—never sever rafters, joists, or truss chords (especially trusses, where cutting a single chord can collapse the entire assembly)."
+    },
+    {
+      "id": "ifsta8-c12-30",
+      "chapter": 12,
+      "chapterTitle": "Tactical Ventilation",
+      "subject": "Vertical Ventilation & Roof Safety",
+      "category": "Ch. 12 — Tactical Ventilation",
+      "jpr": "NFPA 1010",
+      "type": "scenario",
+      "stem": "Your crew is assigned to vertically ventilate a commercial flat roof that has multiple existing skylights and a roof scuttle hatch directly over the fire area. What is the safest and fastest initial approach?",
+      "options": [
+        "Seal the roof scuttle hatch shut with chains so heat concentrates in one spot",
+        "Use existing roof openings like scuttle hatches or skylights first after checking structural safety",
+        "Ignore existing hatches and cut three brand-new 4x4 holes adjacent to the parapet wall",
+        "Walk directly across the skylight domes to verify whether they are made of plastic or glass"
+      ],
+      "answer": 1,
+      "rationale": "Taking advantage of existing roof openings (scuttles, skylights, bulkhead doors) saves time and energy—never step on skylights, as they will not support a firefighter's weight."
+    },
+    {
+      "id": "ifsta8-c13-01",
+      "chapter": 13,
+      "chapterTitle": "Fire Hose, Hose Operations, and Hose Streams",
+      "subject": "Hose Construction, Couplings, Care & Testing",
+      "category": "Ch. 13 — Fire Hose, Hose Operations, and Hose Streams",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "What is the primary mechanical function of the 'Higbee cut' and 'Higbee indicator' found on threaded fire hose couplings?",
+      "options": [
+        "Identify the exact year the hose was manufactured and its annual service test date",
+        "Prevent cross-threading by aligning the blunt start of the first thread on both couplings",
+        "Lock two nonthreaded Storz couplings together automatically using quarter-turn cams",
+        "Allow excess water pressure to bleed safely out of the coupling during water hammer"
+      ],
+      "answer": 1,
+      "rationale": "The Higbee cut removes the thin, sharp beginning of the first thread to prevent cross-threading; the Higbee indicator notch on the lug shows where that thread begins."
+    },
+    {
+      "id": "ifsta8-c13-02",
+      "chapter": 13,
+      "chapterTitle": "Fire Hose, Hose Operations, and Hose Streams",
+      "subject": "Hose Construction, Couplings, Care & Testing",
+      "category": "Ch. 13 — Fire Hose, Hose Operations, and Hose Streams",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "How do nonthreaded Storz couplings differ from standard threaded fire hose couplings during rapid large-diameter supply line connections?",
+      "options": [
+        "They can only be used on 1¾-inch interior attack lines under 100 psi",
+        "Both ends are identical sexless couplings that lock together with a one-third turn",
+        "They rely on tapered pipe threads that tighten automatically as water pressure rises",
+        "They require a male-to-female double swivel adapter before connecting any two sections"
+      ],
+      "answer": 1,
+      "rationale": "Storz couplings are sexless (identical on both ends) with interlocking hooks and gaskets, connecting quickly via a partial turn (~1/3 turn) until the locks engage."
+    },
+    {
+      "id": "ifsta8-c13-03",
+      "chapter": 13,
+      "chapterTitle": "Fire Hose, Hose Operations, and Hose Streams",
+      "subject": "Hose Construction, Couplings, Care & Testing",
+      "category": "Ch. 13 — Fire Hose, Hose Operations, and Hose Streams",
+      "jpr": "NFPA 1010",
+      "type": "scenario",
+      "stem": "After a structure fire, your crew inspects a 2½-inch woven-jacket attack hose and finds petroleum grease soaked into the outer synthetic jacket. What is the correct cleaning procedure?",
+      "options": [
+        "Hang the hose immediately in direct midday sunlight over hot asphalt to bake it dry",
+        "Scrub the stained section aggressively with gasoline or paint thinner to dissolve grease",
+        "Wash with mild soap or detergent and water using a soft brush, then rinse thoroughly",
+        "Leave the oil on the synthetic jacket because petroleum protects against abrasion"
+      ],
+      "answer": 2,
+      "rationale": "Oil and grease degrade hose liners and adhesives; wash woven-jacket hose with mild detergent and water using a soft-bristle brush, rinse completely, and dry away from direct heat/sun."
+    },
+    {
+      "id": "ifsta8-c13-04",
+      "chapter": 13,
+      "chapterTitle": "Fire Hose, Hose Operations, and Hose Streams",
+      "subject": "Hose Construction, Couplings, Care & Testing",
+      "category": "Ch. 13 — Fire Hose, Hose Operations, and Hose Streams",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "Which type of fire hose damage is caused by repeatedly dragging couplings across concrete, closing nozzles too abruptly, or allowing vehicles to drive over unbridged charged hose?",
+      "options": [
+        "Chemical damage from contact with battery acid, gasoline, or swimming pool chlorine",
+        "Mechanical damage from abrasion, impact, crushing, or sudden internal pressure spikes",
+        "Thermal damage from direct radiant heat exposure near an active structure fire",
+        "Organic damage from mildew and mold growing inside wet cotton-jacketed hose"
+      ],
+      "answer": 1,
+      "rationale": "Dragging, crushing, and water hammer cause mechanical damage; IFSTA categorizes hose damage into mechanical, thermal, organic (mildew/mold), chemical, and age/deterioration."
+    },
+    {
+      "id": "ifsta8-c13-05",
+      "chapter": 13,
+      "chapterTitle": "Fire Hose, Hose Operations, and Hose Streams",
+      "subject": "Hose Construction, Couplings, Care & Testing",
+      "category": "Ch. 13 — Fire Hose, Hose Operations, and Hose Streams",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "What is 'water hammer', and how do firefighters prevent it when operating nozzles, hydrants, and pump valves?",
+      "options": [
+        "Air pockets trapped inside a dry hydrant barrel; prevented by opening the hydrant rapidly",
+        "Pressure surge from abruptly stopping water flow; prevented by slow valves",
+        "Friction loss inside long supply lines; prevented by doubling the pump discharge pressure",
+        "Cavitation inside a centrifugal pump impeller; prevented by shutting the nozzle immediately"
+      ],
+      "answer": 1,
+      "rationale": "Closing a nozzle, valve, or hydrant abruptly converts moving water's momentum into a destructive shock wave (water hammer) that can burst hose, fittings, or water mains."
+    },
+    {
+      "id": "ifsta8-c13-06",
+      "chapter": 13,
+      "chapterTitle": "Fire Hose, Hose Operations, and Hose Streams",
+      "subject": "Hose Construction, Couplings, Care & Testing",
+      "category": "Ch. 13 — Fire Hose, Hose Operations, and Hose Streams",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "What is the primary operational difference between a 'soft sleeve' (soft suction) hose and a 'hard suction' (hard intake) hose?",
+      "options": [
+        "Soft sleeve feeds pressurized hydrants; hard suction drafts under vacuum",
+        "Hard suction collapses flat for hosebed storage; soft sleeve has rigid steel wire ribs",
+        "Soft sleeve drafts from static ponds; hard suction connects exclusively to municipal hydrants",
+        "Soft sleeve handles high-pressure attack streams; hard suction supplies interior standpipes"
+      ],
+      "answer": 0,
+      "rationale": "Soft sleeve hose is collapsible and used only on positive-pressure hydrants; hard intake hose has rigid spiral reinforcement so it will not collapse under atmospheric vacuum during drafting."
+    },
+    {
+      "id": "ifsta8-c13-07",
+      "chapter": 13,
+      "chapterTitle": "Fire Hose, Hose Operations, and Hose Streams",
+      "subject": "Hose Construction, Couplings, Care & Testing",
+      "category": "Ch. 13 — Fire Hose, Hose Operations, and Hose Streams",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "Under NFPA 1962 (referenced in IFSTA 8th Ed.), how often must in-service fire hose undergo formal annual service pressure testing?",
+      "options": [
+        "At least once annually, and after any repair, severe kinking, or suspected damage",
+        "Every thirty days whenever the engine carries more than 1,000 feet of supply line",
+        "Once every five years unless the hose was used at a multi-alarm fire",
+        "Only when first purchased from the manufacturer before being placed on an engine"
+      ],
+      "answer": 0,
+      "rationale": "NFPA 1962 mandates annual service testing of all in-service fire hose (typically 300 psi for attack hose and 200 psi for supply hose, per hose type) plus testing after repairs or suspected damage."
+    },
+    {
+      "id": "ifsta8-c13-08",
+      "chapter": 13,
+      "chapterTitle": "Fire Hose, Hose Operations, and Hose Streams",
+      "subject": "Hose Construction, Couplings, Care & Testing",
+      "category": "Ch. 13 — Fire Hose, Hose Operations, and Hose Streams",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "What is the functional difference between a 'wye' appliance and a 'siamese' appliance on the fireground?",
+      "options": [
+        "A siamese divides one attack line into two; a wye combines two hydrants into one",
+        "A wye connects two male threads together; a siamese connects two female swivels",
+        "A wye divides one incoming line into two or more; a siamese combines two into one",
+        "A siamese regulates nozzle fog patterns; a wye prevents backflow into city mains"
+      ],
+      "answer": 2,
+      "rationale": "Wye = 1 female inlet into 2+ male outlets (splits flow); Siamese = 2+ female inlets into 1 male outlet (combines flow, often with clapper valves)."
+    },
+    {
+      "id": "ifsta8-c13-09",
+      "chapter": 13,
+      "chapterTitle": "Fire Hose, Hose Operations, and Hose Streams",
+      "subject": "Hose Construction, Couplings, Care & Testing",
+      "category": "Ch. 13 — Fire Hose, Hose Operations, and Hose Streams",
+      "jpr": "NFPA 1010",
+      "type": "scenario",
+      "stem": "While stretching a 2½-inch hose line to connect to an exterior Fire Department Connection (FDC), you discover you have two male couplings facing each other. Which fitting solves this immediately?",
+      "options": [
+        "A double male adapter with fixed external threads on both ends",
+        "A gated wye appliance with two 1½-inch male discharge outlets",
+        "A threaded reducer coupling stepping down from 2½-inch to 1½-inch",
+        "A double female adapter with swivel connections on both ends"
+      ],
+      "answer": 3,
+      "rationale": "Two male couplings require a double female adapter; two female couplings require a double male adapter."
+    },
+    {
+      "id": "ifsta8-c13-10",
+      "chapter": 13,
+      "chapterTitle": "Fire Hose, Hose Operations, and Hose Streams",
+      "subject": "Hose Construction, Couplings, Care & Testing",
+      "category": "Ch. 13 — Fire Hose, Hose Operations, and Hose Streams",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "When inspecting a female threaded hose coupling before placing a section back in service, what essential rubber component must be checked inside the swivel?",
+      "options": [
+        "The internal brass check valve, verifying it springs shut when dry",
+        "The swivel gasket, verifying it is intact, pliable, and free of cracks or bulging",
+        "The Higbee rubber O-ring, verifying it covers all exterior thread grooves",
+        "The external expansion ring, verifying it protrudes past the coupling face"
+      ],
+      "answer": 1,
+      "rationale": "A missing, dry-rotted, or protruding swivel gasket causes severe leaks or blocks coupling alignment; check and replace worn gaskets promptly."
+    },
+    {
+      "id": "ifsta8-c13-11",
+      "chapter": 13,
+      "chapterTitle": "Fire Hose, Hose Operations, and Hose Streams",
+      "subject": "Hose Loads, Rolls, Deployment & Advancement",
+      "category": "Ch. 13 — Fire Hose, Hose Operations, and Hose Streams",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "Which hose roll leaves the male coupling protected inside the center of the roll and is the standard roll for storing dry hose on station racks?",
+      "options": [
+        "Self-locking twin donut roll (creating an integrated carrying loop without straps)",
+        "Straight roll (starting at the male coupling and rolling toward the female coupling)",
+        "Twin donut roll (rolling both halves simultaneously for compact high-rise carry)",
+        "Single donut roll (folding the hose near the center with both couplings outside)"
+      ],
+      "answer": 1,
+      "rationale": "A straight roll starts at the male coupling so the vulnerable external male threads are protected in the core while the female swivel stays on the outside."
+    },
+    {
+      "id": "ifsta8-c13-12",
+      "chapter": 13,
+      "chapterTitle": "Fire Hose, Hose Operations, and Hose Streams",
+      "subject": "Hose Loads, Rolls, Deployment & Advancement",
+      "category": "Ch. 13 — Fire Hose, Hose Operations, and Hose Streams",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "Why is a 'donut roll' preferred over a straight roll for carrying a spare section of hose onto the fireground for rapid deployment?",
+      "options": [
+        "It reduces the dry weight of a 50-foot hose section by nearly thirty percent",
+        "It automatically removes all trapped air before water enters the hose section",
+        "It protects both the male and female couplings inside the center of the coil",
+        "Both couplings sit outside, enabling rapid unrolling and connection"
+      ],
+      "answer": 3,
+      "rationale": "In a donut roll, the hose is folded off-center and rolled from the fold so both couplings end up on the outside (with the male slightly recessed/protected by the female), allowing rapid deployment."
+    },
+    {
+      "id": "ifsta8-c13-13",
+      "chapter": 13,
+      "chapterTitle": "Fire Hose, Hose Operations, and Hose Streams",
+      "subject": "Hose Loads, Rolls, Deployment & Advancement",
+      "category": "Ch. 13 — Fire Hose, Hose Operations, and Hose Streams",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "How does a 'forward lay' differ from a 'reverse lay' when establishing a water supply from a hydrant to a fire scene?",
+      "options": [
+        "Forward lay requires two pumpers automatically; reverse lay requires drafting from a pond",
+        "Reverse lay leaves the attack engine at the fire; forward lay parks at the hydrant",
+        "Forward lay uses 1¾-inch attack hose; reverse lay uses only hard intake suction hose",
+        "Forward lay runs hydrant to fire; reverse lay runs from fire to hydrant"
+      ],
+      "answer": 3,
+      "rationale": "Forward lay = hydrant → fire (engine ends at the fire with attack lines ready); Reverse lay = fire → hydrant (used when engine drops crews/gear at fire and lays back to water, or narrow dead-ends)."
+    },
+    {
+      "id": "ifsta8-c13-14",
+      "chapter": 13,
+      "chapterTitle": "Fire Hose, Hose Operations, and Hose Streams",
+      "subject": "Hose Loads, Rolls, Deployment & Advancement",
+      "category": "Ch. 13 — Fire Hose, Hose Operations, and Hose Streams",
+      "jpr": "NFPA 1010",
+      "type": "scenario",
+      "stem": "Engine 2 responds to a third-floor fire in a tight Massachusetts triple-decker with narrow interior stairs and cluttered hallways. Which preconnected attack hose load allows one firefighter to shoulder-carry the entire bundle cleanly to the door before flaking it out?",
+      "options": [
+        "Minuteman load, which drapes cleanly over the shoulder and pays off the back",
+        "Accordion supply load, designed primarily for 5-inch large-diameter hydrant lays",
+        "Horseshoe load, stacked vertically in the main rear hosebed for long stretches",
+        "Split hosebed load, requiring two firefighters to drag couplings simultaneously from the curb"
+      ],
+      "answer": 0,
+      "rationale": "The Minuteman load is built for single-firefighter shoulder deployment through tight spaces, obstacles, or narrow porches/stairs, paying out smoothly without snagging."
+    },
+    {
+      "id": "ifsta8-c13-15",
+      "chapter": 13,
+      "chapterTitle": "Fire Hose, Hose Operations, and Hose Streams",
+      "subject": "Hose Loads, Rolls, Deployment & Advancement",
+      "category": "Ch. 13 — Fire Hose, Hose Operations, and Hose Streams",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "What is the primary tactical advantage of using a 'triple-layer load' for a 150- or 200-foot preconnected attack line?",
+      "options": [
+        "It allows the engine to pump dry hose without bleeding air before interior entry",
+        "It keeps the hose stacked flat on edge to maximize rear supply bed capacity",
+        "It eliminates all friction loss inside the hose regardless of nozzle flow rate",
+        "A firefighter pulls the nozzle and folds simultaneously, cutting pulling distance to one-third"
+      ],
+      "answer": 3,
+      "rationale": "With a triple-layer load, pulling the nozzle and the folded loop together deploys a 150-foot line in just 50 feet of walking distance—ideal for tight setbacks."
+    },
+    {
+      "id": "ifsta8-c13-16",
+      "chapter": 13,
+      "chapterTitle": "Fire Hose, Hose Operations, and Hose Streams",
+      "subject": "Hose Loads, Rolls, Deployment & Advancement",
+      "category": "Ch. 13 — Fire Hose, Hose Operations, and Hose Streams",
+      "jpr": "NFPA 1010",
+      "type": "scenario",
+      "stem": "Your engine crew has stretched a dry 1¾-inch attack line up to the second-floor landing of an apartment building and is about to enter the fire apartment. What MUST be done before opening the doorway into the fire environment?",
+      "options": [
+        "Charge the line, bleed all trapped air, verify nozzle pattern/flow, and confirm PPE",
+        "Leave the line uncharged until the search crew finishes checking every back bedroom",
+        "Set the nozzle to wide fog and spray the hallway floor for thirty seconds first",
+        "Enter the fire room with the hose dry so it weighs less around tight corners"
+      ],
+      "answer": 0,
+      "rationale": "Always charge the line in a safe area outside the fire compartment, bleed air out of the line, check your stream/pressure, and verify crew readiness before breaching the door."
+    },
+    {
+      "id": "ifsta8-c13-17",
+      "chapter": 13,
+      "chapterTitle": "Fire Hose, Hose Operations, and Hose Streams",
+      "subject": "Hose Loads, Rolls, Deployment & Advancement",
+      "category": "Ch. 13 — Fire Hose, Hose Operations, and Hose Streams",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "When advancing an uncharged attack hoseline up an interior stairwell toward an upper fire floor, where should the excess 'working length' of hose be flaked out?",
+      "options": [
+        "Piled loosely in a single heap directly blocking the fire apartment's inward-swinging door",
+        "Tucked tightly underneath the bottom step of the first-floor lobby stairwell",
+        "Up the stairs onto the landing above the fire floor so it feeds downhill smoothly",
+        "Left coiled on the exterior front sidewalk until the nozzle enters the fire room"
+      ],
+      "answer": 2,
+      "rationale": "Flaking excess hose up the stairs above the fire floor uses gravity to help feed the line smoothly into the fire floor without jamming on the stairwell landing or door."
+    },
+    {
+      "id": "ifsta8-c13-18",
+      "chapter": 13,
+      "chapterTitle": "Fire Hose, Hose Operations, and Hose Streams",
+      "subject": "Hose Loads, Rolls, Deployment & Advancement",
+      "category": "Ch. 13 — Fire Hose, Hose Operations, and Hose Streams",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "How should a firefighter safely advance a charged attack hoseline up a ground ladder to a second-story window when interior stairs are compromised?",
+      "options": [
+        "Pull the charged line straight through the rungs so it wedges tightly against the beam",
+        "Have the pump operator spike pressure to 200 psi to help lift the line upward",
+        "Carry the charged 2½-inch nozzle in one hand while climbing rapidly without securing it",
+        "Secure the hose to the ladder with a hose strap/rope tool and never exceed ladder load"
+      ],
+      "answer": 3,
+      "rationale": "Advance uncharged whenever possible; if charged, limit personnel on the ladder, keep weight balanced, secure the hose with a hose strap/chain to take nozzle reaction off the firefighter."
+    },
+    {
+      "id": "ifsta8-c13-19",
+      "chapter": 13,
+      "chapterTitle": "Fire Hose, Hose Operations, and Hose Streams",
+      "subject": "Hose Loads, Rolls, Deployment & Advancement",
+      "category": "Ch. 13 — Fire Hose, Hose Operations, and Hose Streams",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "When connecting a high-rise hose pack to a Class I or Class III interior building standpipe system, which floor outlet should the attack crew normally connect to?",
+      "options": [
+        "The roof manifold outlet, dropping the dry attack line down through an elevator shaft",
+        "The ground-floor lobby outlet, stretching 300 feet of hose up six flights of stairs",
+        "The standpipe outlet directly inside the burning hallway on the fire floor itself",
+        "The standpipe outlet one floor BELOW the fire inside the stairwell"
+      ],
+      "answer": 3,
+      "rationale": "Connecting on the floor below the fire floor provides a safe staging area to flush debris from the valve, connect, charge, bleed air, and flake hose up the stairwell."
+    },
+    {
+      "id": "ifsta8-c13-20",
+      "chapter": 13,
+      "chapterTitle": "Fire Hose, Hose Operations, and Hose Streams",
+      "subject": "Hose Loads, Rolls, Deployment & Advancement",
+      "category": "Ch. 13 — Fire Hose, Hose Operations, and Hose Streams",
+      "jpr": "NFPA 1010",
+      "type": "scenario",
+      "stem": "While advancing a charged 2½-inch attack line with two firefighters, the nozzle begins whipping backward as the bail opens. What is the correct body-position and staffing adjustment?",
+      "options": [
+        "Release the nozzle bail completely and let the hose whip until pressure equalizes",
+        "Tell the backup firefighter to stand 20 feet back to keep kinks out of the doorway",
+        "Have the backup firefighter brace tight behind the nozzle operator, locking hips and knees",
+        "Close the nozzle halfway to reduce flow and rely on a misty fog pattern"
+      ],
+      "answer": 2,
+      "rationale": "A 2½-inch line produces heavy nozzle reaction; the backup firefighter stays immediately behind the nozzle operator (hip-to-hip/tight support) to absorb reaction and help advance."
+    },
+    {
+      "id": "ifsta8-c13-21",
+      "chapter": 13,
+      "chapterTitle": "Fire Hose, Hose Operations, and Hose Streams",
+      "subject": "Water Supply, Nozzles & Hose Streams",
+      "category": "Ch. 13 — Fire Hose, Hose Operations, and Hose Streams",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "What is the key structural difference between a 'dry-barrel' fire hydrant (standard in Massachusetts/freezing climates) and a 'wet-barrel' hydrant?",
+      "options": [
+        "Dry-barrel keeps its main valve below the frost line with a drain; wet-barrel holds water constantly",
+        "Dry-barrel hydrants have separate valves on every outlet; wet-barrel hydrants use one stem nut",
+        "Wet-barrel hydrants are painted exclusively yellow; dry-barrel hydrants are painted exclusively red",
+        "Wet-barrel hydrants must be drafted with hard suction; dry-barrel hydrants are pressurized by engines"
+      ],
+      "answer": 0,
+      "rationale": "In freezing climates, dry-barrel hydrants keep the main valve buried below the frost line and automatically drain the barrel through a drain hole when fully closed."
+    },
+    {
+      "id": "ifsta8-c13-22",
+      "chapter": 13,
+      "chapterTitle": "Fire Hose, Hose Operations, and Hose Streams",
+      "subject": "Water Supply, Nozzles & Hose Streams",
+      "category": "Ch. 13 — Fire Hose, Hose Operations, and Hose Streams",
+      "jpr": "NFPA 1010",
+      "type": "scenario",
+      "stem": "You are operating a dry-barrel hydrant on a freezing January night in Massachusetts. Why must you open the hydrant stem nut ALL THE WAY until it stops rather than leaving it half-open?",
+      "options": [
+        "Dry-barrel hydrants will not pass any water until the stem reaches its final turn",
+        "Partial opening doubles static water pressure and immediately bursts the 5-inch supply hose",
+        "A half-open dry-barrel automatically locks the operating nut so it cannot be shut later",
+        "Partial opening leaves the drain open, undermining soil around the base"
+      ],
+      "answer": 3,
+      "rationale": "Opening a dry-barrel hydrant fully closes the underground drain valve; leaving it partially open forces pressurized water out the drain hole, washing out the soil around the hydrant base and risking freezing."
+    },
+    {
+      "id": "ifsta8-c13-23",
+      "chapter": 13,
+      "chapterTitle": "Fire Hose, Hose Operations, and Hose Streams",
+      "subject": "Water Supply, Nozzles & Hose Streams",
+      "category": "Ch. 13 — Fire Hose, Hose Operations, and Hose Streams",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "What are the standard operating nozzle pressures (NP) taught in IFSTA 8th Edition for a handheld smooth-bore nozzle versus a standard handheld fog nozzle?",
+      "options": [
+        "80 psi for all handheld nozzles; 150 psi for all master stream smooth-bore tips",
+        "50 psi for handheld smooth-bore; 100 psi for standard fog (50–75 low)",
+        "35 psi for handheld smooth-bore nozzles; 175 psi for standard fog nozzles",
+        "100 psi for handheld smooth-bore nozzles; 50 psi for standard combination fog nozzles"
+      ],
+      "answer": 1,
+      "rationale": "IFSTA 8th Ed. standard benchmarks: Handheld smooth bore = 50 psi (master stream smooth bore = 80 psi); Standard fog nozzle = 100 psi (low-pressure fog = 50–75 psi)."
+    },
+    {
+      "id": "ifsta8-c13-24",
+      "chapter": 13,
+      "chapterTitle": "Fire Hose, Hose Operations, and Hose Streams",
+      "subject": "Water Supply, Nozzles & Hose Streams",
+      "category": "Ch. 13 — Fire Hose, Hose Operations, and Hose Streams",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "How does a 'solid stream' from a smooth-bore nozzle differ from a 'straight stream' produced by a combination fog nozzle?",
+      "options": [
+        "A straight stream always has greater reach and penetration than any smooth-bore solid stream",
+        "A solid stream entrains far more air and pushes more smoke than a fog straight stream",
+        "Solid stream is a dense column; straight stream uses an outer fog ring",
+        "There is no functional difference; both terms describe identical patterns from the same nozzle"
+      ],
+      "answer": 2,
+      "rationale": "A solid stream (smooth bore) is an unbroken, dense column with superior reach, penetration, and less air entrainment; a straight stream (fog nozzle) is formed by tight droplets around a hollow core."
+    },
+    {
+      "id": "ifsta8-c13-25",
+      "chapter": 13,
+      "chapterTitle": "Fire Hose, Hose Operations, and Hose Streams",
+      "subject": "Water Supply, Nozzles & Hose Streams",
+      "category": "Ch. 13 — Fire Hose, Hose Operations, and Hose Streams",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "Why does a wide-angle fog stream directed into a burning room disrupt the thermal balance more severely than a solid or narrow-angle stream?",
+      "options": [
+        "Wide fog entrains large air volumes and creates steam, pushing heat down",
+        "Wide fog delivers too little water to absorb heat, causing flames to double instantly",
+        "Wide fog cools the ceiling so rapidly that the room collapses inward from vacuum",
+        "Wide fog droplets cannot convert to steam until temperatures exceed 1,500 degrees Fahrenheit"
+      ],
+      "answer": 0,
+      "rationale": "A wide fog pattern entrains significant air (disturbing the flow path) and rapidly converts to expanding steam (~1,700:1 at 212°F), pushing superheated steam down onto interior crews."
+    },
+    {
+      "id": "ifsta8-c13-26",
+      "chapter": 13,
+      "chapterTitle": "Fire Hose, Hose Operations, and Hose Streams",
+      "subject": "Water Supply, Nozzles & Hose Streams",
+      "category": "Ch. 13 — Fire Hose, Hose Operations, and Hose Streams",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "What is the primary operational difference between a 'constant-gallonage' fog nozzle and an 'automatic (constant-pressure)' fog nozzle?",
+      "options": [
+        "Constant-gallonage holds GPM; automatic varies orifice to hold pressure",
+        "Automatic nozzles operate exclusively on 2½-inch master stream deck guns",
+        "Constant-gallonage nozzles cannot be adjusted between straight stream and wide fog patterns",
+        "Automatic nozzles guarantee maximum rated GPM even when the supply hose is severely kinked"
+      ],
+      "answer": 0,
+      "rationale": "An automatic nozzle maintains a crisp stream/constant pressure even at reduced flows (which can mask an under-pumped, low-GPM line!), whereas a constant-gallonage nozzle delivers fixed GPM at rated NP."
+    },
+    {
+      "id": "ifsta8-c13-27",
+      "chapter": 13,
+      "chapterTitle": "Fire Hose, Hose Operations, and Hose Streams",
+      "subject": "Water Supply, Nozzles & Hose Streams",
+      "category": "Ch. 13 — Fire Hose, Hose Operations, and Hose Streams",
+      "jpr": "NFPA 1010",
+      "type": "scenario",
+      "stem": "During an interior fire attack with an automatic fog nozzle, the stream looks crisp and tight, yet the fire is not knocking down as expected. What hidden hazard of automatic nozzles should the crew check immediately?",
+      "options": [
+        "A clogged Higbee indicator inside the female swivel at the pump discharge panel",
+        "Kinks or under-pumping that reduce actual GPM while the nozzle masks the pressure drop",
+        "Excessive pump discharge pressure causing the water droplets to bounce off the flames",
+        "Over-pressurization of the municipal water main raising friction loss above 200 psi"
+      ],
+      "answer": 1,
+      "rationale": "Because automatic nozzles narrow their orifice to hold ~100 psi even when flow drops, a kinked or under-pumped line can still look 'good' while flowing dangerously low GPM."
+    },
+    {
+      "id": "ifsta8-c13-28",
+      "chapter": 13,
+      "chapterTitle": "Fire Hose, Hose Operations, and Hose Streams",
+      "subject": "Water Supply, Nozzles & Hose Streams",
+      "category": "Ch. 13 — Fire Hose, Hose Operations, and Hose Streams",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "In a rural or non-hydranted area, what are the three primary components required to run an efficient rural water shuttle operation?",
+      "options": [
+        "A gated wye, a high-rise standpipe pack, and a single 1,000-gpm pumper",
+        "A municipal looped grid, two aerial ladder pipes, and a basement cellar nozzle",
+        "A fill site (water source), a dump site (portable folding tanks), and mobile water tenders",
+        "A dry-barrel hydrant, a double female adapter, and a 300-foot booster reel"
+      ],
+      "answer": 2,
+      "rationale": "Water shuttles rely on rapid-fill sites, rapid-dump sites with portable folding tanks (plus jet siphons), and mobile water supply apparatus (tenders) cycling continuously."
+    },
+    {
+      "id": "ifsta8-c13-29",
+      "chapter": 13,
+      "chapterTitle": "Fire Hose, Hose Operations, and Hose Streams",
+      "subject": "Water Supply, Nozzles & Hose Streams",
+      "category": "Ch. 13 — Fire Hose, Hose Operations, and Hose Streams",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "In a municipal water distribution system, why is a 'grid (looped) system' far superior to a 'dead-end' water main for firefighting water supply?",
+      "options": [
+        "Water flows to the hydrant from multiple directions, reducing friction loss and maintaining volume",
+        "Dead-end mains carry higher static pressure because water cannot escape past the last hydrant",
+        "Grid systems eliminate the need for fire department pumpers to boost hose pressure",
+        "Dead-end mains are constructed exclusively of PVC pipe that melts during hydrant flushing"
+      ],
+      "answer": 0,
+      "rationale": "A looped grid feeds hydrants from two or more directions simultaneously, dramatically reducing friction loss and providing redundancy if one section is shut down."
+    },
+    {
+      "id": "ifsta8-c13-30",
+      "chapter": 13,
+      "chapterTitle": "Fire Hose, Hose Operations, and Hose Streams",
+      "subject": "Water Supply, Nozzles & Hose Streams",
+      "category": "Ch. 13 — Fire Hose, Hose Operations, and Hose Streams",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "When performing a 'flush' or operating a smooth-bore nozzle with stacked tips, what happens to nozzle reaction if you unscrew a tip to increase the orifice diameter while holding 50 psi nozzle pressure?",
+      "options": [
+        "The flow rate decreases because a larger opening reduces water velocity to zero",
+        "The flow rate increases while the backward nozzle reaction drops by half",
+        "Both the flow rate (GPM) and the backward nozzle reaction increase substantially",
+        "Both the flow rate and nozzle reaction stay identical because pressure remained 50 psi"
+      ],
+      "answer": 2,
+      "rationale": "Nozzle reaction for a smooth bore scales with $d^2 \times NP$ ($NR = 1.57 d^2 NP$); increasing tip diameter at 50 psi increases both GPM and nozzle reaction sharply."
+    },
+    {
+      "id": "ifsta8-c14-01",
+      "chapter": 14,
+      "chapterTitle": "Fire Suppression",
+      "subject": "Attack Modes, Transitional Attack & Fire Control",
+      "category": "Ch. 14 — Fire Suppression",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "What is the primary tactical objective of a 'transitional fire attack' as taught in IFSTA 8th Edition?",
+      "options": [
+        "Ventilate the entire roof completely before charging any exterior or interior attack lines",
+        "Switch permanently from an interior offensive attack to a defensive master stream operation",
+        "Use a wide fog pattern from the front yard to push flames into uninvolved rooms",
+        "Apply water briefly from outside through an opening to cool gases, then transition interior"
+      ],
+      "answer": 3,
+      "rationale": "A transitional attack directs a solid or straight stream from the exterior into the fire compartment (bouncing off the ceiling) to rapidly reset/cool the fire before moving inside to finish extinguishment."
+    },
+    {
+      "id": "ifsta8-c14-02",
+      "chapter": 14,
+      "chapterTitle": "Fire Suppression",
+      "subject": "Attack Modes, Transitional Attack & Fire Control",
+      "category": "Ch. 14 — Fire Suppression",
+      "jpr": "NFPA 1010",
+      "type": "scenario",
+      "stem": "Engine 1 arrives at a working second-floor bedroom fire in a triple-decker with heavy flame venting from a Side A window. You decide to apply a 15-second transitional exterior stream before advancing up the front stairs. How should you direct the stream?",
+      "options": [
+        "Set a wide fog pattern covering the entire window frame to push steam into the hallway",
+        "Sweep a solid stream horizontally side-to-side across the lower third of the window opening",
+        "Aim a solid or straight stream steeply at the upper ceiling without filling the window",
+        "Aim a low-pressure fog stream directly at the exterior window sill to cool the wood"
+      ],
+      "answer": 2,
+      "rationale": "For an effective transitional attack, use a solid or straight stream directed steeply upward at the ceiling (avoiding blocking/entraining air into the opening) so water rains down and cools gases rapidly."
+    },
+    {
+      "id": "ifsta8-c14-03",
+      "chapter": 14,
+      "chapterTitle": "Fire Suppression",
+      "subject": "Attack Modes, Transitional Attack & Fire Control",
+      "category": "Ch. 14 — Fire Suppression",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "How do 'direct attack', 'indirect attack', and 'combination attack' differ during interior structural fire suppression?",
+      "options": [
+        "Direct is always defensive from outside; indirect is always offensive from inside the room",
+        "Direct hits fuel; indirect banks steam; combination hits ceiling and fuel",
+        "Combination attack requires two separate engine companies flowing water from opposite sides",
+        "Direct uses fog streams only; indirect uses smooth-bore tips only; combination uses foam"
+      ],
+      "answer": 1,
+      "rationale": "Direct = straight/solid stream directly onto burning fuel; Indirect = fog/broken stream into superheated upper layer from outside the room (only when no victims/crews are inside); Combination = Z/T/O pattern cooling overhead gases and hitting fuel."
+    },
+    {
+      "id": "ifsta8-c14-04",
+      "chapter": 14,
+      "chapterTitle": "Fire Suppression",
+      "subject": "Attack Modes, Transitional Attack & Fire Control",
+      "category": "Ch. 14 — Fire Suppression",
+      "jpr": "NFPA 1010",
+      "type": "scenario",
+      "stem": "Before deploying an indirect attack (generating massive steam in a closed, superheated compartment from the doorway), what critical life-safety verification must the crew confirm?",
+      "options": [
+        "Verify that the roof has already been completely removed by the truck company",
+        "Verify that the building's main water supply valve is shut off at the street",
+        "Verify that all exterior windows on the leeward side are shattered wide open",
+        "Verify that no trapped occupants or interior firefighters are inside the compartment"
+      ],
+      "answer": 3,
+      "rationale": "Indirect attack creates massive, scalding steam expansion that will severely injure or kill trapped victims or other interior firefighters—never use it if anyone is inside the space."
+    },
+    {
+      "id": "ifsta8-c14-05",
+      "chapter": 14,
+      "chapterTitle": "Fire Suppression",
+      "subject": "Attack Modes, Transitional Attack & Fire Control",
+      "category": "Ch. 14 — Fire Suppression",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "Which interior gas-cooling technique uses short pulses of a narrow-to-medium fog pattern directed into the superheated overhead smoke layer to prevent rollover and flashover?",
+      "options": [
+        "Continuous wide-angle fog sweeping across the floor for at least sixty seconds",
+        "Directing a master stream straight through the front doorway into the hallway ceiling",
+        "Opening the nozzle half-way and aiming strictly downward at the baseboards",
+        "Short bursts (penciling or gas cooling) into the upper thermal layer without over-wetting"
+      ],
+      "answer": 3,
+      "rationale": "Short, controlled pulses into the overhead gas layer cool superheated pyrolysis gases below ignition temperature without generating excessive steam that destroys visibility and thermal layering."
+    },
+    {
+      "id": "ifsta8-c14-06",
+      "chapter": 14,
+      "chapterTitle": "Fire Suppression",
+      "subject": "Attack Modes, Transitional Attack & Fire Control",
+      "category": "Ch. 14 — Fire Suppression",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "When should an Incident Commander shift operations from an 'offensive' (interior) strategy to a 'defensive' (exterior) strategy?",
+      "options": [
+        "When structural instability, fire volume, or staffing makes interior unsafe",
+        "Immediately upon arrival at every residential fire showing smoke from a second-story window",
+        "Only after the roof has already collapsed onto the interior search and attack crews",
+        "Whenever the first-due engine company runs out of its initial booster tank water"
+      ],
+      "answer": 0,
+      "rationale": "Defensive mode is chosen when fire volume exceeds available resources, structural collapse is imminent, or risk outweighs any survivable life/property benefit—never run offensive and defensive simultaneously in the same hazard zone."
+    },
+    {
+      "id": "ifsta8-c14-07",
+      "chapter": 14,
+      "chapterTitle": "Fire Suppression",
+      "subject": "Attack Modes, Transitional Attack & Fire Control",
+      "category": "Ch. 14 — Fire Suppression",
+      "jpr": "NFPA 1010",
+      "type": "scenario",
+      "stem": "During an interior fire attack, your crew knocks down visible flames in the living room, yet dark, pressurized smoke continues pushing from cracks around the ceiling light fixtures and baseboards. What does this indicate?",
+      "options": [
+        "Concealed fire burning actively inside wall voids or floor/attic assemblies",
+        "A fully extinguished fire that is ready for immediate SCBA removal and overhaul",
+        "Normal post-extinguishment steam condensing as the room cools down to ambient temperature",
+        "Excessive pump pressure forcing hose water vapor upward through the electrical conduit"
+      ],
+      "answer": 0,
+      "rationale": "Pressurized smoke continuing from light fixtures, baseboards, or trim after main-body knockdown signals concealed fire extension in stud bays, joist spaces, or attics—especially dangerous in balloon-frame buildings."
+    },
+    {
+      "id": "ifsta8-c14-08",
+      "chapter": 14,
+      "chapterTitle": "Fire Suppression",
+      "subject": "Attack Modes, Transitional Attack & Fire Control",
+      "category": "Ch. 14 — Fire Suppression",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "What is the primary tactical role of a 'backup hoseline' deployed behind the initial interior attack crew?",
+      "options": [
+        "Protect the attack crew's egress, cover fire extension, and match or exceed attack GPM",
+        "Use a smaller booster reel line to mop up small embers during final salvage",
+        "Connect directly to the neighbor's garden spigot to wet down exterior bushes",
+        "Provide drinking water and exterior rehab cooling for crews exiting the front doorway"
+      ],
+      "answer": 0,
+      "rationale": "A backup line must be at least the same size/flow (or larger) as the primary attack line to protect the attack crew's exit path and handle sudden fire escalation or line failure."
+    },
+    {
+      "id": "ifsta8-c14-09",
+      "chapter": 14,
+      "chapterTitle": "Fire Suppression",
+      "subject": "Attack Modes, Transitional Attack & Fire Control",
+      "category": "Ch. 14 — Fire Suppression",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "Why must interior firefighters NEVER direct a master stream into a building while interior crews are still operating inside?",
+      "options": [
+        "Master streams draw too much water away from neighboring residential bathroom faucets",
+        "Master streams cannot reach past the first-floor window sills of residential dwellings",
+        "Master streams use Class B foam concentrate that damages standard interior turnout gear",
+        "Master streams deliver heavy force and steam that can injure interior crews"
+      ],
+      "answer": 3,
+      "rationale": "Master streams (350+ gpm) exert immense physical force, add massive water weight, drive heat/steam violently inward, and can kill interior crews—confirm PAR and full evacuation before flowing."
+    },
+    {
+      "id": "ifsta8-c14-10",
+      "chapter": 14,
+      "chapterTitle": "Fire Suppression",
+      "subject": "Attack Modes, Transitional Attack & Fire Control",
+      "category": "Ch. 14 — Fire Suppression",
+      "jpr": "NFPA 1010",
+      "type": "scenario",
+      "stem": "You are on the nozzle advancing down a hallway toward a basement stairway with heavy heat rolling up the steps. Why is advancing straight down an interior staircase into a well-involved basement fire one of the highest-risk maneuvers?",
+      "options": [
+        "Thermal imaging cameras cannot function below ground level due to earth interference",
+        "Charged 1¾-inch hoselines lose all water pressure when aimed downward below grade",
+        "Firefighters advance directly into the chimney-like exhaust flow path of rising superheated gases",
+        "Basement stair treads are always constructed of noncombustible concrete that becomes slippery"
+      ],
+      "answer": 2,
+      "rationale": "Interior basement stairs act as a flue/chimney; IFSTA 8th Ed. emphasizes assessing exterior access (bulkhead/walkout), cooling through exterior openings or floor/cellar nozzles, and controlling the door before committing down interior stairs."
+    },
+    {
+      "id": "ifsta8-c14-11",
+      "chapter": 14,
+      "chapterTitle": "Fire Suppression",
+      "subject": "Structural Suppression, Special Hazards & Utilities",
+      "category": "Ch. 14 — Fire Suppression",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "When shutting off a residential natural gas meter at the exterior quarter-turn valve, how do you visually confirm the valve is in the CLOSED position?",
+      "options": [
+        "The red pressure gauge on the meter drops to zero within two seconds",
+        "The valve stem has been unscrewed completely upward by three full clockwise turns",
+        "The valve tang (lug) is positioned parallel (inline) with the direction of the gas pipe",
+        "The valve tang (lug) is positioned perpendicular (at a 90-degree angle) to the gas pipe"
+      ],
+      "answer": 3,
+      "rationale": "On quarter-turn gas valves, inline/parallel = OPEN; perpendicular (90 degrees across the pipe) = CLOSED. Never turn gas back on—leave restoration to the gas utility."
+    },
+    {
+      "id": "ifsta8-c14-12",
+      "chapter": 14,
+      "chapterTitle": "Fire Suppression",
+      "subject": "Structural Suppression, Special Hazards & Utilities",
+      "category": "Ch. 14 — Fire Suppression",
+      "jpr": "NFPA 1010",
+      "type": "scenario",
+      "stem": "At a house fire, you shut off the main circuit breaker inside the electrical panel, but the home has rooftop photovoltaic (solar) panels. What critical electrical hazard still remains?",
+      "options": [
+        "Spraying a fog stream onto the solar panels shuts down the rooftop DC inverter",
+        "Shutting the main breaker immediately discharges all solar panels to zero volts",
+        "Solar panels only produce harmless 12-volt power that cannot shock a wet firefighter",
+        "Solar panels and DC conduit remain energized whenever exposed to daylight or scene lights"
+      ],
+      "answer": 3,
+      "rationale": "PV solar arrays cannot be switched off at the panel—they generate lethal DC voltage whenever sunlight (or even bright scene lights) hits them, and wiring between panels and inverter stays live."
+    },
+    {
+      "id": "ifsta8-c14-13",
+      "chapter": 14,
+      "chapterTitle": "Fire Suppression",
+      "subject": "Structural Suppression, Special Hazards & Utilities",
+      "category": "Ch. 14 — Fire Suppression",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "Why should firefighters NEVER pull an electric meter from its base to disconnect power during a structure fire?",
+      "options": [
+        "Electric meters are welded permanently to exterior siding and cannot be removed",
+        "Removing the meter reverses electrical polarity and energizes nearby metal fire hydrants",
+        "Pulling a meter under load risks severe arc flash, electrocution, and explosion injuries",
+        "Pulling an electric meter automatically triggers the building's wet sprinkler system"
+      ],
+      "answer": 2,
+      "rationale": "Pulling a meter under load can cause a violent arc flash and severe burns/electrocution; shut off the main breaker inside if safe, or have the electric utility disconnect power at the pole/transformer."
+    },
+    {
+      "id": "ifsta8-c14-14",
+      "chapter": 14,
+      "chapterTitle": "Fire Suppression",
+      "subject": "Structural Suppression, Special Hazards & Utilities",
+      "category": "Ch. 14 — Fire Suppression",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "When fighting a fire inside a building equipped with an automatic fire sprinkler system, what is the FIRST water-supply action an engine company should take?",
+      "options": [
+        "Avoid connecting to the FDC because pumper pressure will shatter the cast-iron riser",
+        "Break additional nearby sprinkler heads with a pike pole to increase water coverage",
+        "Locate the main OS&Y control valve immediately and shut the sprinkler system completely off",
+        "Connect supply hose to the Fire Department Connection (FDC) and pump to support the system"
+      ],
+      "answer": 3,
+      "rationale": "Supporting the FDC (typically pumped at ~150 psi per SOP) boosts pressure and volume to operating sprinklers; never shut down sprinklers until the IC confirms fire control."
+    },
+    {
+      "id": "ifsta8-c14-15",
+      "chapter": 14,
+      "chapterTitle": "Fire Suppression",
+      "subject": "Structural Suppression, Special Hazards & Utilities",
+      "category": "Ch. 14 — Fire Suppression",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "How can a firefighter quickly verify visually whether an Outside Stem and Yoke (OS&Y) sprinkler control valve is OPEN or CLOSED?",
+      "options": [
+        "If the threaded stem is flush inside the handwheel yoke, the valve is OPEN",
+        "If the valve wheel spins freely without resistance, the valve is fully OPEN",
+        "If the threaded stem sticks OUT past the handwheel yoke, the valve is OPEN",
+        "If the word 'SHUT' appears inside the small glass window, the valve is OPEN"
+      ],
+      "answer": 2,
+      "rationale": "OS&Y = Outside Stem and Yoke: stem OUT = OPEN; stem IN = CLOSED. (A Post Indicator Valve [PIV] displays 'OPEN' or 'SHUT' in a target window.)"
+    },
+    {
+      "id": "ifsta8-c14-16",
+      "chapter": 14,
+      "chapterTitle": "Fire Suppression",
+      "subject": "Structural Suppression, Special Hazards & Utilities",
+      "category": "Ch. 14 — Fire Suppression",
+      "jpr": "NFPA 1010",
+      "type": "scenario",
+      "stem": "You arrive at a fire involving an energized exterior electrical transformer leaking burning oil onto the sidewalk. What is the safest initial suppression approach?",
+      "options": [
+        "Maintain safe standoff, call electric utility, and protect exposures safely",
+        "Use a Class A pressurized water extinguisher from three feet away to cool the casing",
+        "Climb the wooden utility pole to cut the overhead service drop with bolt cutters",
+        "Advance a 1¾-inch smooth-bore solid stream directly onto the energized transformer core"
+      ],
+      "answer": 0,
+      "rationale": "Solid water streams conduct high voltage back to the firefighter; keep a safe standoff distance, protect surrounding exposures safely, and wait for utility de-energization (or use Class C agents if within safe rating)."
+    },
+    {
+      "id": "ifsta8-c14-17",
+      "chapter": 14,
+      "chapterTitle": "Fire Suppression",
+      "subject": "Structural Suppression, Special Hazards & Utilities",
+      "category": "Ch. 14 — Fire Suppression",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "What is the primary danger of applying a straight water stream directly into a deep-fat commercial kitchen fryer fire (Class K) or a burning pool of gasoline (Class B)?",
+      "options": [
+        "Water instantly freezes the cooking grease into a solid block that traps carbon monoxide",
+        "Water dilutes the cooking oil so quickly that it corrodes stainless steel hood ducts",
+        "Water sinks under oil/fuel, flashes to steam, and splatters burning liquid",
+        "Water reacts chemically with gasoline to form explosive hydrogen peroxide gas"
+      ],
+      "answer": 2,
+      "rationale": "Water is denser than oils/hydrocarbons; hitting hot grease or flammable liquid with a straight water stream causes violent boil-over/splattering and rapid fire spread."
+    },
+    {
+      "id": "ifsta8-c14-18",
+      "chapter": 14,
+      "chapterTitle": "Fire Suppression",
+      "subject": "Structural Suppression, Special Hazards & Utilities",
+      "category": "Ch. 14 — Fire Suppression",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "Why is a fire involving a pressurized flammable gas cylinder or leaking natural gas pipeline generally NOT extinguished until the gas flow can be shut off?",
+      "options": [
+        "Shutting off the gas valve before cooling the tank always causes a vacuum implosion",
+        "Stopping flames while gas leaks creates an explosive vapor cloud",
+        "Water streams cannot cool pressurized metal cylinders while flames are still visible",
+        "Flammable gas fires burn too cold to damage nearby structures or wooden exposures"
+      ],
+      "answer": 1,
+      "rationale": "Never extinguish a pressurized gas fire unless you can immediately stop the fuel flow—instead, cool exposed cylinders/structures from a safe angle/distance while isolating the valve."
+    },
+    {
+      "id": "ifsta8-c14-19",
+      "chapter": 14,
+      "chapterTitle": "Fire Suppression",
+      "subject": "Structural Suppression, Special Hazards & Utilities",
+      "category": "Ch. 14 — Fire Suppression",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "What specific construction feature makes fires in older New England balloon-frame triple-deckers spread rapidly from the basement straight into the attic?",
+      "options": [
+        "Heavy timber posts and beams thicker than eight inches throughout the interior walls",
+        "Continuous, un-firestopped exterior wall stud channels running uninterrupted from sill to roof",
+        "Pressurized stairwell shafts installed automatically in every three-family wood structure",
+        "Solid poured-concrete floor slabs separating every individual residential apartment unit"
+      ],
+      "answer": 1,
+      "rationale": "Balloon-frame construction features continuous studs from foundation to attic without floor-level firestops, allowing hidden vertical fire travel straight into upper floors and attics."
+    },
+    {
+      "id": "ifsta8-c14-20",
+      "chapter": 14,
+      "chapterTitle": "Fire Suppression",
+      "subject": "Structural Suppression, Special Hazards & Utilities",
+      "category": "Ch. 14 — Fire Suppression",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "What is the purpose of a 'water curtain' (exposure protection stream) during a defensive or rapidly spreading structure fire?",
+      "options": [
+        "Cool threatened exposures or block radiant heat from igniting them",
+        "Increase interior air pressure inside the neighboring building to keep smoke out",
+        "Extinguish concealed fires burning inside the attic of the primary fire building",
+        "Wash away firefighting foam from the street gutter after final overhaul is done"
+      ],
+      "answer": 0,
+      "rationale": "Protecting exposures from radiant heat and flying brands prevents a single-building fire from becoming a conflagration—apply water directly onto the exposed surface to cool it."
+    },
+    {
+      "id": "ifsta8-c14-21",
+      "chapter": 14,
+      "chapterTitle": "Fire Suppression",
+      "subject": "Vehicle, Wildland, Trash & Exposure Fires",
+      "category": "Ch. 14 — Fire Suppression",
+      "jpr": "NFPA 1010",
+      "type": "scenario",
+      "stem": "Engine 1 responds to a fully involved passenger car fire on a busy highway. From which angle should firefighters approach the burning vehicle with a charged 1¾-inch attack line?",
+      "options": [
+        "Upwind and uphill at a 45-degree angle from the front or rear corners",
+        "Directly straight toward the front bumper or rear bumper along the centerline",
+        "Directly parallel to the driver's door within two feet of the side window",
+        "Downwind and downhill so smoke hides the crew from passing highway traffic"
+      ],
+      "answer": 0,
+      "rationale": "Approaching uphill/upwind at a 45-degree angle avoids smoke/toxic runoff and keeps crews clear of projectile energy-absorbing bumper struts and hood/hatch struts."
+    },
+    {
+      "id": "ifsta8-c14-22",
+      "chapter": 14,
+      "chapterTitle": "Fire Suppression",
+      "subject": "Vehicle, Wildland, Trash & Exposure Fires",
+      "category": "Ch. 14 — Fire Suppression",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "Which hidden hazard on modern passenger vehicles can launch steel components forcefully outward when exposed to intense vehicle fire heat?",
+      "options": [
+        "Cloth seat upholstery, cardboard trunk liners, and laminated windshield glass",
+        "Aluminum wheel rims, windshield wiper arms, and plastic radiator overflow reservoirs",
+        "Pressurized gas-filled hood struts, trunk lift supports, bumper shocks, and airbag inflators",
+        "Standard 12-volt lead-acid starting batteries and rubber windshield trim moldings"
+      ],
+      "answer": 2,
+      "rationale": "Sealed gas-filled struts (hood, hatch, bumper) and pyrotechnic airbag/pretensioner canisters can rupture violently under heat—stay at a 45-degree angle and wear full PPE/SCBA."
+    },
+    {
+      "id": "ifsta8-c14-23",
+      "chapter": 14,
+      "chapterTitle": "Fire Suppression",
+      "subject": "Vehicle, Wildland, Trash & Exposure Fires",
+      "category": "Ch. 14 — Fire Suppression",
+      "jpr": "NFPA 1010",
+      "type": "scenario",
+      "stem": "Your crew is extinguishing a fire in a battery-electric vehicle (EV) where the high-voltage lithium-ion traction battery pack is undergoing thermal runaway. What suppression strategy aligns with IFSTA 8th Edition?",
+      "options": [
+        "Cover the vehicle completely with a salvage tarp to smother the lithium-ion oxygen supply",
+        "Apply a single 10-pound dry chemical extinguisher and clear the scene once flames stop",
+        "Cut the bright-orange high-voltage cables with hydraulic shears to stop thermal runaway",
+        "Flow large, sustained water volumes to cool cells and watch for rekindle"
+      ],
+      "answer": 3,
+      "rationale": "Lithium-ion thermal runaway generates its own oxygen and intense heat—it requires massive, sustained water application for cooling, full SCBA against toxic HF/HCN gases, and prolonged monitoring for delayed re-ignition."
+    },
+    {
+      "id": "ifsta8-c14-24",
+      "chapter": 14,
+      "chapterTitle": "Fire Suppression",
+      "subject": "Vehicle, Wildland, Trash & Exposure Fires",
+      "category": "Ch. 14 — Fire Suppression",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "What color insulation universally identifies high-voltage electrical cables in hybrid and electric vehicles that firefighters must NEVER cut or pierce?",
+      "options": [
+        "Dark green insulation",
+        "Bright orange insulation",
+        "Pale yellow insulation",
+        "Solid black insulation"
+      ],
+      "answer": 1,
+      "rationale": "High-voltage cables in hybrid and electric vehicles are color-coded bright orange (note: medium-voltage 48V systems may be blue)—never cut, damage, or touch orange cables."
+    },
+    {
+      "id": "ifsta8-c14-25",
+      "chapter": 14,
+      "chapterTitle": "Fire Suppression",
+      "subject": "Vehicle, Wildland, Trash & Exposure Fires",
+      "category": "Ch. 14 — Fire Suppression",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "In wildland and ground-cover firefighting, what are the three primary environmental factors of the 'Wildland Fire Behavior Triangle'?",
+      "options": [
+        "Slope, hydrant spacing, and engine pump pressure",
+        "Heat, oxygen, and uninhibited chain reaction",
+        "Fuel arrangement, local weather, and terrain topography",
+        "Wind, humidity, and apparatus tank capacity"
+      ],
+      "answer": 2,
+      "rationale": "Wildland fire behavior is governed by Fuel (size, moisture, arrangement), Weather (wind, temperature, relative humidity), and Topography (slope, aspect, terrain features like chimneys/saddles)."
+    },
+    {
+      "id": "ifsta8-c14-26",
+      "chapter": 14,
+      "chapterTitle": "Fire Suppression",
+      "subject": "Vehicle, Wildland, Trash & Exposure Fires",
+      "category": "Ch. 14 — Fire Suppression",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "How does a steep uphill slope affect the rate of spread of a wildland or brush fire?",
+      "options": [
+        "Fire spreads slower uphill because gravity pulls flames downward toward the valley floor",
+        "Fire spreads much faster uphill because rising convective heat preheats upslope fuels",
+        "Slope angle has no measurable effect unless relative humidity exceeds 80 percent",
+        "Fire burns exclusively sideways along contour lines on steep wooded hillsides"
+      ],
+      "answer": 1,
+      "rationale": "Uphill slopes bring flames closer to unburned fuels above and channel rising heat upward, preheating fuels and accelerating uphill fire spread dramatically."
+    },
+    {
+      "id": "ifsta8-c14-27",
+      "chapter": 14,
+      "chapterTitle": "Fire Suppression",
+      "subject": "Vehicle, Wildland, Trash & Exposure Fires",
+      "category": "Ch. 14 — Fire Suppression",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "What is the tactical difference between 'direct attack' and 'indirect attack' on a wildland or brush fire?",
+      "options": [
+        "Direct is used only on fires moving faster than 10 mph; indirect is used on small grass patches",
+        "Direct works right along the active fire edge; indirect builds a control line ahead of the fire",
+        "Indirect extinguishes smoldering stumps during mop-up; direct fights crowning timber fires",
+        "Direct uses aerial water tankers only; indirect uses hand tools and backpack pumps only"
+      ],
+      "answer": 1,
+      "rationale": "Direct attack suppresses flames right at the burning perimeter (best for low-intensity fires); indirect attack constructs firelines at a distance ahead of fast, intense fires (sometimes with burnout operations)."
+    },
+    {
+      "id": "ifsta8-c14-28",
+      "chapter": 14,
+      "chapterTitle": "Fire Suppression",
+      "subject": "Vehicle, Wildland, Trash & Exposure Fires",
+      "category": "Ch. 14 — Fire Suppression",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "In wildland fire safety, what does the mandatory safety acronym 'LCES' stand for?",
+      "options": [
+        "Location, Containment, Extinguishment, and Scene preservation",
+        "Lookouts, Communications, Escape routes, and Safety zones",
+        "Line construction, Cooling, Exposure protection, and Staging",
+        "Ladders, Couplings, Extinguishers, and Salvage covers"
+      ],
+      "answer": 1,
+      "rationale": "LCES (Lookouts, Communications, Escape routes, Safety zones) is the foundational wildland survival system that must be established and communicated to every firefighter before engaging."
+    },
+    {
+      "id": "ifsta8-c14-29",
+      "chapter": 14,
+      "chapterTitle": "Fire Suppression",
+      "subject": "Vehicle, Wildland, Trash & Exposure Fires",
+      "category": "Ch. 14 — Fire Suppression",
+      "jpr": "NFPA 1010",
+      "type": "scenario",
+      "stem": "You are dispatched to a burning commercial steel dumpster located 10 feet from the wooden rear wall of a restaurant. What are your two immediate suppression priorities?",
+      "options": [
+        "Wear full PPE/SCBA for unknown toxins and protect the wood exposure",
+        "Pry the dumpster lid wide open with bare hands to inspect what chemicals are burning",
+        "Approach without SCBA to conserve air and dump water straight in from downwind",
+        "Allow the dumpster to burn out completely without flowing water to save municipal supply"
+      ],
+      "answer": 0,
+      "rationale": "Dumpsters often hold unknown plastics, aerosol cans, or hazardous chemicals—wear full PPE/SCBA, protect adjacent exposures immediately, and flood/cool the container from upwind."
+    },
+    {
+      "id": "ifsta8-c14-30",
+      "chapter": 14,
+      "chapterTitle": "Fire Suppression",
+      "subject": "Vehicle, Wildland, Trash & Exposure Fires",
+      "category": "Ch. 14 — Fire Suppression",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "During a defensive exterior attack on a fully involved building, where should the 'collapse zone' perimeter be established around masonry or wood-frame exterior walls?",
+      "options": [
+        "Half the height of the building measured from the center of the roof ridge",
+        "Exactly 10 feet from the curb line regardless of the building's total height",
+        "At least 1.5 times the building's height outward from exterior walls",
+        "Only along Side A where the front doorway and porch roof are located"
+      ],
+      "answer": 2,
+      "rationale": "Standard collapse zone distance is at least 1½ times the height of the building—keep apparatus and personnel outside this perimeter (corners are generally safer than mid-wall spans if operating near)."
+    },
+    {
+      "id": "ifsta8-c15-01",
+      "chapter": 15,
+      "chapterTitle": "Overhaul, Property Conservation, and Scene Preservation",
+      "subject": "Overhaul Safety, Contaminants & Hidden Fire",
+      "category": "Ch. 15 — Overhaul, Property Conservation, and Scene Preservation",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "What is the primary operational purpose of performing thorough overhaul after main-body fire extinguishment?",
+      "options": [
+        "Strip all unburned gypsum drywall from unaffected floors to speed up insurance demolition",
+        "Locate and extinguish hidden fires or smoldering embers to prevent rekindle",
+        "Determine the exact criminal guilt of the property owner before the fire investigator arrives",
+        "Replace damaged electrical circuit panels and restore municipal gas service before leaving"
+      ],
+      "answer": 1,
+      "rationale": "Overhaul searches for and extinguishes hidden fire in voids, walls, ceilings, and debris to prevent rekindle while protecting structural integrity and evidence."
+    },
+    {
+      "id": "ifsta8-c15-02",
+      "chapter": 15,
+      "chapterTitle": "Overhaul, Property Conservation, and Scene Preservation",
+      "subject": "Overhaul Safety, Contaminants & Hidden Fire",
+      "category": "Ch. 15 — Overhaul, Property Conservation, and Scene Preservation",
+      "jpr": "NFPA 1010",
+      "type": "scenario",
+      "stem": "After knockdown of a bedroom fire, the room looks clear of visible smoke and the air smells only faintly of charred wood. A firefighter asks to remove their SCBA facepiece while pulling ceiling plaster. What is the mandatory rule in IFSTA 8th Edition?",
+      "options": [
+        "Switch to a basic cloth dust mask once positive-pressure ventilation has run for five minutes",
+        "Remove SCBA immediately whenever visible flames and heavy black smoke have dissipated",
+        "Keep SCBA on until atmospheric monitoring confirms safe oxygen, CO, and HCN levels",
+        "Remove SCBA only if a window in the room is broken open to the outside"
+      ],
+      "answer": 2,
+      "rationale": "IFSTA 8th Ed. Ch. 15 strongly emphasizes carcinogen and toxic-gas exposure during overhaul: invisible CO, HCN, and carcinogenic particulates persist long after smoke clears—keep SCBA on until gas monitoring clears the space."
+    },
+    {
+      "id": "ifsta8-c15-03",
+      "chapter": 15,
+      "chapterTitle": "Overhaul, Property Conservation, and Scene Preservation",
+      "subject": "Overhaul Safety, Contaminants & Hidden Fire",
+      "category": "Ch. 15 — Overhaul, Property Conservation, and Scene Preservation",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "Which pair of invisible, potentially lethal toxic gases are routinely present in dangerous concentrations during post-fire overhaul even when smoke appears cleared?",
+      "options": [
+        "Carbon monoxide (CO) and hydrogen cyanide (HCN)",
+        "Atmospheric argon and dissolved liquid nitrogen",
+        "Pure helium and compressed medical nitrous oxide",
+        "Sulfur hexafluoride and pressurized freon refrigerant"
+      ],
+      "answer": 0,
+      "rationale": "CO and HCN ('the toxic twins') remain at hazardous levels in smoldering synthetics and drywall dust throughout overhaul, necessitating SCBA and multi-gas monitoring."
+    },
+    {
+      "id": "ifsta8-c15-04",
+      "chapter": 15,
+      "chapterTitle": "Overhaul, Property Conservation, and Scene Preservation",
+      "subject": "Overhaul Safety, Contaminants & Hidden Fire",
+      "category": "Ch. 15 — Overhaul, Property Conservation, and Scene Preservation",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "In IFSTA 8th Edition Chapter 15, what immediate post-overhaul contamination-reduction practice is emphasized to lower firefighter occupational cancer risk before leaving the scene?",
+      "options": [
+        "Wear soot-covered turnout coats back inside the enclosed apparatus cab to stay warm",
+        "Wait until the next scheduled monthly station cleaning day to wash contaminated hoods",
+        "Gross on-scene gear decon, bagging dirty PPE, and wiping exposed skin",
+        "Brush dry soot off turnout pants indoors inside the station kitchen using compressed air"
+      ],
+      "answer": 2,
+      "rationale": "IFSTA 8th Ed. highlights on-scene gross decon (soap/water scrub of PPE/SCBA), isolating contaminated gear outside the cab, wiping neck/face/hands with cleansing wipes, and showering within an hour."
+    },
+    {
+      "id": "ifsta8-c15-05",
+      "chapter": 15,
+      "chapterTitle": "Overhaul, Property Conservation, and Scene Preservation",
+      "subject": "Overhaul Safety, Contaminants & Hidden Fire",
+      "category": "Ch. 15 — Overhaul, Property Conservation, and Scene Preservation",
+      "jpr": "NFPA 1010",
+      "type": "scenario",
+      "stem": "While overhauling an older residential living room, you need to check for fire extension inside a lath-and-plaster ceiling overhead. Where should you stand while pulling the ceiling with a pike pole?",
+      "options": [
+        "Between the area being pulled and a clear doorway, pulling down and away from yourself",
+        "Standing on top of a wooden dining table to reach higher into the attic joists",
+        "Directly underneath the ceiling section being pulled so you can watch embers fall",
+        "With your back against the far interior wall and the debris pile blocking the door"
+      ],
+      "answer": 0,
+      "rationale": "Always position yourself between the work area and your exit (never let falling debris block egress), and pull ceiling downward and away from your body."
+    },
+    {
+      "id": "ifsta8-c15-06",
+      "chapter": 15,
+      "chapterTitle": "Overhaul, Property Conservation, and Scene Preservation",
+      "subject": "Overhaul Safety, Contaminants & Hidden Fire",
+      "category": "Ch. 15 — Overhaul, Property Conservation, and Scene Preservation",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "Which sensory and technological methods should firefighters combine to detect hidden fire inside walls, ceilings, or insulation during overhaul?",
+      "options": [
+        "Shutting off all scene lighting and waiting thirty minutes to see if flames reappear",
+        "Spraying a 2½-inch solid stream blindly into every uninvolved room on the fire floor",
+        "Removing structural leather gloves to press bare palms firmly against charred ceiling joists",
+        "Thermal imaging cameras, visual checks for discoloration/bubbling, listening for crackling, and feeling heat"
+      ],
+      "answer": 3,
+      "rationale": "Use TICs alongside visual cues (blistered paint, steam, charring), auditory cues (crackling/hissing), and cautious gloved tactile checks—never touch hot surfaces bare-handed."
+    },
+    {
+      "id": "ifsta8-c15-07",
+      "chapter": 15,
+      "chapterTitle": "Overhaul, Property Conservation, and Scene Preservation",
+      "subject": "Overhaul Safety, Contaminants & Hidden Fire",
+      "category": "Ch. 15 — Overhaul, Property Conservation, and Scene Preservation",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "Why should firefighters avoid flooding the floor with excess water from a hoseline while extinguishing smoldering mattresses or upholstered furniture during overhaul?",
+      "options": [
+        "Municipal water pressure drops automatically once overhaul begins on a residential street",
+        "Excess water adds collapse weight, ruins salvage, and washes evidence",
+        "Wet furniture absorbs carbon monoxide and releases it back into the engine pump",
+        "Smoldering cotton mattresses ignite faster when submerged in cold municipal hydrant water"
+      ],
+      "answer": 1,
+      "rationale": "Instead of flooding rooms, remove smoldering mattresses/furniture outside (after checking with the investigator) or use minimal water/Class A foam/buckets to avoid water damage and collapse load."
+    },
+    {
+      "id": "ifsta8-c15-08",
+      "chapter": 15,
+      "chapterTitle": "Overhaul, Property Conservation, and Scene Preservation",
+      "subject": "Overhaul Safety, Contaminants & Hidden Fire",
+      "category": "Ch. 15 — Overhaul, Property Conservation, and Scene Preservation",
+      "jpr": "NFPA 1010",
+      "type": "scenario",
+      "stem": "Before beginning overhaul in a two-story home that had heavy fire on the first floor, what structural safety step must occur BEFORE crews enter to pull walls and ceilings?",
+      "options": [
+        "Dismiss the Rapid Intervention Crew and shut down all charged backup hoselines immediately",
+        "Turn the main electrical breaker back on so interior ceiling lights illuminate the workspace",
+        "Break down all remaining interior partition walls to make carrying debris outside easier",
+        "Inspect structural stability (floors, stairs, walls, roof) and check utilities"
+      ],
+      "answer": 3,
+      "rationale": "Fire-weakened structures frequently collapse during overhaul—inspect load-bearing members, confirm utilities are shut off, keep a charged hoseline ready, and maintain accountability."
+    },
+    {
+      "id": "ifsta8-c15-09",
+      "chapter": 15,
+      "chapterTitle": "Overhaul, Property Conservation, and Scene Preservation",
+      "subject": "Overhaul Safety, Contaminants & Hidden Fire",
+      "category": "Ch. 15 — Overhaul, Property Conservation, and Scene Preservation",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "When cutting an inspection opening into an interior wall during overhaul to check for concealed fire extension, how should the opening be made to minimize unnecessary property damage?",
+      "options": [
+        "Cut directly through vertical wooden wall studs with a chainsaw to widen the view",
+        "Demolish the entire wall from floor to ceiling across all rooms on that floor",
+        "Smash random holes across the drywall with the flat head of an axe without checking",
+        "Make a neat, clean opening between studs only as large as needed to verify extension"
+      ],
+      "answer": 3,
+      "rationale": "Neat, controlled inspection openings between studs (avoiding wiring/pipes and load-bearing studs) check for fire spread while respecting property conservation and easier repair."
+    },
+    {
+      "id": "ifsta8-c15-10",
+      "chapter": 15,
+      "chapterTitle": "Overhaul, Property Conservation, and Scene Preservation",
+      "subject": "Overhaul Safety, Contaminants & Hidden Fire",
+      "category": "Ch. 15 — Overhaul, Property Conservation, and Scene Preservation",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "What hazardous structural condition is created when large volumes of firefighting water pool on upper floors or flat roofs with clogged scuppers and drains?",
+      "options": [
+        "Imminent floor or roof collapse caused by the extreme dead weight of trapped water",
+        "Rapid evaporation that freezes interior metal door frames solid in summer",
+        "Spontaneous combustion of wet wooden floorboards underneath standing water",
+        "Backflow of dirty runoff water directly into the street hydrant distribution main"
+      ],
+      "answer": 0,
+      "rationale": "Water weighs ~8.33 lbs per gallon (~62.4 lbs/cu ft); trapped water on fire-weakened upper floors or roofs adds tons of dead load and can trigger sudden collapse—drain pooled water promptly."
+    },
+    {
+      "id": "ifsta8-c15-11",
+      "chapter": 15,
+      "chapterTitle": "Overhaul, Property Conservation, and Scene Preservation",
+      "subject": "Salvage Covers, Water Removal & Sprinklers",
+      "category": "Ch. 15 — Overhaul, Property Conservation, and Scene Preservation",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "When should property conservation (salvage) operations ideally begin during a working structure fire?",
+      "options": [
+        "Strictly after every single firefighter has finished overhaul and packed up all hoselines",
+        "Before any attack hoseline is stretched or any primary rescue search is initiated",
+        "Only after the homeowner's private insurance adjuster arrives on scene and requests covers",
+        "As early as staffing allows, often during suppression on lower floors"
+      ],
+      "answer": 3,
+      "rationale": "Salvage is not just an afterthought—when resources allow, grouping furniture and throwing salvage covers on floors below the fire while suppression is underway saves massive property value."
+    },
+    {
+      "id": "ifsta8-c15-12",
+      "chapter": 15,
+      "chapterTitle": "Overhaul, Property Conservation, and Scene Preservation",
+      "subject": "Salvage Covers, Water Removal & Sprinklers",
+      "category": "Ch. 15 — Overhaul, Property Conservation, and Scene Preservation",
+      "jpr": "NFPA 1010",
+      "type": "scenario",
+      "stem": "Water from a second-floor fire attack is beginning to drip heavily through the first-floor living room ceiling onto a sofa, television, and wooden bookshelves. What is the fastest, most effective salvage sequence?",
+      "options": [
+        "Wait until the ceiling stops dripping completely before entering the first-floor living room",
+        "Spread salvage covers flat across the wet carpet before moving any furniture off the walls",
+        "Group furnishings tightly in the center of the room and drape salvage covers completely over",
+        "Carry every piece of heavy furniture individually outside onto the front lawn in the rain"
+      ],
+      "answer": 2,
+      "rationale": "Grouping furnishings cleanly into the center of the room (placing small valuables on top, keeping items off the wet floor if possible) lets one or two salvage covers protect the entire room quickly."
+    },
+    {
+      "id": "ifsta8-c15-13",
+      "chapter": 15,
+      "chapterTitle": "Overhaul, Property Conservation, and Scene Preservation",
+      "subject": "Salvage Covers, Water Removal & Sprinklers",
+      "category": "Ch. 15 — Overhaul, Property Conservation, and Scene Preservation",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "What is the primary tactical difference between constructing a 'water chute' and constructing a 'catchall' using salvage covers and pike poles?",
+      "options": [
+        "A catchall routes water straight down an elevator shaft; a water chute stores water indoors",
+        "A water chute routes runoff outside; a catchall collects drips in a basin",
+        "A water chute is built solely on pitched roofs; a catchall is built solely on sidewalks",
+        "A catchall requires a motorized water vacuum; a water chute uses dry floor-dry absorbent"
+      ],
+      "answer": 1,
+      "rationale": "A water chute uses a salvage cover (often supported by pike poles or ladders) to direct heavy ceiling runoff out a window/door; a catchall rolls the edges of a cover into a basin to collect moderate drips."
+    },
+    {
+      "id": "ifsta8-c15-14",
+      "chapter": 15,
+      "chapterTitle": "Overhaul, Property Conservation, and Scene Preservation",
+      "subject": "Salvage Covers, Water Removal & Sprinklers",
+      "category": "Ch. 15 — Overhaul, Property Conservation, and Scene Preservation",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "How should a firefighter deploy a 'one-firefighter salvage cover roll' (accordion or rolled throw) over a grouped pile of furniture?",
+      "options": [
+        "Unroll along one side of the pile, unfold across the top, and tuck edges neatly",
+        "Drag the open cover face-down across broken glass on the floor before lifting it",
+        "Toss the folded bundle high into the ceiling fan so it opens automatically downward",
+        "Nail all four corners of the vinyl salvage cover directly into the hardwood floorboards"
+      ],
+      "answer": 0,
+      "rationale": "A one-firefighter roll is placed along one side of the grouped items, unrolled cleanly, then unfolded over the top and tucked around the base without dragging across debris."
+    },
+    {
+      "id": "ifsta8-c15-15",
+      "chapter": 15,
+      "chapterTitle": "Overhaul, Property Conservation, and Scene Preservation",
+      "subject": "Salvage Covers, Water Removal & Sprinklers",
+      "category": "Ch. 15 — Overhaul, Property Conservation, and Scene Preservation",
+      "jpr": "NFPA 1010",
+      "type": "scenario",
+      "stem": "During a first-floor retail store fire, a single automatic sprinkler head activated and completely extinguished a trash-can fire. The IC orders you to stop the single flowing head while keeping the rest of the building's sprinkler system active. What tool do you use?",
+      "options": [
+        "A 24-inch pipe wrench used to unscrew the pressurized sprinkler head off the pipe",
+        "A halligan bar used to bend the ceiling branch pipe flat until water stops",
+        "Wooden sprinkler wedges or sprinkler tongs inserted into the head",
+        "A main street-valve key used to shut off the entire city water main block"
+      ],
+      "answer": 2,
+      "rationale": "Wooden sprinkler wedges (used in pairs from opposite sides) or a dedicated sprinkler stopper/clamp stop an individual fused head without shutting down protection for the rest of the building."
+    },
+    {
+      "id": "ifsta8-c15-16",
+      "chapter": 15,
+      "chapterTitle": "Overhaul, Property Conservation, and Scene Preservation",
+      "subject": "Salvage Covers, Water Removal & Sprinklers",
+      "category": "Ch. 15 — Overhaul, Property Conservation, and Scene Preservation",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "Who holds the authority to order a building's main automatic fire sprinkler control valve to be shut off during a fire incident?",
+      "options": [
+        "The building maintenance janitor as soon as the fire alarm bell begins ringing",
+        "Any firefighter who notices water pooling on the hallway carpet beneath a flowing head",
+        "The first-arriving pump operator automatically upon connecting to the exterior street hydrant",
+        "Only the Incident Commander after confirming the fire is completely controlled or extinguished"
+      ],
+      "answer": 3,
+      "rationale": "Never shut off a main sprinkler valve without direct IC authorization—and once shut, station a firefighter with a radio at the valve in case fire flares up and it must be reopened immediately."
+    },
+    {
+      "id": "ifsta8-c15-17",
+      "chapter": 15,
+      "chapterTitle": "Overhaul, Property Conservation, and Scene Preservation",
+      "subject": "Salvage Covers, Water Removal & Sprinklers",
+      "category": "Ch. 15 — Overhaul, Property Conservation, and Scene Preservation",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "After the main sprinkler valve is shut off under IC orders during salvage, what should be done with the main drain valve on the sprinkler riser?",
+      "options": [
+        "Connect an attack hoseline to the drain valve and pump 150 psi backward",
+        "Weld the main drain valve shut so residual water stays inside the ceiling pipes",
+        "Open the main drain valve to drain remaining trapped water from the piping safely",
+        "Leave the drain valve closed so water continues dripping slowly through fused heads"
+      ],
+      "answer": 2,
+      "rationale": "Opening the main drain valve after shutting the main control valve drains residual water safely through the drain line instead of letting it pour through fused heads onto interior contents."
+    },
+    {
+      "id": "ifsta8-c15-18",
+      "chapter": 15,
+      "chapterTitle": "Overhaul, Property Conservation, and Scene Preservation",
+      "subject": "Salvage Covers, Water Removal & Sprinklers",
+      "category": "Ch. 15 — Overhaul, Property Conservation, and Scene Preservation",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "Which salvage tool is specifically designed to rapidly scoop and push standing water out of doorways or into floor drains on hard, flat floors?",
+      "options": [
+        "Floor squeegees and wide-blade scoop shovels paired with floor runners",
+        "Hydraulic rescue spreaders and heavy steel battering rams",
+        "High-expansion foam generators and 2½-inch cellar distributor nozzles",
+        "Carbide-tip rotary ventilation saws and six-foot fiberglass pike poles"
+      ],
+      "answer": 0,
+      "rationale": "Floor squeegees, water vacuums, mops, scoop shovels, and carryalls remove standing water rapidly; floor runners protect clean carpets/wood floors from muddy boots."
+    },
+    {
+      "id": "ifsta8-c15-19",
+      "chapter": 15,
+      "chapterTitle": "Overhaul, Property Conservation, and Scene Preservation",
+      "subject": "Salvage Covers, Water Removal & Sprinklers",
+      "category": "Ch. 15 — Overhaul, Property Conservation, and Scene Preservation",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "When covering a damaged roof opening or broken window with heavy plastic sheeting (visqueen) or salvage covers after a fire to protect against rain, how should the covering be secured?",
+      "options": [
+        "Lay loose plastic flat over the hole without fasteners so wind can vent humidity",
+        "Drive six-inch spikes straight through the center of the plastic sheeting into empty air",
+        "Fasten securely with furring strips and nails/staples overlapped to shed rainwater outward",
+        "Tape the plastic only along the bottom edge so rainwater collects in a pocket"
+      ],
+      "answer": 2,
+      "rationale": "Overlapping coverings like shingles (starting from the bottom up) and securing edges with wooden furring strips prevents wind tear-off and sheds rain cleanly off the structure."
+    },
+    {
+      "id": "ifsta8-c15-20",
+      "chapter": 15,
+      "chapterTitle": "Overhaul, Property Conservation, and Scene Preservation",
+      "subject": "Salvage Covers, Water Removal & Sprinklers",
+      "category": "Ch. 15 — Overhaul, Property Conservation, and Scene Preservation",
+      "jpr": "NFPA 1010",
+      "type": "scenario",
+      "stem": "During salvage operations on a floor below a fire, you notice a sagging, water-bulged drywall ceiling directly over a dining room table. What is the safest way to relieve the trapped water?",
+      "options": [
+        "Stand directly underneath the lowest bulge and rip the entire ceiling panel down at once",
+        "Place a catchall or chute beneath, stand to the side, and punch a small drain hole",
+        "Leave the water-logged ceiling untouched until it collapses naturally onto the salvage cover",
+        "Aim a straight hose stream upward at the bulge to push the water back upstairs"
+      ],
+      "answer": 1,
+      "rationale": "Relieving a sagging ceiling by punching a small drain hole from the side (after placing a catchall/chute below) drains pooled water safely and prevents a sudden, heavy ceiling collapse."
+    },
+    {
+      "id": "ifsta8-c15-21",
+      "chapter": 15,
+      "chapterTitle": "Overhaul, Property Conservation, and Scene Preservation",
+      "subject": "Scene Security, Evidence & Fire Cause Support",
+      "category": "Ch. 15 — Overhaul, Property Conservation, and Scene Preservation",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "What is the Firefighter I's primary responsibility regarding fire origin and cause determination and physical evidence on a fire scene?",
+      "options": [
+        "Clear all charred debris out into the front yard before the fire investigator arrives",
+        "Observe entry conditions, recognize potential evidence, and leave it undisturbed",
+        "Interrogate witnesses under oath and file formal felony arson charges with the prosecutor",
+        "Collect, photograph, bag, and transport suspected arson evidence directly to the police crime lab"
+      ],
+      "answer": 1,
+      "rationale": "FF1 personnel do not conduct formal investigations—their crucial role is observing initial conditions (locked doors, multiple fire seats, odors), recognizing potential evidence, protecting it in place, and reporting observations to the officer/investigator."
+    },
+    {
+      "id": "ifsta8-c15-22",
+      "chapter": 15,
+      "chapterTitle": "Overhaul, Property Conservation, and Scene Preservation",
+      "subject": "Scene Security, Evidence & Fire Cause Support",
+      "category": "Ch. 15 — Overhaul, Property Conservation, and Scene Preservation",
+      "jpr": "NFPA 1010",
+      "type": "scenario",
+      "stem": "While performing overhaul in a residential basement, you uncover a melted red gasoline can next to an electric timer and a distinct pour pattern on the concrete floor. What is your IMMEDIATE action?",
+      "options": [
+        "Wash away the concrete pour pattern with a booster line to eliminate slip hazards",
+        "Move the electric timer onto a clean dry workbench so it will not get wet",
+        "Pick up the melted gas can with gloved hands and carry it outside to the chief",
+        "Stop disturbing the area, leave items untouched, and notify your officer"
+      ],
+      "answer": 3,
+      "rationale": "Leave potential evidence completely undisturbed in its exact position, halt overhaul in that immediate area, guard/protect it (e.g., cover gently if dripping water threatens it), and notify your officer/investigator immediately."
+    },
+    {
+      "id": "ifsta8-c15-23",
+      "chapter": 15,
+      "chapterTitle": "Overhaul, Property Conservation, and Scene Preservation",
+      "subject": "Scene Security, Evidence & Fire Cause Support",
+      "category": "Ch. 15 — Overhaul, Property Conservation, and Scene Preservation",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "Why must firefighters limit overhaul and debris removal in the suspected area of fire origin until the fire investigator completes their scene examination?",
+      "options": [
+        "Excessive overhaul destroys burn patterns and shifts physical evidence",
+        "Leaving hot embers untouched in the area of origin helps dry out wet evidence",
+        "Fire investigators prefer to pull all remaining hot ceilings themselves without engine support",
+        "Overhauling the area of origin automatically voids the homeowner's municipal water service"
+      ],
+      "answer": 0,
+      "rationale": "Spoliation of evidence (destroying burn patterns, moving appliances, or shoveling out the area of origin) can ruin both criminal arson prosecutions and civil subrogation investigations."
+    },
+    {
+      "id": "ifsta8-c15-24",
+      "chapter": 15,
+      "chapterTitle": "Overhaul, Property Conservation, and Scene Preservation",
+      "subject": "Scene Security, Evidence & Fire Cause Support",
+      "category": "Ch. 15 — Overhaul, Property Conservation, and Scene Preservation",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "What is the legal concept of 'chain of custody' as applied to physical evidence found at a fire scene?",
+      "options": [
+        "Documented, unbroken record tracking everyone who handled or guarded evidence",
+        "The radio log listing every firefighter who entered the structure during primary search",
+        "A steel security chain locked across the front gate of a fire-damaged commercial building",
+        "The sequential order in which fire engines arrive and establish command at a fire"
+      ],
+      "answer": 0,
+      "rationale": "Chain of custody proves in court that physical evidence has not been altered, contaminated, or tampered with from discovery through lab analysis and trial."
+    },
+    {
+      "id": "ifsta8-c15-25",
+      "chapter": 15,
+      "chapterTitle": "Overhaul, Property Conservation, and Scene Preservation",
+      "subject": "Scene Security, Evidence & Fire Cause Support",
+      "category": "Ch. 15 — Overhaul, Property Conservation, and Scene Preservation",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "Under legal right-of-entry principles (such as Michigan v. Tyler), when do fire investigators lose the right to re-enter a fire scene without an administrative or criminal search warrant?",
+      "options": [
+        "Whenever the property owner verbally asks firefighters to leave during active suppression",
+        "As soon as the main body of visible flame is knocked down by the attack crew",
+        "Once fire crews clear the scene and break continuous legal custody",
+        "Exactly thirty minutes after the first engine company arrives on the fireground"
+      ],
+      "answer": 2,
+      "rationale": "Firefighters have legal authority to enter to fight fire and remain for a reasonable time to determine cause; once the department leaves and breaks continuous custody, a warrant or written consent is generally required to re-enter."
+    },
+    {
+      "id": "ifsta8-c15-26",
+      "chapter": 15,
+      "chapterTitle": "Overhaul, Property Conservation, and Scene Preservation",
+      "subject": "Scene Security, Evidence & Fire Cause Support",
+      "category": "Ch. 15 — Overhaul, Property Conservation, and Scene Preservation",
+      "jpr": "NFPA 1010",
+      "type": "scenario",
+      "stem": "Before leaving a fire scene where arson is suspected and the fire marshal is still 45 minutes away, how should the fire department maintain legal custody and prevent evidence tampering?",
+      "options": [
+        "Establish perimeter tape, limit access, and maintain a continuous scene guard",
+        "Lock the front door with a padlock and return to the fire station until morning",
+        "Post a handwritten paper sign on the porch asking neighbors not to enter the building",
+        "Allow the homeowner back inside alone to retrieve clothing while waiting for the marshal"
+      ],
+      "answer": 0,
+      "rationale": "Maintaining continuous custody (firefighter or police guard, barrier tape, entry log) prevents spoliation, protects safety, and preserves legal right of entry for the investigator."
+    },
+    {
+      "id": "ifsta8-c15-27",
+      "chapter": 15,
+      "chapterTitle": "Overhaul, Property Conservation, and Scene Preservation",
+      "subject": "Scene Security, Evidence & Fire Cause Support",
+      "category": "Ch. 15 — Overhaul, Property Conservation, and Scene Preservation",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "Which observation made by first-arriving firefighters upon arrival is an especially important indicator to document and report to the fire investigator?",
+      "options": [
+        "Whether the street asphalt was recently repaved by the municipal public works department",
+        "Windows covered from inside, unlocked/forced doors, multiple separate fires, or unusual chemical odors",
+        "The exact model year of the responding mutual-aid ladder truck on Side A",
+        "The color of the homeowner's mailbox and the brand of lawnmower parked in the driveway"
+      ],
+      "answer": 1,
+      "rationale": "First-in observations—such as obstructed windows, tampered sprinklers, separate non-communicating fire origins, missing valuables/pets, or ignitable liquid odors—are vital investigative clues."
+    },
+    {
+      "id": "ifsta8-c15-28",
+      "chapter": 15,
+      "chapterTitle": "Overhaul, Property Conservation, and Scene Preservation",
+      "subject": "Scene Security, Evidence & Fire Cause Support",
+      "category": "Ch. 15 — Overhaul, Property Conservation, and Scene Preservation",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "If heavy water is dripping from an upper floor directly onto fragile physical evidence that must remain untouched until the investigator arrives, how should a firefighter protect it?",
+      "options": [
+        "Aim a PPV fan directly at the evidence at full throttle to blow water away",
+        "Place a clean salvage cover, bucket, or cardboard box carefully over or around it untouched",
+        "Pick up the evidence immediately and carry it outside to the dry engine bumper",
+        "Sweep floor-dry absorbent powder thickly over the entire piece of evidence"
+      ],
+      "answer": 1,
+      "rationale": "Shield fragile evidence in place (e.g., inverted clean box/bucket or tented salvage cover) without touching, moving, or contaminating the item itself."
+    },
+    {
+      "id": "ifsta8-c15-29",
+      "chapter": 15,
+      "chapterTitle": "Overhaul, Property Conservation, and Scene Preservation",
+      "subject": "Scene Security, Evidence & Fire Cause Support",
+      "category": "Ch. 15 — Overhaul, Property Conservation, and Scene Preservation",
+      "jpr": "NFPA 1010",
+      "type": "definition",
+      "stem": "How should a firefighter handle media reporters or curious bystanders who ask for the cause of the fire while the crew is packing hose outside the perimeter?",
+      "options": [
+        "Escort the reporter briefly inside the fire room so they can film the burn patterns",
+        "Tell bystanders the homeowner definitely set the fire based on what you saw in the basement",
+        "Share your personal theory about faulty wiring so the evening news gets an early scoop",
+        "Stay polite, avoid speculating on cause, and refer them to IC or PIO"
+      ],
+      "answer": 3,
+      "rationale": "Never speculate on fire cause or disclose confidential details—remain courteous and refer all media or public inquiries to the IC or Public Information Officer (PIO)."
+    },
+    {
+      "id": "ifsta8-c15-30",
+      "chapter": 15,
+      "chapterTitle": "Overhaul, Property Conservation, and Scene Preservation",
+      "subject": "Scene Security, Evidence & Fire Cause Support",
+      "category": "Ch. 15 — Overhaul, Property Conservation, and Scene Preservation",
+      "jpr": "NFPA 1010",
+      "type": "scenario",
+      "stem": "As your engine prepares to transfer custody of a single-family home back to the owner after a minor accidental kitchen fire (no criminal suspicion), what final property-conservation and safety actions should be verified?",
+      "options": [
+        "Depart quietly without speaking to the homeowner once the hoselines are packed on the engine",
+        "Check for rekindle, secure openings, explain shutoffs, and log handoff",
+        "Turn the natural gas meter and main electrical breaker back on so the owner has heat",
+        "Leave all broken windows open so the kitchen dries out overnight without boarding"
+      ],
+      "answer": 1,
+      "rationale": "Before releasing a non-suspicious scene to the owner/occupant, verify zero rekindle with a TIC, secure broken doors/windows against weather and trespassers, inform them of shut-off utilities (never turn gas back on), and document the release."
+    }
+  ]
+}
